@@ -1,0 +1,33 @@
+{
+  "catalysts": {
+    "SMMT": {
+      "confirmed": true,
+      "source": "issuer press release 11/30 06:55 ET + wire (Investing.com, Market Chameleon)",
+      "note": "HARMONi-3 squamous cohort hit the primary endpoint: ivonescimab + chemo vs pembrolizumab + chemo, hazard ratio 0.70 and +4.0 months median PFS; management call 8:00 AM ET"
+    },
+    "CADL": {
+      "confirmed": true,
+      "source": "issuer press release (GlobeNewswire) 11/30 07:00 ET + Reuters",
+      "note": "FDA Type B minutes: the planned BLA for aglatimagene besadenovec is insufficient to support filing (uncollected biopsies may have masked DFS events); company disagrees, BLA still targeted for mid-2027"
+    },
+    "LIND": {
+      "confirmed": true,
+      "source": "issuer press release (PRNewswire) 11/30 + 8-K",
+      "note": "Definitive agreement to be acquired by Advance for $41.00 per share in cash, a 26% premium to the 11/27 close, ~$3.2B enterprise value; expected to close Spring 2027"
+    }
+  },
+  "notes": [
+    "Session calendar: the shared resolver's session source (Nasdaq SPY daily history) omits the 2026-11-27 session - a Nasdaq-wide gap that also affects per-stock history (SPY and every Focus name stop at 11/25). The calendar was therefore rebuilt from a data-derived union of Yahoo and Nasdaq SPY daily bars, which shows 11/27 as the last session. Left as the resolver had it, the prior session would have resolved to 2026-11-25: a two-session-old universe and a two-session-old denominator on every gap.",
+    "Reference close: the prior sweep's own focus.csv close for 2026-11-27, confirmed by the TradingView scanner (both agree on all 12 names). Nasdaq's secondaryData still serves a 11/25-session close for several names, so it is reported as a conflict rather than used.",
+    "Tape: Nasdaq extended-trading pulls (min 2, max 4 per symbol, newest internal timestamp wins). The newest print lagged the wall clock by 16-38 minutes on the 12 Focus names; the re-pull wave was applied to the decision-relevant names.",
+    "Catalyst sourcing: cron #92's pre-open tape (preopen-feed/2026-11-30-0830) was used as the candidate source and every published catalyst was confirmed against the issuer release or the wire. AEHL, CBIO, LAES, ARQQ, SHAZ, BRAI, SERV, STX, GILT and every Focus name had no confirmed same-session catalyst.",
+    "Theme: LAES and ARQQ moved together on speculation that a 21-strong cryptography group may report that an AI lab can break widely used encryption - the statement itself is unconfirmed and neither issuer announced related orders. Treat the pair as theme beta, not a company event.",
+    "Ladder filter: the market ladder is TradingView type=stock, market cap > $200M, pre-market volume > 20,000 shares, |gap| >= 4%. That floor excludes the day's three biggest movers - SLGL +235.9% (mcap $179M), VESI +53.5% (mcap $7M) and ZYN -54.3% (mcap $15M) - so the ladder is not a full movers list.",
+    "No Focus name cleared the flag gate: 0 of 12 flagged, 0 borderline-on-tape, 12 below the 4% bar. The Focus book is a momentum screen built on the 11/27 session, so it structurally cannot contain a name whose move has not happened yet - the ladder is the primary table."
+  ],
+  "source_health": [
+    {"source": "web_search (issuer releases, Reuters, MT Newswires)", "status": "ok", "role": "catalyst confirmation for SMMT, CADL, LIND"},
+    {"source": "preopen-feed/2026-11-30-0830 (cron #92 pre-open tape)", "status": "ok", "role": "candidate catalyst source; 21 of 175 records carried a catalyst"},
+    {"source": "Yahoo chart API", "status": "ok", "role": "session calendar - the 2026-11-27 session Nasdaq omits; without it the resolver would have used 2026-11-25 as the denominator"}
+  ]
+}

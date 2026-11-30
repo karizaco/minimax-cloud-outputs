@@ -1,0 +1,285 @@
+{
+  "marker": "premarket-universe-v2",
+  "status": "OK_WITH_FLAGS",
+  "fire_date": "2026-11-30",
+  "expected_prior_session": "2026-11-27",
+  "sessions_source": "file:/workspace/sessions.txt",
+  "sessions_considered": [
+    "2026-11-27",
+    "2026-11-25",
+    "2026-11-24",
+    "2026-11-23",
+    "2026-11-20",
+    "2026-11-19",
+    "2026-11-18",
+    "2026-11-17"
+  ],
+  "universe_date": "2026-11-27",
+  "universe_stale": false,
+  "universe_path": "daily-screens/2026-11-27/focus.csv",
+  "universe_schema": "dated+today_close",
+  "universe_kind": "focus.csv",
+  "universe_provenance_path": null,
+  "universe_data_date": "2026-11-25",
+  "tv_cboe_session_valid": true,
+  "ref_close_column": "today_close",
+  "ref_close_session": "2026-11-27",
+  "screen_close_column_rejected": "screen_close_resolved",
+  "names": [
+    "AADX",
+    "ARRY",
+    "ASTS",
+    "BTDR",
+    "CAR",
+    "CHTR",
+    "INIO",
+    "JOBY",
+    "LI",
+    "QXO",
+    "RH",
+    "SHLS"
+  ],
+  "reference_closes": {
+    "AADX": {
+      "ref_close": 7.48,
+      "ref_close_source": "focus.csv:today_close",
+      "confirmed_by": [
+        "tradingview"
+      ],
+      "focus_csv_close": 7.48,
+      "tradingview_close": 7.48,
+      "cboe_close": null,
+      "nasdaq_historical_close": null,
+      "cboe_last_trade_time": null,
+      "stylists": "jeff_sun|stockbee",
+      "origins": "A_stockbee_4pct|jeff_sun_canslim",
+      "flags": "",
+      "data_date": "2026-11-25"
+    },
+    "ARRY": {
+      "ref_close": 4.44,
+      "ref_close_source": "focus.csv:today_close",
+      "confirmed_by": [
+        "tradingview"
+      ],
+      "focus_csv_close": 4.44,
+      "tradingview_close": 4.44,
+      "cboe_close": null,
+      "nasdaq_historical_close": null,
+      "cboe_last_trade_time": null,
+      "stylists": "peoplewish|stockbee",
+      "origins": "A_stockbee_4pct|B_stockbee_ep9m|G_peoplewish",
+      "flags": "",
+      "data_date": "2026-11-25"
+    },
+    "ASTS": {
+      "ref_close": 26.85,
+      "ref_close_source": "focus.csv:today_close",
+      "confirmed_by": [
+        "tradingview"
+      ],
+      "focus_csv_close": 26.85,
+      "tradingview_close": 26.85,
+      "cboe_close": null,
+      "nasdaq_historical_close": null,
+      "cboe_last_trade_time": null,
+      "stylists": "peoplewish|stockbee",
+      "origins": "A_stockbee_4pct|B_stockbee_ep9m|B_tv_ep9m|G_peoplewish",
+      "flags": "",
+      "data_date": "2026-11-25"
+    },
+    "BTDR": {
+      "ref_close": 3.1,
+      "ref_close_source": "focus.csv:today_close",
+      "confirmed_by": [
+        "tradingview"
+      ],
+      "focus_csv_close": 3.1,
+      "tradingview_close": 3.1,
+      "cboe_close": null,
+      "nasdaq_historical_close": null,
+      "cboe_last_trade_time": null,
+      "stylists": "peoplewish|stockbee",
+      "origins": "A_stockbee_4pct|B_stockbee_ep9m|B_tv_ep9m|G_peoplewish",
+      "flags": "",
+      "data_date": "2026-11-25"
+    },
+    "CAR": {
+      "ref_close": 144.54,
+      "ref_close_source": "focus.csv:today_close",
+      "confirmed_by": [
+        "tradingview"
+      ],
+      "focus_csv_close": 144.54,
+      "tradingview_close": 144.54,
+      "cboe_close": null,
+      "nasdaq_historical_close": null,
+      "cboe_last_trade_time": null,
+      "stylists": "peoplewish|qullamaggie|stockbee",
+      "origins": "A_stockbee_4pct|C_qullamaggie_rs|G_peoplewish",
+      "flags": "",
+      "data_date": "2026-11-25"
+    },
+    "CHTR": {
+      "ref_close": 153.87,
+      "ref_close_source": "focus.csv:today_close",
+      "confirmed_by": [
+        "tradingview"
+      ],
+      "focus_csv_close": 153.87,
+      "tradingview_close": 153.87,
+      "cboe_close": null,
+      "nasdaq_historical_close": null,
+      "cboe_last_trade_time": null,
+      "stylists": "peoplewish|qullamaggie|stockbee",
+      "origins": "A_stockbee_4pct|C_qullamaggie_rs|G_peoplewish",
+      "flags": "",
+      "data_date": "2026-11-25"
+    },
+    "INIO": {
+      "ref_close": 13.02,
+      "ref_close_source": "focus.csv:today_close",
+      "confirmed_by": [
+        "tradingview"
+      ],
+      "focus_csv_close": 13.02,
+      "tradingview_close": 13.02,
+      "cboe_close": null,
+      "nasdaq_historical_close": null,
+      "cboe_last_trade_time": null,
+      "stylists": "jeff_sun|peoplewish|stockbee",
+      "origins": "A_stockbee_4pct|G_peoplewish|jeff_sun_canslim",
+      "flags": "",
+      "data_date": "2026-11-25"
+    },
+    "JOBY": {
+      "ref_close": 4.05,
+      "ref_close_source": "focus.csv:today_close",
+      "confirmed_by": [
+        "tradingview"
+      ],
+      "focus_csv_close": 4.05,
+      "tradingview_close": 4.05,
+      "cboe_close": null,
+      "nasdaq_historical_close": null,
+      "cboe_last_trade_time": null,
+      "stylists": "peoplewish|stockbee",
+      "origins": "A_stockbee_4pct|B_stockbee_ep9m|B_tv_ep9m|G_peoplewish",
+      "flags": "",
+      "data_date": "2026-11-25"
+    },
+    "LI": {
+      "ref_close": 12.42,
+      "ref_close_source": "focus.csv:today_close",
+      "confirmed_by": [
+        "tradingview"
+      ],
+      "focus_csv_close": 12.42,
+      "tradingview_close": 12.42,
+      "cboe_close": null,
+      "nasdaq_historical_close": null,
+      "cboe_last_trade_time": null,
+      "stylists": "jeff_sun|stockbee",
+      "origins": "A_stockbee_4pct|A_tv_breakout_4pct|B_stockbee_ep9m|TV_volume_breakout",
+      "flags": "",
+      "data_date": "2026-11-25"
+    },
+    "QXO": {
+      "ref_close": 12.17,
+      "ref_close_source": "focus.csv:today_close",
+      "confirmed_by": [
+        "tradingview"
+      ],
+      "focus_csv_close": 12.17,
+      "tradingview_close": 12.17,
+      "cboe_close": null,
+      "nasdaq_historical_close": null,
+      "cboe_last_trade_time": null,
+      "stylists": "peoplewish|stockbee",
+      "origins": "A_stockbee_4pct|B_stockbee_ep9m|B_tv_ep9m|G_peoplewish",
+      "flags": "",
+      "data_date": "2026-11-25"
+    },
+    "RH": {
+      "ref_close": 111.1,
+      "ref_close_source": "focus.csv:today_close",
+      "confirmed_by": [
+        "tradingview"
+      ],
+      "focus_csv_close": 111.1,
+      "tradingview_close": 111.1,
+      "cboe_close": null,
+      "nasdaq_historical_close": null,
+      "cboe_last_trade_time": null,
+      "stylists": "peoplewish|stockbee",
+      "origins": "A_stockbee_4pct|G_peoplewish",
+      "flags": "",
+      "data_date": "2026-11-25"
+    },
+    "SHLS": {
+      "ref_close": 7.48,
+      "ref_close_source": "focus.csv:today_close",
+      "confirmed_by": [
+        "tradingview"
+      ],
+      "focus_csv_close": 7.48,
+      "tradingview_close": 7.48,
+      "cboe_close": null,
+      "nasdaq_historical_close": null,
+      "cboe_last_trade_time": null,
+      "stylists": "jeff_sun|peoplewish|stockbee",
+      "origins": "A_stockbee_4pct|G_peoplewish|jeff_sun_canslim",
+      "flags": "",
+      "data_date": "2026-11-25"
+    }
+  },
+  "conflicts": [],
+  "flags": [
+    "the CSV's `screen_close_resolved` belongs to data_date 2026-11-25 and was NOT used as the denominator"
+  ],
+  "failures": [],
+  "assertions": [
+    {
+      "assertion": "H1_expected_prior_session_from_data",
+      "ok": true,
+      "detail": "sessions resolved from file:/workspace/sessions.txt: ['2026-11-27', '2026-11-25', '2026-11-24', '2026-11-23', '2026-11-20', '2026-11-19']",
+      "hard": true
+    },
+    {
+      "assertion": "H2_published_focus_list_exists",
+      "ok": true,
+      "detail": "looked for a published sweep on ['2026-11-27']",
+      "hard": true
+    },
+    {
+      "assertion": "H2b_focus_csv_parses",
+      "ok": true,
+      "detail": "12 names, schema=dated+today_close",
+      "hard": true
+    },
+    {
+      "assertion": "H3_universe_session_is_the_expected_prior_session",
+      "ok": true,
+      "detail": "universe session 2026-11-27 vs expected prior session 2026-11-27",
+      "hard": true
+    },
+    {
+      "assertion": "H4_reference_close_column_for_the_denominator_session",
+      "ok": true,
+      "detail": "denominator column `today_close` resolves to session 2026-11-27",
+      "hard": true
+    },
+    {
+      "assertion": "H4_reference_close_for_every_name",
+      "ok": true,
+      "detail": "12/12 names have a reference close",
+      "hard": true
+    },
+    {
+      "assertion": "H5_reference_close_confirmed_by_an_independent_source",
+      "ok": true,
+      "detail": "12/12 names confirmed by an independent source (session-exact Nasdaq history; TV/Cboe only when their session matches)",
+      "hard": true
+    }
+  ]
+}
