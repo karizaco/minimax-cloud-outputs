@@ -157,6 +157,16 @@ class JournalViewTest(unittest.TestCase):
             total = sum(int(r["rows"]) for r in csv.DictReader(f))
         self.assertEqual(total, sum(1 for r in ROWS if r["archetype"]))
 
+    def test_manifest_names_the_files_it_does_not_write(self):
+        """The inventory must be complete even for the files this builder does
+        not generate: the narrative and the client-safe twin."""
+        m = json.load(open(os.path.join(self.out, "_manifest.json"), encoding="utf-8"))
+        self.assertEqual(m["files"]["narrative"], "setups-journal.md")
+        self.assertEqual(m["files"]["client_safe_twin"],
+                         "derived/client-safe/operator-journal/setups-journal.md")
+        self.assertIsNone(m["files"]["narrative_sha256"],
+                          "no narrative existed, so it must not claim a hash")
+
     # ------------------------------------------------------ determinism
     def test_the_build_is_deterministic(self):
         before = {}
@@ -170,14 +180,26 @@ class JournalViewTest(unittest.TestCase):
             with open(os.path.join(out2, n), "rb") as f:
                 self.assertEqual(blob, f.read(), "%s is not byte-identical" % n)
 
-    def test_a_second_build_replaces_the_first(self):
-        """A stale file from a previous build must not survive into the
-        published family."""
-        stale = os.path.join(self.out, "stale-artifact.md")
-        with open(stale, "w", encoding="utf-8") as f:
-            f.write("left over from an earlier build")
+    def test_a_second_build_replaces_the_files_it_owns(self):
+        """A rebuild must replace what it generates, and must NOT delete what it
+        does not own: the narrative brief is authored in place, and the
+        client-safe twin is rendered by another tool. Wiping the directory
+        would delete an author's work."""
+        # a stale copy of an OWNED output
+        owned = os.path.join(self.out, "setups-journal.csv")
+        with open(owned, "w", encoding="utf-8") as f:
+            f.write("stale, from an earlier build")
+        # a file the builder does NOT own
+        authored = os.path.join(self.out, "setups-journal.md")
+        with open(authored, "w", encoding="utf-8") as f:
+            f.write("# the authored brief")
         B.main(["--input", self.src, "--schema", self.schema, "--out", self.out])
-        self.assertFalse(os.path.exists(stale))
+        with open(owned, encoding="utf-8") as f:
+            body = f.read()
+        self.assertNotIn("stale", body, "a rebuild left the previous output in place")
+        self.assertTrue(os.path.exists(authored),
+                        "the rebuild deleted the authored brief, which it does "
+                        "not own")
 
     # -------------------------------------- the test can actually fail
     def test_mutation_the_redaction_is_load_bearing(self):

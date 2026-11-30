@@ -160,10 +160,17 @@ def main(argv):
         print("input has no %s column - nothing to redact, but the published "
               "schema will differ" % ", ".join(missing), file=sys.stderr)
 
-    if os.path.isdir(args.out):
-        if not args.no_clean:
-            shutil.rmtree(args.out)
+    # The builder owns the files it generates and NOTHING else. The narrative
+    # brief is authored in place and the client-safe twin is rendered into the
+    # family by scripts/render_client_safe.py, so wiping the directory would
+    # delete work this builder does not own.
     os.makedirs(args.out, exist_ok=True)
+    owned = ("setups-journal.csv", "setup-archetypes.csv", "schema.csv",
+             "_manifest.json")
+    for name in owned:
+        p = os.path.join(args.out, name)
+        if os.path.exists(p):
+            os.remove(p)
 
     # --- the redacted view ------------------------------------------------
     redacted = []
@@ -198,14 +205,30 @@ def main(argv):
         "view": "setups-journal.csv",
         "archetypes": "setup-archetypes.csv",
         "schema": "schema.csv",
+        "narrative": "setups-journal.md",
+        "client_safe_twin": "derived/client-safe/operator-journal/setups-journal.md",
     }
     affected = sum(1 for r in rows
                    if any((r.get(c) or "").strip() for c in REDACT_COLUMNS))
     manifest = build_manifest(fieldnames, redacted, args.out, files,
                               REDACT_COLUMNS, args.input, args.schema,
                               redacted_rows=affected)
+    # Hash what this builder wrote. The narrative is authored prose and the
+    # client-safe twin is rendered by scripts/render_client_safe.py - both are
+    # named here so the inventory is complete, and hashed when present.
     for name, rel in list(files.items()):
-        manifest["files"][name + "_sha256"] = sha256_file(os.path.join(args.out, rel))
+        # A path may be relative to the family (the files this builder owns) or
+        # to the repo root (the client-safe twin, which the house renderer
+        # writes under derived/client-safe/). Try both.
+        path = next((c for c in (os.path.join(args.out, rel), rel)
+                     if os.path.exists(c)), os.path.join(args.out, rel))
+        if os.path.exists(path):
+            manifest["files"][name + "_sha256"] = sha256_file(path)
+        else:
+            manifest["files"][name + "_sha256"] = None
+            manifest["files"][name + "_written_by"] = (
+                "authored, not generated" if name == "narrative"
+                else "scripts/render_client_safe.py")
     with open(os.path.join(args.out, "_manifest.json"), "w", encoding="utf-8") as f:
         json.dump(manifest, f, indent=2, sort_keys=True)
         f.write("\n")

@@ -48,6 +48,7 @@ FAMILIES = (
     "international-eod/*/summary.md",
     "macro-calendar/*.md",
     "asia-pre-market/*.md",
+    "operator-journal/*.md",
 )
 
 

@@ -1,18 +1,28 @@
 # The operator's setups journal, cross-checked against the fleet's screens
 
-> **Provenance.** Source: the operator's private trading journal (2,967 rows, entries 2010-05-11 → 2026-10-26), enriched upstream with daily price history and the suite's branch definitions. Built: 2026-11-30 by `scripts/build_journal_view.py`. Screen verdicts measured on shibui session **2026-11-27**. The private input is not published; the `comment` column was emptied before publication (76 rows).
+> **Provenance.** Source: the operator's private trading journal (2,967 rows, entries 2010-05-11 → 2026-10-26), enriched upstream with daily price history. Built: 2026-11-30 by `scripts/build_journal_view.py`. Screen verdicts measured on shibui session **2026-11-27**. The private input is not published; the `comment` column was emptied before publication (76 rows).
+>
+> **Which branch definitions the verdicts use.** The eight branches on `main`, with three changes: the Anticipation coil re-specified, and two branches added that are **proposed and not yet on `main`** — `L_stockbee_dep` and `D_qullamaggie_ep_smallmid`. So seven of the ten evaluated branches are shipped as they stand, and three are the proposed definitions from the finding recorded in the migration repo on 2026-11-30. The seven shipped branches' verdicts are the ones to read as measuring today's suite; the other three will move again when the finding lands.
 
 ## Summary
 
-This is the operator's own historical record of setups, joined to daily price history and to the branch definitions the daily sweep ships with, so that the question "would a published screen have covered this?" has an answer for 2,584 of the journal's 2,967 rows.
+The operator's own historical setups, joined to daily price history and to the sweep's branch definitions.
+
+Every row then answers one question: would a published screen have covered this? 2,584 of the 2,967 do.
 
 Three things a reader should know before the tables.
 
 **It is a scan log, not a trade blotter.** Only 21.0% of rows carry a setup label and 13.4% carry a rating; the `row_type` column splits the file into 2,138 `watchlist_scan` rows, 499 labelled `trade` rows, 190 unlabelled trades, 124 annual ranked-list snapshots and 16 undated rows. Every percentage below is over the whole file unless it says otherwise, so the file's own mix is part of what each number means.
 
-**The screens cover the international half at less than half the US rate.** 373 of 1,006 enriched international rows (37.1%) match at least one shipped branch, against 1,074 of 1,578 US rows (68.1%). The cause is measured, not assumed, and it is only partly the dollar-volume floor — see the coverage section.
+**The screens cover the international half at less than half the US rate.**
 
-**The journal is winners only.** There is no control group inside it, so every "hit rate" here is a description of what the screens matched, not evidence that the screens have edge. The fleet's own `derived/setup-journal.csv` — 450 rows, including the fades and reversals — is the control that would settle it, and it is **not joined** in this artifact.
+373 of 1,006 enriched international rows (37.1%) match at least one shipped branch, against 1,074 of 1,578 US rows (68.1%).
+
+The cause is measured, not assumed, and only partly the dollar-volume floor — see the coverage section.
+
+**The journal is winners only.** There is no control group inside it, so every "hit rate" here is a description, not evidence of edge.
+
+The fleet's own `derived/setup-journal.csv` — 450 rows, including the fades and reversals — is the control that would settle it. It is **not joined** here.
 
 ## Data tables
 
@@ -32,21 +42,24 @@ The table is a scanner output with a thin trade log on top, and the split is not
 
 Enriched rows only: 1,578 US and 1,006 international.
 
-| branch | international | % | US | % |
-|---|---|---|---|---|
-| `A_stockbee_4pct` | 343 | 34.1% | 967 | 61.3% |
-| `L_stockbee_dep` | 104 | 10.3% | 376 | 23.8% |
-| `B_stockbee_ep9m` | 53 | 5.3% | 418 | 26.5% |
-| `C_qullamaggie_rs` | 27 | 2.7% | 310 | 19.6% |
-| `D_qullamaggie_ep_smallmid` | 13 | 1.3% | 100 | 6.3% |
-| `E_qullamaggie_5d_gainers` | 7 | 0.7% | 99 | 6.3% |
-| `D_qullamaggie_ep` | 3 | 0.3% | 95 | 6.0% |
-| `K_stockbee_anticipation` | 1 | 0.1% | 2 | 0.1% |
-| **any branch** | **373** | **37.1%** | **1,074** | **68.1%** |
+| branch | status | international | % | US | % |
+|---|---|---|---|---|---|
+| `A_stockbee_4pct` | shipped | 343 | 34.1% | 967 | 61.3% |
+| `B_stockbee_ep9m` | shipped | 53 | 5.3% | 418 | 26.5% |
+| `C_qullamaggie_rs` | shipped | 27 | 2.7% | 310 | 19.6% |
+| `E_qullamaggie_5d_gainers` | shipped | 7 | 0.7% | 99 | 6.3% |
+| `D_qullamaggie_ep` | shipped | 3 | 0.3% | 95 | 6.0% |
+| `L_stockbee_dep` | **proposed** | 104 | 10.3% | 376 | 23.8% |
+| `D_qullamaggie_ep_smallmid` | **proposed** | 13 | 1.3% | 100 | 6.3% |
+| `K_stockbee_anticipation` | **re-specified** | 1 | 0.1% | 2 | 0.1% |
+| **any shipped branch** | | **362** | **36.0%** | **1,063** | **67.4%** |
+| any branch, proposed included | | 373 | 37.1% | 1,074 | 68.1% |
 
 `G_peoplewish` is not in this table and is not a miss: it reads shibui's ownership and IPO tables, and a price history cannot express it. The international denominators carry no market-cap gate, because shibui holds no market cap for the off-US venues; the US figures are gated at $300M, and without that gate the US rate is 81.1%.
 
 The branch names are the fleet's own published vocabulary, and the matching is computed from the same daily bars the branch SQL reads. It is not a simulation of a past fire: a screen that fired on 2026-11-27 would have published a different set from the same data.
+
+Three of the ten rows above are the **proposed** definitions, not the ones on `main`: `K_stockbee_anticipation` is the re-specified coil, and `L_stockbee_dep` and `D_qullamaggie_ep_smallmid` do not exist on `main` yet. Their rows will move when that finding lands; the other seven measure today's suite as it stands. The headline barely moves with them — only 11 rows on each side are matched by a proposed branch and nothing else — so the coverage gap is a property of the shipped suite rather than of the proposal.
 
 ### Why the international gap is not only the dollar floor
 
@@ -104,7 +117,9 @@ Madrid is the outlier and it is a data-availability problem, not a market proble
 
 ## Caveats and method
 
-**Every number here describes a winners-only sample.** The journal records entries that worked in retrospect. A screen matching 68% of them is not evidence that the screen has an edge, and the contamination figures in the fleet-facing finding mean "matched this other archetype", not "matched a loser". Joining `derived/setup-journal.csv` is what would turn description into measurement, and it has not been done.
+**Every number here describes a winners-only sample.** The journal records entries that worked in retrospect. A screen matching 68% of them is not evidence of edge. The contamination figures in the fleet-facing finding mean "matched this other archetype", not "matched a loser".
+
+Joining `derived/setup-journal.csv` would turn description into measurement. It has not been done.
 
 **International symbol resolution is strict, and it matters.** A symbol is accepted only when the price provider's own exchange string matches the journal's venue. A looser first pass accepted 26 tickers that resolved to entirely different instruments — one well-known ticker resolved to a large-cap US automaker on a US exchange — because a bare ticker string resolves to a US listing when the local one is absent. Every published international row carries `venue_verified`.
 
@@ -112,7 +127,7 @@ Madrid is the outlier and it is a data-availability problem, not a market proble
 
 **The screen verdicts are recomputable from the published file.** The 17 window fields the branch definitions read are written out, so the matcher can be re-run against the CSV alone: all 2,584 enriched rows reproduce their own stored verdict, with no mismatches.
 
-**Screen definitions are the shipped ones.** The coverage table above was computed against the branch set as it ships today. Two branches have since been re-specified — the Anticipation coil and the delayed-reaction branch — so the numbers for those two will move when the new definitions land. That finding is recorded in the migration repo's improvement record.
+**Screen definitions: seven shipped, three proposed.** The coverage table above uses the eight branches on `main` with the Anticipation coil re-specified, plus two proposed branches that are not on `main` yet. The seven shipped branches' rows measure today's suite; the coil row and the two proposed-branch rows will move when the finding lands. That finding is recorded in the migration repo's improvement record of 2026-11-30.
 
 ## Source health
 
