@@ -1,36 +1,61 @@
-column,status,type / vocabulary,note
-ticker,provided,—,already present
-exchange,provided,—,25 venues; blank on 165 rows
-row_type,MISSING,trade | watchlist | annual_list,CRITICAL — the table mixes 3 row types; 124 rows are annual lists with no entry date
-entry date,provided,dd/mm/yy,96% present; 22 year-only; 116 missing
-entry_date_quality,backfilled,exact | year_only | missing,set by this run
-setup,provided,free text,623 rows; collapses to 15 archetypes; the owner's own label - emptied before publication
-archetype,backfilled,15 closed classes,set by this run — the canonical setup column
-auto_label,backfilled,archetype + confidence,"triage only; 87% agreement on EP_CLASSIC, ≤15% elsewhere"
-row_type / date_quality / archetype → all machine-readable,—,—,
-entry_time,MISSING,open | orh_5m | orh_1m | close | next_session_open,decides which entry rule applies
-entry_price,MISSING,$,"the actual fill, not the day's close"
-stop_level,MISSING,$,—
-stop_rule,MISSING,body_low | shadow_low | low_of_day | 1x_ADR | ma | other,which of the five rules was used
-exit_date,MISSING,dd/mm/yy,—
-exit_price,MISSING,$,—
-exit_reason,MISSING,closed list,drives the R computation
-outcome,MISSING,HELD | BROKE | PARTIAL | UNJUDGED,the fleet's thesis-score.csv vocabulary
-days,EMPTY,int,derivable from entry/exit dates
-$ move,EMPTY,$,derivable
-S/L,EMPTY,$ or %,derivable from entry_price and stop_level
-RRR,EMPTY,float,derivable once R is computable
-ADR%,backfilled,float,"1,578 rows"
-catalyst_text,MISSING,free text,feeds the closed 10-class driver vocabulary
-catalyst_date,MISSING,dd/mm/yy,—
-driver_class,derivable,CASH-OUT | CASH-IN | LIABILITY-RESOLVED | ASSET-VALUE | EARNINGS-RAISE | EARNINGS-RECONFIRM | EARNINGS-CUT | CORPORATE-EVENT | SECTOR-BETA | NONE,map once catalyst_text exists
-theme,MISSING,free text,the sector/theme for the Hernandez funnel
-sector,backfilled,GICS-ish,TradingView
-industry,backfilled,GICS-ish,TradingView
-mcap [M$],backfilled,float,TradingView market_cap_basic
-rating,provided,1-10,398 rows; median 10 on EP families
-co_traders,backfilled,list,28 rows; names a third party - emptied before publication
-comment,provided,free text,76 rows; the owner's own notes - emptied before publication
-outcome_note,derivable,free text,parsed out of the (emptied) comment column
-joplin,provided,flag,123 rows
-gap_pct / chg_pct / vol_vs_adv30 / adv_dollar_20d / rs_* / dist_sma200_pct / atr7_atr65 / base_width_10d / close_loc_10d / vol_dryup_50,backfilled,float,"1,578 rows — see setups_enriched.csv"
+column,status,type / vocabulary,note,published
+ticker,provided,—,already present,yes
+exchange,provided,—,25 venues; blank on 165 rows,yes
+row_type,MISSING,trade | watchlist | annual_list,CRITICAL — the table mixes 3 row types; 124 rows are annual lists with no entry date,yes
+traded,provided,flag,the owner's own flag; 4 rows carry it,yes
+entry date,provided,dd/mm/yy,96% present; 22 year-only; 116 missing,yes
+entry_date_raw,backfilled,text,the date as the owner wrote it,yes
+entry_date,backfilled,ISO date,normalised; blank on 116 rows,yes
+date_quality,backfilled,exact | year_only | missing,set by this run,yes
+entry_date_actual,backfilled,ISO date,the session the entry was mapped to,yes
+entry_offset_days,backfilled,int,how far the entry was from that session,yes
+setup,provided,free text,623 rows; collapses to 15 archetypes; the owner's own label - emptied before publication,yes
+setup_raw,provided,free text,the owner's own label - EMPTIED before publication,yes
+archetype,backfilled,15 closed classes,set by this run — the canonical setup column,yes
+archetype_source,backfilled,text,the stylist family the archetype came from,yes
+auto_label,backfilled,archetype + confidence,"triage only; 87% agreement on EP_CLASSIC, ≤15% elsewhere",yes
+auto_label_conf,backfilled,pct,set by this run,yes
+auto_label_basis,backfilled,text,how the label was reached,yes
+entry_time,MISSING,open | orh_5m | orh_1m | close | next_session_open,decides which entry rule applies,yes
+entry_price,MISSING,$,"the actual fill, not the day's close",yes
+stop_level,MISSING,$,—,yes
+stop_rule,MISSING,body_low | shadow_low | low_of_day | 1x_ADR | ma | other,which of the five rules was used,yes
+exit_date,MISSING,dd/mm/yy,—,yes
+exit_price,MISSING,$,—,yes
+exit_reason,MISSING,closed list,drives the R computation,yes
+outcome,MISSING,HELD | BROKE | PARTIAL | UNJUDGED,the fleet's thesis-score.csv vocabulary,yes
+days,EMPTY,int,derivable from entry/exit dates,yes
+$ move,EMPTY,$,derivable,yes
+S/L,EMPTY,$ or %,derivable from entry_price and stop_level,yes
+RRR,EMPTY,float,derivable once R is computable,yes
+ADR%,backfilled,float,"1,578 rows",yes
+catalyst_text,MISSING,free text,feeds the closed 10-class driver vocabulary - EMPTIED before publication,yes
+catalyst_date,MISSING,dd/mm/yy,—,yes
+driver_class,derivable,CASH-OUT | CASH-IN | LIABILITY-RESOLVED | ASSET-VALUE | EARNINGS-RAISE | EARNINGS-RECONFIRM | EARNINGS-CUT | CORPORATE-EVENT | SECTOR-BETA | NONE,map once catalyst_text exists,yes
+theme,MISSING,free text,the sector/theme for the Hernandez funnel - EMPTIED before publication,yes
+sector,backfilled,GICS-ish,TradingView,yes
+industry,backfilled,GICS-ish,TradingView,yes
+mcap [M$],backfilled,float,TradingView market_cap_basic,yes
+rating,provided,1-10,398 rows; median 10 on EP families,yes
+co_traders,backfilled,list,28 rows; names a third party - EMPTIED before publication,yes
+comment,provided,free text,76 rows; the owner's own notes - EMPTIED before publication,yes
+notes_raw,provided,free text,6 rows; the journal's own scratch column - EMPTIED before publication,yes
+outcome_note,derivable,free text,parsed out of the (emptied) comment column - EMPTIED,yes
+joplin,provided,flag,123 rows,yes
+screen_branches,derived,list,"the branches this entry satisfies",yes
+screen_count,derived,int,how many,yes
+screen_branch_basis,derived,text,how the verdict was reached,yes
+screen_mcap_gate,derived,applied | skipped,whether the market-cap gate applied,yes
+bonde_reversal_pass,derived,bool,the Bonde reversal verdict,yes
+bonde_reversal_fails,derived,list,which reversal legs failed,yes
+screen_basis,derived,usd_native | fx_converted,the currency basis the verdict was computed on,yes
+resolution_status,derived,enriched | no_date | no_history_match | unresolved_symbol,how the row was resolved,yes
+venue_verified,derived,bool,whether the symbol was matched against the venue,yes
+local_currency,derived,text,the local currency,yes
+fx_rate_local_per_usd,derived,float,the FX rate used,yes
+fx_rate_date,derived,ISO date,the FX rate's date,yes
+fx_source,derived,text,where the FX rate came from,yes
+yahoo_symbol,derived,text,the resolved symbol,yes
+yahoo_exchange,derived,text,the resolved exchange,yes
+gap_pct / chg_pct / vol_vs_adv30 / adv_dollar_20d / rs_* / dist_sma200_pct / atr7_atr65 / base_width_10d / close_loc_10d / vol_dryup_50 / sma200 / perf_* / dist_52w_high_pct / rvol10 / up_*_days_in_row / day_before_range_pct / tv_sector_desc / entry_high / entry_vol / low_5d_ago,backfilled,float,enrichment parameters - NOT published; they exist to produce the verdict and no published verdict reads them. Named in full, with a count, in _manifest.json under columns_dropped,no
+the window fields the branch predicates read (close_*d_ago / high_*d_ago / low_*d_ago / sma5 / sma10 / sma50 / atr_7d / atr_65d / adv30 / avg_volume_50d / adr_pct_20d / max_high_10d / min_low_10d / prior_peak_vol / prior_peak_close / base_high_10d / dcr / body_ratio / lower_shadow / upper_shadow / low5_prev / low5_incl / entry_open / entry_low / entry_close / vol / prior_close / prev_volume / adv_dollar_20d_local / entry_close_usd),derived,float,"the audit trail: every feature a published verdict READS. Published only with --with-verdict-inputs; the published view carries the verdict, not the working-out",no

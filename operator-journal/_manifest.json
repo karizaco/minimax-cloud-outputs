@@ -1,7 +1,87 @@
 {
   "_schema": "operator-journal-manifest-v1",
   "built_by": "scripts/build_journal_view.py",
-  "columns": 130,
+  "columns": 59,
+  "columns_dropped": {
+    "columns": [
+      "gap_pct",
+      "chg_pct",
+      "dcr",
+      "body_ratio",
+      "lower_shadow",
+      "upper_shadow",
+      "base_width_10d",
+      "close_loc_10d",
+      "atr7_atr65",
+      "vol_dryup_50",
+      "tv_sector_desc",
+      "entry_open",
+      "entry_high",
+      "entry_low",
+      "entry_close",
+      "entry_vol",
+      "prior_close",
+      "vol",
+      "vol_prev",
+      "adv30",
+      "vol_vs_adv30",
+      "rvol10",
+      "adv_dollar_20d",
+      "sma50",
+      "sma200",
+      "dist_sma50_pct",
+      "dist_sma200_pct",
+      "rs_1m",
+      "rs_3m",
+      "rs_6m",
+      "rs_12m",
+      "perf_3y",
+      "perf_5y",
+      "dist_52w_high_pct",
+      "low5_prev",
+      "low5_incl",
+      "low_5d_ago",
+      "up_2_days_in_row",
+      "up_3_days_in_row",
+      "day_before_range_pct",
+      "atr_7d",
+      "atr_65d",
+      "max_high_10d",
+      "min_low_10d",
+      "base_high_10d",
+      "avg_volume_50d",
+      "prior_peak_vol",
+      "prior_peak_close",
+      "prev_volume",
+      "close_1d_ago",
+      "close_2d_ago",
+      "close_3d_ago",
+      "close_4d_ago",
+      "close_5d_ago",
+      "close_6d_ago",
+      "close_21d_ago",
+      "close_22d_ago",
+      "close_40d_ago",
+      "close_63d_ago",
+      "close_126d_ago",
+      "close_252d_ago",
+      "close_20d_ago",
+      "high_1d_ago",
+      "high_2d_ago",
+      "high_3d_ago",
+      "high_4d_ago",
+      "low_1d_ago",
+      "low_2d_ago",
+      "low_3d_ago",
+      "low_4d_ago",
+      "sma5",
+      "sma10",
+      "entry_close_usd",
+      "adv_dollar_20d_local"
+    ],
+    "count": 74,
+    "reason": "not part of the published contract: the published view is the journal owner's own columns plus the branch verdict and its provenance, not the full enriched parameter set"
+  },
   "coverage": {
     "$ move": {
       "filled": 0,
@@ -23,21 +103,6 @@
       "of": 2967,
       "pct": 87.1
     },
-    "adv30": {
-      "filled": 2584,
-      "of": 2967,
-      "pct": 87.1
-    },
-    "adv_dollar_20d": {
-      "filled": 2584,
-      "of": 2967,
-      "pct": 87.1
-    },
-    "adv_dollar_20d_local": {
-      "filled": 2584,
-      "of": 2967,
-      "pct": 87.1
-    },
     "archetype": {
       "filled": 2967,
       "of": 2967,
@@ -47,21 +112,6 @@
       "filled": 2967,
       "of": 2967,
       "pct": 100.0
-    },
-    "atr7_atr65": {
-      "filled": 2583,
-      "of": 2967,
-      "pct": 87.1
-    },
-    "atr_65d": {
-      "filled": 2584,
-      "of": 2967,
-      "pct": 87.1
-    },
-    "atr_7d": {
-      "filled": 2584,
-      "of": 2967,
-      "pct": 87.1
     },
     "auto_label": {
       "filled": 1203,
@@ -77,26 +127,6 @@
       "filled": 1203,
       "of": 2967,
       "pct": 40.5
-    },
-    "avg_volume_50d": {
-      "filled": 2584,
-      "of": 2967,
-      "pct": 87.1
-    },
-    "base_high_10d": {
-      "filled": 2584,
-      "of": 2967,
-      "pct": 87.1
-    },
-    "base_width_10d": {
-      "filled": 2584,
-      "of": 2967,
-      "pct": 87.1
-    },
-    "body_ratio": {
-      "filled": 2579,
-      "of": 2967,
-      "pct": 86.9
     },
     "bonde_reversal_fails": {
       "filled": 2584,
@@ -118,76 +148,6 @@
       "of": 2967,
       "pct": 0.0
     },
-    "chg_pct": {
-      "filled": 2584,
-      "of": 2967,
-      "pct": 87.1
-    },
-    "close_126d_ago": {
-      "filled": 2559,
-      "of": 2967,
-      "pct": 86.2
-    },
-    "close_1d_ago": {
-      "filled": 2584,
-      "of": 2967,
-      "pct": 87.1
-    },
-    "close_21d_ago": {
-      "filled": 2584,
-      "of": 2967,
-      "pct": 87.1
-    },
-    "close_22d_ago": {
-      "filled": 2584,
-      "of": 2967,
-      "pct": 87.1
-    },
-    "close_252d_ago": {
-      "filled": 2497,
-      "of": 2967,
-      "pct": 84.2
-    },
-    "close_2d_ago": {
-      "filled": 2584,
-      "of": 2967,
-      "pct": 87.1
-    },
-    "close_3d_ago": {
-      "filled": 2584,
-      "of": 2967,
-      "pct": 87.1
-    },
-    "close_40d_ago": {
-      "filled": 2584,
-      "of": 2967,
-      "pct": 87.1
-    },
-    "close_4d_ago": {
-      "filled": 2584,
-      "of": 2967,
-      "pct": 87.1
-    },
-    "close_5d_ago": {
-      "filled": 2584,
-      "of": 2967,
-      "pct": 87.1
-    },
-    "close_63d_ago": {
-      "filled": 2583,
-      "of": 2967,
-      "pct": 87.1
-    },
-    "close_6d_ago": {
-      "filled": 2584,
-      "of": 2967,
-      "pct": 87.1
-    },
-    "close_loc_10d": {
-      "filled": 2584,
-      "of": 2967,
-      "pct": 87.1
-    },
     "co_traders": {
       "filled": 0,
       "of": 2967,
@@ -208,50 +168,15 @@
       "of": 2967,
       "pct": 100.0
     },
-    "day_before_range_pct": {
-      "filled": 2584,
-      "of": 2967,
-      "pct": 87.1
-    },
     "days": {
       "filled": 0,
       "of": 2967,
       "pct": 0.0
     },
-    "dcr": {
-      "filled": 2579,
-      "of": 2967,
-      "pct": 86.9
-    },
-    "dist_52w_high_pct": {
-      "filled": 2584,
-      "of": 2967,
-      "pct": 87.1
-    },
-    "dist_sma200_pct": {
-      "filled": 2584,
-      "of": 2967,
-      "pct": 87.1
-    },
-    "dist_sma50_pct": {
-      "filled": 2584,
-      "of": 2967,
-      "pct": 87.1
-    },
     "driver_class": {
       "filled": 0,
       "of": 2967,
       "pct": 0.0
-    },
-    "entry_close": {
-      "filled": 2584,
-      "of": 2967,
-      "pct": 87.1
-    },
-    "entry_close_usd": {
-      "filled": 2584,
-      "of": 2967,
-      "pct": 87.1
     },
     "entry_date": {
       "filled": 2851,
@@ -268,22 +193,7 @@
       "of": 2967,
       "pct": 96.1
     },
-    "entry_high": {
-      "filled": 2584,
-      "of": 2967,
-      "pct": 87.1
-    },
-    "entry_low": {
-      "filled": 2584,
-      "of": 2967,
-      "pct": 87.1
-    },
     "entry_offset_days": {
-      "filled": 2584,
-      "of": 2967,
-      "pct": 87.1
-    },
-    "entry_open": {
       "filled": 2584,
       "of": 2967,
       "pct": 87.1
@@ -297,11 +207,6 @@
       "filled": 0,
       "of": 2967,
       "pct": 0.0
-    },
-    "entry_vol": {
-      "filled": 2584,
-      "of": 2967,
-      "pct": 87.1
     },
     "exchange": {
       "filled": 2802,
@@ -338,31 +243,6 @@
       "of": 2967,
       "pct": 33.9
     },
-    "gap_pct": {
-      "filled": 2584,
-      "of": 2967,
-      "pct": 87.1
-    },
-    "high_1d_ago": {
-      "filled": 2584,
-      "of": 2967,
-      "pct": 87.1
-    },
-    "high_2d_ago": {
-      "filled": 2584,
-      "of": 2967,
-      "pct": 87.1
-    },
-    "high_3d_ago": {
-      "filled": 2584,
-      "of": 2967,
-      "pct": 87.1
-    },
-    "high_4d_ago": {
-      "filled": 2584,
-      "of": 2967,
-      "pct": 87.1
-    },
     "industry": {
       "filled": 1821,
       "of": 2967,
@@ -378,65 +258,20 @@
       "of": 2967,
       "pct": 33.9
     },
-    "low5_incl": {
-      "filled": 2584,
-      "of": 2967,
-      "pct": 87.1
-    },
-    "low5_prev": {
-      "filled": 2584,
-      "of": 2967,
-      "pct": 87.1
-    },
-    "low_1d_ago": {
-      "filled": 2584,
-      "of": 2967,
-      "pct": 87.1
-    },
-    "low_2d_ago": {
-      "filled": 2584,
-      "of": 2967,
-      "pct": 87.1
-    },
-    "low_3d_ago": {
-      "filled": 2584,
-      "of": 2967,
-      "pct": 87.1
-    },
-    "low_4d_ago": {
-      "filled": 2584,
-      "of": 2967,
-      "pct": 87.1
-    },
-    "low_5d_ago": {
-      "filled": 2584,
-      "of": 2967,
-      "pct": 87.1
-    },
-    "lower_shadow": {
-      "filled": 2584,
-      "of": 2967,
-      "pct": 87.1
-    },
-    "max_high_10d": {
-      "filled": 2584,
-      "of": 2967,
-      "pct": 87.1
-    },
     "mcap_M": {
       "filled": 1821,
       "of": 2967,
       "pct": 61.4
     },
-    "min_low_10d": {
-      "filled": 2584,
-      "of": 2967,
-      "pct": 87.1
-    },
     "name": {
       "filled": 1578,
       "of": 2967,
       "pct": 53.2
+    },
+    "notes_raw": {
+      "filled": 0,
+      "of": 2967,
+      "pct": 0.0
     },
     "outcome": {
       "filled": 0,
@@ -453,36 +288,6 @@
       "of": 2967,
       "pct": 34.6
     },
-    "perf_3y": {
-      "filled": 2292,
-      "of": 2967,
-      "pct": 77.2
-    },
-    "perf_5y": {
-      "filled": 1884,
-      "of": 2967,
-      "pct": 63.5
-    },
-    "prev_volume": {
-      "filled": 2584,
-      "of": 2967,
-      "pct": 87.1
-    },
-    "prior_close": {
-      "filled": 2584,
-      "of": 2967,
-      "pct": 87.1
-    },
-    "prior_peak_close": {
-      "filled": 2584,
-      "of": 2967,
-      "pct": 87.1
-    },
-    "prior_peak_vol": {
-      "filled": 2584,
-      "of": 2967,
-      "pct": 87.1
-    },
     "rating": {
       "filled": 398,
       "of": 2967,
@@ -497,31 +302,6 @@
       "filled": 2967,
       "of": 2967,
       "pct": 100.0
-    },
-    "rs_12m": {
-      "filled": 2497,
-      "of": 2967,
-      "pct": 84.2
-    },
-    "rs_1m": {
-      "filled": 2584,
-      "of": 2967,
-      "pct": 87.1
-    },
-    "rs_3m": {
-      "filled": 2583,
-      "of": 2967,
-      "pct": 87.1
-    },
-    "rs_6m": {
-      "filled": 2559,
-      "of": 2967,
-      "pct": 86.2
-    },
-    "rvol10": {
-      "filled": 2584,
-      "of": 2967,
-      "pct": 87.1
     },
     "screen_basis": {
       "filled": 2584,
@@ -558,26 +338,6 @@
       "of": 2967,
       "pct": 0.0
     },
-    "sma10": {
-      "filled": 2584,
-      "of": 2967,
-      "pct": 87.1
-    },
-    "sma200": {
-      "filled": 2584,
-      "of": 2967,
-      "pct": 87.1
-    },
-    "sma5": {
-      "filled": 2584,
-      "of": 2967,
-      "pct": 87.1
-    },
-    "sma50": {
-      "filled": 2584,
-      "of": 2967,
-      "pct": 87.1
-    },
     "stop_level": {
       "filled": 0,
       "of": 2967,
@@ -598,50 +358,15 @@
       "of": 2967,
       "pct": 100.0
     },
-    "tv_sector_desc": {
-      "filled": 1821,
+    "traded": {
+      "filled": 4,
       "of": 2967,
-      "pct": 61.4
-    },
-    "up_2_days_in_row": {
-      "filled": 2584,
-      "of": 2967,
-      "pct": 87.1
-    },
-    "up_3_days_in_row": {
-      "filled": 2584,
-      "of": 2967,
-      "pct": 87.1
-    },
-    "upper_shadow": {
-      "filled": 2584,
-      "of": 2967,
-      "pct": 87.1
+      "pct": 0.1
     },
     "venue_verified": {
       "filled": 1035,
       "of": 2967,
       "pct": 34.9
-    },
-    "vol": {
-      "filled": 2584,
-      "of": 2967,
-      "pct": 87.1
-    },
-    "vol_dryup_50": {
-      "filled": 2584,
-      "of": 2967,
-      "pct": 87.1
-    },
-    "vol_prev": {
-      "filled": 2584,
-      "of": 2967,
-      "pct": 87.1
-    },
-    "vol_vs_adv30": {
-      "filled": 2584,
-      "of": 2967,
-      "pct": 87.1
     },
     "yahoo_exchange": {
       "filled": 1035,
@@ -658,34 +383,173 @@
     "archetypes": "setup-archetypes.csv",
     "archetypes_sha256": "8ab3090a62bbc0731ad44d082e4629c6b63ad789e71e7733212a50ab3f3ba501",
     "client_safe_twin": "derived/client-safe/operator-journal/setups-journal.md",
-    "client_safe_twin_sha256": "15c545d2c842ee0b6aee5202ccfa144650ef6eda42b18acc4682b2333691ee98",
+    "client_safe_twin_sha256": "2993a38885db929f3410a9416c490122609b3213db36c32be1b96ce88a5125ce",
     "narrative": "setups-journal.md",
-    "narrative_sha256": "c3d4862a390cbf1149330325c6e6af7bc98f6a56be70644988494a8edf331bfc",
+    "narrative_sha256": "7303fd51cf93e12a716e01543e927c207adac840f8da7b85c07fb1e84fe55a7d",
     "schema": "schema.csv",
-    "schema_sha256": "9d40ef384af2bb141755ed203b4f90e1593f19b8e9c31a78c88a81ab3c968a9c",
+    "schema_sha256": "81dba03c66ff3fe0962dfa0c374744f1164ef37d95e78c3a831bae649c6e1c2e",
     "view": "setups-journal.csv",
-    "view_sha256": "3de8f5b1858756ea9a2e9fcdeb63bc1268497f6af883d32c6f86bcb4d9f52f78"
+    "view_sha256": "f2e96126dad2b7b1ed5ac19a8d1fef87a1290ca778c6b8f3bf4535e3f0482f4a"
+  },
+  "publish_contract": {
+    "count": 59,
+    "groups": {
+      "owner": [
+        "ticker",
+        "exchange",
+        "row_type",
+        "traded",
+        "setup_raw",
+        "archetype",
+        "archetype_source",
+        "auto_label",
+        "auto_label_conf",
+        "auto_label_basis",
+        "rating",
+        "comment",
+        "co_traders",
+        "notes_raw",
+        "joplin",
+        "entry_date_raw",
+        "entry_date",
+        "date_quality",
+        "entry_time",
+        "entry_price",
+        "stop_level",
+        "stop_rule",
+        "exit_date",
+        "exit_price",
+        "exit_reason",
+        "outcome",
+        "days",
+        "$ move",
+        "S/L",
+        "RRR",
+        "outcome_note",
+        "catalyst_text",
+        "catalyst_date",
+        "theme",
+        "driver_class",
+        "sector",
+        "industry",
+        "mcap_M",
+        "pe_ttm",
+        "name",
+        "currency",
+        "adr_pct_20d"
+      ],
+      "provenance": [
+        "entry_date_actual",
+        "entry_offset_days",
+        "resolution_status",
+        "venue_verified",
+        "local_currency",
+        "fx_rate_local_per_usd",
+        "fx_rate_date",
+        "fx_source",
+        "yahoo_symbol",
+        "yahoo_exchange"
+      ],
+      "verdict": [
+        "screen_branches",
+        "screen_count",
+        "screen_branch_basis",
+        "screen_mcap_gate",
+        "bonde_reversal_pass",
+        "bonde_reversal_fails",
+        "screen_basis"
+      ]
+    },
+    "published_columns": [
+      "ticker",
+      "exchange",
+      "row_type",
+      "traded",
+      "setup_raw",
+      "archetype",
+      "archetype_source",
+      "auto_label",
+      "auto_label_conf",
+      "auto_label_basis",
+      "rating",
+      "comment",
+      "co_traders",
+      "notes_raw",
+      "joplin",
+      "entry_date_raw",
+      "entry_date",
+      "date_quality",
+      "entry_time",
+      "entry_price",
+      "stop_level",
+      "stop_rule",
+      "exit_date",
+      "exit_price",
+      "exit_reason",
+      "outcome",
+      "days",
+      "$ move",
+      "S/L",
+      "RRR",
+      "outcome_note",
+      "catalyst_text",
+      "catalyst_date",
+      "theme",
+      "driver_class",
+      "sector",
+      "industry",
+      "mcap_M",
+      "pe_ttm",
+      "name",
+      "currency",
+      "adr_pct_20d",
+      "screen_branches",
+      "screen_count",
+      "screen_branch_basis",
+      "screen_mcap_gate",
+      "bonde_reversal_pass",
+      "bonde_reversal_fails",
+      "screen_basis",
+      "entry_date_actual",
+      "entry_offset_days",
+      "resolution_status",
+      "venue_verified",
+      "local_currency",
+      "fx_rate_local_per_usd",
+      "fx_rate_date",
+      "fx_source",
+      "yahoo_symbol",
+      "yahoo_exchange"
+    ]
   },
   "redaction": {
     "columns_emptied": [
       "comment",
       "setup_raw",
-      "co_traders"
+      "co_traders",
+      "notes_raw",
+      "outcome_note",
+      "catalyst_text",
+      "theme"
     ],
-    "note": "the journal owner's own words - the free-text comment, the raw setup label and the co-trader names - are emptied before publication; the columns are kept so the schema does not move; the archetype spelling list is not published either, only the count of distinct spellings",
+    "note": "the journal owner's own words - the free-text comment, the raw setup label, the co-trader names, the scratch column, the outcome note and the catalyst/theme text - are emptied before publication; the columns are kept so the schema does not move; the archetype spelling list is not published either, only the count of distinct spellings",
     "per_column": {
+      "catalyst_text": 0,
       "co_traders": 28,
       "comment": 76,
-      "setup_raw": 623
+      "notes_raw": 6,
+      "outcome_note": 0,
+      "setup_raw": 623,
+      "theme": 0
     },
-    "rows_affected": 661
+    "rows_affected": 666
   },
   "rows": 2967,
   "source": {
     "input": "setups_journal_v3.csv",
-    "input_sha256": "12deabda86b9d58ec63c6e4dced43c38bc586c012516d06477a4d1a0fdf145db",
-    "origin": "a private trading journal, enriched upstream with daily price history; the private input is not published",
+    "input_sha256": "40105fef304e4a120c91400cdb61e20bbdeb0ec8abe84e20e38fa4265c5ddf46",
+    "origin": "the trading journal itself, enriched upstream with daily price history; the spreadsheet is the upstream source of truth and the private input is not published",
     "schema": "RECOMMENDED_SCHEMA.csv",
-    "schema_sha256": "9d40ef384af2bb141755ed203b4f90e1593f19b8e9c31a78c88a81ab3c968a9c"
+    "schema_sha256": "81dba03c66ff3fe0962dfa0c374744f1164ef37d95e78c3a831bae649c6e1c2e"
   }
 }

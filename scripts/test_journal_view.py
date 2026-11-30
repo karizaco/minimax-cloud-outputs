@@ -2,13 +2,17 @@
 """test_journal_view.py — regression tests for the operator-journal publisher.
 
 Why: the publisher is the one step where a PRIVATE input becomes a PUBLIC
-artifact. Two failure modes matter and neither announces itself:
+artifact. Three failure modes matter and none of them announces itself:
 
   - the redaction silently stops working, and the journal owner's free-text notes
     ship to a public repo. A blank comment column and a missing comment column
     look the same in a diff until you count the rows;
   - the manifest's counts drift from the bytes it describes, so the provenance
-    record stops being evidence and becomes decoration.
+    record stops being evidence and becomes decoration;
+  - the published view stops being the CONTRACT it claims to be - a column
+    silently vanishes, or a parameter that no verdict reads quietly comes
+    back, and the schema the readers see is not the schema the builder
+    promised.
 
 The publisher is run against a SYNTHETIC mini-input in a temp directory, so a
 test never depends on the real journal and never modifies it.
@@ -30,28 +34,45 @@ import unittest
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import build_journal_view as B  # noqa: E402
 
-FIELDS = ["ticker", "exchange", "archetype", "archetype_source", "setup_raw",
-          "rating", "comment", "co_traders", "screen_branches",
-          "resolution_status"]
+# The full contract, as the builder defines it. The synthetic input carries
+# every one of these columns, because a missing contract column is a HARD
+# ERROR in the builder and the tests have to exercise that path for real.
+CONTRACT = [c for c, _, _ in B.contract()]
+CONTRACT_WITH_INPUTS = [c for c, _, _ in B.contract(with_verdict_inputs=True)]
+
+# The owner's own words, as the builder knows them.
+PRIVATE = list(B.REDACT_COLUMNS)
+
+# A handful of values that must never reach a published artifact.
+NEEDLES = ("true EP", "earnings EP", "zH",
+           "a private note about this setup", "another private note",
+           "a scratch note", "a catalyst note", "a theme note")
+
+BASE = {
+    "ticker": "AAA", "exchange": "NYSE", "archetype": "EP_CLASSIC",
+    "archetype_source": "Bonde EP / Kullamaggi EP", "setup_raw": "true EP",
+    "rating": "9", "comment": "a private note about this setup",
+    "co_traders": "Bonde", "notes_raw": "a scratch note",
+    "catalyst_text": "a catalyst note", "theme": "a theme note",
+    "outcome_note": "", "screen_branches": "A_stockbee_4pct",
+    "resolution_status": "enriched",
+}
 
 ROWS = [
-    {"ticker": "AAA", "exchange": "NYSE", "archetype": "EP_CLASSIC",
-     "archetype_source": "Bonde EP / Kullamaggi EP", "setup_raw": "true EP",
-     "rating": "9", "comment": "a private note about this setup",
-     "co_traders": "Bonde", "screen_branches": "A_stockbee_4pct",
-     "resolution_status": "enriched"},
-    {"ticker": "BBB", "exchange": "NYSE", "archetype": "EP_CLASSIC",
-     "archetype_source": "Bonde EP / Kullamaggi EP", "setup_raw": "earnings EP",
-     "rating": "", "comment": "", "co_traders": "",
-     "screen_branches": "", "resolution_status": "enriched"},
-    {"ticker": "CCC", "exchange": "TSE", "archetype": "BREAKOUT_BASE",
-     "archetype_source": "Bonde momentum burst / Kullamaggi breakout",
-     "setup_raw": "breakout", "rating": "7", "comment": "another private note",
-     "co_traders": "zH", "screen_branches": "L_stockbee_dep",
-     "resolution_status": "enriched"},
-    {"ticker": "DDD", "exchange": "TSE", "archetype": "",
-     "archetype_source": "", "setup_raw": "", "rating": "", "comment": "",
-     "co_traders": "", "screen_branches": "", "resolution_status": "no_date"},
+    dict(BASE),
+    dict(BASE, ticker="BBB", setup_raw="earnings EP", rating="",
+         comment="", co_traders="", notes_raw="", catalyst_text="", theme="",
+         screen_branches=""),
+    dict(BASE, ticker="CCC", exchange="TSE", archetype="BREAKOUT_BASE",
+         archetype_source="Bonde momentum burst / Kullamaggi breakout",
+         setup_raw="breakout", rating="7", comment="another private note",
+         co_traders="zH", notes_raw="a scratch note",
+         catalyst_text="a catalyst note", theme="a theme note",
+         screen_branches="L_stockbee_dep"),
+    dict(BASE, ticker="DDD", exchange="TSE", archetype="",
+         archetype_source="", setup_raw="", rating="", comment="", co_traders="",
+         notes_raw="", catalyst_text="", theme="", screen_branches="",
+         resolution_status="no_date"),
 ]
 
 SCHEMA = [
@@ -61,11 +82,13 @@ SCHEMA = [
 ]
 
 
-def write_input(path):
+def write_input(path, columns=None, rows=None):
+    cols = columns if columns is not None else CONTRACT
+    rs = rows if rows is not None else ROWS
     with open(path, "w", newline="", encoding="utf-8") as f:
-        w = csv.DictWriter(f, fieldnames=FIELDS)
+        w = csv.DictWriter(f, fieldnames=cols, extrasaction="ignore")
         w.writeheader()
-        for r in ROWS:
+        for r in rs:
             w.writerow(r)
 
 
@@ -92,57 +115,114 @@ class JournalViewTest(unittest.TestCase):
     def tearDown(self):
         shutil.rmtree(self.tmp, ignore_errors=True)
 
+    def read_view(self):
+        with open(os.path.join(self.out, "setups-journal.csv"), newline="",
+                  encoding="utf-8") as f:
+            r = csv.DictReader(f)
+            return list(r.fieldnames), list(r)
+
+    # ------------------------------------------------------- the contract
+    def test_the_published_header_is_the_contract_in_order(self):
+        """The published view's shape is a CONTRACT, not a copy of the input.
+
+        Every column of the contract is published, in the contract's order,
+        and nothing else is.
+        """
+        fieldnames, _ = self.read_view()
+        self.assertEqual(fieldnames, CONTRACT)
+
+    def test_a_dropped_column_is_named_in_the_manifest(self):
+        """A gap is a statement about an artifact: the columns that did NOT
+        ship are named, with a count, so a reader is never left guessing."""
+        m = json.load(open(os.path.join(self.out, "_manifest.json"), encoding="utf-8"))
+        self.assertIn("columns_dropped", m)
+        self.assertEqual(m["columns_dropped"]["count"], 0)
+        self.assertEqual(m["columns_dropped"]["columns"], [])
+        self.assertEqual(m["publish_contract"]["count"], len(CONTRACT))
+        self.assertEqual(m["publish_contract"]["published_columns"], CONTRACT)
+        for group in ("owner", "verdict", "provenance"):
+            self.assertIn(group, m["publish_contract"]["groups"])
+
+    def test_a_missing_contract_column_fails_the_build(self):
+        """A published field that silently vanishes is worse than a build
+        that refuses to run."""
+        cols = [c for c in CONTRACT if c != "rating"]
+        src = os.path.join(self.tmp, "missing.csv")
+        write_input(src, columns=cols)
+        out = os.path.join(self.tmp, "out-missing")
+        rc = B.main(["--input", src, "--schema", self.schema, "--out", out])
+        self.assertEqual(rc, 3, "a missing contract column did not stop the build")
+        self.assertFalse(os.path.exists(os.path.join(out, "setups-journal.csv")),
+                         "a failed build still published a view")
+
+    def test_the_audit_trail_is_published_only_on_request(self):
+        """The features a verdict READS are internal by default. The flag
+        publishes them - and the manifest says which mode it ran in."""
+        fieldnames, _ = self.read_view()
+        for c in ("close_20d_ago", "entry_close", "sma50"):
+            self.assertNotIn(c, fieldnames,
+                             "%s is in the default published view" % c)
+        # the audit mode needs an input that carries the audit columns too
+        src = os.path.join(self.tmp, "audit.csv")
+        write_input(src, columns=CONTRACT_WITH_INPUTS)
+        out = os.path.join(self.tmp, "out-audit")
+        rc = B.main(["--input", src, "--schema", self.schema,
+                     "--out", out, "--with-verdict-inputs"])
+        self.assertEqual(rc, 0)
+        with open(os.path.join(out, "setups-journal.csv"), newline="",
+                  encoding="utf-8") as f:
+            got = list(csv.DictReader(f).fieldnames)
+        self.assertEqual(got, CONTRACT_WITH_INPUTS)
+        m = json.load(open(os.path.join(out, "_manifest.json"), encoding="utf-8"))
+        self.assertIn("input", m["publish_contract"]["groups"])
+        self.assertEqual(m["columns_dropped"]["count"], 0)
+
     # ---------------------------------------------------------- redaction
     def test_the_owners_own_words_are_emptied_but_kept(self):
         """Every redacted column must SURVIVE the redaction - dropping one
         would move every column after it and break the published schema."""
-        with open(os.path.join(self.out, "setups-journal.csv"), newline="",
-                  encoding="utf-8") as f:
-            r = csv.DictReader(f)
-            fieldnames = list(r.fieldnames)
-            rows = list(r)
+        fieldnames, rows = self.read_view()
         self.assertEqual(len(rows), len(ROWS))
-        for c in ("comment", "setup_raw", "co_traders"):
+        for c in PRIVATE:
             self.assertIn(c, fieldnames,
                           "the %s column was DROPPED instead of emptied" % c)
         for row in rows:
-            for c in ("comment", "setup_raw", "co_traders"):
+            for c in PRIVATE:
                 self.assertEqual(row[c], "",
                                  "a %s survived the redaction: %r" % (c, row[c]))
 
     def test_every_other_column_is_published_untouched(self):
-        with open(os.path.join(self.out, "setups-journal.csv"), newline="",
-                  encoding="utf-8") as f:
-            rows = list(csv.DictReader(f))
+        _, rows = self.read_view()
         for got, want in zip(rows, ROWS):
-            for c in FIELDS:
+            for c in CONTRACT:
                 if c in B.REDACT_COLUMNS:
                     continue
-                self.assertEqual(got[c], want[c], "column %s was altered" % c)
+                self.assertEqual(got[c], want.get(c, ""),
+                                 "column %s was altered" % c)
 
     def test_the_redaction_is_counted_not_silent(self):
         """Three rows of four carried at least one owner word. The manifest
         must say so, per column."""
         with open(os.path.join(self.out, "_manifest.json"), encoding="utf-8") as fh:
             m = json.load(fh)
-        self.assertEqual(m["redaction"]["columns_emptied"],
-                         ["comment", "setup_raw", "co_traders"])
-        # rows carrying ANY of the three
+        self.assertEqual(m["redaction"]["columns_emptied"], PRIVATE)
         self.assertEqual(m["redaction"]["rows_affected"], 3)
         # and the count for each column separately
-        self.assertEqual(m["redaction"]["per_column"],
-                         {"comment": 2, "setup_raw": 3, "co_traders": 2})
+        for c in PRIVATE:
+            want = sum(1 for r in ROWS if (r.get(c) or "").strip())
+            self.assertEqual(m["redaction"]["per_column"][c], want,
+                             "the count for %s is wrong" % c)
 
     def test_manifest_counts_match_the_bytes_it_describes(self):
         with open(os.path.join(self.out, "_manifest.json"), encoding="utf-8") as fh:
             m = json.load(fh)
-        with open(os.path.join(self.out, "setups-journal.csv"), newline="",
-                  encoding="utf-8") as f:
-            rows = list(csv.DictReader(f))
+        fieldnames, rows = self.read_view()
         self.assertEqual(m["rows"], len(rows))
-        self.assertEqual(m["columns"], len(rows[0]))
+        self.assertEqual(m["columns"], len(fieldnames))
         self.assertEqual(m["coverage"]["comment"]["filled"], 0)
         self.assertEqual(m["coverage"]["ticker"]["filled"], len(rows))
+        # the coverage map covers the PUBLISHED columns, not the input's
+        self.assertEqual(sorted(m["coverage"].keys()), sorted(fieldnames))
         for name, rel in (("view", "setups-journal.csv"),
                           ("archetypes", "setup-archetypes.csv"),
                           ("schema", "schema.csv")):
@@ -175,12 +255,10 @@ class JournalViewTest(unittest.TestCase):
         """The whole family, not just the view: the archetype table must not
         carry the spellings either, and the schema contract must not name a
         third party or quote the owner's notes."""
-        needles = ("true EP", "earnings EP", "zH",
-                   "a private note about this setup", "another private note")
         for name in ("setups-journal.csv", "setup-archetypes.csv", "schema.csv"):
             with open(os.path.join(self.out, name), encoding="utf-8") as f:
                 body = f.read()
-            for n in needles:
+            for n in NEEDLES:
                 self.assertNotIn(n, body,
                                  "%s still carries the owner's words: %r"
                                  % (name, n))
@@ -219,11 +297,9 @@ class JournalViewTest(unittest.TestCase):
         does not own: the narrative brief is authored in place, and the
         client-safe twin is rendered by another tool. Wiping the directory
         would delete an author's work."""
-        # a stale copy of an OWNED output
         owned = os.path.join(self.out, "setups-journal.csv")
         with open(owned, "w", encoding="utf-8") as f:
             f.write("stale, from an earlier build")
-        # a file the builder does NOT own
         authored = os.path.join(self.out, "setups-journal.md")
         with open(authored, "w", encoding="utf-8") as f:
             f.write("# the authored brief")
@@ -270,6 +346,29 @@ class JournalViewTest(unittest.TestCase):
             self.assertEqual(m["redaction"]["per_column"], {})
         finally:
             B.REDACT_COLUMNS = original
+
+    def test_mutation_the_contract_is_load_bearing(self):
+        """The contract is load-bearing too: if it were emptied, the build
+        would publish the WHOLE enriched parameter set again - the exact
+        regression this contract exists to prevent - and the contract checks
+        would notice."""
+        original = B.contract
+        try:
+            B.contract = lambda with_verdict_inputs=False: []
+            broken = os.path.join(self.tmp, "no-contract")
+            rc = B.main(["--input", self.src, "--schema", self.schema,
+                         "--out", broken])
+            self.assertEqual(rc, 0)
+            with open(os.path.join(broken, "setups-journal.csv"), newline="",
+                      encoding="utf-8") as f:
+                got = list(csv.DictReader(f).fieldnames or [])
+            self.assertNotEqual(got, CONTRACT,
+                                "the mutation published the contract unchanged, "
+                                "so this test cannot detect it")
+            self.assertEqual(len(got), 0,
+                             "with no contract the build published everything")
+        finally:
+            B.contract = original
 
 
 if __name__ == "__main__":
