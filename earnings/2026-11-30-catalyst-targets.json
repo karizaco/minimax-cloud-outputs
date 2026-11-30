@@ -1,0 +1,98 @@
+{
+  "us": [],
+  "eu": [
+    {
+      "name": "ELAN_B",
+      "chg": 6.09
+    },
+    {
+      "name": "HEM",
+      "chg": -9.63
+    },
+    {
+      "name": "RAY_B",
+      "chg": 8.81
+    },
+    {
+      "name": "BTRW",
+      "chg": -4.12
+    },
+    {
+      "name": "DFDS",
+      "chg": 4.44
+    },
+    {
+      "name": "PNOR",
+      "chg": 6.58
+    },
+    {
+      "name": "AG1",
+      "chg": -4.07
+    },
+    {
+      "name": "TEP",
+      "chg": -5.88
+    },
+    {
+      "name": "UCB",
+      "chg": 5.25
+    },
+    {
+      "name": "ENRGY",
+      "chg": 4.12
+    },
+    {
+      "name": "LMGAB",
+      "chg": 8.83
+    }
+  ],
+  "au": [
+    {
+      "name": "WTC",
+      "chg": 7.67
+    },
+    {
+      "name": "GMD",
+      "chg": 14.22
+    }
+  ],
+  "apac": [
+    {
+      "name": "MCY",
+      "market": "newzealand",
+      "chg": 4.36
+    },
+    {
+      "name": "AWX",
+      "market": "singapore",
+      "chg": -10.84
+    },
+    {
+      "name": "558",
+      "market": "singapore",
+      "chg": 4.27
+    }
+  ],
+  "budget": {
+    "US": 0,
+    "EU": 11,
+    "AU": 2,
+    "APAC": 3
+  },
+  "budget_total": 16,
+  "budget_cap": 16,
+  "budget_rule": "the US slice covers the rows whose earnings event can still explain today's move (fresh = the report is dated on the scan date), the EU/AU/APAC floors are never squeezed, and the leftover goes to the region with the most unexplained rows",
+  "earnings_calendar_rows": 135,
+  "asx_announcement_rows": 7,
+  "asx_fresh": [
+    "ATX",
+    "CD1",
+    "CD2",
+    "CD3",
+    "CEN",
+    "LGP",
+    "LOT"
+  ],
+  "earnings_field_stale_rows": 0,
+  "catalyst_file": "/workspace/catalog/catalysts/2026-11-30.md"
+}
