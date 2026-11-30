@@ -1,76 +1,38 @@
 {
- "audit_date_et": "2026-11-28",
- "audit_date_dow": "Sat",
+ "audit_date_et": "2026-11-29",
+ "audit_date_dow": "Sun",
  "market_closed": false,
- "origin_main_sha": "e537a78",
- "prior_gaps": [
-  {
-   "routine": "19-earnings-reminder-daily",
-   "path": "earnings/2026-11-27-reminders.md",
-   "label": "stalled",
-   "cause": "slow_run",
-   "gap_age_hours": 25.1,
-   "streak": 0,
-   "detail": "the artifact landed at 07:25:58 ET, 86.0 min after the 06:00 ET fire (allowed 45). The fire itself was healthy - run 467863154303047 dispatched in 0.6 s and its session finished normally (finish_reason stop, 138,201 tokens, stall_min 0), so the delay was the run's own discovery phase, not a platform stall; the board it built (Meituan/DiDi/Cathay, empty US board) still landed before cron #26's 08:30 brief. 1st late day in 4 - its own last three due days read 5.4/7.5/11.1 min (11-23/24/25), so this is not chronic.",
-   "path_present": true,
-   "reconstruction": false
-  },
-  {
-   "routine": "26-agentic-pre-market-brief",
-   "path": "daily-briefs/2026-11-27-pre-market.md",
-   "label": "stalled",
-   "cause": "slow_run",
-   "gap_age_hours": 22.6,
-   "streak": 0,
-   "detail": "the artifact landed at 09:16:56 ET, 46.9 min after the 08:30 ET fire (allowed 45, 1.9 min over). The session completed normally (finish_reason stop, 271,302 tokens) and published both the .md and the 217 KB .csv, so the overrun was the run's own single-pull/cluster work, not a platform stall. 1st late day in 4 - its own last three due days read 12.4/18.9/16.3 min (11-23/24/25), so this is not chronic.",
-   "path_present": true,
-   "reconstruction": false
-  },
-  {
-   "routine": "07-focus-rvol-09:45",
-   "path": "daily-screens/2026-11-20/focus-rvol-snapshot.md",
-   "label": "reconstructed",
-   "cause": "platform_500",
-   "gap_age_hours": 189.3,
-   "streak": 0,
-   "detail": "the carried-forward gap is retired as a REBUILD, not a delivery: the file on origin/main declares itself 'late reconstruction - a delayed replay of the 2026-11-20 09:45 ET fire, rebuilt on 2026-11-27 from the archival sources; the fire itself never executed', and the original 09:45 ET fire on 2026-11-20 produced no model call (zero tokens, session never set the fleet title) - the cause of the original loss was platform_500. The 2026-11-27 fire of the same routine is healthy (artifact landed 09:56:32 ET, 11.5 min).",
-   "path_present": true,
-   "reconstruction": true
-  }
- ],
+ "origin_main_sha": "baba506",
+ "prior_gaps": [],
  "path_presence": {
   "mcp-health/2026-W48.md": true,
-  "daily-screens/2026-11-28/peoplewish-backlog.md": true,
-  "daily-screens/2026-11-28/weekly-high-short-float.md": true,
-  "daily-screens/2026-11-28/weekly-ipo.md": true,
-  "earnings/2026-11-28-reminders.md": false,
-  "asia-pre-market/2026-11-28.md": false,
+  "macro-calendar/2026-11-29-week-ahead.md": true,
+  "weekly/2026-11-29-preview-tldr.md": true,
+  "weekly/2026-11-29-preview.md": true,
+  "earnings/2026-11-29-reminders.md": false,
+  "asia-pre-market/2026-11-29.md": false,
   "_audit/status.json (audit/status branch)": false,
-  "earnings/2026-11-28-reactions.md": false,
-  "daily-briefs/2026-11-28-pre-market.md": false,
-  "daily-screens/2026-11-28/pre-market-gapper.md": false,
-  "preopen-feed/2026-11-28-0830.md": false,
-  "ntrt/2026-11-28.md": false,
-  "daily-briefs/2026-11-28-pre-market-refresh.md": false,
-  "daily-screens/2026-11-28/focus-rvol-snapshot.md": false,
-  "preopen-feed/2026-11-28-0950.md": false,
-  "us-stocks-in-play/2026-11-28-open.md": false,
-  "cross-asset/2026-11-28.md": false,
-  "earnings/2026-11-28-reactions-settled.md": false,
-  "daily-screens/2026-11-28/breadth-snapshot.md": false,
-  "macro-calendar/2026-11-28-midweek.md": false,
-  "macro-calendar/2026-11-28-week-ahead.md": false,
-  "us-stocks-in-play/2026-11-28.md": false,
-  "daily-screens/2026-11-28/reversal-bullish-3_55.md": false,
-  "us-eod/2026-11-28.csv": false,
-  "international-eod/2026-11-28": false,
-  "options-flow/2026-11-28.md": false,
-  "weekly/2026-11-28-preview.md": false,
-  "daily-screens/2026-11-28/daily-sweep.md": false,
-  "daily-briefs/2026-11-28-post-market.md": false,
-  "earnings/2026-11-27-reminders.md": true,
-  "daily-briefs/2026-11-27-pre-market.md": true,
-  "daily-screens/2026-11-20/focus-rvol-snapshot.md": true
+  "earnings/2026-11-29-reactions.md": false,
+  "daily-briefs/2026-11-29-pre-market.md": false,
+  "daily-screens/2026-11-29/pre-market-gapper.md": false,
+  "preopen-feed/2026-11-29-0830.md": false,
+  "ntrt/2026-11-29.md": false,
+  "daily-briefs/2026-11-29-pre-market-refresh.md": false,
+  "daily-screens/2026-11-29/focus-rvol-snapshot.md": false,
+  "preopen-feed/2026-11-29-0950.md": false,
+  "us-stocks-in-play/2026-11-29-open.md": false,
+  "cross-asset/2026-11-29.md": false,
+  "earnings/2026-11-29-reactions-settled.md": false,
+  "daily-screens/2026-11-29/breadth-snapshot.md": false,
+  "macro-calendar/2026-11-29-midweek.md": false,
+  "daily-screens/2026-11-29/weekly-ipo.md": false,
+  "us-stocks-in-play/2026-11-29.md": false,
+  "daily-screens/2026-11-29/reversal-bullish-3_55.md": false,
+  "us-eod/2026-11-29.csv": false,
+  "international-eod/2026-11-29": false,
+  "options-flow/2026-11-29.md": false,
+  "daily-screens/2026-11-29/daily-sweep.md": false,
+  "daily-briefs/2026-11-29-post-market.md": false
  },
  "rows": [
   {
@@ -84,21 +46,24 @@
    "roster_schedule_agreement": true,
    "expected_path": "mcp-health/2026-W48.md",
    "alternates": [
-    "daily-screens/2026-11-28/peoplewish-backlog.md",
-    "daily-screens/2026-11-28/weekly-high-short-float.md",
-    "daily-screens/2026-11-28/weekly-ipo.md"
+    "macro-calendar/2026-11-29-week-ahead.md",
+    "weekly/2026-11-29-preview-tldr.md",
+    "weekly/2026-11-29-preview.md"
    ],
    "scheduled_times": [
     "02:00"
    ],
    "first_fire": null,
-   "state_hint": "not_due",
+   "state_hint": "due",
    "market_closed": false,
    "present": true,
    "is_directory": false,
    "size_bytes": 23085,
-   "last_delivered": "2026-11-28",
-   "age_days": 0,
+   "delivery_latency_min": 9.8,
+   "added_epoch": 1795936187,
+   "added_et": "02:09:47",
+   "last_delivered": "2026-11-30",
+   "age_days": -1,
    "tolerance_days": 7,
    "health": "ok",
    "lines": 302,
@@ -115,7 +80,7 @@
    "notes": [],
    "ground_truth_schedule": "0 6 * * 1-5",
    "roster_schedule_agreement": true,
-   "expected_path": "earnings/2026-11-28-reminders.md",
+   "expected_path": "earnings/2026-11-29-reminders.md",
    "alternates": [],
    "scheduled_times": [
     "06:00"
@@ -127,12 +92,12 @@
    "is_directory": false,
    "size_bytes": null,
    "near_miss": [],
-   "last_delivered": "2026-11-27",
-   "age_days": 1,
+   "last_delivered": "2026-11-30",
+   "age_days": -1,
    "tolerance_days": null,
-   "prior_state": "delivered_late",
+   "prior_state": "not_due",
    "prior_streak": 0,
-   "prior_latency_min": 86.0
+   "prior_latency_min": null
   },
   {
    "routine": "02-asia-pre-market-reactions",
@@ -143,11 +108,11 @@
    "notes": [],
    "ground_truth_schedule": "30 6 * * 1-5",
    "roster_schedule_agreement": true,
-   "expected_path": "asia-pre-market/2026-11-28.md",
+   "expected_path": "asia-pre-market/2026-11-29.md",
    "alternates": [
-    "daily-screens/2026-11-28/peoplewish-backlog.md",
-    "daily-screens/2026-11-28/weekly-high-short-float.md",
-    "daily-screens/2026-11-28/weekly-ipo.md"
+    "macro-calendar/2026-11-29-week-ahead.md",
+    "weekly/2026-11-29-preview-tldr.md",
+    "weekly/2026-11-29-preview.md"
    ],
    "scheduled_times": [
     "06:30"
@@ -159,12 +124,12 @@
    "is_directory": false,
    "size_bytes": null,
    "near_miss": [],
-   "last_delivered": "2026-11-28",
-   "age_days": 0,
+   "last_delivered": "2026-11-30",
+   "age_days": -1,
    "tolerance_days": null,
-   "prior_state": "delivered",
+   "prior_state": "not_due",
    "prior_streak": 0,
-   "prior_latency_min": 7.4
+   "prior_latency_min": null
   },
   {
    "routine": "91-schedule-drift-guard",
@@ -227,7 +192,7 @@
    "notes": [],
    "ground_truth_schedule": "0 8 * * 1-5",
    "roster_schedule_agreement": true,
-   "expected_path": "earnings/2026-11-28-reactions.md",
+   "expected_path": "earnings/2026-11-29-reactions.md",
    "alternates": [],
    "scheduled_times": [
     "08:00"
@@ -240,11 +205,11 @@
    "size_bytes": null,
    "near_miss": [],
    "last_delivered": "2026-11-27",
-   "age_days": 1,
+   "age_days": 2,
    "tolerance_days": null,
-   "prior_state": "delivered",
+   "prior_state": "not_due",
    "prior_streak": 0,
-   "prior_latency_min": 12.2
+   "prior_latency_min": null
   },
   {
    "routine": "26-agentic-pre-market-brief",
@@ -255,7 +220,7 @@
    "notes": [],
    "ground_truth_schedule": "30 8 * * 1-5",
    "roster_schedule_agreement": true,
-   "expected_path": "daily-briefs/2026-11-28-pre-market.md",
+   "expected_path": "daily-briefs/2026-11-29-pre-market.md",
    "alternates": [],
    "scheduled_times": [
     "08:30"
@@ -268,11 +233,11 @@
    "size_bytes": null,
    "near_miss": [],
    "last_delivered": "2026-11-27",
-   "age_days": 1,
+   "age_days": 2,
    "tolerance_days": null,
-   "prior_state": "delivered_late",
+   "prior_state": "not_due",
    "prior_streak": 0,
-   "prior_latency_min": 46.9
+   "prior_latency_min": null
   },
   {
    "routine": "08-pre-market-gapper",
@@ -283,7 +248,7 @@
    "notes": [],
    "ground_truth_schedule": "34 8 * * 1-5",
    "roster_schedule_agreement": true,
-   "expected_path": "daily-screens/2026-11-28/pre-market-gapper.md",
+   "expected_path": "daily-screens/2026-11-29/pre-market-gapper.md",
    "alternates": [],
    "scheduled_times": [
     "08:34"
@@ -296,11 +261,11 @@
    "size_bytes": null,
    "near_miss": [],
    "last_delivered": "2026-11-27",
-   "age_days": 1,
+   "age_days": 2,
    "tolerance_days": null,
-   "prior_state": "delivered",
+   "prior_state": "not_due",
    "prior_streak": 0,
-   "prior_latency_min": 10.1
+   "prior_latency_min": null
   },
   {
    "routine": "92a-preopen-catalyst-capture",
@@ -311,7 +276,7 @@
    "notes": [],
    "ground_truth_schedule": "30 8 * * 1-5",
    "roster_schedule_agreement": true,
-   "expected_path": "preopen-feed/2026-11-28-0830.md",
+   "expected_path": "preopen-feed/2026-11-29-0830.md",
    "alternates": [],
    "scheduled_times": [
     "08:30"
@@ -324,11 +289,11 @@
    "size_bytes": null,
    "near_miss": [],
    "last_delivered": "2026-11-27",
-   "age_days": 1,
+   "age_days": 2,
    "tolerance_days": null,
-   "prior_state": "delivered",
+   "prior_state": "not_due",
    "prior_streak": 0,
-   "prior_latency_min": 2.8
+   "prior_latency_min": null
   },
   {
    "routine": "25-ntrt-gap-brief-daily",
@@ -339,11 +304,11 @@
    "notes": [],
    "ground_truth_schedule": "45 8 * * 1-5",
    "roster_schedule_agreement": true,
-   "expected_path": "ntrt/2026-11-28.md",
+   "expected_path": "ntrt/2026-11-29.md",
    "alternates": [
-    "daily-screens/2026-11-28/peoplewish-backlog.md",
-    "daily-screens/2026-11-28/weekly-high-short-float.md",
-    "daily-screens/2026-11-28/weekly-ipo.md"
+    "macro-calendar/2026-11-29-week-ahead.md",
+    "weekly/2026-11-29-preview-tldr.md",
+    "weekly/2026-11-29-preview.md"
    ],
    "scheduled_times": [
     "08:45"
@@ -355,12 +320,12 @@
    "is_directory": false,
    "size_bytes": null,
    "near_miss": [],
-   "last_delivered": "2026-11-28",
-   "age_days": 0,
+   "last_delivered": "2026-11-30",
+   "age_days": -1,
    "tolerance_days": null,
-   "prior_state": "delivered",
+   "prior_state": "not_due",
    "prior_streak": 0,
-   "prior_latency_min": 33.2
+   "prior_latency_min": null
   },
   {
    "routine": "26b-agentic-pre-market-brief-refresh",
@@ -371,7 +336,7 @@
    "notes": [],
    "ground_truth_schedule": "20 9 * * 1-5",
    "roster_schedule_agreement": true,
-   "expected_path": "daily-briefs/2026-11-28-pre-market-refresh.md",
+   "expected_path": "daily-briefs/2026-11-29-pre-market-refresh.md",
    "alternates": [],
    "scheduled_times": [
     "09:20"
@@ -384,11 +349,11 @@
    "size_bytes": null,
    "near_miss": [],
    "last_delivered": "2026-11-27",
-   "age_days": 1,
+   "age_days": 2,
    "tolerance_days": null,
-   "prior_state": "delivered",
+   "prior_state": "not_due",
    "prior_streak": 0,
-   "prior_latency_min": 6.6
+   "prior_latency_min": null
   },
   {
    "routine": "07-focus-rvol-09:45",
@@ -399,7 +364,7 @@
    "notes": [],
    "ground_truth_schedule": "45 9 * * 1-5",
    "roster_schedule_agreement": true,
-   "expected_path": "daily-screens/2026-11-28/focus-rvol-snapshot.md",
+   "expected_path": "daily-screens/2026-11-29/focus-rvol-snapshot.md",
    "alternates": [],
    "scheduled_times": [
     "09:45"
@@ -412,11 +377,11 @@
    "size_bytes": null,
    "near_miss": [],
    "last_delivered": "2026-11-27",
-   "age_days": 1,
+   "age_days": 2,
    "tolerance_days": null,
-   "prior_state": "delivered",
+   "prior_state": "not_due",
    "prior_streak": 0,
-   "prior_latency_min": 11.5
+   "prior_latency_min": null
   },
   {
    "routine": "92b-preopen-catalyst-capture",
@@ -427,7 +392,7 @@
    "notes": [],
    "ground_truth_schedule": "50 9 * * 1-5",
    "roster_schedule_agreement": true,
-   "expected_path": "preopen-feed/2026-11-28-0950.md",
+   "expected_path": "preopen-feed/2026-11-29-0950.md",
    "alternates": [],
    "scheduled_times": [
     "09:50"
@@ -440,9 +405,9 @@
    "size_bytes": null,
    "near_miss": [],
    "last_delivered": "2026-11-27",
-   "age_days": 1,
+   "age_days": 2,
    "tolerance_days": null,
-   "prior_state": "skipped_by_design",
+   "prior_state": "not_due",
    "prior_streak": 0,
    "prior_latency_min": null
   },
@@ -456,11 +421,11 @@
    "ground_truth_schedule": "50 9,15 * * 1-5",
    "roster_schedule_agreement": true,
    "slot_regex": "^\\d{4}-\\d{2}-\\d{2}-open\\.md$",
-   "expected_path": "us-stocks-in-play/2026-11-28-open.md",
+   "expected_path": "us-stocks-in-play/2026-11-29-open.md",
    "alternates": [
-    "daily-screens/2026-11-28/peoplewish-backlog.md",
-    "daily-screens/2026-11-28/weekly-high-short-float.md",
-    "daily-screens/2026-11-28/weekly-ipo.md"
+    "macro-calendar/2026-11-29-week-ahead.md",
+    "weekly/2026-11-29-preview-tldr.md",
+    "weekly/2026-11-29-preview.md"
    ],
    "scheduled_times": [
     "09:50",
@@ -474,11 +439,11 @@
    "size_bytes": null,
    "near_miss": [],
    "last_delivered": "2026-11-27",
-   "age_days": 1,
+   "age_days": 2,
    "tolerance_days": null,
-   "prior_state": "delivered",
+   "prior_state": "not_due",
    "prior_streak": 0,
-   "prior_latency_min": 14.2
+   "prior_latency_min": null
   },
   {
    "routine": "12-cross-asset-correlation",
@@ -489,11 +454,11 @@
    "notes": [],
    "ground_truth_schedule": "0 10 * * 1-5",
    "roster_schedule_agreement": true,
-   "expected_path": "cross-asset/2026-11-28.md",
+   "expected_path": "cross-asset/2026-11-29.md",
    "alternates": [
-    "daily-screens/2026-11-28/peoplewish-backlog.md",
-    "daily-screens/2026-11-28/weekly-high-short-float.md",
-    "daily-screens/2026-11-28/weekly-ipo.md"
+    "macro-calendar/2026-11-29-week-ahead.md",
+    "weekly/2026-11-29-preview-tldr.md",
+    "weekly/2026-11-29-preview.md"
    ],
    "scheduled_times": [
     "10:00"
@@ -505,12 +470,12 @@
    "is_directory": false,
    "size_bytes": null,
    "near_miss": [],
-   "last_delivered": "2026-11-28",
-   "age_days": 0,
+   "last_delivered": "2026-11-30",
+   "age_days": -1,
    "tolerance_days": null,
-   "prior_state": "delivered",
+   "prior_state": "not_due",
    "prior_streak": 0,
-   "prior_latency_min": 2.3
+   "prior_latency_min": null
   },
   {
    "routine": "15b-earnings-reaction-settlement",
@@ -521,7 +486,7 @@
    "notes": [],
    "ground_truth_schedule": "15 12 * * 1-5",
    "roster_schedule_agreement": true,
-   "expected_path": "earnings/2026-11-28-reactions-settled.md",
+   "expected_path": "earnings/2026-11-29-reactions-settled.md",
    "alternates": [],
    "scheduled_times": [
     "12:15"
@@ -534,11 +499,11 @@
    "size_bytes": null,
    "near_miss": [],
    "last_delivered": "2026-11-27",
-   "age_days": 1,
+   "age_days": 2,
    "tolerance_days": null,
-   "prior_state": "delivered",
+   "prior_state": "not_due",
    "prior_streak": 0,
-   "prior_latency_min": 2.7
+   "prior_latency_min": null
   },
   {
    "routine": "10-breadth-snapshot",
@@ -549,7 +514,7 @@
    "notes": [],
    "ground_truth_schedule": "0 14 * * 1-5",
    "roster_schedule_agreement": true,
-   "expected_path": "daily-screens/2026-11-28/breadth-snapshot.md",
+   "expected_path": "daily-screens/2026-11-29/breadth-snapshot.md",
    "alternates": [],
    "scheduled_times": [
     "14:00"
@@ -562,11 +527,11 @@
    "size_bytes": null,
    "near_miss": [],
    "last_delivered": "2026-11-27",
-   "age_days": 1,
+   "age_days": 2,
    "tolerance_days": null,
-   "prior_state": "delivered",
+   "prior_state": "not_due",
    "prior_streak": 0,
-   "prior_latency_min": 9.5
+   "prior_latency_min": null
   },
   {
    "routine": "13-macro-calendar-midweek",
@@ -577,7 +542,7 @@
    "notes": [],
    "ground_truth_schedule": "0 14 * * 3",
    "roster_schedule_agreement": true,
-   "expected_path": "macro-calendar/2026-11-28-midweek.md",
+   "expected_path": "macro-calendar/2026-11-29-midweek.md",
    "alternates": [],
    "scheduled_times": [
     "14:00"
@@ -590,7 +555,7 @@
    "size_bytes": null,
    "near_miss": [],
    "last_delivered": "2026-11-25",
-   "age_days": 3,
+   "age_days": 4,
    "tolerance_days": 7,
    "prior_state": "not_due",
    "prior_streak": 0,
@@ -605,21 +570,27 @@
    "notes": [],
    "ground_truth_schedule": "0 15 * * 0",
    "roster_schedule_agreement": true,
-   "expected_path": "macro-calendar/2026-11-28-week-ahead.md",
-   "alternates": [],
+   "expected_path": "macro-calendar/2026-11-29-week-ahead.md",
+   "alternates": [
+    "macro-calendar/2026-11-29-week-ahead.md"
+   ],
    "scheduled_times": [
     "15:00"
    ],
    "first_fire": "2026-11-01",
-   "state_hint": "not_due",
+   "state_hint": "due",
    "market_closed": false,
-   "present": false,
+   "present": true,
    "is_directory": false,
-   "size_bytes": null,
-   "near_miss": [],
-   "last_delivered": "2026-11-22",
-   "age_days": 6,
+   "size_bytes": 11761,
+   "delivery_latency_min": 2.9,
+   "added_epoch": 1795982573,
+   "added_et": "15:02:53",
+   "last_delivered": "2026-11-29",
+   "age_days": 0,
    "tolerance_days": 7,
+   "health": "ok",
+   "lines": 199,
    "prior_state": "not_due",
    "prior_streak": 0,
    "prior_latency_min": null
@@ -633,30 +604,24 @@
    "notes": [],
    "ground_truth_schedule": "0 15 * * 6",
    "roster_schedule_agreement": true,
-   "expected_path": "daily-screens/2026-11-28/weekly-ipo.md",
-   "alternates": [
-    "daily-screens/2026-11-28/weekly-ipo.md"
-   ],
+   "expected_path": "daily-screens/2026-11-29/weekly-ipo.md",
+   "alternates": [],
    "scheduled_times": [
     "15:00"
    ],
    "first_fire": null,
-   "state_hint": "due",
+   "state_hint": "not_due",
    "market_closed": false,
-   "present": true,
+   "present": false,
    "is_directory": false,
-   "size_bytes": 14027,
-   "delivery_latency_min": 6.5,
-   "added_epoch": 1795896393,
-   "added_et": "15:06:33",
+   "size_bytes": null,
+   "near_miss": [],
    "last_delivered": "2026-11-28",
-   "age_days": 0,
+   "age_days": 1,
    "tolerance_days": 7,
-   "health": "ok",
-   "lines": 119,
-   "prior_state": "not_due",
+   "prior_state": "delivered",
    "prior_streak": 0,
-   "prior_latency_min": null
+   "prior_latency_min": 6.5
   },
   {
    "routine": "17-us-stocks-in-play",
@@ -668,11 +633,11 @@
    "ground_truth_schedule": "50 9,15 * * 1-5",
    "roster_schedule_agreement": true,
    "slot_regex": "^\\d{4}-\\d{2}-\\d{2}\\.md$",
-   "expected_path": "us-stocks-in-play/2026-11-28.md",
+   "expected_path": "us-stocks-in-play/2026-11-29.md",
    "alternates": [
-    "daily-screens/2026-11-28/peoplewish-backlog.md",
-    "daily-screens/2026-11-28/weekly-high-short-float.md",
-    "daily-screens/2026-11-28/weekly-ipo.md"
+    "macro-calendar/2026-11-29-week-ahead.md",
+    "weekly/2026-11-29-preview-tldr.md",
+    "weekly/2026-11-29-preview.md"
    ],
    "scheduled_times": [
     "09:50",
@@ -685,12 +650,12 @@
    "is_directory": false,
    "size_bytes": null,
    "near_miss": [],
-   "last_delivered": "2026-11-27",
-   "age_days": 1,
+   "last_delivered": "2026-11-30",
+   "age_days": -1,
    "tolerance_days": null,
-   "prior_state": "delivered",
+   "prior_state": "not_due",
    "prior_streak": 0,
-   "prior_latency_min": 18.5
+   "prior_latency_min": null
   },
   {
    "routine": "04-reversal-bullish-3:55",
@@ -701,7 +666,7 @@
    "notes": [],
    "ground_truth_schedule": "55 15 * * 1-5",
    "roster_schedule_agreement": true,
-   "expected_path": "daily-screens/2026-11-28/reversal-bullish-3_55.md",
+   "expected_path": "daily-screens/2026-11-29/reversal-bullish-3_55.md",
    "alternates": [],
    "scheduled_times": [
     "15:55"
@@ -714,11 +679,11 @@
    "size_bytes": null,
    "near_miss": [],
    "last_delivered": "2026-11-27",
-   "age_days": 1,
+   "age_days": 2,
    "tolerance_days": null,
-   "prior_state": "delivered",
+   "prior_state": "not_due",
    "prior_streak": 0,
-   "prior_latency_min": 7.8
+   "prior_latency_min": null
   },
   {
    "routine": "20-eod-watchlist-csv",
@@ -729,7 +694,7 @@
    "notes": [],
    "ground_truth_schedule": "0 16 * * 1-5",
    "roster_schedule_agreement": true,
-   "expected_path": "us-eod/2026-11-28.csv",
+   "expected_path": "us-eod/2026-11-29.csv",
    "alternates": [],
    "scheduled_times": [
     "16:00"
@@ -742,11 +707,11 @@
    "size_bytes": null,
    "near_miss": [],
    "last_delivered": "2026-11-27",
-   "age_days": 1,
+   "age_days": 2,
    "tolerance_days": null,
-   "prior_state": "delivered",
+   "prior_state": "not_due",
    "prior_streak": 0,
-   "prior_latency_min": 37.7
+   "prior_latency_min": null
   },
   {
    "routine": "05-eod-international-daily",
@@ -757,7 +722,7 @@
    "notes": [],
    "ground_truth_schedule": "30 16 * * 1-5",
    "roster_schedule_agreement": true,
-   "expected_path": "international-eod/2026-11-28",
+   "expected_path": "international-eod/2026-11-29",
    "alternates": [],
    "scheduled_times": [
     "16:30"
@@ -770,11 +735,11 @@
    "size_bytes": null,
    "near_miss": [],
    "last_delivered": "2026-11-27",
-   "age_days": 1,
+   "age_days": 2,
    "tolerance_days": null,
-   "prior_state": "delivered",
+   "prior_state": "not_due",
    "prior_streak": 0,
-   "prior_latency_min": 17.9
+   "prior_latency_min": null
   },
   {
    "routine": "16-unusual-options-flow",
@@ -785,11 +750,11 @@
    "notes": [],
    "ground_truth_schedule": "35 16 * * 1-5",
    "roster_schedule_agreement": true,
-   "expected_path": "options-flow/2026-11-28.md",
+   "expected_path": "options-flow/2026-11-29.md",
    "alternates": [
-    "daily-screens/2026-11-28/peoplewish-backlog.md",
-    "daily-screens/2026-11-28/weekly-high-short-float.md",
-    "daily-screens/2026-11-28/weekly-ipo.md"
+    "macro-calendar/2026-11-29-week-ahead.md",
+    "weekly/2026-11-29-preview-tldr.md",
+    "weekly/2026-11-29-preview.md"
    ],
    "scheduled_times": [
     "16:35"
@@ -801,12 +766,12 @@
    "is_directory": false,
    "size_bytes": null,
    "near_miss": [],
-   "last_delivered": "2026-11-28",
-   "age_days": 0,
+   "last_delivered": "2026-11-30",
+   "age_days": -1,
    "tolerance_days": null,
-   "prior_state": "delivered",
+   "prior_state": "not_due",
    "prior_streak": 0,
-   "prior_latency_min": 4.0
+   "prior_latency_min": null
   },
   {
    "routine": "22-weekly-market-recap-preview",
@@ -817,21 +782,27 @@
    "notes": [],
    "ground_truth_schedule": "47 17 * * 0",
    "roster_schedule_agreement": true,
-   "expected_path": "weekly/2026-11-28-preview.md",
-   "alternates": [],
+   "expected_path": "weekly/2026-11-29-preview.md",
+   "alternates": [
+    "weekly/2026-11-29-preview.md"
+   ],
    "scheduled_times": [
     "17:47"
    ],
    "first_fire": "2026-11-01",
-   "state_hint": "not_due",
+   "state_hint": "due",
    "market_closed": false,
-   "present": false,
+   "present": true,
    "is_directory": false,
-   "size_bytes": null,
-   "near_miss": [],
-   "last_delivered": "2026-11-22",
-   "age_days": 6,
+   "size_bytes": 40970,
+   "delivery_latency_min": 7.7,
+   "added_epoch": 1795992881,
+   "added_et": "17:54:41",
+   "last_delivered": "2026-11-29",
+   "age_days": 0,
    "tolerance_days": 7,
+   "health": "ok",
+   "lines": 310,
    "prior_state": "not_due",
    "prior_streak": 0,
    "prior_latency_min": null
@@ -845,7 +816,7 @@
    "notes": [],
    "ground_truth_schedule": "30 18 * * 1-5",
    "roster_schedule_agreement": true,
-   "expected_path": "daily-screens/2026-11-28/daily-sweep.md",
+   "expected_path": "daily-screens/2026-11-29/daily-sweep.md",
    "alternates": [],
    "scheduled_times": [
     "18:30"
@@ -858,11 +829,11 @@
    "size_bytes": null,
    "near_miss": [],
    "last_delivered": "2026-11-27",
-   "age_days": 1,
+   "age_days": 2,
    "tolerance_days": null,
-   "prior_state": "delivered",
+   "prior_state": "not_due",
    "prior_streak": 0,
-   "prior_latency_min": 7.7
+   "prior_latency_min": null
   },
   {
    "routine": "23-agentic-post-market-brief",
@@ -873,7 +844,7 @@
    "notes": [],
    "ground_truth_schedule": "30 22 * * 1-5",
    "roster_schedule_agreement": true,
-   "expected_path": "daily-briefs/2026-11-28-post-market.md",
+   "expected_path": "daily-briefs/2026-11-29-post-market.md",
    "alternates": [],
    "scheduled_times": [
     "22:30"
@@ -886,11 +857,11 @@
    "size_bytes": null,
    "near_miss": [],
    "last_delivered": "2026-11-27",
-   "age_days": 1,
+   "age_days": 2,
    "tolerance_days": null,
-   "prior_state": "delivered",
+   "prior_state": "not_due",
    "prior_streak": 0,
-   "prior_latency_min": 13.4
+   "prior_latency_min": null
   }
  ]
 }
