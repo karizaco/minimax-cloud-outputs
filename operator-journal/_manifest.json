@@ -1,0 +1,615 @@
+{
+  "_schema": "operator-journal-manifest-v1",
+  "built_by": "scripts/build_journal_view.py",
+  "columns": 117,
+  "coverage": {
+    "$ move": {
+      "filled": 0,
+      "of": 2967,
+      "pct": 0.0
+    },
+    "RRR": {
+      "filled": 0,
+      "of": 2967,
+      "pct": 0.0
+    },
+    "S/L": {
+      "filled": 0,
+      "of": 2967,
+      "pct": 0.0
+    },
+    "adr_pct_20d": {
+      "filled": 2584,
+      "of": 2967,
+      "pct": 87.1
+    },
+    "adv30": {
+      "filled": 2584,
+      "of": 2967,
+      "pct": 87.1
+    },
+    "adv_dollar_20d": {
+      "filled": 2584,
+      "of": 2967,
+      "pct": 87.1
+    },
+    "adv_dollar_20d_local": {
+      "filled": 2584,
+      "of": 2967,
+      "pct": 87.1
+    },
+    "archetype": {
+      "filled": 2967,
+      "of": 2967,
+      "pct": 100.0
+    },
+    "archetype_source": {
+      "filled": 2967,
+      "of": 2967,
+      "pct": 100.0
+    },
+    "atr7_atr65": {
+      "filled": 2583,
+      "of": 2967,
+      "pct": 87.1
+    },
+    "atr_65d": {
+      "filled": 2584,
+      "of": 2967,
+      "pct": 87.1
+    },
+    "atr_7d": {
+      "filled": 2584,
+      "of": 2967,
+      "pct": 87.1
+    },
+    "auto_label": {
+      "filled": 1203,
+      "of": 2967,
+      "pct": 40.5
+    },
+    "auto_label_basis": {
+      "filled": 1220,
+      "of": 2967,
+      "pct": 41.1
+    },
+    "auto_label_conf": {
+      "filled": 1203,
+      "of": 2967,
+      "pct": 40.5
+    },
+    "avg_volume_50d": {
+      "filled": 2584,
+      "of": 2967,
+      "pct": 87.1
+    },
+    "base_high_10d": {
+      "filled": 2584,
+      "of": 2967,
+      "pct": 87.1
+    },
+    "base_width_10d": {
+      "filled": 2584,
+      "of": 2967,
+      "pct": 87.1
+    },
+    "body_ratio": {
+      "filled": 2579,
+      "of": 2967,
+      "pct": 86.9
+    },
+    "bonde_reversal_fails": {
+      "filled": 2584,
+      "of": 2967,
+      "pct": 87.1
+    },
+    "bonde_reversal_pass": {
+      "filled": 2584,
+      "of": 2967,
+      "pct": 87.1
+    },
+    "catalyst_date": {
+      "filled": 0,
+      "of": 2967,
+      "pct": 0.0
+    },
+    "catalyst_text": {
+      "filled": 0,
+      "of": 2967,
+      "pct": 0.0
+    },
+    "chg_pct": {
+      "filled": 2584,
+      "of": 2967,
+      "pct": 87.1
+    },
+    "close_126d_ago": {
+      "filled": 2559,
+      "of": 2967,
+      "pct": 86.2
+    },
+    "close_21d_ago": {
+      "filled": 2584,
+      "of": 2967,
+      "pct": 87.1
+    },
+    "close_22d_ago": {
+      "filled": 2584,
+      "of": 2967,
+      "pct": 87.1
+    },
+    "close_252d_ago": {
+      "filled": 2497,
+      "of": 2967,
+      "pct": 84.2
+    },
+    "close_2d_ago": {
+      "filled": 2584,
+      "of": 2967,
+      "pct": 87.1
+    },
+    "close_3d_ago": {
+      "filled": 2584,
+      "of": 2967,
+      "pct": 87.1
+    },
+    "close_40d_ago": {
+      "filled": 2584,
+      "of": 2967,
+      "pct": 87.1
+    },
+    "close_5d_ago": {
+      "filled": 2584,
+      "of": 2967,
+      "pct": 87.1
+    },
+    "close_63d_ago": {
+      "filled": 2583,
+      "of": 2967,
+      "pct": 87.1
+    },
+    "close_loc_10d": {
+      "filled": 2584,
+      "of": 2967,
+      "pct": 87.1
+    },
+    "co_traders": {
+      "filled": 28,
+      "of": 2967,
+      "pct": 0.9
+    },
+    "comment": {
+      "filled": 0,
+      "of": 2967,
+      "pct": 0.0
+    },
+    "currency": {
+      "filled": 1578,
+      "of": 2967,
+      "pct": 53.2
+    },
+    "date_quality": {
+      "filled": 2967,
+      "of": 2967,
+      "pct": 100.0
+    },
+    "day_before_range_pct": {
+      "filled": 2584,
+      "of": 2967,
+      "pct": 87.1
+    },
+    "days": {
+      "filled": 0,
+      "of": 2967,
+      "pct": 0.0
+    },
+    "dcr": {
+      "filled": 2579,
+      "of": 2967,
+      "pct": 86.9
+    },
+    "dist_52w_high_pct": {
+      "filled": 2584,
+      "of": 2967,
+      "pct": 87.1
+    },
+    "dist_sma200_pct": {
+      "filled": 2584,
+      "of": 2967,
+      "pct": 87.1
+    },
+    "dist_sma50_pct": {
+      "filled": 2584,
+      "of": 2967,
+      "pct": 87.1
+    },
+    "driver_class": {
+      "filled": 0,
+      "of": 2967,
+      "pct": 0.0
+    },
+    "entry_close": {
+      "filled": 2584,
+      "of": 2967,
+      "pct": 87.1
+    },
+    "entry_close_usd": {
+      "filled": 2584,
+      "of": 2967,
+      "pct": 87.1
+    },
+    "entry_date": {
+      "filled": 2851,
+      "of": 2967,
+      "pct": 96.1
+    },
+    "entry_date_actual": {
+      "filled": 0,
+      "of": 2967,
+      "pct": 0.0
+    },
+    "entry_date_raw": {
+      "filled": 2851,
+      "of": 2967,
+      "pct": 96.1
+    },
+    "entry_high": {
+      "filled": 2584,
+      "of": 2967,
+      "pct": 87.1
+    },
+    "entry_low": {
+      "filled": 2584,
+      "of": 2967,
+      "pct": 87.1
+    },
+    "entry_offset_days": {
+      "filled": 0,
+      "of": 2967,
+      "pct": 0.0
+    },
+    "entry_open": {
+      "filled": 2584,
+      "of": 2967,
+      "pct": 87.1
+    },
+    "entry_price": {
+      "filled": 0,
+      "of": 2967,
+      "pct": 0.0
+    },
+    "entry_time": {
+      "filled": 0,
+      "of": 2967,
+      "pct": 0.0
+    },
+    "entry_vol": {
+      "filled": 2584,
+      "of": 2967,
+      "pct": 87.1
+    },
+    "exchange": {
+      "filled": 2802,
+      "of": 2967,
+      "pct": 94.4
+    },
+    "exit_date": {
+      "filled": 0,
+      "of": 2967,
+      "pct": 0.0
+    },
+    "exit_price": {
+      "filled": 0,
+      "of": 2967,
+      "pct": 0.0
+    },
+    "exit_reason": {
+      "filled": 0,
+      "of": 2967,
+      "pct": 0.0
+    },
+    "fx_rate_date": {
+      "filled": 1006,
+      "of": 2967,
+      "pct": 33.9
+    },
+    "fx_rate_local_per_usd": {
+      "filled": 1006,
+      "of": 2967,
+      "pct": 33.9
+    },
+    "fx_source": {
+      "filled": 1006,
+      "of": 2967,
+      "pct": 33.9
+    },
+    "gap_pct": {
+      "filled": 2584,
+      "of": 2967,
+      "pct": 87.1
+    },
+    "industry": {
+      "filled": 1821,
+      "of": 2967,
+      "pct": 61.4
+    },
+    "joplin": {
+      "filled": 123,
+      "of": 2967,
+      "pct": 4.1
+    },
+    "local_currency": {
+      "filled": 1006,
+      "of": 2967,
+      "pct": 33.9
+    },
+    "low5_incl": {
+      "filled": 2584,
+      "of": 2967,
+      "pct": 87.1
+    },
+    "low5_prev": {
+      "filled": 2584,
+      "of": 2967,
+      "pct": 87.1
+    },
+    "low_5d_ago": {
+      "filled": 2584,
+      "of": 2967,
+      "pct": 87.1
+    },
+    "lower_shadow": {
+      "filled": 2584,
+      "of": 2967,
+      "pct": 87.1
+    },
+    "max_high_10d": {
+      "filled": 2584,
+      "of": 2967,
+      "pct": 87.1
+    },
+    "mcap_M": {
+      "filled": 1821,
+      "of": 2967,
+      "pct": 61.4
+    },
+    "min_low_10d": {
+      "filled": 2584,
+      "of": 2967,
+      "pct": 87.1
+    },
+    "name": {
+      "filled": 1578,
+      "of": 2967,
+      "pct": 53.2
+    },
+    "outcome": {
+      "filled": 0,
+      "of": 2967,
+      "pct": 0.0
+    },
+    "outcome_note": {
+      "filled": 0,
+      "of": 2967,
+      "pct": 0.0
+    },
+    "pe_ttm": {
+      "filled": 1026,
+      "of": 2967,
+      "pct": 34.6
+    },
+    "perf_3y": {
+      "filled": 2292,
+      "of": 2967,
+      "pct": 77.2
+    },
+    "perf_5y": {
+      "filled": 1884,
+      "of": 2967,
+      "pct": 63.5
+    },
+    "prev_volume": {
+      "filled": 2584,
+      "of": 2967,
+      "pct": 87.1
+    },
+    "prior_close": {
+      "filled": 2584,
+      "of": 2967,
+      "pct": 87.1
+    },
+    "prior_peak_close": {
+      "filled": 2584,
+      "of": 2967,
+      "pct": 87.1
+    },
+    "prior_peak_vol": {
+      "filled": 2584,
+      "of": 2967,
+      "pct": 87.1
+    },
+    "rating": {
+      "filled": 398,
+      "of": 2967,
+      "pct": 13.4
+    },
+    "resolution_status": {
+      "filled": 2967,
+      "of": 2967,
+      "pct": 100.0
+    },
+    "row_type": {
+      "filled": 2967,
+      "of": 2967,
+      "pct": 100.0
+    },
+    "rs_12m": {
+      "filled": 2497,
+      "of": 2967,
+      "pct": 84.2
+    },
+    "rs_1m": {
+      "filled": 2584,
+      "of": 2967,
+      "pct": 87.1
+    },
+    "rs_3m": {
+      "filled": 2583,
+      "of": 2967,
+      "pct": 87.1
+    },
+    "rs_6m": {
+      "filled": 2559,
+      "of": 2967,
+      "pct": 86.2
+    },
+    "rvol10": {
+      "filled": 2584,
+      "of": 2967,
+      "pct": 87.1
+    },
+    "screen_basis": {
+      "filled": 2584,
+      "of": 2967,
+      "pct": 87.1
+    },
+    "screen_branch_basis": {
+      "filled": 2584,
+      "of": 2967,
+      "pct": 87.1
+    },
+    "screen_branches": {
+      "filled": 1447,
+      "of": 2967,
+      "pct": 48.8
+    },
+    "screen_count": {
+      "filled": 2584,
+      "of": 2967,
+      "pct": 87.1
+    },
+    "screen_mcap_gate": {
+      "filled": 2584,
+      "of": 2967,
+      "pct": 87.1
+    },
+    "sector": {
+      "filled": 1821,
+      "of": 2967,
+      "pct": 61.4
+    },
+    "setup_raw": {
+      "filled": 623,
+      "of": 2967,
+      "pct": 21.0
+    },
+    "sma200": {
+      "filled": 2584,
+      "of": 2967,
+      "pct": 87.1
+    },
+    "sma50": {
+      "filled": 2584,
+      "of": 2967,
+      "pct": 87.1
+    },
+    "stop_level": {
+      "filled": 0,
+      "of": 2967,
+      "pct": 0.0
+    },
+    "stop_rule": {
+      "filled": 0,
+      "of": 2967,
+      "pct": 0.0
+    },
+    "theme": {
+      "filled": 0,
+      "of": 2967,
+      "pct": 0.0
+    },
+    "ticker": {
+      "filled": 2967,
+      "of": 2967,
+      "pct": 100.0
+    },
+    "tv_sector_desc": {
+      "filled": 1821,
+      "of": 2967,
+      "pct": 61.4
+    },
+    "up_2_days_in_row": {
+      "filled": 2584,
+      "of": 2967,
+      "pct": 87.1
+    },
+    "up_3_days_in_row": {
+      "filled": 2584,
+      "of": 2967,
+      "pct": 87.1
+    },
+    "upper_shadow": {
+      "filled": 2584,
+      "of": 2967,
+      "pct": 87.1
+    },
+    "venue_verified": {
+      "filled": 1035,
+      "of": 2967,
+      "pct": 34.9
+    },
+    "vol": {
+      "filled": 2584,
+      "of": 2967,
+      "pct": 87.1
+    },
+    "vol_dryup_50": {
+      "filled": 2584,
+      "of": 2967,
+      "pct": 87.1
+    },
+    "vol_prev": {
+      "filled": 2584,
+      "of": 2967,
+      "pct": 87.1
+    },
+    "vol_vs_adv30": {
+      "filled": 2584,
+      "of": 2967,
+      "pct": 87.1
+    },
+    "yahoo_exchange": {
+      "filled": 1035,
+      "of": 2967,
+      "pct": 34.9
+    },
+    "yahoo_symbol": {
+      "filled": 1035,
+      "of": 2967,
+      "pct": 34.9
+    }
+  },
+  "files": {
+    "archetypes": "setup-archetypes.csv",
+    "archetypes_sha256": "edadcfb31627a6edb4dbbf0b3445d1f7657f489a17cfde47ba08fa864296479a",
+    "schema": "schema.csv",
+    "schema_sha256": "40dde43f045d1f75d67e170aa79525ad6ccea6724571458d226b7e72e11a7093",
+    "view": "setups-journal.csv",
+    "view_sha256": "4ce86cfc16c4fb0f3adc593169d82dcd7c73c4c2583e170ccf2620b69289a224"
+  },
+  "redaction": {
+    "columns_emptied": [
+      "comment"
+    ],
+    "note": "the free-text comment column is emptied before publication; the column is kept so the schema does not move",
+    "rows_affected": 76
+  },
+  "rows": 2967,
+  "source": {
+    "input": "setups_journal_v3.csv",
+    "input_sha256": "29ea7c03d78fc74c76cf285afdefb835b536dd51abb00ce3c4f068d685f3036e",
+    "origin": "the operator's private trading journal, enriched upstream with daily price history; the private input is not published",
+    "schema": "RECOMMENDED_SCHEMA.csv",
+    "schema_sha256": "40dde43f045d1f75d67e170aa79525ad6ccea6724571458d226b7e72e11a7093"
+  }
+}

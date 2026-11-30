@@ -53,7 +53,7 @@ were produced by, and they are the closest thing this repo has to a record of ho
 
 ## Directory map
 
-All 21 top-level directories. "Live" means the routine is still producing into it.
+All 25 top-level directories. "Live" means the routine is still producing into it.
 
 | Directory | Written by | Contents | Live? |
 |---|---|---|---|
@@ -73,6 +73,7 @@ All 21 top-level directories. "Live" means the routine is still producing into i
 | `data_cross/` | cross-asset compute pipeline | Per-ticker JSON (`SPY`, `QQQ`, `IWM`, `TLT`, `GLD`, `UUP`, `EEM`, `VIX`) + `compute.py`, `mats.json`, `meta.json` at the root; `2026-10-27/` subdir holds the dated CSVs plus `compute.py` and `compute_qc.py` | **Partly** — root copy is stale |
 | `catalog/` | cron #15 catalyst table (spliced into reactions) | `catalysts/<date>.md` — **2 files only** | Partly — see *Fossils* |
 | `pattern-study/` | cron #06 Saturday pattern-study backlog | `peoplewish-1000pct-backlog.md` — one cumulative ledger | **Yes** (1 file by design) |
+| `operator-journal/` | **not a cron** — `scripts/build_journal_view.py` | The operator's own historical setups journal, enriched with price history and matched against the fleet's screens: `setups-journal.md`, `setups-journal.csv`, `setup-archetypes.csv`, `schema.csv`, `_manifest.json` | **Yes**, on demand |
 | `research/` | ad-hoc research | `047040-jan-2026-catalyst.md` — one note | **No** — one-off |
 | `weekly/` | weekly recap routine | Two editions: `2026-11-01-preview.{md,csv}` and `2026-11-08-preview.md`; the second lacks the movers CSV that the first carries | **Active** — weekly cadence established |
 | `data2/` | earlier data work | `_stale_bars.json`, `_assemble_stats.json`, `yahoo_prices_2026-10-21.json` | **No** — superseded |
@@ -148,6 +149,7 @@ and safe to run on any checkout; none of them invents a value.
 | `scripts/build_screen_manifest.py` | Writes `daily-screens/<date>/_manifest.json` for every dated directory: the brief, the machine artifacts, which screens are present, whether each has a matching `.csv`, whether a screen is split into components, and the session lag | Never — it reports shape differences as notes, because they are real properties of the data, not errors |
 | `scripts/build_decisions.py` | Writes `daily-screens/<date>/_decisions.json`: the thresholds that produced each published tier, the names a cap dropped, the per-branch coverage assertion, the regime flags, and the session lag | Never |
 | `scripts/build_derived.py` | Runs the derived-view builders and writes a `_manifest.json` into each dated `derived/` directory | Reports a builder that raised, and keeps going |
+| `scripts/build_journal_view.py` | Publishes the `operator-journal/` family from a private derived view: empties the free-text `comment` column, derives the archetype vocabulary, copies the column contract, and writes the manifest with the redaction counted | Never — the upstream derivation runs outside the repo; this step is offline and deterministic |
 | `scripts/check_reply_format.py` | Measures any reply or artifact against what the Minimax Code desktop client can render: glyphs, headings, tables, bullet and sentence length | Nothing — it reports; it never fails a build on its own |
 | `scripts/render_client_safe.py` | Renders an artifact into the client's subset: headings become bold labels, tables become lists, glyphs become words | Nothing — it writes a new file and leaves the original alone |
 | `scripts/install_hooks.py` | Installs the tracked git hooks into `.git/hooks/` and clears a `core.hooksPath` that points outside the repo | Never — it reports; it never removes a hook it did not write |
@@ -283,6 +285,7 @@ list of 8 tickers, not the real 12-name personal list) and `refs/archive/skipped
 Things that are true for most of the repo but not all of it. Worth knowing before you write a script
 against these files.
 
+- **Two different "setup journals", same words.** `derived/setup-journal.csv` is the FLEET's journal — what the next session did to each published setup, joined by `scripts/build_derived.py` from the daily boards, and it carries the fades and the reversals. `operator-journal/setups-journal.csv` is the OPERATOR's — their own historical entries, published from a private input. Same subject words, different subject, different family. **Do not join them without saying which is which**: one is a control group of 450 rows that includes losses, the other is a winners-only sample of 2,967 rows, and a coverage number computed across the two would be meaningless.
 - **`daily-screens/` filename convention (normalised 2026-11-08).** Inside a dated directory the
   convention is now **unprefixed** for both `.md` and `.csv`: `focus.md`, `focus.csv`, `master.csv`,
   `reversal-bullish-3_55.md`, and so on. Two exceptions were normalised on 2026-11-08:
