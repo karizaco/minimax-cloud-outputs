@@ -7,15 +7,15 @@ Turns a DERIVED journal view (produced upstream, outside this repo, from the
 operator's private journal plus daily price history) into the published
 artifacts of the `operator-journal/` family:
 
-    setups-journal.csv     the view itself, with the free-text `comment`
-                           column emptied - see REDACTION below
+    setups-journal.csv     the view itself, with the free-text columns
+                           emptied - see REDACTION below
     setup-archetypes.csv   the archetype vocabulary, derived from the view
     schema.csv             the column contract, copied verbatim
     _manifest.json         the provenance record
 
 WHY THE INPUT IS NOT IN THIS REPO
 ---------------------------------
-The input is the operator's own trading journal. It is private, it is not
+The input is the trading journal itself. It is private, it is not
 published, and this builder is the step where a private input becomes a public
 artifact. The upstream derivation (price history -> per-entry features -> the
 suite's branch verdicts) runs outside this repo; this builder is deliberately
@@ -24,16 +24,30 @@ checked without a network or the private input.
 
 REDACTION
 ---------
-The `comment` column holds the operator's free-text notes: their own words
-about a setup, their sizing notes, and references to private communities.
-Those are redacted before publication - the column stays, so the schema does
-not move, and its values are emptied. Every other column is published as it
-stands, because the derived columns ARE the finding: they are what says
-whether a published screen would have covered a historical entry.
+Three columns carry the journal owner's own words and are emptied before
+publication:
+
+    comment       free-text notes - their words about a setup, sizing notes,
+                  references to private communities
+    setup_raw     the raw setup label as the owner wrote it, including their
+                  private shorthands, named third parties and position notes
+    co_traders    the name of the co-trader or setup family an entry came
+                  from - a third party's name
+
+Every one of those columns is present-and-empty, never dropped: dropping one
+would move every column after it and break the schema. The derived columns
+ARE the finding and are published as they stand - they are what says whether
+a published screen would have covered a historical entry.
 
 The redaction is counted, not silent. `_manifest.json` records how many rows
-carried a comment, and the narrative brief publishes the same count in its
-coverage table, so a reader can see what was removed rather than infer it.
+carried each emptied column, and the narrative brief publishes the same
+counts, so a reader can see what was removed rather than infer it.
+
+The archetype vocabulary keeps its counts and loses its spelling list:
+`distinct_labels` records how many spellings each archetype collapsed, and
+the spellings themselves - the owner's private shorthand - are not published.
+The counts are computed on the input, before the redaction is applied, so
+they stay true.
 
 USAGE
 -----
@@ -54,12 +68,14 @@ import os
 import shutil
 import sys
 
-# The column emptied before publication. Present-and-empty, never dropped:
-# dropping it would move every column after it and break the schema.
-REDACT_COLUMNS = ("comment",)
+# The columns emptied before publication. Present-and-empty, never dropped:
+# dropping one would move every column after it and break the schema.
+REDACT_COLUMNS = ("comment", "setup_raw", "co_traders")
 
-# Columns published as the archetype vocabulary, in order.
-ARCHETYPE_COLS = ("archetype", "source_family", "rows", "distinct_labels", "labels")
+# Columns published as the archetype vocabulary, in order. `labels` is not one
+# of them: the spelling list is the owner's private shorthand, so only the
+# count of distinct spellings (`distinct_labels`) is published.
+ARCHETYPE_COLS = ("archetype", "source_family", "rows", "distinct_labels")
 
 
 def sha256_file(path: str) -> str:
@@ -76,10 +92,16 @@ def read_rows(path: str):
         return list(r.fieldnames or []), list(r)
 
 
-def build_archetypes(fieldnames, rows):
-    """archetype -> (source_family, rows, distinct labels, labels joined)."""
-    fam, labels = {}, {}
-    counts = {}
+def build_archetypes(rows):
+    """archetype -> (source_family, rows, distinct label count).
+
+    Called with the INPUT rows, not the redacted ones: the count of distinct
+    spellings is an aggregate statistic and it has to be counted before the
+    spellings are emptied, or every archetype would report zero labels. The
+    spelling strings themselves are never returned - they are the owner's
+    private shorthand and they are not published.
+    """
+    fam, labels, counts = {}, {}, {}
     for r in rows:
         a = (r.get("archetype") or "").strip()
         if not a:
@@ -91,26 +113,27 @@ def build_archetypes(fieldnames, rows):
             labels.setdefault(a, set()).add(s)
     out = []
     for a in sorted(counts, key=lambda x: (-counts[x], x)):
-        labs = sorted(labels.get(a, ()))
         out.append({
             "archetype": a,
             "source_family": fam.get(a, ""),
             "rows": counts[a],
-            "distinct_labels": len(labs),
-            "labels": " | ".join(labs),
+            "distinct_labels": len(labels.get(a, ())),
         })
     return out
 
 
 def build_manifest(fieldnames, rows, out_dir, files, redactions, source, schema_src,
-                   redacted_rows=0):
-    """The provenance record.
+                   redacted_rows=0, per_column=None):
+    """
+    The provenance record.
 
     `redacted_rows` is counted on the INPUT, before the redaction is applied -
     counting it afterwards would always report zero, and a provenance record
     that reports zero for a redaction that removed 76 notes is worse than no
-    record at all.
+    record at all. `per_column` carries the same count for each emptied
+    column separately.
     """
+    per_column = per_column or {}
     covered = {}
     for c in fieldnames:
         n = sum(1 for r in rows if (r.get(c) or "").strip())
@@ -124,7 +147,7 @@ def build_manifest(fieldnames, rows, out_dir, files, redactions, source, schema_
             "input_sha256": sha256_file(source),
             "schema": os.path.basename(schema_src),
             "schema_sha256": sha256_file(schema_src),
-            "origin": "the operator's private trading journal, enriched upstream "
+            "origin": "a private trading journal, enriched upstream "
                       "with daily price history; the private input is not published",
         },
         "rows": len(rows),
@@ -133,8 +156,12 @@ def build_manifest(fieldnames, rows, out_dir, files, redactions, source, schema_
         "redaction": {
             "columns_emptied": list(REDACT_COLUMNS),
             "rows_affected": redacted_rows,
-            "note": "the free-text comment column is emptied before publication; "
-                    "the column is kept so the schema does not move",
+            "per_column": per_column,
+            "note": "the journal owner's own words - the free-text comment, "
+                    "the raw setup label and the co-trader names - are emptied "
+                    "before publication; the columns are kept so the schema "
+                    "does not move; the archetype spelling list is not "
+                    "published either, only the count of distinct spellings",
         },
         "coverage": covered,
     }
@@ -188,8 +215,10 @@ def main(argv):
             w.writerow(r)
 
     # --- the archetype vocabulary ----------------------------------------
+    # Built from the INPUT rows: the distinct-spelling counts are aggregates
+    # and they have to be counted before the labels are emptied.
     arch_path = os.path.join(args.out, "setup-archetypes.csv")
-    archs = build_archetypes(fieldnames, redacted)
+    archs = build_archetypes(rows)
     with open(arch_path, "w", newline="", encoding="utf-8") as f:
         w = csv.DictWriter(f, fieldnames=list(ARCHETYPE_COLS), extrasaction="ignore")
         w.writeheader()
@@ -210,9 +239,11 @@ def main(argv):
     }
     affected = sum(1 for r in rows
                    if any((r.get(c) or "").strip() for c in REDACT_COLUMNS))
+    per_column = {c: sum(1 for r in rows if (r.get(c) or "").strip())
+                  for c in REDACT_COLUMNS}
     manifest = build_manifest(fieldnames, redacted, args.out, files,
                               REDACT_COLUMNS, args.input, args.schema,
-                              redacted_rows=affected)
+                              redacted_rows=affected, per_column=per_column)
     # Hash what this builder wrote. The narrative is authored prose and the
     # client-safe twin is rendered by scripts/render_client_safe.py - both are
     # named here so the inventory is complete, and hashed when present.
@@ -233,9 +264,11 @@ def main(argv):
         json.dump(manifest, f, indent=2, sort_keys=True)
         f.write("\n")
 
-    print("built %s: %d rows x %d columns, %d redacted rows, %d archetypes"
+    print("built %s: %d rows x %d columns, %d redacted rows (%s), %d archetypes"
           % (args.out, len(rows), len(fieldnames),
-             manifest["redaction"]["rows_affected"], len(archs)))
+             manifest["redaction"]["rows_affected"],
+             ", ".join("%s=%d" % (c, n) for c, n in per_column.items()),
+             len(archs)))
     return 0
 
 

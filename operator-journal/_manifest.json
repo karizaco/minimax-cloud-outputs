@@ -1,7 +1,7 @@
 {
   "_schema": "operator-journal-manifest-v1",
   "built_by": "scripts/build_journal_view.py",
-  "columns": 117,
+  "columns": 130,
   "coverage": {
     "$ move": {
       "filled": 0,
@@ -128,6 +128,11 @@
       "of": 2967,
       "pct": 86.2
     },
+    "close_1d_ago": {
+      "filled": 2584,
+      "of": 2967,
+      "pct": 87.1
+    },
     "close_21d_ago": {
       "filled": 2584,
       "of": 2967,
@@ -158,6 +163,11 @@
       "of": 2967,
       "pct": 87.1
     },
+    "close_4d_ago": {
+      "filled": 2584,
+      "of": 2967,
+      "pct": 87.1
+    },
     "close_5d_ago": {
       "filled": 2584,
       "of": 2967,
@@ -168,15 +178,20 @@
       "of": 2967,
       "pct": 87.1
     },
+    "close_6d_ago": {
+      "filled": 2584,
+      "of": 2967,
+      "pct": 87.1
+    },
     "close_loc_10d": {
       "filled": 2584,
       "of": 2967,
       "pct": 87.1
     },
     "co_traders": {
-      "filled": 28,
+      "filled": 0,
       "of": 2967,
-      "pct": 0.9
+      "pct": 0.0
     },
     "comment": {
       "filled": 0,
@@ -244,9 +259,9 @@
       "pct": 96.1
     },
     "entry_date_actual": {
-      "filled": 0,
+      "filled": 2584,
       "of": 2967,
-      "pct": 0.0
+      "pct": 87.1
     },
     "entry_date_raw": {
       "filled": 2851,
@@ -264,9 +279,9 @@
       "pct": 87.1
     },
     "entry_offset_days": {
-      "filled": 0,
+      "filled": 2584,
       "of": 2967,
-      "pct": 0.0
+      "pct": 87.1
     },
     "entry_open": {
       "filled": 2584,
@@ -328,6 +343,26 @@
       "of": 2967,
       "pct": 87.1
     },
+    "high_1d_ago": {
+      "filled": 2584,
+      "of": 2967,
+      "pct": 87.1
+    },
+    "high_2d_ago": {
+      "filled": 2584,
+      "of": 2967,
+      "pct": 87.1
+    },
+    "high_3d_ago": {
+      "filled": 2584,
+      "of": 2967,
+      "pct": 87.1
+    },
+    "high_4d_ago": {
+      "filled": 2584,
+      "of": 2967,
+      "pct": 87.1
+    },
     "industry": {
       "filled": 1821,
       "of": 2967,
@@ -349,6 +384,26 @@
       "pct": 87.1
     },
     "low5_prev": {
+      "filled": 2584,
+      "of": 2967,
+      "pct": 87.1
+    },
+    "low_1d_ago": {
+      "filled": 2584,
+      "of": 2967,
+      "pct": 87.1
+    },
+    "low_2d_ago": {
+      "filled": 2584,
+      "of": 2967,
+      "pct": 87.1
+    },
+    "low_3d_ago": {
+      "filled": 2584,
+      "of": 2967,
+      "pct": 87.1
+    },
+    "low_4d_ago": {
       "filled": 2584,
       "of": 2967,
       "pct": 87.1
@@ -479,9 +534,9 @@
       "pct": 87.1
     },
     "screen_branches": {
-      "filled": 1447,
+      "filled": 1481,
       "of": 2967,
-      "pct": 48.8
+      "pct": 49.9
     },
     "screen_count": {
       "filled": 2584,
@@ -499,11 +554,21 @@
       "pct": 61.4
     },
     "setup_raw": {
-      "filled": 623,
+      "filled": 0,
       "of": 2967,
-      "pct": 21.0
+      "pct": 0.0
+    },
+    "sma10": {
+      "filled": 2584,
+      "of": 2967,
+      "pct": 87.1
     },
     "sma200": {
+      "filled": 2584,
+      "of": 2967,
+      "pct": 87.1
+    },
+    "sma5": {
       "filled": 2584,
       "of": 2967,
       "pct": 87.1
@@ -591,29 +656,36 @@
   },
   "files": {
     "archetypes": "setup-archetypes.csv",
-    "archetypes_sha256": "edadcfb31627a6edb4dbbf0b3445d1f7657f489a17cfde47ba08fa864296479a",
+    "archetypes_sha256": "8ab3090a62bbc0731ad44d082e4629c6b63ad789e71e7733212a50ab3f3ba501",
     "client_safe_twin": "derived/client-safe/operator-journal/setups-journal.md",
-    "client_safe_twin_sha256": "cdd56328990567498db27311c6baec337f9bdbfb83211497b01e9d49db10ea1d",
+    "client_safe_twin_sha256": "15c545d2c842ee0b6aee5202ccfa144650ef6eda42b18acc4682b2333691ee98",
     "narrative": "setups-journal.md",
-    "narrative_sha256": "b5c6fb528a559a35ea4cf5eb760a4ecb27b983c754d774e6c4a5f302f7a16b07",
+    "narrative_sha256": "c3d4862a390cbf1149330325c6e6af7bc98f6a56be70644988494a8edf331bfc",
     "schema": "schema.csv",
-    "schema_sha256": "40dde43f045d1f75d67e170aa79525ad6ccea6724571458d226b7e72e11a7093",
+    "schema_sha256": "9d40ef384af2bb141755ed203b4f90e1593f19b8e9c31a78c88a81ab3c968a9c",
     "view": "setups-journal.csv",
-    "view_sha256": "4e7c1fcdc711783074d691e7dce79a33429077a28ccead638f5b3f997ab629ec"
+    "view_sha256": "3de8f5b1858756ea9a2e9fcdeb63bc1268497f6af883d32c6f86bcb4d9f52f78"
   },
   "redaction": {
     "columns_emptied": [
-      "comment"
+      "comment",
+      "setup_raw",
+      "co_traders"
     ],
-    "note": "the free-text comment column is emptied before publication; the column is kept so the schema does not move",
-    "rows_affected": 76
+    "note": "the journal owner's own words - the free-text comment, the raw setup label and the co-trader names - are emptied before publication; the columns are kept so the schema does not move; the archetype spelling list is not published either, only the count of distinct spellings",
+    "per_column": {
+      "co_traders": 28,
+      "comment": 76,
+      "setup_raw": 623
+    },
+    "rows_affected": 661
   },
   "rows": 2967,
   "source": {
     "input": "setups_journal_v3.csv",
-    "input_sha256": "682764dcd3fc27c709325f057944e1d735387c457068d2496b9bc1dd1c724fb4",
-    "origin": "the operator's private trading journal, enriched upstream with daily price history; the private input is not published",
+    "input_sha256": "12deabda86b9d58ec63c6e4dced43c38bc586c012516d06477a4d1a0fdf145db",
+    "origin": "a private trading journal, enriched upstream with daily price history; the private input is not published",
     "schema": "RECOMMENDED_SCHEMA.csv",
-    "schema_sha256": "40dde43f045d1f75d67e170aa79525ad6ccea6724571458d226b7e72e11a7093"
+    "schema_sha256": "9d40ef384af2bb141755ed203b4f90e1593f19b8e9c31a78c88a81ab3c968a9c"
   }
 }

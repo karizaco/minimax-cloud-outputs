@@ -4,7 +4,7 @@
 Why: the publisher is the one step where a PRIVATE input becomes a PUBLIC
 artifact. Two failure modes matter and neither announces itself:
 
-  - the redaction silently stops working, and the operator's free-text notes
+  - the redaction silently stops working, and the journal owner's free-text notes
     ship to a public repo. A blank comment column and a missing comment column
     look the same in a diff until you count the rows;
   - the manifest's counts drift from the bytes it describes, so the provenance
@@ -31,29 +31,33 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import build_journal_view as B  # noqa: E402
 
 FIELDS = ["ticker", "exchange", "archetype", "archetype_source", "setup_raw",
-          "rating", "comment", "screen_branches", "resolution_status"]
+          "rating", "comment", "co_traders", "screen_branches",
+          "resolution_status"]
 
 ROWS = [
     {"ticker": "AAA", "exchange": "NYSE", "archetype": "EP_CLASSIC",
      "archetype_source": "Bonde EP / Kullamaggi EP", "setup_raw": "true EP",
      "rating": "9", "comment": "a private note about this setup",
-     "screen_branches": "A_stockbee_4pct", "resolution_status": "enriched"},
+     "co_traders": "Bonde", "screen_branches": "A_stockbee_4pct",
+     "resolution_status": "enriched"},
     {"ticker": "BBB", "exchange": "NYSE", "archetype": "EP_CLASSIC",
      "archetype_source": "Bonde EP / Kullamaggi EP", "setup_raw": "earnings EP",
-     "rating": "", "comment": "", "screen_branches": "", "resolution_status": "enriched"},
+     "rating": "", "comment": "", "co_traders": "",
+     "screen_branches": "", "resolution_status": "enriched"},
     {"ticker": "CCC", "exchange": "TSE", "archetype": "BREAKOUT_BASE",
      "archetype_source": "Bonde momentum burst / Kullamaggi breakout",
      "setup_raw": "breakout", "rating": "7", "comment": "another private note",
-     "screen_branches": "L_stockbee_dep", "resolution_status": "enriched"},
+     "co_traders": "zH", "screen_branches": "L_stockbee_dep",
+     "resolution_status": "enriched"},
     {"ticker": "DDD", "exchange": "TSE", "archetype": "",
      "archetype_source": "", "setup_raw": "", "rating": "", "comment": "",
-     "screen_branches": "", "resolution_status": "no_date"},
+     "co_traders": "", "screen_branches": "", "resolution_status": "no_date"},
 ]
 
 SCHEMA = [
     {"column": "ticker", "status": "provided", "type": "text", "note": "the symbol"},
     {"column": "comment", "status": "NEEDS_OPERATOR", "type": "text",
-     "note": "the operator's own words - redacted before publication"},
+     "note": "the journal owner's own words - redacted before publication"},
 ]
 
 
@@ -89,18 +93,22 @@ class JournalViewTest(unittest.TestCase):
         shutil.rmtree(self.tmp, ignore_errors=True)
 
     # ---------------------------------------------------------- redaction
-    def test_comment_column_is_emptied_but_kept(self):
-        """The column must SURVIVE the redaction - dropping it would move every
-        column after it and break the published schema."""
+    def test_the_owners_own_words_are_emptied_but_kept(self):
+        """Every redacted column must SURVIVE the redaction - dropping one
+        would move every column after it and break the published schema."""
         with open(os.path.join(self.out, "setups-journal.csv"), newline="",
                   encoding="utf-8") as f:
             r = csv.DictReader(f)
-            self.assertIn("comment", r.fieldnames)
+            fieldnames = list(r.fieldnames)
             rows = list(r)
         self.assertEqual(len(rows), len(ROWS))
+        for c in ("comment", "setup_raw", "co_traders"):
+            self.assertIn(c, fieldnames,
+                          "the %s column was DROPPED instead of emptied" % c)
         for row in rows:
-            self.assertEqual(row["comment"], "",
-                             "a comment survived the redaction: %r" % row["comment"])
+            for c in ("comment", "setup_raw", "co_traders"):
+                self.assertEqual(row[c], "",
+                                 "a %s survived the redaction: %r" % (c, row[c]))
 
     def test_every_other_column_is_published_untouched(self):
         with open(os.path.join(self.out, "setups-journal.csv"), newline="",
@@ -108,16 +116,22 @@ class JournalViewTest(unittest.TestCase):
             rows = list(csv.DictReader(f))
         for got, want in zip(rows, ROWS):
             for c in FIELDS:
-                if c == "comment":
+                if c in B.REDACT_COLUMNS:
                     continue
                 self.assertEqual(got[c], want[c], "column %s was altered" % c)
 
     def test_the_redaction_is_counted_not_silent(self):
-        """Two rows of four carried a comment. The manifest must say so."""
+        """Three rows of four carried at least one owner word. The manifest
+        must say so, per column."""
         with open(os.path.join(self.out, "_manifest.json"), encoding="utf-8") as fh:
             m = json.load(fh)
-        self.assertEqual(m["redaction"]["columns_emptied"], ["comment"])
-        self.assertEqual(m["redaction"]["rows_affected"], 2)
+        self.assertEqual(m["redaction"]["columns_emptied"],
+                         ["comment", "setup_raw", "co_traders"])
+        # rows carrying ANY of the three
+        self.assertEqual(m["redaction"]["rows_affected"], 3)
+        # and the count for each column separately
+        self.assertEqual(m["redaction"]["per_column"],
+                         {"comment": 2, "setup_raw": 3, "co_traders": 2})
 
     def test_manifest_counts_match_the_bytes_it_describes(self):
         with open(os.path.join(self.out, "_manifest.json"), encoding="utf-8") as fh:
@@ -136,20 +150,40 @@ class JournalViewTest(unittest.TestCase):
             self.assertEqual(m["files"][name], rel)
 
     # ------------------------------------------------------- archetypes
-    def test_archetype_table_counts_and_labels(self):
+    def test_archetype_table_counts_without_the_spelling_list(self):
+        """The counts are aggregates and they stay. The spelling list is the
+        owner's private shorthand and it is not published."""
         with open(os.path.join(self.out, "setup-archetypes.csv"), newline="",
                   encoding="utf-8") as f:
-            rows = list(csv.DictReader(f))
+            r = csv.DictReader(f)
+            fieldnames = list(r.fieldnames)
+            rows = list(r)
+        self.assertNotIn("labels", fieldnames,
+                         "the spelling list is published again")
         by = {r["archetype"]: r for r in rows}
         self.assertEqual(by["EP_CLASSIC"]["rows"], "2")
+        # two distinct spellings collapsed into EP_CLASSIC, counted on the
+        # INPUT - counting after the redaction would report zero
         self.assertEqual(by["EP_CLASSIC"]["distinct_labels"], "2")
-        self.assertIn("true EP", by["EP_CLASSIC"]["labels"])
-        self.assertIn("earnings EP", by["EP_CLASSIC"]["labels"])
         self.assertEqual(by["BREAKOUT_BASE"]["rows"], "1")
         self.assertEqual(by["BREAKOUT_BASE"]["source_family"],
                          "Bonde momentum burst / Kullamaggi breakout")
         # a blank archetype is not a group
         self.assertNotIn("", by)
+
+    def test_no_owner_word_survives_anywhere_in_the_family(self):
+        """The whole family, not just the view: the archetype table must not
+        carry the spellings either, and the schema contract must not name a
+        third party or quote the owner's notes."""
+        needles = ("true EP", "earnings EP", "zH",
+                   "a private note about this setup", "another private note")
+        for name in ("setups-journal.csv", "setup-archetypes.csv", "schema.csv"):
+            with open(os.path.join(self.out, name), encoding="utf-8") as f:
+                body = f.read()
+            for n in needles:
+                self.assertNotIn(n, body,
+                                 "%s still carries the owner's words: %r"
+                                 % (name, n))
 
     def test_archetype_rows_sum_to_the_labelled_rows(self):
         with open(os.path.join(self.out, "setup-archetypes.csv"), newline="",
@@ -207,13 +241,16 @@ class JournalViewTest(unittest.TestCase):
 
         Break the redaction on purpose and prove the redaction checks catch
         it. If REDACT_COLUMNS were emptied, the published artifact would carry
-        the operator's notes and these tests would still pass - so this test
-        fails loudly when that happens.
+        the owner's notes and their third parties' names, and these tests would
+        still pass - so this test fails loudly when that happens.
         """
         self.assertTrue(B.REDACT_COLUMNS,
                         "REDACT_COLUMNS is empty: the publisher would publish the "
-                        "operator's free-text notes verbatim")
-        self.assertIn("comment", B.REDACT_COLUMNS)
+                        "owner's free-text notes verbatim")
+        for c in ("comment", "setup_raw", "co_traders"):
+            self.assertIn(c, B.REDACT_COLUMNS,
+                          "%s is not redacted: it carries the owner's own words "
+                          "or a third party's name" % c)
 
         original = B.REDACT_COLUMNS
         try:
@@ -230,6 +267,7 @@ class JournalViewTest(unittest.TestCase):
             with open(os.path.join(broken, "_manifest.json"), encoding="utf-8") as fh:
                 m = json.load(fh)
             self.assertEqual(m["redaction"]["rows_affected"], 0)
+            self.assertEqual(m["redaction"]["per_column"], {})
         finally:
             B.REDACT_COLUMNS = original
 

@@ -4,8 +4,8 @@ exchange,provided,—,25 venues; blank on 165 rows
 row_type,MISSING,trade | watchlist | annual_list,CRITICAL — the table mixes 3 row types; 124 rows are annual lists with no entry date
 entry date,provided,dd/mm/yy,96% present; 22 year-only; 116 missing
 entry_date_quality,backfilled,exact | year_only | missing,set by this run
-setup,provided,free text,623 rows; collapses to 16 archetypes
-archetype,backfilled,16 closed classes,set by this run — the canonical setup column
+setup,provided,free text,623 rows; collapses to 15 archetypes; the owner's own label - emptied before publication
+archetype,backfilled,15 closed classes,set by this run — the canonical setup column
 auto_label,backfilled,archetype + confidence,"triage only; 87% agreement on EP_CLASSIC, ≤15% elsewhere"
 row_type / date_quality / archetype → all machine-readable,—,—,
 entry_time,MISSING,open | orh_5m | orh_1m | close | next_session_open,decides which entry rule applies
@@ -29,8 +29,8 @@ sector,backfilled,GICS-ish,TradingView
 industry,backfilled,GICS-ish,TradingView
 mcap [M$],backfilled,float,TradingView market_cap_basic
 rating,provided,1-10,398 rows; median 10 on EP families
-co_traders,backfilled,list,zH 12 · EG 6 · BrianShannon 5 · Bonde 2 · peoplewish 2 · Qullamaggi 1
-comment,provided,free text,76 rows; holds the outcome metrics
-outcome_note,derivable,free text,"parse '7000% in 18 mos', '1:100 RRR in 5 mos' out of comments"
+co_traders,backfilled,list,28 rows; names a third party - emptied before publication
+comment,provided,free text,76 rows; the owner's own notes - emptied before publication
+outcome_note,derivable,free text,parsed out of the (emptied) comment column
 joplin,provided,flag,123 rows
 gap_pct / chg_pct / vol_vs_adv30 / adv_dollar_20d / rs_* / dist_sma200_pct / atr7_atr65 / base_width_10d / close_loc_10d / vol_dryup_50,backfilled,float,"1,578 rows — see setups_enriched.csv"
