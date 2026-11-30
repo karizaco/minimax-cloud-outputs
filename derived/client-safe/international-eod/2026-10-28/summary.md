@@ -26,7 +26,7 @@
 - **Region**: `eu-pt` · **Venue**: EURONEXT · **Universe (country filter)**: 31 · **After venue dedupe**: 31 (+3 more column(s) in the artifact table)
 - **Region**: `jp` · **Venue**: TSE, NAG · **Universe (country filter)**: 3,868 · **After venue dedupe**: 3,868 (+3 more column(s) in the artifact table)
 - **Region**: `tw` · **Venue**: TWSE, TPEX · **Universe (country filter)**: 2,330 · **After venue dedupe**: 2,330 (+3 more column(s) in the artifact table)
-- **Region**: total (+3 more column(s) in the artifact table)
+- **Region**: total · **Written (above floor)**: 4,876
 
 - `Universe` is the count of instruments the source returns for that country's own listings;
 - `After venue dedupe` collapses instruments listed on several venues of the same market down to one row; `Written` applies the skill's per-region USD market-cap floor (`screener_filters.filters_for_region`).

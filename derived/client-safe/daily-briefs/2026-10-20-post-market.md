@@ -63,11 +63,11 @@ Ranked by SPDR sector ETF regular-session change.
 - **Rank**: 3 · **Sector**: Utilities · **ETF**: XLU · **Close**: 41.88 (+2 more column(s) in the artifact table)
 - **Rank**: … · **Sector**: *Financials* · **ETF**: XLF · **Close**: 55.72 (+2 more column(s) in the artifact table)
 - **Rank**: … · **Sector**: *Cons. discretionary* · **ETF**: XLY · **Close**: 115.50 (+2 more column(s) in the artifact table)
-- **Rank**: … · **Sector**: *Cons. staples* · **ETF**: XLP · **Close**: 87.75 (+2 more column(s) in the artifact table)
-- **Rank**: … · **Sector**: *Materials* · **ETF**: XLB · **Close**: 51.23 (+2 more column(s) in the artifact table)
+- **Rank**: … · **Sector**: *Cons. staples* · **ETF**: XLP · **Close**: 87.75 (+1 more column(s) in the artifact table)
+- **Rank**: … · **Sector**: *Materials* · **ETF**: XLB · **Close**: 51.23 (+1 more column(s) in the artifact table)
 - **Rank**: … · **Sector**: *Energy* · **ETF**: XLE · **Close**: 67.97 (+2 more column(s) in the artifact table)
 - **Rank**: … · **Sector**: *Comm. services* · **ETF**: XLC · **Close**: 110.19 (+2 more column(s) in the artifact table)
-- **Rank**: 9 · **Sector**: Industrials · **ETF**: XLI · **Close**: 166.80 (+2 more column(s) in the artifact table)
+- **Rank**: 9 · **Sector**: Industrials · **ETF**: XLI · **Close**: 166.80 (+1 more column(s) in the artifact table)
 - **Rank**: 10 · **Sector**: Technology · **ETF**: XLK · **Close**: 185.44 (+2 more column(s) in the artifact table)
 
 - **Full 11-sector order:** XLV +2.37 · XLRE +1.70 · XLU +1.26 · XLF +1.20 · XLY +0.91 · XLP +0.62 · XLB +0.55 · XLE +0.25 · XLC +0.09 ·
@@ -87,21 +87,21 @@ Ranked by SPDR sector ETF regular-session change.
 
 - **Ticker**: MRNA · **Close**: 242.08 · **Chg %**: +6.69% · **Day range**: 216.65 – 243.98 (+2 more column(s) in the artifact table)
 - **Ticker**: LLY · **Close**: 1,283.66 · **Chg %**: +3.49% · **Day range**: 1,260.17 – 1,311.75 (+2 more column(s) in the artifact table)
-- **Ticker**: AMGN · **Close**: 438.94 · **Chg %**: +3.29% · **Day range**: 425.11 – 439.05 (+2 more column(s) in the artifact table)
-- **Ticker**: MRK · **Close**: 148.30 · **Chg %**: +3.25% · **Day range**: 146.30 – 149.36 (+2 more column(s) in the artifact table)
-- **Ticker**: UNH · **Close**: 419.26 · **Chg %**: +3.04% · **Day range**: 408.28 – 422.40 (+2 more column(s) in the artifact table)
+- **Ticker**: AMGN · **Close**: 438.94 · **Chg %**: +3.29% · **Day range**: 425.11 – 439.05 (+1 more column(s) in the artifact table)
+- **Ticker**: MRK · **Close**: 148.30 · **Chg %**: +3.25% · **Day range**: 146.30 – 149.36 (+1 more column(s) in the artifact table)
+- **Ticker**: UNH · **Close**: 419.26 · **Chg %**: +3.04% · **Day range**: 408.28 – 422.40 (+1 more column(s) in the artifact table)
 - **Ticker**: ELV · **Close**: 440.18 · **Chg %**: +2.31% · **Day range**: 431.09 – 440.67 (+2 more column(s) in the artifact table)
-- **Ticker**: JNJ · **Close**: 259.36 · **Chg %**: +2.19% · **Day range**: 256.42 – 260.77 (+2 more column(s) in the artifact table)
-- **Ticker**: BRK-B · **Close**: 539.82 · **Chg %**: +1.43% · **Day range**: 533.85 – 540.77 (+2 more column(s) in the artifact table)
+- **Ticker**: JNJ · **Close**: 259.36 · **Chg %**: +2.19% · **Day range**: 256.42 – 260.77 (+1 more column(s) in the artifact table)
+- **Ticker**: BRK-B · **Close**: 539.82 · **Chg %**: +1.43% · **Day range**: 533.85 – 540.77 (+1 more column(s) in the artifact table)
 - **Ticker**: TSLA · **Close**: 373.71 · **Chg %**: +1.54% · **Day range**: 363.64 – 377.59 (+2 more column(s) in the artifact table)
-- **Ticker**: JPM · **Close**: 335.26 · **Chg %**: +0.52% · **Day range**: 332.55 – 339.86 (+2 more column(s) in the artifact table)
+- **Ticker**: JPM · **Close**: 335.26 · **Chg %**: +0.52% · **Day range**: 332.55 – 339.86 (+1 more column(s) in the artifact table)
 
 **Laggards (regular session)**
 
 - **Ticker**: SE · **Close**: 80.43 · **Chg %**: -9.09% · **Day range**: 79.90 – 86.43 (+2 more column(s) in the artifact table)
 - **Ticker**: TSEM · **Close**: 183.78 · **Chg %**: -8.25% · **Day range**: 178.91 – 196.33 (+2 more column(s) in the artifact table)
 - **Ticker**: GM · **Close**: 77.09 · **Chg %**: -6.84% · **Day range**: 75.10 – 78.95 (+2 more column(s) in the artifact table)
-- **Ticker**: DVA · **Close**: 175.35 · **Chg %**: -6.23% · **Day range**: 171.09 – 191.09 (+2 more column(s) in the artifact table)
+- **Ticker**: DVA · **Close**: 175.35 · **Chg %**: -6.23% · **Day range**: 171.09 – 191.09 (+1 more column(s) in the artifact table)
 - **Ticker**: META · **Close**: 694.25 · **Chg %**: -1.59% · **Day range**: 681.05 – 696.51 (+2 more column(s) in the artifact table)
 - **Ticker**: LRCX · **Close**: 263.45 · **Chg %**: -3.21% · **Day range**: 260.31 – 270.97 (+2 more column(s) in the artifact table)
 - **Ticker**: NFLX · **Close**: 68.69 · **Chg %**: -1.66% · **Day range**: 68.20 – 70.66 (+2 more column(s) in the artifact table)
@@ -121,9 +121,9 @@ Ranked by SPDR sector ETF regular-session change.
 - **#**: 5 · **Ticker**: SPCX · **AH price**: 150.88 · **AH %**: +2.09% (+4 more column(s) in the artifact table)
 - **#**: 6 · **Ticker**: SMCIP · **AH price**: 57.37 · **AH %**: +2.68% (+4 more column(s) in the artifact table)
 - **#**: 7 · **Ticker**: ET · **AH price**: 20.00 · **AH %**: +2.30% (+4 more column(s) in the artifact table)
-- **#**: 8 · **Ticker**: ARCO · **AH price**: 7.93 · **AH %**: -2.52% (+4 more column(s) in the artifact table)
+- **#**: 8 · **Ticker**: ARCO · **AH price**: 7.93 · **AH %**: -2.52% (+3 more column(s) in the artifact table)
 - **#**: 9 · **Ticker**: OPENW · **AH price**: 0.098 · **AH %**: -2.00% (+4 more column(s) in the artifact table)
-- **#**: 10 · **Ticker**: ELAN · **AH price**: 22.25 · **AH %**: -1.98% (+4 more column(s) in the artifact table)
+- **#**: 10 · **Ticker**: ELAN · **AH price**: 22.25 · **AH %**: -1.98% (+3 more column(s) in the artifact table)
 
 *Next tier (1–2%):* NBIS +1.40%, IREN +1.39%, ASTS +1.02%, CRWV +1.56%, RKLB +1.28%, APH -1.03%, CHWY -1.56%, ENPH -1.61%, LION +1.48%, BILL +1.79%, VICR +1.71%, PBLS +1.55%.
 

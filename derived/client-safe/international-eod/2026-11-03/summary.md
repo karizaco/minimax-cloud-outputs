@@ -28,7 +28,7 @@
 - **Region**: `eu-fi` · **Venues in file**: OMXHEX · **Universe**: 188 · **Unique instruments**: 188 (+4 more column(s) in the artifact table)
 - **Region**: `eu-dk` · **Venues in file**: OMXCOP · **Universe**: 134 · **Unique instruments**: 134 (+4 more column(s) in the artifact table)
 - **Region**: `eu-gr` · **Venues in file**: ATHEX · **Universe**: 128 · **Unique instruments**: 128 (+4 more column(s) in the artifact table)
-- **Region**: total · **Universe**: 14,398 (+4 more column(s) in the artifact table)
+- **Region**: total · **Universe**: 14,398 · **Written**: 3,082 · **No cap**: 243 (+1 more column(s) in the artifact table)
 
 - `Universe` is every instrument the source returns for that country's own listings; `Unique instruments` collapses instruments quoted on several venues of the same market down to one row;
 - `Written` applies the skill's per-region USD market-cap floor (`screener_filters.usd_floor_for_region`) plus the region volume gate.

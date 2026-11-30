@@ -41,13 +41,13 @@ Closelooknet / Yahoo — fund-level 1-week scoreboard.
 - **Rank**: 1 · **Sector (ETF)**: Health care (XLV) · **Since 10/06**: +6.0 % · **3M**: +10.0 % (+1 more column(s) in the artifact table)
 - **Rank**: 1 · **Sector (ETF)**: Consumer staples (XLP) · **Since 10/06**: +6.0 % · **3M**: +1.7 % (+1 more column(s) in the artifact table)
 - **Rank**: 3 · **Sector (ETF)**: Energy (XLE) · **Since 10/06**: +4.4 % · **3M**: +15.4 % (+1 more column(s) in the artifact table)
-- **Rank**: 4 · **Sector (ETF)**: Financials (XLF) · **Since 10/06**: +2.3 % · **3M**: −1.8 % (+1 more column(s) in the artifact table)
-- **Rank**: 5 · **Sector (ETF)**: Real estate (XLRE) · **Since 10/06**: +2.2 % · **3M**: −7.6 % (+1 more column(s) in the artifact table)
-- **Rank**: 6 · **Sector (ETF)**: Materials (XLB) · **Since 10/06**: +1.7 % · **3M**: +0.1 % (+1 more column(s) in the artifact table)
-- **Rank**: 7 · **Sector (ETF)**: Cons. discretionary (XLY) · **Since 10/06**: +1.5 % · **3M**: −1.8 % (+1 more column(s) in the artifact table)
-- **Rank**: 8 · **Sector (ETF)**: Utilities (XLU) · **Since 10/06**: +1.2 % · **3M**: −7.8 % (+1 more column(s) in the artifact table)
-- **Rank**: 9 · **Sector (ETF)**: Comm. services (XLC) · **Since 10/06**: +0.7 % · **3M**: +1.6 % (+1 more column(s) in the artifact table)
-- **Rank**: 10 · **Sector (ETF)**: Industrials (XLI) · **Since 10/06**: −2.2 % · **3M**: −6.4 % (+1 more column(s) in the artifact table)
+- **Rank**: 4 · **Sector (ETF)**: Financials (XLF) · **Since 10/06**: +2.3 % · **3M**: −1.8 %
+- **Rank**: 5 · **Sector (ETF)**: Real estate (XLRE) · **Since 10/06**: +2.2 % · **3M**: −7.6 %
+- **Rank**: 6 · **Sector (ETF)**: Materials (XLB) · **Since 10/06**: +1.7 % · **3M**: +0.1 %
+- **Rank**: 7 · **Sector (ETF)**: Cons. discretionary (XLY) · **Since 10/06**: +1.5 % · **3M**: −1.8 %
+- **Rank**: 8 · **Sector (ETF)**: Utilities (XLU) · **Since 10/06**: +1.2 % · **3M**: −7.8 %
+- **Rank**: 9 · **Sector (ETF)**: Comm. services (XLC) · **Since 10/06**: +0.7 % · **3M**: +1.6 %
+- **Rank**: 10 · **Sector (ETF)**: Industrials (XLI) · **Since 10/06**: −2.2 % · **3M**: −6.4 %
 - **Rank**: 11 · **Sector (ETF)**: Technology (XLK) · **Since 10/06**: −6.3 % · **3M**: +7.7 % (+1 more column(s) in the artifact table)
 - **Rank**: — · **Sector (ETF)**: Semiconductors (SOXX) · **Since 10/06**: −12.7 % · **3M**: −1.4 % (+1 more column(s) in the artifact table)
 

@@ -84,6 +84,22 @@ PATH_LIKE = re.compile(
 )
 PLACEHOLDER = set("<>{}*…")
 
+# A skip marker's whole purpose is to record that an artifact was NOT written.
+# It cites the absent artifact's path so a reader knows exactly what is missing
+# - and that citation is CORRECT, not a broken pointer. Without the exemption
+# below, every deliberate absence in a skip marker reads as rot.
+#
+# The exemption is narrow on purpose. The file must be a skip marker, AND the
+# line must DECLARE the absence in words. A citation that does not resolve and
+# is not declared absent is still a finding, marker or not.
+SKIP_MARKER_SUFFIX = ".SKIPPED.md"
+SKIP_MARKER_DIRS = ("skipped-markers",)
+ABSENCE_DECLARED = re.compile(r"intentionally absent", re.IGNORECASE)
+ABSENCE_NONE_FIELD = re.compile(
+    r"^\s*[-*]?\s*\*\*(?:tape|digest|feed|artifact|checkpoint|board|ledger)s?:\*\*\s*none",
+    re.IGNORECASE,
+)
+
 
 def repo_top_dirs():
     return sorted(
@@ -137,6 +153,62 @@ def has_placeholder(token):
         if stem in TEMPLATE_SEGMENTS or stem.upper().startswith("YYYY"):
             return True
     return False
+
+
+def is_skip_marker(path):
+    """Is this markdown file a skip marker - a record of a deliberate skip?"""
+    rel = os.path.relpath(path, REPO)
+    if rel.startswith("archive" + os.sep):
+        return False
+    if os.path.basename(rel).endswith(SKIP_MARKER_SUFFIX):
+        return True
+    parts = rel.split(os.sep)
+    return any(p in SKIP_MARKER_DIRS for p in parts[:-1])
+
+
+def declares_absence(line):
+    """Does this text say, in words, that the artifact is absent?
+
+    Two forms count:
+      * "is intentionally absent" - the explicit declaration;
+      * a `**Tape:** none` / `**Digest:** none` field - the house form for
+        "this artifact was not produced".
+
+    The text is a PARAGRAPH, not a line: a declaration applies to the passage
+    it sits in. Matching on the physical line made the rule depend on where
+    the prose happened to wrap, and a re-wrap would silently turn a correct
+    marker back into a finding.
+    """
+    if ABSENCE_DECLARED.search(line):
+        return True
+    return bool(ABSENCE_NONE_FIELD.search(line))
+
+
+def paragraphs_with_lines(text):
+    """Yield (lineno, line, paragraph_text) for every line of `text`.
+
+    The paragraph text is the whole block the line belongs to, so a
+    declaration anywhere in that block covers the citation.
+    """
+    lines = text.splitlines()
+    para = []
+    start = 1
+    for i, line in enumerate(lines, 1):
+        if line.strip():
+            if not para:
+                start = i
+            para.append(line)
+        else:
+            if para:
+                block = "\n".join(para)
+                for j, l in enumerate(para):
+                    yield start + j, l, block
+                para = []
+    if para:
+        block = "\n".join(para)
+        for j, l in enumerate(para):
+            yield start + j, l, block
+
 
 
 def all_basenames():
@@ -224,6 +296,7 @@ def check_links():
     external = 0
     placeholder = 0
     not_ours = 0
+    declared = 0
     names = all_basenames()
     repo_dirs = set(repo_top_dirs())
 
@@ -235,7 +308,8 @@ def check_links():
             text = open(md, encoding="utf-8", errors="replace").read()
         except OSError:
             continue
-        for lineno, line in enumerate(text.splitlines(), 1):
+        skip_marker = is_skip_marker(md)
+        for lineno, line, para in paragraphs_with_lines(text):
             for token in BACKTICKED.findall(line):
                 token = token.strip()
                 if not PATH_LIKE.match(token):
@@ -251,12 +325,18 @@ def check_links():
                     continue
                 checked += 1
                 if resolve(token, md, names) is None:
+                    if skip_marker and declares_absence(para):
+                        # A skip marker naming the artifact it deliberately did
+                        # NOT write. That is the marker's job.
+                        declared += 1
+                        continue
                     findings.append(
                         "links: %s:%d -> `%s` does not resolve" % (rel, lineno, token)
                     )
 
     print("links: %d in-repo references checked, %d external skipped, "
-          "%d templated skipped, %d not a path in this repo" % (checked, external, placeholder, not_ours))
+          "%d templated skipped, %d not a path in this repo, "
+          "%d declared absences accepted" % (checked, external, placeholder, not_ours, declared))
     return findings, checked
 
 

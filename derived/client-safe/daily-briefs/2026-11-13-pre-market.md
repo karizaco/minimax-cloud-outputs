@@ -312,9 +312,9 @@ The trending list is a price-check trigger, not a sidebar. Trending score is Sto
 - **Ticker**: CDNL · **Rank**: 9 · **Trending score**: 6.78 · **Prior close**: 5.64 (+3 more column(s) in the artifact table)
 - **Ticker**: NVDA · **Rank**: 10 · **Trending score**: 6.03 · **Prior close**: 166.19 (+3 more column(s) in the artifact table)
 - **Ticker**: RVMD · **Rank**: 11 · **Trending score**: 5.07 · **Prior close**: 176.35 (+3 more column(s) in the artifact table)
-- **Ticker**: SLS · **Rank**: 12 · **Trending score**: 3.84 · **Prior close**: 8.03 (+3 more column(s) in the artifact table)
-- **Ticker**: BABA · **Rank**: 13 · **Trending score**: 4.65 · **Prior close**: 94.36 (+3 more column(s) in the artifact table)
-- **Ticker**: GSAT (no print) · **Rank**: 14 · **Trending score**: 1.42 · **Prior close**: — (+3 more column(s) in the artifact table)
+- **Ticker**: SLS · **Rank**: 12 · **Trending score**: 3.84 · **Prior close**: 8.03 (+2 more column(s) in the artifact table)
+- **Ticker**: BABA · **Rank**: 13 · **Trending score**: 4.65 · **Prior close**: 94.36 (+2 more column(s) in the artifact table)
+- **Ticker**: GSAT (no print) · **Rank**: 14 · **Trending score**: 1.42 · **Prior close**: — (+2 more column(s) in the artifact table)
 - **Ticker**: WLD.X (not a US-listed name) · **Rank**: 15 · **Trending score**: 4.40 · **Prior close**: — (+3 more column(s) in the artifact table)
 
 - Two names on the trending list are not US-listed (bitcoin and worldcoin) and one, GSAT, is US-listed but printed no pre-market share —

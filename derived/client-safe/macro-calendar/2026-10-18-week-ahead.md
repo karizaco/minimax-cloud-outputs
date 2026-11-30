@@ -31,24 +31,24 @@ Impact tags: `HIGH_IMPACT_DAY` (T1 release or FOMC minutes) · `AUCTION_DAY` (an
 
 **Monday, October 19, 2026 — `AUCTION_DAY`**
 
-- **Time (ET)**: 10:00 a.m. · **Event**: NAHB Housing Market Index (Oct) · **Tier**: T2 · **Prior**: 32 (+2 more column(s) in the artifact table)
+- **Time (ET)**: 10:00 a.m. · **Event**: NAHB Housing Market Index (Oct) · **Tier**: T2 · **Prior**: 32 (+1 more column(s) in the artifact table)
 - **Time (ET)**: 11:30 a.m. · **Event**: 13-Week T-Bill auction (≈3-month) · **Tier**: Auction · **Prior**: 4.085% (prev rate) (+2 more column(s) in the artifact table)
 - **Time (ET)**: 11:30 a.m. · **Event**: 26-Week T-Bill auction (≈6-month) · **Tier**: Auction · **Prior**: 4.200% (prev rate) (+2 more column(s) in the artifact table)
-- **Time (ET)**: ~4:30 p.m. · **Event**: Atlanta Fed GDPNow update (Q3 2026) · **Tier**: T3 · **Prior**: 3.6% (last reading) (+2 more column(s) in the artifact table)
+- **Time (ET)**: ~4:30 p.m. · **Event**: Atlanta Fed GDPNow update (Q3 2026) · **Tier**: T3 · **Prior**: 3.6% (last reading) (+1 more column(s) in the artifact table)
 
 **Tuesday, October 20, 2026 — `AUCTION_DAY`**
 
-- **Time (ET)**: 8:15 a.m. · **Event**: ADP Weekly Employment Change · **Tier**: T2 · **Prior**: +24.75K (+2 more column(s) in the artifact table)
-- **Time (ET)**: 8:30 a.m. · **Event**: Building Permits (Sep, prelim) · **Tier**: T2 · **Prior**: 1.403M (+2 more column(s) in the artifact table)
-- **Time (ET)**: 8:30 a.m. · **Event**: Housing Starts (Sep) · **Tier**: T2 · **Prior**: 1.275M (+2 more column(s) in the artifact table)
-- **Time (ET)**: 10:00 a.m. · **Event**: Pending Home Sales Index (Sep) · **Tier**: T2 · **Prior**: +0.3% MoM / −4.7% YoY (+2 more column(s) in the artifact table)
+- **Time (ET)**: 8:15 a.m. · **Event**: ADP Weekly Employment Change · **Tier**: T2 · **Prior**: +24.75K (+1 more column(s) in the artifact table)
+- **Time (ET)**: 8:30 a.m. · **Event**: Building Permits (Sep, prelim) · **Tier**: T2 · **Prior**: 1.403M (+1 more column(s) in the artifact table)
+- **Time (ET)**: 8:30 a.m. · **Event**: Housing Starts (Sep) · **Tier**: T2 · **Prior**: 1.275M (+1 more column(s) in the artifact table)
+- **Time (ET)**: 10:00 a.m. · **Event**: Pending Home Sales Index (Sep) · **Tier**: T2 · **Prior**: +0.3% MoM / −4.7% YoY (+1 more column(s) in the artifact table)
 - **Time (ET)**: 11:30 a.m. · **Event**: 6-Week T-Bill auction · **Tier**: Auction · **Prior**: 3.980% (prev rate) (+2 more column(s) in the artifact table)
-- **Time (ET)**: 4:30 p.m. · **Event**: API Weekly Crude Oil Stock Report · **Tier**: T3 · **Prior**: −11.1M bbls (+2 more column(s) in the artifact table)
+- **Time (ET)**: 4:30 p.m. · **Event**: API Weekly Crude Oil Stock Report · **Tier**: T3 · **Prior**: −11.1M bbls (+1 more column(s) in the artifact table)
 
 **Wednesday, October 21, 2026 — `AUCTION_DAY`**
 
 - **Time (ET)**: 10:30 a.m. · **Event**: EIA Weekly Petroleum Status Report · **Tier**: T3
-- **Prior**: crude −8.1M bbls; gasoline −2.2M bbls (warning) single source (+2 more column(s) in the artifact table)
+- **Prior**: crude −8.1M bbls; gasoline −2.2M bbls (warning) single source (+1 more column(s) in the artifact table)
 - **Time (ET)**: 11:30 a.m. · **Event**: 17-Week T-Bill auction · **Tier**: Auction · **Prior**: — (+2 more column(s) in the artifact table)
 - **Time (ET)**: 1:00 p.m. · **Event**: 20-Year Bond reopening · **Tier**: Auction · **Prior**: 5.420% (prev yield) (+2 more column(s) in the artifact table)
 
@@ -56,11 +56,11 @@ Impact tags: `HIGH_IMPACT_DAY` (T1 release or FOMC minutes) · `AUCTION_DAY` (an
 
 **Thursday, October 22, 2026 — `AUCTION_DAY` (heaviest auction day)**
 
-- **Time (ET)**: 8:30 a.m. · **Event**: Chicago Fed Survey of Economic Conditions (Oct) · **Tier**: T3 · **Prior**: — (+2 more column(s) in the artifact table)
-- **Time (ET)**: 8:30 a.m. · **Event**: Initial Jobless Claims (w/e Oct 17) · **Tier**: T2 · **Prior**: 199K (+2 more column(s) in the artifact table)
-- **Time (ET)**: 8:30 a.m. · **Event**: Continuing Jobless Claims (w/e Oct 10) · **Tier**: T2 · **Prior**: 1.710M (+2 more column(s) in the artifact table)
-- **Time (ET)**: 10:00 a.m. · **Event**: Conference Board Leading Economic Index (Sep) · **Tier**: T2 · **Prior**: −0.1% MoM (index 99.5) (+2 more column(s) in the artifact table)
-- **Time (ET)**: 11:00 a.m. · **Event**: Kansas City Fed Manufacturing Survey (Oct) · **Tier**: T3 · **Prior**: 20 (+2 more column(s) in the artifact table)
+- **Time (ET)**: 8:30 a.m. · **Event**: Chicago Fed Survey of Economic Conditions (Oct) · **Tier**: T3 · **Prior**: — (+1 more column(s) in the artifact table)
+- **Time (ET)**: 8:30 a.m. · **Event**: Initial Jobless Claims (w/e Oct 17) · **Tier**: T2 · **Prior**: 199K (+1 more column(s) in the artifact table)
+- **Time (ET)**: 8:30 a.m. · **Event**: Continuing Jobless Claims (w/e Oct 10) · **Tier**: T2 · **Prior**: 1.710M (+1 more column(s) in the artifact table)
+- **Time (ET)**: 10:00 a.m. · **Event**: Conference Board Leading Economic Index (Sep) · **Tier**: T2 · **Prior**: −0.1% MoM (index 99.5) (+1 more column(s) in the artifact table)
+- **Time (ET)**: 11:00 a.m. · **Event**: Kansas City Fed Manufacturing Survey (Oct) · **Tier**: T3 · **Prior**: 20 (+1 more column(s) in the artifact table)
 - **Time (ET)**: 11:30 a.m. · **Event**: 4-Week T-Bill auction · **Tier**: Auction · **Prior**: 4.000% (prev rate) (+2 more column(s) in the artifact table)
 - **Time (ET)**: 11:30 a.m. · **Event**: 8-Week T-Bill auction · **Tier**: Auction · **Prior**: — (+2 more column(s) in the artifact table)
 - **Time (ET)**: 1:00 p.m. · **Event**: 5-Year TIPS (new issue) · **Tier**: Auction · **Prior**: — (+2 more column(s) in the artifact table)
@@ -73,7 +73,7 @@ Impact tags: `HIGH_IMPACT_DAY` (T1 release or FOMC minutes) · `AUCTION_DAY` (an
 - **Time (ET)**: 10:00 a.m. · **Event**: University of Michigan Consumer Sentiment (Oct, final) · **Tier**: T2 · **Prior**: 46.3 (prelim) (+2 more column(s) in the artifact table)
 - **Time (ET)**: 10:00 a.m. · **Event**: UMich 1-year inflation expectations (final) · **Tier**: T2 · **Prior**: 4.7% (prelim) (+2 more column(s) in the artifact table)
 - **Time (ET)**: 10:00 a.m. · **Event**: UMich 5-year inflation expectations (final) · **Tier**: T2 · **Prior**: 3.5% (prelim) (+2 more column(s) in the artifact table)
-- **Time (ET)**: 11:00 a.m. · **Event**: Kansas City Fed Services Survey (Oct) · **Tier**: T3 · **Prior**: — (+2 more column(s) in the artifact table)
+- **Time (ET)**: 11:00 a.m. · **Event**: Kansas City Fed Services Survey (Oct) · **Tier**: T3 · **Prior**: — (+1 more column(s) in the artifact table)
 
 **Saturday–Sunday, October 24–25**
 

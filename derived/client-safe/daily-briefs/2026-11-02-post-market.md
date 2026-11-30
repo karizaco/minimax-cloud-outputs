@@ -62,7 +62,7 @@ Settled closes, 2026-11-02 (source: bridge `market-recap` → `get_quotes`, Yaho
 - **Rank**: 1 · **Sector (TV classification)**: Consumer Services · **Cap-wtd**: +2.46% · **Median**: +2.11% (+2 more column(s) in the artifact table)
 - **Rank**: 2 · **Sector (TV classification)**: Retail Trade · **Cap-wtd**: +2.45% · **Median**: +2.40% (+2 more column(s) in the artifact table)
 - **Rank**: 3 · **Sector (TV classification)**: Non-Energy Minerals · **Cap-wtd**: +2.05% · **Median**: +1.77% (+2 more column(s) in the artifact table)
-- **Rank**: … (+2 more column(s) in the artifact table)
+- **Rank**: …
 - **Rank**: 19 · **Sector (TV classification)**: Industrial Services · **Cap-wtd**: -1.51% · **Median**: -2.03% (+2 more column(s) in the artifact table)
 - **Rank**: 20 · **Sector (TV classification)**: Electronic Technology · **Cap-wtd**: -2.11% · **Median**: -1.22% (+2 more column(s) in the artifact table)
 - **Rank**: 21 · **Sector (TV classification)**: Energy Minerals · **Cap-wtd**: -4.01% · **Median**: -4.59% (+2 more column(s) in the artifact table)
@@ -109,15 +109,15 @@ a -1.22% median, i.e. the *large* names did worse than the average one. That is 
 - **Ticker**: LITE · **Close**: 684.40 · **Change**: -18.59% · **rvol**: 2.77 (+1 more column(s) in the artifact table)
 - **Ticker**: MRVL · **Close**: 171.41 · **Change**: -12.72% · **rvol**: 2.81 (+1 more column(s) in the artifact table)
 - **Ticker**: CIEN · **Close**: 284.34 · **Change**: -11.34% · **rvol**: 1.55 (+1 more column(s) in the artifact table)
-- **Ticker**: P · **Close**: 113.78 · **Change**: -10.40% · **rvol**: 1.41 (+1 more column(s) in the artifact table)
+- **Ticker**: P · **Close**: 113.78 · **Change**: -10.40% · **rvol**: 1.41
 - **Ticker**: INTC · **Close**: 59.97 · **Change**: -8.80% · **rvol**: 1.74 (+1 more column(s) in the artifact table)
 - **Ticker**: ORCL · **Close**: 119.22 · **Change**: -8.76% · **rvol**: 1.71 (+1 more column(s) in the artifact table)
-- **Ticker**: DDOG · **Close**: 216.10 · **Change**: -8.15% · **rvol**: 1.47 (+1 more column(s) in the artifact table)
-- **Ticker**: STX · **Close**: 593.76 · **Change**: -7.88% · **rvol**: 0.92 (+1 more column(s) in the artifact table)
-- **Ticker**: SMCI · **Close**: 30.44 · **Change**: -7.62% · **rvol**: 1.09 (+1 more column(s) in the artifact table)
+- **Ticker**: DDOG · **Close**: 216.10 · **Change**: -8.15% · **rvol**: 1.47
+- **Ticker**: STX · **Close**: 593.76 · **Change**: -7.88% · **rvol**: 0.92
+- **Ticker**: SMCI · **Close**: 30.44 · **Change**: -7.62% · **rvol**: 1.09
 - **Ticker**: APA · **Close**: 48.82 · **Change**: -7.57% · **rvol**: 1.30 (+1 more column(s) in the artifact table)
 - **Ticker**: AMD · **Close**: 466.84 · **Change**: -7.52% · **rvol**: 1.53 (+1 more column(s) in the artifact table)
-- **Ticker**: WDC · **Close**: 338.59 · **Change**: -7.52% · **rvol**: 0.78 (+1 more column(s) in the artifact table)
+- **Ticker**: WDC · **Close**: 338.59 · **Change**: -7.52% · **rvol**: 0.78
 
 **Large movers outside the S&P 500 (≥ $2B mcap)**
 

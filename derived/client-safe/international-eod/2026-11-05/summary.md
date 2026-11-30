@@ -31,7 +31,7 @@
 - **Region**: `eu-fi` · **Venues**: OMXHEX · **Universe**: 188 · **Unique instruments**: 188 (+9 more column(s) in the artifact table)
 - **Region**: `eu-dk` · **Venues**: OMXCOP · **Universe**: 134 · **Unique instruments**: 134 (+9 more column(s) in the artifact table)
 - **Region**: `eu-gr` · **Venues**: ATHEX · **Universe**: 128 · **Unique instruments**: 128 (+9 more column(s) in the artifact table)
-- **Region**: total · **Universe**: 18,384 · **Unique instruments**: 12,960 (+9 more column(s) in the artifact table)
+- **Region**: total · **Universe**: 18,384 · **Unique instruments**: 12,960 · **Written**: 4,386 (+7 more column(s) in the artifact table)
 
 - `Universe` is every instrument the source returns for that country's own listings; `Unique instruments` collapses the same instrument quoted on several venues down to one line;
 - `Written` applies the per-region USD market-cap floor plus the region's volume gate. Every excluded row carries a reason from the closed set in `_excluded.json`.

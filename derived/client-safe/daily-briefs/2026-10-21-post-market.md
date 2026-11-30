@@ -65,10 +65,10 @@ Ranked by SPDR sector ETF regular-session change. `_source=yahoo_sector_etf` (Tr
 - **Rank**: 3 · **Sector**: Financials · **ETF**: XLF · **Close**: 56.04 (+3 more column(s) in the artifact table)
 - **Rank**: … · **Sector**: *Utilities* · **ETF**: XLU · **Close**: 42.00 (+3 more column(s) in the artifact table)
 - **Rank**: … · **Sector**: *Energy* · **ETF**: XLE · **Close**: 68.16 (+3 more column(s) in the artifact table)
-- **Rank**: … · **Sector**: *Materials* · **ETF**: XLB · **Close**: 51.32 (+3 more column(s) in the artifact table)
+- **Rank**: … · **Sector**: *Materials* · **ETF**: XLB · **Close**: 51.32 (+2 more column(s) in the artifact table)
 - **Rank**: … · **Sector**: *Cons. discretionary* · **ETF**: XLY · **Close**: 115.53 (+3 more column(s) in the artifact table)
 - **Rank**: … · **Sector**: *Health care* · **ETF**: XLV · **Close**: 178.94 (+3 more column(s) in the artifact table)
-- **Rank**: 9 · **Sector**: Cons. staples · **ETF**: XLP · **Close**: 87.11 (+3 more column(s) in the artifact table)
+- **Rank**: 9 · **Sector**: Cons. staples · **ETF**: XLP · **Close**: 87.11 (+2 more column(s) in the artifact table)
 - **Rank**: 10 · **Sector**: Real estate · **ETF**: XLRE · **Close**: 42.06 (+3 more column(s) in the artifact table)
 - **Rank**: 11 · **Sector**: Comm. services · **ETF**: XLC · **Close**: 108.97 (+3 more column(s) in the artifact table)
 
@@ -92,14 +92,14 @@ Ranked by SPDR sector ETF regular-session change. `_source=yahoo_sector_etf` (Tr
 - **Ticker**: SMCI · **Close**: 35.57 · **Chg %**: +9.55% · **Day range**: 35.14 – 37.45 (+2 more column(s) in the artifact table)
 - **Ticker**: BE · **Close**: 238.53 · **Chg %**: +7.13% · **Day range**: 229.30 – 241.37 (+2 more column(s) in the artifact table)
 - **Ticker**: APLD · **Close**: 20.98 · **Chg %**: +8.54% · **Day range**: 19.87 – 21.56 (+2 more column(s) in the artifact table)
-- **Ticker**: RKLB · **Close**: 53.67 · **Chg %**: +5.44% · **Day range**: 52.02 – 53.89 (+2 more column(s) in the artifact table)
+- **Ticker**: RKLB · **Close**: 53.67 · **Chg %**: +5.44% · **Day range**: 52.02 – 53.89 (+1 more column(s) in the artifact table)
 - **Ticker**: DELL · **Close**: 485.88 · **Chg %**: +5.27% · **Day range**: 480.52 – 502.00 (+2 more column(s) in the artifact table)
 - **Ticker**: HPE · **Close**: 58.17 · **Chg %**: +3.71% · **Day range**: 57.13 – 59.50 (+2 more column(s) in the artifact table)
 - **Ticker**: WDC · **Close**: 378.51 · **Chg %**: +3.89% · **Day range**: 367.13 – 381.88 (+2 more column(s) in the artifact table)
-- **Ticker**: AMD · **Close**: 552.72 · **Chg %**: +3.36% · **Day range**: 537.30 – 556.79 (+2 more column(s) in the artifact table)
+- **Ticker**: AMD · **Close**: 552.72 · **Chg %**: +3.36% · **Day range**: 537.30 – 556.79 (+1 more column(s) in the artifact table)
 - **Ticker**: NVDA · **Close**: 221.97 · **Chg %**: +2.54% · **Day range**: 217.66 – 222.19 (+2 more column(s) in the artifact table)
 - **Ticker**: TSLA · **Close**: 386.47 · **Chg %**: +3.41% · **Day range**: 380.51 – 388.84 (+2 more column(s) in the artifact table)
-- **Ticker**: AAPL · **Close**: 343.99 · **Chg %**: +1.32% · **Day range**: 338.83 – 345.22 (+2 more column(s) in the artifact table)
+- **Ticker**: AAPL · **Close**: 343.99 · **Chg %**: +1.32% · **Day range**: 338.83 – 345.22 (+1 more column(s) in the artifact table)
 - **Ticker**: DHR · **Close**: 233.86 · **Chg %**: +4.29% · **Day range**: 219.00 – 234.37 (+2 more column(s) in the artifact table)
 
 **Laggards (regular session)**
@@ -108,7 +108,7 @@ Ranked by SPDR sector ETF regular-session change. `_source=yahoo_sector_etf` (Tr
 - **Ticker**: LRCX · **Close**: 260.81 · **Chg %**: -1.00% · **Day range**: 259.06 – 270.90 (+2 more column(s) in the artifact table)
 - **Ticker**: DXCM · **Close**: 80.26 · **Chg %**: -6.39% · **Day range**: 79.92 – 86.17 (+2 more column(s) in the artifact table)
 - **Ticker**: CCI · **Close**: 78.65 · **Chg %**: -3.07% · **Day range**: 78.61 – 81.83 (+2 more column(s) in the artifact table)
-- **Ticker**: GOOGL · **Close**: 334.76 · **Chg %**: -1.62% · **Day range**: 330.38 – 337.27 (+2 more column(s) in the artifact table)
+- **Ticker**: GOOGL · **Close**: 334.76 · **Chg %**: -1.62% · **Day range**: 330.38 – 337.27 (+1 more column(s) in the artifact table)
 - **Ticker**: ABT · **Close**: 100.51 · **Chg %**: -1.89% · **Day range**: 97.67 – 106.35 (+2 more column(s) in the artifact table)
 - **Ticker**: NEE · **Close**: 78.28 · **Chg %**: -0.73% · **Day range**: 77.93 – 79.85 (+2 more column(s) in the artifact table)
 - **Ticker**: SE · **Close**: 77.94 · **Chg %**: -3.10% · **Day range**: 75.99 – 80.18 (+2 more column(s) in the artifact table)
@@ -130,9 +130,9 @@ Ranked by SPDR sector ETF regular-session change. `_source=yahoo_sector_etf` (Tr
 - **#**: 5 · **Ticker**: EPRT · **AH price**: 25.81 · **AH %**: +3.70% (+4 more column(s) in the artifact table)
 - **#**: 6 · **Ticker**: KMI · **AH price**: 35.00 · **AH %**: +3.04% (+4 more column(s) in the artifact table)
 - **#**: 7 · **Ticker**: RCUS · **AH price**: 18.63 · **AH %**: -2.46% (+4 more column(s) in the artifact table)
-- **#**: 8 · **Ticker**: WIT · **AH price**: 2.10 · **AH %**: -2.32% (+4 more column(s) in the artifact table)
-- **#**: 9 · **Ticker**: LION · **AH price**: 12.39 · **AH %**: -2.29% (+4 more column(s) in the artifact table)
-- **#**: 10 · **Ticker**: BSP · **AH price**: 45.06 · **AH %**: +2.10% (+4 more column(s) in the artifact table)
+- **#**: 8 · **Ticker**: WIT · **AH price**: 2.10 · **AH %**: -2.32% (+3 more column(s) in the artifact table)
+- **#**: 9 · **Ticker**: LION · **AH price**: 12.39 · **AH %**: -2.29% (+3 more column(s) in the artifact table)
+- **#**: 10 · **Ticker**: BSP · **AH price**: 45.06 · **AH %**: +2.10% (+3 more column(s) in the artifact table)
 
 - *Next tier (1–2%):* XP +1.71% · BE +1.70% · TLX +1.60% · RKLB +1.42% · **TSLA +1.35%** · FRVO +1.34% · SAN +1.28% · APLD +1.19% · PONY +1.19% ·
 - S +1.01% · CCI -1.46% · IREN +0.97%

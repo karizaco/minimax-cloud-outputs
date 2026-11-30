@@ -170,7 +170,7 @@ Real estate (+0.54%), energy (+0.45%), financials (+0.22%) and materials (+0.14%
 - **Ticker**: LITE · **Company**: Lumentum · **%**: +8.19% · **Cap**: $74.1B (+1 more column(s) in the artifact table)
 - **Ticker**: TENB · **Company**: Tenable · **%**: +8.12% · **Cap**: $5.3B (+1 more column(s) in the artifact table)
 - **Ticker**: AXTI · **Company**: AXT Inc. · **%**: +8.05% · **Cap**: $3.7B (+1 more column(s) in the artifact table)
-- **Ticker**: LRCX / INTC · **Company**: Lam Research / Intel · **%**: +4.7% / +4.0% (+1 more column(s) in the artifact table)
+- **Ticker**: LRCX / INTC · **Company**: Lam Research / Intel · **%**: +4.7% / +4.0% · **Catalyst**: AI optics demand, chip rebound
 
 - Range Resources rose 17.66% on the announced all-stock acquisition by EQT valued above $50 billion, making EQT the largest vertically integrated natural-gas producer in the US;
 - EQT holders end with roughly 73% of the combined company.

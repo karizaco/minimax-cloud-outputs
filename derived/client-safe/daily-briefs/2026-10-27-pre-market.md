@@ -430,17 +430,17 @@ The violent part of this cluster has nothing to do with crypto.
 - **Ticker**: BA · **Company**: Boeing · **Mkt cap**: $148.9bn · **Cons. EPS**: −$0.21 (+1 more column(s) in the artifact table)
 - **Ticker**: SPGI · **Company**: S&P Global · **Mkt cap**: $132.8bn · **Cons. EPS**: $4.43 (+1 more column(s) in the artifact table)
 - **Ticker**: GLW · **Company**: Corning · **Mkt cap**: $106.5bn · **Cons. EPS**: $0.89 (+1 more column(s) in the artifact table)
-- **Ticker**: HCA · **Company**: HCA Healthcare · **Mkt cap**: $101.5bn · **Cons. EPS**: $6.74 (+1 more column(s) in the artifact table)
+- **Ticker**: HCA · **Company**: HCA Healthcare · **Mkt cap**: $101.5bn · **Cons. EPS**: $6.74
 - **Ticker**: FCX · **Company**: Freeport-McMoRan · **Mkt cap**: $93.6bn · **Cons. EPS**: $0.80 (+1 more column(s) in the artifact table)
 - **Ticker**: AMT · **Company**: American Tower · **Mkt cap**: $88.1bn · **Cons. EPS**: $2.78 (+1 more column(s) in the artifact table)
 - **Ticker**: JCI · **Company**: Johnson Controls · **Mkt cap**: $87.2bn · **Cons. EPS**: $1.58 (+1 more column(s) in the artifact table)
-- **Ticker**: UPS · **Company**: United Parcel Service · **Mkt cap**: $86.0bn · **Cons. EPS**: $1.63 (+1 more column(s) in the artifact table)
+- **Ticker**: UPS · **Company**: United Parcel Service · **Mkt cap**: $86.0bn · **Cons. EPS**: $1.63
 - **Ticker**: SHW · **Company**: Sherwin-Williams · **Mkt cap**: $81.8bn · **Cons. EPS**: $3.65 (+1 more column(s) in the artifact table)
-- **Ticker**: ECL · **Company**: Ecolab · **Mkt cap**: $80.9bn · **Cons. EPS**: $2.18 (+1 more column(s) in the artifact table)
+- **Ticker**: ECL · **Company**: Ecolab · **Mkt cap**: $80.9bn · **Cons. EPS**: $2.18
 - **Ticker**: HLT · **Company**: Hilton · **Mkt cap**: $78.7bn · **Cons. EPS**: $2.36 (+1 more column(s) in the artifact table)
 - **Ticker**: ITW · **Company**: Illinois Tool Works · **Mkt cap**: $78.5bn · **Cons. EPS**: $2.99 (+1 more column(s) in the artifact table)
 - **Ticker**: RCL · **Company**: Royal Caribbean · **Mkt cap**: $73.9bn · **Cons. EPS**: $6.38 (+1 more column(s) in the artifact table)
-- **Ticker**: PCAR · **Company**: PACCAR · **Mkt cap**: $56.3bn · **Cons. EPS**: $1.61 (+1 more column(s) in the artifact table)
+- **Ticker**: PCAR · **Company**: PACCAR · **Mkt cap**: $56.3bn · **Cons. EPS**: $1.61
 - **Ticker**: PYPL · **Company**: PayPal · **Mkt cap**: $48.8bn · **Cons. EPS**: $1.31 (+1 more column(s) in the artifact table)
 - **Ticker**: IQV · **Company**: IQVIA · **Mkt cap**: $46.0bn · **Cons. EPS**: $2.94 (+1 more column(s) in the artifact table)
 - **Ticker**: XYL · **Company**: Xylem · **Mkt cap**: $25.4bn · **Cons. EPS**: $1.47 (+1 more column(s) in the artifact table)

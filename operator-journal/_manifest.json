@@ -593,13 +593,13 @@
     "archetypes": "setup-archetypes.csv",
     "archetypes_sha256": "edadcfb31627a6edb4dbbf0b3445d1f7657f489a17cfde47ba08fa864296479a",
     "client_safe_twin": "derived/client-safe/operator-journal/setups-journal.md",
-    "client_safe_twin_sha256": "446d231c96eaf2338c4bf41610f620705aed10243855bfcd3d6f5e0befe4ab65",
+    "client_safe_twin_sha256": "cdd56328990567498db27311c6baec337f9bdbfb83211497b01e9d49db10ea1d",
     "narrative": "setups-journal.md",
-    "narrative_sha256": "68dc46bbd8055393fae85f2a4410133210b51d589b323fa4ae848968c86bf623",
+    "narrative_sha256": "b5c6fb528a559a35ea4cf5eb760a4ecb27b983c754d774e6c4a5f302f7a16b07",
     "schema": "schema.csv",
     "schema_sha256": "40dde43f045d1f75d67e170aa79525ad6ccea6724571458d226b7e72e11a7093",
     "view": "setups-journal.csv",
-    "view_sha256": "4ce86cfc16c4fb0f3adc593169d82dcd7c73c4c2583e170ccf2620b69289a224"
+    "view_sha256": "4e7c1fcdc711783074d691e7dce79a33429077a28ccead638f5b3f997ab629ec"
   },
   "redaction": {
     "columns_emptied": [
@@ -611,7 +611,7 @@
   "rows": 2967,
   "source": {
     "input": "setups_journal_v3.csv",
-    "input_sha256": "29ea7c03d78fc74c76cf285afdefb835b536dd51abb00ce3c4f068d685f3036e",
+    "input_sha256": "682764dcd3fc27c709325f057944e1d735387c457068d2496b9bc1dd1c724fb4",
     "origin": "the operator's private trading journal, enriched upstream with daily price history; the private input is not published",
     "schema": "RECOMMENDED_SCHEMA.csv",
     "schema_sha256": "40dde43f045d1f75d67e170aa79525ad6ccea6724571458d226b7e72e11a7093"

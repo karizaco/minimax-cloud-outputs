@@ -30,7 +30,7 @@
 - **Region**: `eu-fi` · **Venues in file**: OMXHEX · **Universe (country filter)**: 186 · **Unique instruments**: 186 (+4 more column(s) in the artifact table)
 - **Region**: `eu-dk` · **Venues in file**: OMXCOP · **Universe (country filter)**: 134 · **Unique instruments**: 134 (+4 more column(s) in the artifact table)
 - **Region**: `eu-gr` · **Venues in file**: ATHEX · **Universe (country filter)**: 128 · **Unique instruments**: 128 (+4 more column(s) in the artifact table)
-- **Region**: total · **Universe (country filter)**: 18,279 · **Unique instruments**: 12,881 (+4 more column(s) in the artifact table)
+- **Region**: total · **Universe (country filter)**: 18,279 · **Unique instruments**: 12,881 · **Written**: 4,467 (+2 more column(s) in the artifact table)
 
 - `Universe` is every instrument the source returns for that country's own listings; `Unique instruments` collapses instruments quoted on several venues of the same market down to one row;
 - `Written` applies the per-region USD market-cap floor and volume gate. `Off-official rows` counts written rows on a secondary venue of the same market (Nagoya/Sapporo for Japan, NEO/CSE for Canada).

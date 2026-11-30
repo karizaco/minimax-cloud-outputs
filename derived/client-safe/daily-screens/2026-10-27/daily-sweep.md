@@ -104,7 +104,7 @@ The prefilter is the skill's step-1 shibui gate, reproduced exactly. Every scree
 - **Rank**: 3 · **ETF**: XLK · **Sector**: Electronic Technology · **Perf 1M**: −3.09% (+5 more column(s) in the artifact table)
 - **Rank**: 4 · **ETF**: XLP · **Sector**: Consumer Defensive · **Perf 1M**: +7.05% (+5 more column(s) in the artifact table)
 - **Rank**: 5 · **ETF**: XLF · **Sector**: Financial · **Perf 1M**: +2.30% (+5 more column(s) in the artifact table)
-- **Rank**: … (+5 more column(s) in the artifact table)
+- **Rank**: …
 - **Rank**: 10 · **ETF**: XLI · **Sector**: Industrial · **Perf 1M**: −0.95% (+5 more column(s) in the artifact table)
 - **Rank**: 11 · **ETF**: XLC · **Sector**: Communication Services · **Perf 1M**: −8.71% (+5 more column(s) in the artifact table)
 

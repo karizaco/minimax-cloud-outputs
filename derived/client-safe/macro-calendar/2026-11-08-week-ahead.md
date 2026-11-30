@@ -35,35 +35,35 @@
 **Monday, November 9**
 
 - **Time**: 8:40 AM · **Event**: Fed Bowman — Board of Governors, voter — Discussion, "Community Banking", Mutual Board Summit Conference, Boston MA · **Tier**: 2
-- **Prior**: — (+2 more column(s) in the artifact table)
+- **Prior**: — (+1 more column(s) in the artifact table)
 - **Time**: 10:00 AM · **Event**: Wholesale Inventories & Sales (Sep final) · **Tier**: 2 · **Prior**: +0.5% (+2 more column(s) in the artifact table)
-- **Time**: 10:00 AM · **Event**: CB Employment Trends Index (Oct) · **Tier**: 3 · **Prior**: 107.56 (+2 more column(s) in the artifact table)
-- **Time**: 10:00 AM · **Event**: Atlanta Fed GDPNow (Q4) · **Tier**: 3 · **Prior**: 3.4% (+2 more column(s) in the artifact table)
-- **Time**: 10:20 AM · **Event**: NY Fed Bill Purchases, 1–4 months · **Tier**: 3 · **Prior**: $3.653bn (+2 more column(s) in the artifact table)
-- **Time**: 10:30 AM · **Event**: Dallas Fed Banking Conditions Survey · **Tier**: 3 · **Prior**: — (+2 more column(s) in the artifact table)
+- **Time**: 10:00 AM · **Event**: CB Employment Trends Index (Oct) · **Tier**: 3 · **Prior**: 107.56 (+1 more column(s) in the artifact table)
+- **Time**: 10:00 AM · **Event**: Atlanta Fed GDPNow (Q4) · **Tier**: 3 · **Prior**: 3.4% (+1 more column(s) in the artifact table)
+- **Time**: 10:20 AM · **Event**: NY Fed Bill Purchases, 1–4 months · **Tier**: 3 · **Prior**: $3.653bn (+1 more column(s) in the artifact table)
+- **Time**: 10:30 AM · **Event**: Dallas Fed Banking Conditions Survey · **Tier**: 3 · **Prior**: — (+1 more column(s) in the artifact table)
 - **Time**: 11:00 AM · **Event**: NY Fed Survey of Consumer Expectations (Oct) · **Tier**: 3 · **Prior**: 1-yr infl. exp. 3.9% (+2 more column(s) in the artifact table)
 - **Time**: 11:30 AM · **Event**: 6-Week, 13-Week and 26-Week Bill auctions · **Tier**: 3 · **Prior**: — (+2 more column(s) in the artifact table)
-- **Time**: 12:15 PM · **Event**: Fed Barkin — Richmond Fed, non-voter · **Tier**: 2 · **Prior**: — (+2 more column(s) in the artifact table)
+- **Time**: 12:15 PM · **Event**: Fed Barkin — Richmond Fed, non-voter · **Tier**: 2 · **Prior**: — (+1 more column(s) in the artifact table)
 - **Time**: 1:00 PM · **Event**: 3-Year note auction — $58bn · **Tier**: 2 · **Prior**: — (+2 more column(s) in the artifact table)
 
 **Tuesday, November 10**
 
 - **Time**: 4:00 AM · **Event**: Fed Waller — Board of Governors, voter — Speech, "Economic Outlook", Bank of England and its Watchers Conference, London · **Tier**: 2
 - **Prior**: — (+2 more column(s) in the artifact table)
-- **Time**: 6:00 AM · **Event**: NFIB Small Business Optimism (Oct) · **Tier**: 3 · **Prior**: 97.9 (+2 more column(s) in the artifact table)
+- **Time**: 6:00 AM · **Event**: NFIB Small Business Optimism (Oct) · **Tier**: 3 · **Prior**: 97.9 (+1 more column(s) in the artifact table)
 - **Time**: 8:30 AM · **Event**: CPI (Oct) · **Tier**: 1 · **Prior**: +0.6% m/m, 3.7% y/y (+2 more column(s) in the artifact table)
 - **Time**: 8:30 AM · **Event**: Core CPI (Oct) · **Tier**: 1 · **Prior**: +0.3% m/m, 2.6% y/y (+2 more column(s) in the artifact table)
 - **Time**: 8:30 AM · **Event**: Real earnings (Oct, with CPI) · **Tier**: 3 · **Prior**: — (+2 more column(s) in the artifact table)
 - **Time**: 9:35 AM · **Event**: Fed Logan — Dallas Fed, voter — opening remarks, "Energy and the Economy" (Houston, hosted with Kansas City) · **Tier**: 2
-- **Prior**: — (+2 more column(s) in the artifact table)
-- **Time**: 10:50 AM · **Event**: Fed Logan — morning keynote, same conference · **Tier**: 2 · **Prior**: — (+2 more column(s) in the artifact table)
+- **Prior**: — (+1 more column(s) in the artifact table)
+- **Time**: 10:50 AM · **Event**: Fed Logan — morning keynote, same conference · **Tier**: 2 · **Prior**: — (+1 more column(s) in the artifact table)
 - **Time**: 12:00 PM · **Event**: USDA WASDE (Nov) + World Agricultural Production · **Tier**: 3 · **Prior**: — (+2 more column(s) in the artifact table)
 - **Time**: 1:00 PM · **Event**: 10-Year note auction — $42bn · **Tier**: 2 · **Prior**: — (+2 more column(s) in the artifact table)
-- **Time**: 1:30 PM · **Event**: Fed Schmid — Kansas City Fed, non-voter — luncheon keynote, Houston · **Tier**: 2 · **Prior**: — (+2 more column(s) in the artifact table)
+- **Time**: 1:30 PM · **Event**: Fed Schmid — Kansas City Fed, non-voter — luncheon keynote, Houston · **Tier**: 2 · **Prior**: — (+1 more column(s) in the artifact table)
 - **Time**: 3:30 PM · **Event**: Fed Bowman — Board, voter — Speech, "Economic Outlook", C. Peter McColough Series, Washington DC · **Tier**: 2
 - **Prior**: — (+2 more column(s) in the artifact table)
-- **Time**: 4:30 PM · **Event**: API crude oil inventories · **Tier**: 3 · **Prior**: — (+2 more column(s) in the artifact table)
-- **Time**: 6:30 PM · **Event**: Fed Bowman — Board, voter — "Economic Outlook" (virtual) · **Tier**: 2 · **Prior**: — (+2 more column(s) in the artifact table)
+- **Time**: 4:30 PM · **Event**: API crude oil inventories · **Tier**: 3 · **Prior**: — (+1 more column(s) in the artifact table)
+- **Time**: 6:30 PM · **Event**: Fed Bowman — Board, voter — "Economic Outlook" (virtual) · **Tier**: 2 · **Prior**: — (+1 more column(s) in the artifact table)
 - **Time**: 6:30 PM · **Event**: Fed Paulson — Philadelphia Fed, voter · **Tier**: 2 · **Prior**: — (+2 more column(s) in the artifact table)
 
 **Wednesday, November 11 — Veterans Day**
@@ -72,43 +72,43 @@
 - **Time**: — · **Event**: Fed statistical releases due Wed move to Thu Nov 12 · **Tier**: — · **Prior**: — (+2 more column(s) in the artifact table)
 - **Time**: — · **Event**: EIA Weekly Petroleum Status moves to Thu Nov 12, 12:00 PM ET (week ending Nov 6) · **Tier**: 3
 - **Prior**: — (+2 more column(s) in the artifact table)
-- **Time**: 7:00 AM · **Event**: MBA mortgage applications · **Tier**: 3 · **Prior**: — (+2 more column(s) in the artifact table)
+- **Time**: 7:00 AM · **Event**: MBA mortgage applications · **Tier**: 3 · **Prior**: — (+1 more column(s) in the artifact table)
 
 *No Fed speakers scheduled Wednesday, and no US data releases of consequence.*
 
 **Thursday, November 12**
 
 - **Time**: 8:30 AM · **Event**: Initial Jobless Claims (wk of Nov 7) · **Tier**: 2 · **Prior**: 189K (+2 more column(s) in the artifact table)
-- **Time**: 8:30 AM · **Event**: Continuing Jobless Claims · **Tier**: 2 · **Prior**: 1,718K (+2 more column(s) in the artifact table)
-- **Time**: 8:30 AM · **Event**: Jobless Claims, 4-week average · **Tier**: 3 · **Prior**: 194.75K (+2 more column(s) in the artifact table)
-- **Time**: 9:00 AM · **Event**: Fed Hammack — Cleveland Fed, voter · **Tier**: 2 · **Prior**: — (+2 more column(s) in the artifact table)
+- **Time**: 8:30 AM · **Event**: Continuing Jobless Claims · **Tier**: 2 · **Prior**: 1,718K (+1 more column(s) in the artifact table)
+- **Time**: 8:30 AM · **Event**: Jobless Claims, 4-week average · **Tier**: 3 · **Prior**: 194.75K (+1 more column(s) in the artifact table)
+- **Time**: 9:00 AM · **Event**: Fed Hammack — Cleveland Fed, voter · **Tier**: 2 · **Prior**: — (+1 more column(s) in the artifact table)
 - **Time**: 10:00 AM · **Event**: Existing Home Sales (Oct) · **Tier**: 2 · **Prior**: 3.99M (+1.5% m/m) (+2 more column(s) in the artifact table)
 - **Time**: 10:00 AM · **Event**: Fed Barr — Board of Governors, voter — Speech, "Artificial Intelligence and Inequality" · **Tier**: 2
-- **Prior**: — (+2 more column(s) in the artifact table)
+- **Prior**: — (+1 more column(s) in the artifact table)
 - **Time**: 11:30 AM · **Event**: 4-Week, 8-Week and 17-Week Bill auctions · **Tier**: 3 · **Prior**: — (+2 more column(s) in the artifact table)
-- **Time**: 11:30 AM · **Event**: Fed Goolsbee — Chicago Fed, non-voter · **Tier**: 2 · **Prior**: — (+2 more column(s) in the artifact table)
+- **Time**: 11:30 AM · **Event**: Fed Goolsbee — Chicago Fed, non-voter · **Tier**: 2 · **Prior**: — (+1 more column(s) in the artifact table)
 - **Time**: 12:00 PM · **Event**: EIA Weekly Petroleum Status (moved from Wed) · **Tier**: 3 · **Prior**: — (+2 more column(s) in the artifact table)
 - **Time**: 1:00 PM · **Event**: 30-Year bond auction — $25bn · **Tier**: 2 · **Prior**: — (+2 more column(s) in the artifact table)
-- **Time**: 1:10 PM · **Event**: Fed Daly — San Francisco Fed, non-voter · **Tier**: 2 · **Prior**: — (+2 more column(s) in the artifact table)
-- **Time**: 2:00 PM · **Event**: Monthly Federal Budget (Oct) · **Tier**: 3 · **Prior**: −$284bn (Oct 2025) (+2 more column(s) in the artifact table)
-- **Time**: 4:30 PM · **Event**: H.4.1 — Factors Affecting Reserve Balances (Fed) · **Tier**: 3 · **Prior**: — (+2 more column(s) in the artifact table)
-- **Time**: 6:30 PM · **Event**: Fed Williams — New York Fed, voter · **Tier**: 2 · **Prior**: — (+2 more column(s) in the artifact table)
+- **Time**: 1:10 PM · **Event**: Fed Daly — San Francisco Fed, non-voter · **Tier**: 2 · **Prior**: — (+1 more column(s) in the artifact table)
+- **Time**: 2:00 PM · **Event**: Monthly Federal Budget (Oct) · **Tier**: 3 · **Prior**: −$284bn (Oct 2025) (+1 more column(s) in the artifact table)
+- **Time**: 4:30 PM · **Event**: H.4.1 — Factors Affecting Reserve Balances (Fed) · **Tier**: 3 · **Prior**: — (+1 more column(s) in the artifact table)
+- **Time**: 6:30 PM · **Event**: Fed Williams — New York Fed, voter · **Tier**: 2 · **Prior**: — (+1 more column(s) in the artifact table)
 
 **Friday, November 13**
 
 - **Time**: 8:30 AM · **Event**: PPI (Oct) · **Tier**: 1 · **Prior**: +1.3% m/m, 6.3% y/y (+2 more column(s) in the artifact table)
 - **Time**: 8:30 AM · **Event**: Core PPI (Oct) · **Tier**: 1 · **Prior**: +0.7% m/m, 5.0% y/y (+2 more column(s) in the artifact table)
-- **Time**: 8:30 AM · **Event**: PPI ex food, energy & trade (Oct) · **Tier**: 2 · **Prior**: +0.5% m/m (+2 more column(s) in the artifact table)
+- **Time**: 8:30 AM · **Event**: PPI ex food, energy & trade (Oct) · **Tier**: 2 · **Prior**: +0.5% m/m (+1 more column(s) in the artifact table)
 - **Time**: 9:40 AM · **Event**: Fed Logan — Dallas Fed, voter — opening remarks, Bank Funding Conference (hosted with Boston) · **Tier**: 2
 - **Prior**: — (+2 more column(s) in the artifact table)
 - **Time**: 10:00 AM · **Event**: Fed Collins — Boston Fed, voter (unattributed remarks) · **Tier**: 2 · **Prior**: — (+2 more column(s) in the artifact table)
 - **Time**: 10:50 AM · **Event**: Fed Bowman — Board, voter — Discussion, "Supervision and Regulation", Connecticut Bankers Association (virtual) · **Tier**: 2
-- **Prior**: — (+2 more column(s) in the artifact table)
+- **Prior**: — (+1 more column(s) in the artifact table)
 - **Time**: 12:00 PM · **Event**: Fed Daly — San Francisco Fed, non-voter — moderated discussion, UNLV CBER Forecast Event, Las Vegas · **Tier**: 2
-- **Prior**: — (+2 more column(s) in the artifact table)
-- **Time**: 4:15 PM · **Event**: H.8 / H.15 (Fed statistical releases) · **Tier**: 3 · **Prior**: — (+2 more column(s) in the artifact table)
+- **Prior**: — (+1 more column(s) in the artifact table)
+- **Time**: 4:15 PM · **Event**: H.8 / H.15 (Fed statistical releases) · **Tier**: 3 · **Prior**: — (+1 more column(s) in the artifact table)
 - **Time**: 7:00 PM · **Event**: Fed Jefferson — Vice Chair, Board of Governors, voter — Speech, "New Technology, Old Questions", UCSD Economics Roundtable, La Jolla CA · **Tier**: 2
-- **Prior**: — (+2 more column(s) in the artifact table)
+- **Prior**: — (+1 more column(s) in the artifact table)
 
 **Saturday / Sunday, November 14–15**
 
@@ -123,20 +123,20 @@ Nothing scheduled. Next release is import/export prices and retail sales on Tue 
 - Every Board-governor slot reconciles exactly across the Fed calendar and the converted U.S. Bank roster, and every regional-president slot reconciles across at least two independent sources.
 
 - **Date**: Mon Nov 9 · **Time (ET)**: 8:40 AM · **Speaker**: Michelle Bowman · **Role**: Board of Governors, voter (+1 more column(s) in the artifact table)
-- **Date**: Mon Nov 9 · **Time (ET)**: 10:00 AM · **Speaker**: Austan Goolsbee · **Role**: Chicago Fed, non-voter (+1 more column(s) in the artifact table)
-- **Date**: Mon Nov 9 · **Time (ET)**: 12:15 PM · **Speaker**: Thomas Barkin · **Role**: Richmond Fed, non-voter (+1 more column(s) in the artifact table)
+- **Date**: Mon Nov 9 · **Time (ET)**: 10:00 AM · **Speaker**: Austan Goolsbee · **Role**: Chicago Fed, non-voter
+- **Date**: Mon Nov 9 · **Time (ET)**: 12:15 PM · **Speaker**: Thomas Barkin · **Role**: Richmond Fed, non-voter
 - **Date**: Tue Nov 10 · **Time (ET)**: 4:00 AM · **Speaker**: Christopher Waller · **Role**: Board of Governors, voter (+1 more column(s) in the artifact table)
 - **Date**: Tue Nov 10 · **Time (ET)**: 9:35 AM · **Speaker**: Lorie Logan · **Role**: Dallas Fed, voter (+1 more column(s) in the artifact table)
 - **Date**: Tue Nov 10 · **Time (ET)**: 10:50 AM · **Speaker**: Lorie Logan · **Role**: Dallas Fed, voter (+1 more column(s) in the artifact table)
 - **Date**: Tue Nov 10 · **Time (ET)**: 1:30 PM · **Speaker**: Jeffrey Schmid · **Role**: Kansas City Fed, non-voter (+1 more column(s) in the artifact table)
 - **Date**: Tue Nov 10 · **Time (ET)**: 3:30 PM · **Speaker**: Michelle Bowman · **Role**: Board of Governors, voter (+1 more column(s) in the artifact table)
 - **Date**: Tue Nov 10 · **Time (ET)**: 6:30 PM · **Speaker**: Michelle Bowman · **Role**: Board of Governors, voter (+1 more column(s) in the artifact table)
-- **Date**: Tue Nov 10 · **Time (ET)**: 6:30 PM · **Speaker**: Anna Paulson · **Role**: Philadelphia Fed, voter (+1 more column(s) in the artifact table)
-- **Date**: Thu Nov 12 · **Time (ET)**: 9:00 AM · **Speaker**: Beth Hammack · **Role**: Cleveland Fed, voter (+1 more column(s) in the artifact table)
+- **Date**: Tue Nov 10 · **Time (ET)**: 6:30 PM · **Speaker**: Anna Paulson · **Role**: Philadelphia Fed, voter
+- **Date**: Thu Nov 12 · **Time (ET)**: 9:00 AM · **Speaker**: Beth Hammack · **Role**: Cleveland Fed, voter
 - **Date**: Thu Nov 12 · **Time (ET)**: 10:00 AM · **Speaker**: Michael Barr · **Role**: Board of Governors, voter (+1 more column(s) in the artifact table)
-- **Date**: Thu Nov 12 · **Time (ET)**: 11:30 AM · **Speaker**: Austan Goolsbee · **Role**: Chicago Fed, non-voter (+1 more column(s) in the artifact table)
-- **Date**: Thu Nov 12 · **Time (ET)**: 1:10 PM · **Speaker**: Mary Daly · **Role**: San Francisco Fed, non-voter (+1 more column(s) in the artifact table)
-- **Date**: Thu Nov 12 · **Time (ET)**: 6:30 PM · **Speaker**: John Williams · **Role**: New York Fed, voter (+1 more column(s) in the artifact table)
+- **Date**: Thu Nov 12 · **Time (ET)**: 11:30 AM · **Speaker**: Austan Goolsbee · **Role**: Chicago Fed, non-voter
+- **Date**: Thu Nov 12 · **Time (ET)**: 1:10 PM · **Speaker**: Mary Daly · **Role**: San Francisco Fed, non-voter
+- **Date**: Thu Nov 12 · **Time (ET)**: 6:30 PM · **Speaker**: John Williams · **Role**: New York Fed, voter
 - **Date**: Fri Nov 13 · **Time (ET)**: 9:40 AM · **Speaker**: Lorie Logan · **Role**: Dallas Fed, voter (+1 more column(s) in the artifact table)
 - **Date**: Fri Nov 13 · **Time (ET)**: 10:00 AM · **Speaker**: Susan Collins · **Role**: Boston Fed, voter (+1 more column(s) in the artifact table)
 - **Date**: Fri Nov 13 · **Time (ET)**: 10:50 AM · **Speaker**: Michelle Bowman · **Role**: Board of Governors, voter (+1 more column(s) in the artifact table)

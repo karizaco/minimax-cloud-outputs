@@ -3,10 +3,9 @@
 
 - **Provenance.** Source: the operator's private trading journal (2,967 rows, entries 2010-05-11 → 2026-10-26), enriched upstream with daily price history. Built: 2026-11-30 by `scripts/build_journal_view.py`. Screen verdicts measured on shibui session **2026-11-27**.
 - The private input is not published; the `comment` column was emptied before publication (76 rows).
-- **Which branch definitions the verdicts use.** The eight branches on `main`, with three changes:
-- the Anticipation coil re-specified, and two branches added that are **proposed and not yet on `main`** — `L_stockbee_dep` and `D_qullamaggie_ep_smallmid`.
-- So seven of the ten evaluated branches are shipped as they stand, and three are the proposed definitions from the finding recorded in the migration repo on 2026-11-30.
-- The seven shipped branches' verdicts are the ones to read as measuring today's suite; the other three will move again when the finding lands.
+- **Which branch definitions the verdicts use.** The ten branches on `main`. Seven shipped as they stood, plus three that changed on **2026-11-30** and are now on `main`:
+- the Anticipation coil re-specified as an eight-leg contraction, and two branches added — `U_stockbee_dep` (the delayed entry point) and `D2_qullamaggie_ep_smallmid` (the small/mid-cap tier of the gap-up screen).
+- So **every row in this file measures a branch that ships today**. The finding, and the landing, are recorded in the migration repo's improvement record of 2026-11-30.
 
 **Summary**
 
@@ -53,23 +52,22 @@ Enriched rows only: 1,578 US and 1,006 international.
 - **branch**: `C_qullamaggie_rs` · **status**: shipped · **international**: 27 · **%**: 2.7% (+2 more column(s) in the artifact table)
 - **branch**: `E_qullamaggie_5d_gainers` · **status**: shipped · **international**: 7 · **%**: 0.7% (+2 more column(s) in the artifact table)
 - **branch**: `D_qullamaggie_ep` · **status**: shipped · **international**: 3 · **%**: 0.3% (+2 more column(s) in the artifact table)
-- **branch**: `L_stockbee_dep` · **status**: proposed · **international**: 104 · **%**: 10.3% (+2 more column(s) in the artifact table)
-- **branch**: `D_qullamaggie_ep_smallmid` · **status**: proposed · **international**: 13 · **%**: 1.3% (+2 more column(s) in the artifact table)
-- **branch**: `K_stockbee_anticipation` · **status**: re-specified · **international**: 1 · **%**: 0.1% (+2 more column(s) in the artifact table)
-- **branch**: any shipped branch · **international**: 362 · **%**: 36.0% (+2 more column(s) in the artifact table)
-- **branch**: any branch, proposed included · **international**: 373 · **%**: 37.1% (+2 more column(s) in the artifact table)
+- **branch**: `U_stockbee_dep` · **status**: shipped 2026-11-30 · **international**: 104 · **%**: 10.3% (+2 more column(s) in the artifact table)
+- **branch**: `D_qullamaggie_ep_smallmid` · **status**: shipped 2026-11-30 · **international**: 13 · **%**: 1.3% (+2 more column(s) in the artifact table)
+- **branch**: `K_stockbee_anticipation` · **status**: re-specified 2026-11-30 · **international**: 1 · **%**: 0.1% (+2 more column(s) in the artifact table)
+- **branch**: any branch · **international**: 373 · **%**: 37.1% · **US**: 1,074 (+1 more column(s) in the artifact table)
 
 - `G_peoplewish` is not in this table and is not a miss: it reads shibui's ownership and IPO tables, and a price history cannot express it.
+- `F_qullamaggie_5d_losers` is not in it either because it matches nothing in this journal — a 5-day loser is the opposite of what this book holds.
 - The international denominators carry no market-cap gate, because shibui holds no market cap for the off-US venues;
 - the US figures are gated at $300M, and without that gate the US rate is 81.1%.
 
 - The branch names are the fleet's own published vocabulary, and the matching is computed from the same daily bars the branch SQL reads.
 - It is not a simulation of a past fire: a screen that fired on 2026-11-27 would have published a different set from the same data.
 
-- Three of the ten rows above are the **proposed** definitions, not the ones on `main`: `K_stockbee_anticipation` is the re-specified coil, and `L_stockbee_dep` and `D_qullamaggie_ep_smallmid` do not exist on `main` yet.
-- Their rows will move when that finding lands; the other seven measure today's suite as it stands. The headline barely moves with them —
-- only 11 rows on each side are matched by a proposed branch and nothing else —
-- so the coverage gap is a property of the shipped suite rather than of the proposal.
+- Every row above measures a branch that ships today. Three of them changed on 2026-11-30 — the coil was re-specified and two branches were added —
+- and the coverage numbers barely moved:
+- only 11 rows on each side are matched by one of the three and nothing else, so the gap between the international and US rates is a property of the suite itself, not of those changes.
 
 **Why the international gap is not only the dollar floor**
 
@@ -152,9 +150,8 @@ Joining `derived/setup-journal.csv` would turn description into measurement. It 
 - all 2,584 enriched rows reproduce their own stored verdict, with no mismatches.
 
 - **Screen definitions:
-- seven shipped, three proposed.** The coverage table above uses the eight branches on `main` with the Anticipation coil re-specified, plus two proposed branches that are not on `main` yet.
-- The seven shipped branches' rows measure today's suite; the coil row and the two proposed-branch rows will move when the finding lands.
-- That finding is recorded in the migration repo's improvement record of 2026-11-30.
+- all ten are shipped.** The coverage table above measures the branches on `main` as they stand after 2026-11-30, when the Anticipation coil was re-specified as an eight-leg contraction and two branches were added:
+- `U_stockbee_dep` (the delayed entry point) and `D_qullamaggie_ep_smallmid` (the small/mid-cap tier of the gap-up screen). The finding and the landing are both recorded in the migration repo's improvement record of 2026-11-30.
 
 **Source health**
 

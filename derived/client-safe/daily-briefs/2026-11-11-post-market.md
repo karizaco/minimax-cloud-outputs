@@ -163,7 +163,7 @@ Cap-weighted sector returns, one row per `cap_source_symbol`, carrier rows dropp
 - **Sector**: Information Technology · **Cap-weighted %**: +2.94 · **Median name %**: +2.18 · **Sector ETF**: XLK (+2 more column(s) in the artifact table)
 - **Sector**: Energy · **Cap-weighted %**: +1.91 · **Median name %**: +2.34 · **Sector ETF**: XLE (+2 more column(s) in the artifact table)
 - **Sector**: Communication Services · **Cap-weighted %**: +0.98 · **Median name %**: +1.10 · **Sector ETF**: XLC (+2 more column(s) in the artifact table)
-- **Sector**: … (+2 more column(s) in the artifact table)
+- **Sector**: …
 - **Sector**: Health Care · **Cap-weighted %**: +0.20 · **Median name %**: +0.54 · **Sector ETF**: XLV (+2 more column(s) in the artifact table)
 - **Sector**: Real Estate · **Cap-weighted %**: -0.03 · **Median name %**: -0.24 · **Sector ETF**: XLRE (+2 more column(s) in the artifact table)
 - **Sector**: Consumer Discretionary · **Cap-weighted %**: -0.15 · **Median name %**: -0.04 · **Sector ETF**: XLY (+2 more column(s) in the artifact table)

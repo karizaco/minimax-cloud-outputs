@@ -198,7 +198,7 @@ Cap-weighted on the de-duplicated universe, ranked, with the sector ETF cross-ch
 - **Rank**: 1 · **Sector**: Energy · **Cap-weighted %**: +0.46% · **Median %**: +0.04% (+4 more column(s) in the artifact table)
 - **Rank**: 2 · **Sector**: Consumer Discretionary · **Cap-weighted %**: +0.34% · **Median %**: -0.95% (+4 more column(s) in the artifact table)
 - **Rank**: 3 · **Sector**: Financials · **Cap-weighted %**: +0.28% · **Median %**: -0.28% (+4 more column(s) in the artifact table)
-- **Rank**: ... (+4 more column(s) in the artifact table)
+- **Rank**: ...
 - **Rank**: 9 · **Sector**: Utilities · **Cap-weighted %**: -0.24% · **Median %**: -0.09% (+4 more column(s) in the artifact table)
 - **Rank**: 10 · **Sector**: Materials · **Cap-weighted %**: -1.06% · **Median %**: -1.12% (+4 more column(s) in the artifact table)
 - **Rank**: 11 · **Sector**: Information Technology · **Cap-weighted %**: -1.31% · **Median %**: -0.73% (+4 more column(s) in the artifact table)

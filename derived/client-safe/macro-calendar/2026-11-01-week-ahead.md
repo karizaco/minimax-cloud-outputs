@@ -29,60 +29,60 @@
 
 **Monday, November 2**
 
-- **Time**: 9:45 AM · **Event**: S&P Global US Manufacturing PMI (final, Oct) · **Tier**: 3 · **Prior**: 57.2 (flash) (+2 more column(s) in the artifact table)
+- **Time**: 9:45 AM · **Event**: S&P Global US Manufacturing PMI (final, Oct) · **Tier**: 3 · **Prior**: 57.2 (flash) (+1 more column(s) in the artifact table)
 - **Time**: 10:00 AM · **Event**: ISM Manufacturing PMI (Oct) · **Tier**: 2 · **Prior**: 54.7 (+2 more column(s) in the artifact table)
 - **Time**: 10:00 AM · **Event**: ISM Mfg — prices paid (Oct) · **Tier**: 2 · **Prior**: 77.9 (+2 more column(s) in the artifact table)
-- **Time**: 10:00 AM · **Event**: Construction Spending (Sep) · **Tier**: 3 · **Prior**: 0.9% (+2 more column(s) in the artifact table)
-- **Time**: 11:00 AM · **Event**: Atlanta Fed GDPNow (Q4) · **Tier**: 3 · **Prior**: 3.2% (+2 more column(s) in the artifact table)
+- **Time**: 10:00 AM · **Event**: Construction Spending (Sep) · **Tier**: 3 · **Prior**: 0.9% (+1 more column(s) in the artifact table)
+- **Time**: 11:00 AM · **Event**: Atlanta Fed GDPNow (Q4) · **Tier**: 3 · **Prior**: 3.2% (+1 more column(s) in the artifact table)
 - **Time**: 11:15 AM · **Event**: Fed Goolsbee — Chicago Fed, non-voter · **Tier**: 2 · **Prior**: — (+2 more column(s) in the artifact table)
 - **Time**: 11:30 AM · **Event**: 3-Month Bill auction (prev 4.014%) · **Tier**: 3 · **Prior**: 4.014% (+2 more column(s) in the artifact table)
 - **Time**: 11:30 AM · **Event**: 6-Month Bill auction (prev 4.210%) · **Tier**: 3 · **Prior**: 4.210% (+2 more column(s) in the artifact table)
-- **Time**: 2:00 PM · **Event**: Senior Loan Officer Survey (SLOOS) · **Tier**: 3 · **Prior**: — (+2 more column(s) in the artifact table)
+- **Time**: 2:00 PM · **Event**: Senior Loan Officer Survey (SLOOS) · **Tier**: 3 · **Prior**: — (+1 more column(s) in the artifact table)
 - **Time**: 3:00 PM · **Event**: Treasury Q4 financing estimates (pre-refunding) · **Tier**: 2 · **Prior**: — (+2 more column(s) in the artifact table)
-- **Time**: 4:00 PM · **Event**: NY Fed Consumer Inflation Expectations (Oct) · **Tier**: 3 · **Prior**: 3.9% (+2 more column(s) in the artifact table)
+- **Time**: 4:00 PM · **Event**: NY Fed Consumer Inflation Expectations (Oct) · **Tier**: 3 · **Prior**: 3.9% (+1 more column(s) in the artifact table)
 
 **Tuesday, November 3**
 
 - **Time**: — · **Event**: US midterm elections (all 435 House seats, 1/3 of Senate) · **Tier**: — · **Prior**: — (+2 more column(s) in the artifact table)
 - **Time**: 10:00 AM · **Event**: JOLTS job openings (Sep) · **Tier**: 2 · **Prior**: 7.079M (Aug) (+2 more column(s) in the artifact table)
 - **Time**: 10:00 AM · **Event**: Factory Orders (Sep) · **Tier**: 3 · **Prior**: 1.1% (+2 more column(s) in the artifact table)
-- **Time**: 11:00 AM · **Event**: NFIB Business Optimism (Oct) · **Tier**: 3 · **Prior**: 97.9 (+2 more column(s) in the artifact table)
-- **Time**: 11:30 AM · **Event**: 6-Week Bill auction · **Tier**: 3 · **Prior**: 3.950% (+2 more column(s) in the artifact table)
-- **Time**: — · **Event**: RBA rate decision (context only, out of scope) · **Tier**: — · **Prior**: — (+2 more column(s) in the artifact table)
+- **Time**: 11:00 AM · **Event**: NFIB Business Optimism (Oct) · **Tier**: 3 · **Prior**: 97.9 (+1 more column(s) in the artifact table)
+- **Time**: 11:30 AM · **Event**: 6-Week Bill auction · **Tier**: 3 · **Prior**: 3.950% (+1 more column(s) in the artifact table)
+- **Time**: — · **Event**: RBA rate decision (context only, out of scope) · **Tier**: — · **Prior**: — (+1 more column(s) in the artifact table)
 
 **Wednesday, November 4**
 
-- **Time**: 8:15 AM · **Event**: ADP National Employment (Oct) · **Tier**: 3 · **Prior**: 90K (+2 more column(s) in the artifact table)
+- **Time**: 8:15 AM · **Event**: ADP National Employment (Oct) · **Tier**: 3 · **Prior**: 90K (+1 more column(s) in the artifact table)
 - **Time**: 8:30 AM · **Event**: Treasury Quarterly Refunding Statement (QRA) · **Tier**: 2 · **Prior**: — (+2 more column(s) in the artifact table)
-- **Time**: 8:30 AM · **Event**: Trade Balance (Sep) · **Tier**: 3 · **Prior**: −$105.6B (+2 more column(s) in the artifact table)
-- **Time**: 9:45 AM · **Event**: S&P Global US Services PMI (final, Oct) · **Tier**: 3 · **Prior**: 57.9 (flash) (+2 more column(s) in the artifact table)
+- **Time**: 8:30 AM · **Event**: Trade Balance (Sep) · **Tier**: 3 · **Prior**: −$105.6B (+1 more column(s) in the artifact table)
+- **Time**: 9:45 AM · **Event**: S&P Global US Services PMI (final, Oct) · **Tier**: 3 · **Prior**: 57.9 (flash) (+1 more column(s) in the artifact table)
 - **Time**: 10:00 AM · **Event**: ISM Services PMI (Oct) · **Tier**: 2 · **Prior**: 54.9 (+2 more column(s) in the artifact table)
-- **Time**: 10:30 AM · **Event**: EIA crude stocks · **Tier**: 3 · **Prior**: — (+2 more column(s) in the artifact table)
+- **Time**: 10:30 AM · **Event**: EIA crude stocks · **Tier**: 3 · **Prior**: — (+1 more column(s) in the artifact table)
 
 *No Fed speakers scheduled Wednesday.*
 
 **Thursday, November 5**
 
 - **Time**: 8:30 AM · **Event**: Initial Jobless Claims (wk of Oct 31) · **Tier**: 2 · **Prior**: 194K (+2 more column(s) in the artifact table)
-- **Time**: 8:30 AM · **Event**: Continuing Jobless Claims · **Tier**: 2 · **Prior**: 1,701K (+2 more column(s) in the artifact table)
+- **Time**: 8:30 AM · **Event**: Continuing Jobless Claims · **Tier**: 2 · **Prior**: 1,701K (+1 more column(s) in the artifact table)
 - **Time**: 8:30 AM · **Event**: Productivity & Costs, Q3 prelim · **Tier**: 2 · **Prior**: 1.4% q/q (+2 more column(s) in the artifact table)
-- **Time**: 8:50 AM · **Event**: Fed Hammack — Cleveland, voter (dissented for a hike on Oct 28) · **Tier**: 2 · **Prior**: — (+2 more column(s) in the artifact table)
-- **Time**: 9:10 AM · **Event**: Fed Barkin — Richmond, non-voter · **Tier**: 2 · **Prior**: — (+2 more column(s) in the artifact table)
+- **Time**: 8:50 AM · **Event**: Fed Hammack — Cleveland, voter (dissented for a hike on Oct 28) · **Tier**: 2 · **Prior**: — (+1 more column(s) in the artifact table)
+- **Time**: 9:10 AM · **Event**: Fed Barkin — Richmond, non-voter · **Tier**: 2 · **Prior**: — (+1 more column(s) in the artifact table)
 - **Time**: 11:30 AM · **Event**: 8-Week Bill auction · **Tier**: 3 · **Prior**: 4.020% (+2 more column(s) in the artifact table)
 - **Time**: 7:00 PM · **Event**: Fed Logan — Dallas, voter (called for two more hikes) · **Tier**: 2 · **Prior**: — (+2 more column(s) in the artifact table)
-- **Time**: — · **Event**: BoE rate decision (context only, out of scope) · **Tier**: — · **Prior**: — (+2 more column(s) in the artifact table)
+- **Time**: — · **Event**: BoE rate decision (context only, out of scope) · **Tier**: — · **Prior**: — (+1 more column(s) in the artifact table)
 
 **Friday, November 6**
 
-- **Time**: 4:30 AM · **Event**: Fed Williams — New York, voter · **Tier**: 2 · **Prior**: — (+2 more column(s) in the artifact table)
+- **Time**: 4:30 AM · **Event**: Fed Williams — New York, voter · **Tier**: 2 · **Prior**: — (+1 more column(s) in the artifact table)
 - **Time**: 8:30 AM · **Event**: Nonfarm Payrolls (Oct) · **Tier**: 1 · **Prior**: +29K (+2 more column(s) in the artifact table)
 - **Time**: 8:30 AM · **Event**: Unemployment Rate (Oct) · **Tier**: 1 · **Prior**: 4.2% (+2 more column(s) in the artifact table)
-- **Time**: 8:30 AM · **Event**: Average Hourly Earnings (Oct) · **Tier**: 1 · **Prior**: +0.1% m/m, 3.0% y/y (+2 more column(s) in the artifact table)
-- **Time**: 8:30 AM · **Event**: Private payrolls · **Tier**: 1 · **Prior**: +46K (+2 more column(s) in the artifact table)
-- **Time**: 8:30 AM · **Event**: U-6 unemployment / participation · **Tier**: 1 · **Prior**: 7.6% / 61.8% (+2 more column(s) in the artifact table)
-- **Time**: 9:10 AM · **Event**: Fed Musalem — St. Louis, non-voter · **Tier**: 2 · **Prior**: — (+2 more column(s) in the artifact table)
+- **Time**: 8:30 AM · **Event**: Average Hourly Earnings (Oct) · **Tier**: 1 · **Prior**: +0.1% m/m, 3.0% y/y (+1 more column(s) in the artifact table)
+- **Time**: 8:30 AM · **Event**: Private payrolls · **Tier**: 1 · **Prior**: +46K (+1 more column(s) in the artifact table)
+- **Time**: 8:30 AM · **Event**: U-6 unemployment / participation · **Tier**: 1 · **Prior**: 7.6% / 61.8% (+1 more column(s) in the artifact table)
+- **Time**: 9:10 AM · **Event**: Fed Musalem — St. Louis, non-voter · **Tier**: 2 · **Prior**: — (+1 more column(s) in the artifact table)
 - **Time**: 10:00 AM · **Event**: U. Michigan Consumer Sentiment, prelim (Nov) · **Tier**: 2 · **Prior**: 48.0 (Oct final) (+2 more column(s) in the artifact table)
-- **Time**: 12:15 PM · **Event**: Fed Bowman — Board of Governors, voter · **Tier**: 2 · **Prior**: — (+2 more column(s) in the artifact table)
+- **Time**: 12:15 PM · **Event**: Fed Bowman — Board of Governors, voter · **Tier**: 2 · **Prior**: — (+1 more column(s) in the artifact table)
 
 **Saturday / Sunday, November 7–8**
 
@@ -97,11 +97,11 @@ Nothing scheduled. Next release is ISM Manufacturing on Mon Nov 9.
 
 - **Date**: Mon Nov 2 · **Time (ET)**: 11:15 AM · **Speaker**: Austan Goolsbee · **Role**: Chicago Fed, non-voter (+1 more column(s) in the artifact table)
 - **Date**: Thu Nov 5 · **Time (ET)**: 8:50 AM · **Speaker**: Beth Hammack · **Role**: Cleveland Fed, voter (+1 more column(s) in the artifact table)
-- **Date**: Thu Nov 5 · **Time (ET)**: 9:10 AM · **Speaker**: Tom Barkin · **Role**: Richmond Fed, non-voter (+1 more column(s) in the artifact table)
+- **Date**: Thu Nov 5 · **Time (ET)**: 9:10 AM · **Speaker**: Tom Barkin · **Role**: Richmond Fed, non-voter
 - **Date**: Thu Nov 5 · **Time (ET)**: 7:00 PM · **Speaker**: Lorie Logan · **Role**: Dallas Fed, voter (+1 more column(s) in the artifact table)
-- **Date**: Fri Nov 6 · **Time (ET)**: 4:30 AM · **Speaker**: John Williams · **Role**: New York Fed, voter (+1 more column(s) in the artifact table)
-- **Date**: Fri Nov 6 · **Time (ET)**: 9:10 AM · **Speaker**: Alberto Musalem · **Role**: St. Louis Fed, non-voter (+1 more column(s) in the artifact table)
-- **Date**: Fri Nov 6 · **Time (ET)**: 12:15 PM · **Speaker**: Bowman · **Role**: Board of Governors, voter (+1 more column(s) in the artifact table)
+- **Date**: Fri Nov 6 · **Time (ET)**: 4:30 AM · **Speaker**: John Williams · **Role**: New York Fed, voter
+- **Date**: Fri Nov 6 · **Time (ET)**: 9:10 AM · **Speaker**: Alberto Musalem · **Role**: St. Louis Fed, non-voter
+- **Date**: Fri Nov 6 · **Time (ET)**: 12:15 PM · **Speaker**: Bowman · **Role**: Board of Governors, voter
 
 No Fed speakers are scheduled Tuesday Nov 3 or Wednesday Nov 4 — notably silent into the QRA and into election results.
 

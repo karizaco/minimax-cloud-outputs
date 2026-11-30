@@ -41,6 +41,14 @@ No index ETF is more than 6% above its 50-DMA, so `late_cycle` is false. The ATR
 
 **Session close for reference (2026-11-02, CBOE delayed-quote CDN)**
 
+- **Symbol**: _SPX 7541.40 -0.51% · **Change**: XLK 174.22 -2.95% (row has 7 cell(s) where the header has 7)
+- **Symbol**: SPY 752.10 -0.48% · **Change**: XLF 57.56 +1.86% (row has 7 cell(s) where the header has 7)
+- **Symbol**: QQQ 681.09 -1.36% · **Change**: XLE 67.25 -3.96% (row has 7 cell(s) where the header has 7)
+- **Symbol**: RSP 219.98 +0.77% · **Change**: XLV 184.60 -0.15% (row has 7 cell(s) where the header has 7)
+- **Symbol**: IWM 279.14 -0.07% · **Change**: XLI 169.71 +1.38% (row has 7 cell(s) where the header has 7)
+- **Symbol**: QQQE 115.89 -0.34% · **Change**: XLY 118.16 +2.41% (row has 7 cell(s) where the header has 7)
+- **Symbol**: DIA 519.34 +0.43% · **Change**: XLP 90.83 +1.58% (row has 7 cell(s) where the header has 7)
+- **Symbol**: SMH 508.31 -2.71% · **Change**: XLU 43.67 +0.55% (row has 7 cell(s) where the header has 7)
 - **XLRE 43.64 +1.09%** (row has 7 cell(s) where the header has 7)
 - **XLB 53.67 +1.76%** (row has 7 cell(s) where the header has 7)
 - **XLC 100.26 +0.36%** (row has 7 cell(s) where the header has 7)

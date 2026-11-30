@@ -27,7 +27,7 @@
 - **Region**: `eu-nl` · **Venues in file**: EURONEXT · **Universe (country filter)**: 77 · **Unique instruments**: 77 (+4 more column(s) in the artifact table)
 - **Region**: `eu-pt` · **Venues in file**: EURONEXT · **Universe (country filter)**: 30 · **Unique instruments**: 30 (+4 more column(s) in the artifact table)
 - **Region**: `jp` · **Venues in file**: NAG, SAPSE, TSE · **Universe (country filter)**: 3,893 · **Unique instruments**: 3,865 (+4 more column(s) in the artifact table)
-- **Region**: total · **Universe (country filter)**: 15,862 · **Unique instruments**: 10,457 (+4 more column(s) in the artifact table)
+- **Region**: total · **Universe (country filter)**: 15,862 · **Unique instruments**: 10,457 · **Written**: 3,469 (+2 more column(s) in the artifact table)
 
 - `Universe` is every instrument the source returns for that country's own listings; `Unique instruments` collapses instruments quoted on several venues of the same market down to one row;
 - `Written` applies the per-region USD market-cap floor and volume gate. `Off-official rows` counts written rows on a secondary venue of the same market (Nagoya/Fujisawa/Sapporo for Japan, NEO/CSE for Canada).

@@ -127,9 +127,13 @@ def table_to_bullets(rows):
             lead = glyph_to_words(cells[0].replace("**", "").strip())
             named = header[1:]
             values = cells[1:]
-            keep = min(4, len(named))
+            # The cap counts the PAIRS THAT CARRY CONTENT, not the first four
+            # columns. A row whose values live in a later column was being
+            # dropped whole - the row vanished instead of rendering short.
+            pairs = [(h, v) for h, v in zip(named, values) if v.strip()]
+            keep = pairs[:4]
             parts = []
-            for h, c in zip(named[:keep], values[:keep]):
+            for h, c in keep:
                 c = glyph_to_words(c.replace("**", "").strip(), paren=True)
                 if not c:
                     continue
@@ -139,7 +143,7 @@ def table_to_bullets(rows):
             bullet = " · ".join(parts)
             if lead:
                 bullet = "**%s** — %s" % (lead, bullet)
-            dropped = len(named) - keep
+            dropped = len(pairs) - len(keep)
             if dropped > 0:
                 bullet += "  (+%d more column(s) in the artifact table)" % dropped
             out.append(bullet + extra)
@@ -163,13 +167,29 @@ def table_to_bullets(rows):
                 else:
                     parts.append("**%s**: %s" % (lead, value))
             if not parts:
-                continue
+                # The label-led pairs are empty but the row may still carry
+                # content in a column the pairs do not cover. Render it by its
+                # non-empty cells rather than dropping it.
+                rest = [(header[i], cells[i]) for i in range(len(header))
+                        if i < len(cells) and cells[i].strip()]
+                for h, c in rest[:4]:
+                    c = glyph_to_words(c.replace("**", "").strip(), paren=True)
+                    if c:
+                        parts.append("**%s**: %s" % (h, c))
+                if not parts:
+                    continue
             out.append(" · ".join(parts) + extra)
             continue
 
-        keep = min(4, len(header))
+        # The cap counts the PAIRS THAT CARRY CONTENT, not the first four
+        # columns. The weekly sector table is three label/value pairs side by
+        # side, and its last two rows carry content only in the THIRD pair -
+        # taking the first four columns found them empty, and the row was
+        # dropped whole. Nothing that a row says may disappear.
+        pairs = [(h, c) for h, c in zip(header, cells) if c.strip()]
+        keep = pairs[:4]
         parts = []
-        for h, c in zip(header[:keep], cells[:keep]):
+        for h, c in keep:
             c = glyph_to_words(c.replace("**", "").strip(), paren=True)
             if not c:
                 continue
@@ -177,7 +197,7 @@ def table_to_bullets(rows):
         if not parts:
             continue
         bullet = " · ".join(parts)
-        dropped = len(header) - keep
+        dropped = len(pairs) - len(keep)
         if dropped > 0:
             bullet += "  (+%d more column(s) in the artifact table)" % dropped
         out.append(bullet + extra)

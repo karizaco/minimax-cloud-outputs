@@ -75,7 +75,7 @@ All 25 top-level directories. "Live" means the routine is still producing into i
 | `pattern-study/` | cron #06 Saturday pattern-study backlog | `peoplewish-1000pct-backlog.md` — one cumulative ledger | **Yes** (1 file by design) |
 | `operator-journal/` | **not a cron** — `scripts/build_journal_view.py` | The operator's own historical setups journal, enriched with price history and matched against the fleet's screens: `setups-journal.md`, `setups-journal.csv`, `setup-archetypes.csv`, `schema.csv`, `_manifest.json`; client-safe twin at `derived/client-safe/operator-journal/setups-journal.md` | **Yes**, on demand |
 | `research/` | ad-hoc research | `047040-jan-2026-catalyst.md` — one note | **No** — one-off |
-| `weekly/` | weekly recap routine | Two editions: `2026-11-01-preview.{md,csv}` and `2026-11-08-preview.md`; the second lacks the movers CSV that the first carries | **Active** — weekly cadence established |
+| `weekly/` | weekly recap routine | Five editions — `2026-11-01`, `-08`, `-15`, `-22`, `-29` — each a `-preview.md` plus a `-preview-tldr.md`; only `2026-11-01-preview-movers.csv` carries the movers CSV | **Active** — weekly cadence established |
 | `data2/` | earlier data work | `_stale_bars.json`, `_assemble_stats.json`, `yahoo_prices_2026-10-21.json` | **No** — superseded |
 | `derived/` | **not a cron** — `scripts/build_derived.py` | Views joined from the families above: `persistence.{md,json}`, per-date `gap-reconciliation.*`, `sector-flow.*`, `ledger.*`, and `charts/*.html`. See `derived/README.md` | **Yes**, on demand |
 | `refs/` | standing documentation | Contracts, pointers, `watchlist.yaml`, `artifact-contract.md`, `decisions-contract.md`, and `archive/skipped-markers/` | **Yes** (mixed) |
@@ -131,7 +131,7 @@ routine, the pre-market, the close, the international session, the option flow a
 | 5 | `international-eod/2026-11-06/summary.md` | 16 regions in one read, with a coverage/exclusion table read from `_excluded.json` rather than estimated, plus per-region USD floors and the JT limit-down detail. |
 | 6 | `options-flow/2026-11-06.md` | Front matter documents the entire method (composite formula, filters, bias thresholds, universe definitions) before a single row of output. |
 | 7 | `us-eod/2026-11-06.acceptance.txt` | 28 machine QC checks, "28 checks passed, 0 failed". The only programmatic acceptance gate in the repo. |
-| 8 | `weekly/2026-11-01-preview-tldr.md` | The only cross-week synthesis: sector table, best/worst with market caps, cross-asset strip, and a caveat about the unreachable watchlist. |
+| 8 | `weekly/2026-11-01-preview-tldr.md` | The earliest cross-week synthesis: sector table, best/worst with market caps, cross-asset strip, and a caveat about the unreachable watchlist. The four later editions keep the shape. |
 
 Two more are worth knowing about even though they are single files:
 `refs/preopen-feed-contract.md` (the tape's schema and tolerances, including a named regression
@@ -255,7 +255,6 @@ caveat section are where to look — not a transcript, because there isn't one.
 | `refs/archive/skipped-markers/` (32 files) | Skip markers from when the day-of-week gate lived in the prompt | **Self-declared fossil**, and archived as such. Its own README: "These are fossils. The day-of-week now lives in the scheduler, so the weekend branches that produced most of these can no longer fire." Historical audit value only — kept out of `refs/` so it does not read as live state. |
 | `data2/` (4 files) | `_stale_bars.json` (4,497-line list of stale bar stamps), `_assemble_stats.json`, one Yahoo price dump | No consumer; superseded by `us-eod/`, which does the same job with provenance. |
 | `data_cross/` root level | Per-ticker JSON + `mats.json` + `meta.json`, all dated 2026-10-23 | A stale generation sitting beside the live one. The `data_cross/2026-10-27/` subdir is current; the root is not. |
-| `weekly/` | One edition (2026-11-01) | A **weekly** routine that produced exactly one issue. High-quality content, no cadence. |
 | `catalog/catalysts/` | 2 files (2026-10-24, 2026-10-26) against 12 dates of `earnings/*-reactions.md` | The splice path the cron #15 prompt specifies was effectively abandoned. Worth checking if you rely on it. |
 | `research/` | One note | A single deep-dive, not a recurring family. The content is excellent; the family has no repeat. |
 | `us-eod/<date>.meta.md` (2026-10-20 → 2026-10-27) | The earlier run-metadata format | Superseded by `<date>.md`, which folds the same content into a fuller report. |

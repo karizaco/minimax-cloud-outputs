@@ -127,20 +127,20 @@
 - Sorted by the size of the CHANGE, not by the size of the gap.
 
 - **Ticker**: SMX · **Name**: SMX (Security Matters) Public Limited Company · **Gap at 09:24**: +107.70% · **Gap at 08:32**: +70.59% (+2 more column(s) in the artifact table)
-- **Ticker**: TLSI · **Name**: TriSalus Life Sciences, Inc. · **Gap at 09:24**: -27.33% · **Gap at 08:32**: -6.83% (+2 more column(s) in the artifact table)
+- **Ticker**: TLSI · **Name**: TriSalus Life Sciences, Inc. · **Gap at 09:24**: -27.33% · **Gap at 08:32**: -6.83% (+1 more column(s) in the artifact table)
 - **Ticker**: PXLW · **Name**: Pixelworks, Inc. · **Gap at 09:24**: +28.86% · **Gap at 08:32**: +11.98% (+2 more column(s) in the artifact table)
 - **Ticker**: MI · **Name**: NFT Limited · **Gap at 09:24**: +66.42% · **Gap at 08:32**: +49.90% (+2 more column(s) in the artifact table)
-- **Ticker**: RKDA · **Name**: Arcadia Biosciences, Inc. · **Gap at 09:24**: +4.22% · **Gap at 08:32**: -9.77% (+2 more column(s) in the artifact table)
-- **Ticker**: REFR · **Name**: Research Frontiers Incorporated · **Gap at 09:24**: +9.34% · **Gap at 08:32**: -3.02% (+2 more column(s) in the artifact table)
-- **Ticker**: MGRX · **Name**: Mangoceuticals, Inc. · **Gap at 09:24**: +8.48% · **Gap at 08:32**: -3.45% (+2 more column(s) in the artifact table)
+- **Ticker**: RKDA · **Name**: Arcadia Biosciences, Inc. · **Gap at 09:24**: +4.22% · **Gap at 08:32**: -9.77% (+1 more column(s) in the artifact table)
+- **Ticker**: REFR · **Name**: Research Frontiers Incorporated · **Gap at 09:24**: +9.34% · **Gap at 08:32**: -3.02% (+1 more column(s) in the artifact table)
+- **Ticker**: MGRX · **Name**: Mangoceuticals, Inc. · **Gap at 09:24**: +8.48% · **Gap at 08:32**: -3.45% (+1 more column(s) in the artifact table)
 - **Ticker**: MNTK · **Name**: Montauk Renewables, Inc. · **Gap at 09:24**: -20.86% · **Gap at 08:32**: -9.35% (+2 more column(s) in the artifact table)
-- **Ticker**: FLD · **Name**: Fold Holdings, Inc. · **Gap at 09:24**: -4.69% · **Gap at 08:32**: +6.25% (+2 more column(s) in the artifact table)
-- **Ticker**: SVRN · **Name**: SVRN, Inc. · **Gap at 09:24**: +3.44% · **Gap at 08:32**: -7.35% (+2 more column(s) in the artifact table)
-- **Ticker**: DFLI · **Name**: Dragonfly Energy Holdings Corp · **Gap at 09:24**: +3.09% · **Gap at 08:32**: +13.80% (+2 more column(s) in the artifact table)
-- **Ticker**: CIGL · **Name**: Concorde International Group Ltd · **Gap at 09:24**: -13.64% · **Gap at 08:32**: -3.55% (+2 more column(s) in the artifact table)
+- **Ticker**: FLD · **Name**: Fold Holdings, Inc. · **Gap at 09:24**: -4.69% · **Gap at 08:32**: +6.25% (+1 more column(s) in the artifact table)
+- **Ticker**: SVRN · **Name**: SVRN, Inc. · **Gap at 09:24**: +3.44% · **Gap at 08:32**: -7.35% (+1 more column(s) in the artifact table)
+- **Ticker**: DFLI · **Name**: Dragonfly Energy Holdings Corp · **Gap at 09:24**: +3.09% · **Gap at 08:32**: +13.80% (+1 more column(s) in the artifact table)
+- **Ticker**: CIGL · **Name**: Concorde International Group Ltd · **Gap at 09:24**: -13.64% · **Gap at 08:32**: -3.55% (+1 more column(s) in the artifact table)
 - **Ticker**: LICN · **Name**: Lichen International Limited · **Gap at 09:24**: -81.87% · **Gap at 08:32**: -72.03% (+2 more column(s) in the artifact table)
-- **Ticker**: CEPU · **Name**: Central Puerto S.A. · **Gap at 09:24**: -3.34% · **Gap at 08:32**: +6.32% (+2 more column(s) in the artifact table)
-- **Ticker**: XMTR · **Name**: Xometry, Inc. · **Gap at 09:24**: -4.64% · **Gap at 08:32**: +5.00% (+2 more column(s) in the artifact table)
+- **Ticker**: CEPU · **Name**: Central Puerto S.A. · **Gap at 09:24**: -3.34% · **Gap at 08:32**: +6.32% (+1 more column(s) in the artifact table)
+- **Ticker**: XMTR · **Name**: Xometry, Inc. · **Gap at 09:24**: -4.64% · **Gap at 08:32**: +5.00% (+1 more column(s) in the artifact table)
 
 Biggest movers among the *published* names: **MNTK** -11.51pp, **PDYN** -8.19pp, **GRPN** -6.03pp, **SANM** -5.34pp, **ETD** -4.52pp.
 

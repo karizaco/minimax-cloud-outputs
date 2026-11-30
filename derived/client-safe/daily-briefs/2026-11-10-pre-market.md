@@ -358,10 +358,10 @@ The trending list is a price-check trigger, not a sidebar: every name below carr
 - **Ticker**: SECZ · **Company**: Securitize Corp. · **Pre-market last**: 8.77 · **Gap %**: +25.82% (+1 more column(s) in the artifact table)
 - **Ticker**: XRP.X · **Company**: Ripple · **Pre-market last**: n/a · **Gap %**: n/a (+1 more column(s) in the artifact table)
 - **Ticker**: NLST · **Company**: Netlist Inc · **Pre-market last**: n/a · **Gap %**: n/a (+1 more column(s) in the artifact table)
-- **Ticker**: NVDA · **Company**: NVIDIA Corp · **Pre-market last**: 176.77 · **Gap %**: -1.06% (+1 more column(s) in the artifact table)
-- **Ticker**: LEGN · **Company**: Legend Biotech · **Pre-market last**: 23.70 · **Gap %**: -2.43% (+1 more column(s) in the artifact table)
-- **Ticker**: SENS · **Company**: Senseonics Holdings Inc · **Pre-market last**: 11.40 · **Gap %**: +16.32% (+1 more column(s) in the artifact table)
-- **Ticker**: TTWO · **Company**: Take-Two Interactive Softw · **Pre-market last**: 216.84 · **Gap %**: +4.55% (+1 more column(s) in the artifact table)
+- **Ticker**: NVDA · **Company**: NVIDIA Corp · **Pre-market last**: 176.77 · **Gap %**: -1.06%
+- **Ticker**: LEGN · **Company**: Legend Biotech · **Pre-market last**: 23.70 · **Gap %**: -2.43%
+- **Ticker**: SENS · **Company**: Senseonics Holdings Inc · **Pre-market last**: 11.40 · **Gap %**: +16.32%
+- **Ticker**: TTWO · **Company**: Take-Two Interactive Softw · **Pre-market last**: 216.84 · **Gap %**: +4.55%
 
 - NLST (Netlist, trending #11) printed no pre-market price at all - every pre-market field is null for the name, so it is published here without a price and carries no level.
 - XRP.X is a token, not a US-listed equity, so it has no row in the screen.

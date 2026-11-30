@@ -31,7 +31,7 @@
 - **Region**: `eu-fi` · **Venues**: OMXHEX · **Universe**: 189 · **Unique instruments**: 189 (+9 more column(s) in the artifact table)
 - **Region**: `eu-dk` · **Venues**: OMXCOP · **Universe**: 134 · **Unique instruments**: 134 (+9 more column(s) in the artifact table)
 - **Region**: `eu-gr` · **Venues**: ATHEX · **Universe**: 129 · **Unique instruments**: 129 (+9 more column(s) in the artifact table)
-- **Region**: total · **Universe**: 18,260 · **Unique instruments**: 13,257 (+9 more column(s) in the artifact table)
+- **Region**: total · **Universe**: 18,260 · **Unique instruments**: 13,257 · **Written**: 4,383 (+7 more column(s) in the artifact table)
 
 - `Universe` is every instrument the source returns for that country's own listings (the scanner's issuer-country filter, so a foreign company's local line is not counted);
 - `Unique instruments` collapses the same line quoted on several venues down to one line per issuer and share class;
