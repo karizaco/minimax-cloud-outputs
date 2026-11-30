@@ -143,6 +143,39 @@ class JournalViewTest(unittest.TestCase):
         for group in ("owner", "verdict", "provenance"):
             self.assertIn(group, m["publish_contract"]["groups"])
 
+    def test_the_branch_set_is_recorded_verbatim(self):
+        """A verdict is only meaningful against a known set of branch
+        definitions. The published artifact must say which set produced it -
+        and the builder must not invent a claim about what ships."""
+        m = json.load(open(os.path.join(self.out, "_manifest.json"), encoding="utf-8"))
+        self.assertNotIn("branch_set", m,
+                         "a build with no branch set recorded one anyway")
+        # with the file, it is recorded exactly as given
+        bfile = os.path.join(self.tmp, "branches.json")
+        with open(bfile, "w", encoding="utf-8") as f:
+            json.dump({"branches": ["A_stockbee_4pct", "V_peoplewish_shoryuken"],
+                       "not_on_main": ["V_peoplewish_shoryuken"],
+                       "impact_if_not_landed": {"rows_matching_only_the_unlanded_branch": 14}},
+                      f)
+        out = os.path.join(self.tmp, "out-branches")
+        rc = B.main(["--input", self.src, "--schema", self.schema,
+                     "--out", out, "--branches-file", bfile])
+        self.assertEqual(rc, 0)
+        m2 = json.load(open(os.path.join(out, "_manifest.json"), encoding="utf-8"))
+        self.assertEqual(m2["branch_set"]["branches"],
+                         ["A_stockbee_4pct", "V_peoplewish_shoryuken"])
+        self.assertEqual(m2["branch_set"]["not_on_main"],
+                         ["V_peoplewish_shoryuken"])
+        self.assertEqual(
+            m2["branch_set"]["impact_if_not_landed"]
+               ["rows_matching_only_the_unlanded_branch"], 14)
+
+    def test_a_missing_branches_file_fails_the_build(self):
+        rc = B.main(["--input", self.src, "--schema", self.schema,
+                     "--out", os.path.join(self.tmp, "out-nobranches"),
+                     "--branches-file", os.path.join(self.tmp, "nope.json")])
+        self.assertEqual(rc, 2)
+
     def test_a_missing_contract_column_fails_the_build(self):
         """A published field that silently vanishes is worse than a build
         that refuses to run."""

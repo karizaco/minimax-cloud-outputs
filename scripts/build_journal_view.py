@@ -324,7 +324,8 @@ def build_archetypes(rows):
 
 
 def build_manifest(fieldnames, rows, out_dir, files, redactions, source, schema_src,
-                   redacted_rows=0, per_column=None, published=None, dropped=None):
+                   redacted_rows=0, per_column=None, published=None, dropped=None,
+                   branch_set=None):
     """
     The provenance record.
 
@@ -393,6 +394,10 @@ def build_manifest(fieldnames, rows, out_dir, files, redactions, source, schema_
                       "verdict and its provenance, not the full enriched "
                       "parameter set",
         }
+    if branch_set is not None:
+        # recorded verbatim: the builder does not know what a branch is, and
+        # it must not invent a claim about what ships.
+        manifest["branch_set"] = branch_set
     return manifest
 
 
@@ -406,6 +411,11 @@ def main(argv):
                          "published verdict READS. Off by default - the "
                          "published view is the owner's columns plus the "
                          "verdict and its provenance.")
+    ap.add_argument("--branches-file",
+                    help="JSON file recording WHICH branch definitions the "
+                         "verdicts were measured against. The builder does "
+                         "not interpret it; it records it in the manifest, "
+                         "so the published artifact says what it measures.")
     ap.add_argument("--no-clean", action="store_true",
                     help="do not remove an existing output directory first")
     args = ap.parse_args(argv)
@@ -416,6 +426,20 @@ def main(argv):
             return 2
 
     fieldnames, rows = read_rows(args.input)
+
+    # --- the branch set the verdicts were measured against -----------------
+    # A verdict is only meaningful against a known set of branch definitions.
+    # The builder does not interpret this file; it records it, so a reader of
+    # the published artifact can see exactly which screens produced the
+    # numbers - and whether those screens ship.
+    branch_set = None
+    if args.branches_file:
+        if not os.path.exists(args.branches_file):
+            print("branches file not found: %s" % args.branches_file,
+                  file=sys.stderr)
+            return 2
+        with open(args.branches_file, encoding="utf-8") as f:
+            branch_set = json.load(f)
 
     # --- the contract ------------------------------------------------------
     published = contract(with_verdict_inputs=args.with_verdict_inputs)
@@ -488,7 +512,8 @@ def main(argv):
     manifest = build_manifest(selected, redacted, args.out, files,
                               REDACT_COLUMNS, args.input, args.schema,
                               redacted_rows=affected, per_column=per_column,
-                              published=published, dropped=dropped)
+                              published=published, dropped=dropped,
+                              branch_set=branch_set)
     # Hash what this builder wrote. The narrative is authored prose and the
     # client-safe twin is rendered by scripts/render_client_safe.py - both are
     # named here so the inventory is complete, and hashed when present.
