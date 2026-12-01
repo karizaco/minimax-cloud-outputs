@@ -1,7 +1,7 @@
 # Earnings reaction scanner — 2026-12-01 (EU settlement pass)
 
 - Cron: `15 12 * * 1-5` America/New_York (weekdays, 12:15 ET)
-- Fire time (ET): 2026-12-01 12:16:23 Tue
+- Fire time (ET): 2026-12-01 15:33:23 Tue
 - Run type: `settlement_pass` — the EU/UK session has closed, so the same rows as
   the 08:00 ET scan are republished with their SETTLED close and move.
 - Source: TradingView public screener; Yahoo chart API as the independent
@@ -17,7 +17,7 @@
 
 ## TL;DR
 
-- 28 EU/UK rows republished with their SETTLED close and move.
+- 30 EU/UK rows republished with their SETTLED close and move.
 - 23 of them also appear in the 08:00 ET scan: the settled move
   differs from the scan move by a median of 0.99pp and a maximum of
   3.81pp; 11 of 23 rows moved more than 1pp
@@ -56,11 +56,23 @@
 | ELI | belgium | EURONEXT | 139.9 | +5.58 | +6.64 | -1.06 | EUR | 4.2x | 132.50 | yahoo_chart_daily | 2026-11-30 | 2026-12-01 | settled | none | 2026-07-29 (125d ago) | — | no catalyst lookup (outside the per-run budget) |
 | PNN | uk | LSE | 351.4 | +5.15 | +5.15 | -0.00 | GBX | 3.6x | 334.20 | yahoo_chart_daily | 2026-11-30 | 2026-12-01 | settled | none | 2026-12-01 (0d ago) | — | no catalyst lookup (outside the per-run budget) |
 | DEC | france | EURONEXT | 26.76 | -4.97 | -5.04 | +0.07 | EUR | 3.3x | 28.16 | yahoo_chart_daily | 2026-11-30 | 2026-12-01 | settled | none | 2026-07-30 (124d ago) | — | no catalyst lookup (outside the per-run budget) |
+| RBW | poland | GPW | 122.9 | +4.95 | — | — | PLN | 2.4x | 117.10 | yahoo_chart_daily | 2026-11-30 | 2026-12-01 | settled | none | 2026-10-30 (32d ago) | — | no catalyst lookup (outside the per-run budget) |
+| MTRO | uk | LSE | 160.8 | -3.94 | — | — | GBX | 1.5x | 167.40 | yahoo_chart_daily | 2026-11-30 | 2026-12-01 | settled | none | 2026-08-03 (120d ago) | — | no catalyst lookup (outside the per-run budget) |
 
 ## Source health
 
 - scanner_calls: 36 | scanner_errors: 0
-- pipeline_version: 2026-11-20.1
+- pipeline_version: 2026-12-01.1
+- eu_venue_duplicates_dropped: 11 (rows that
+  carried one company quoted on several venues of the same market; the market's
+  PRIMARY venue is kept - its print is the official close and the only one whose
+  implied reference base matches the venue's own prior close)
+- eu_backfilled_rows: 1 (rows published because a
+  market's slot was freed by a row that died at the reference-close gate - a dead
+  row must not take its market's slot with it)
+- reference_close_fallback_symbols: 0 (rows whose
+  Yahoo symbol does not exist, resolved through another spelling of the SAME company
+  - checked against Yahoo's own name for it, never a guess)
 - settlement: the EU/UK session is CLOSED at this fire, so every row's `Settle`
   cell reads `settled` and its move is the session's own move.
 - morning_artifact: found locally
@@ -68,13 +80,13 @@
 - catalyst_merge: region-matched - a row may only use a catalog entry from its OWN
   region; the same ticker on another venue is a different company and is not used.
 - scan_to_settle: 23 rows compared with the 08:00 ET scan, median drift 0.99pp, max 3.81pp, 11 rows more than 1pp apart
-- reference_close (screener vs Yahoo, resolved BEFORE the table was built): agree=28 mismatch=1 unverified=1 stale_reference=1
-- rows_dropped_stale_ref: 1 | rows_dropped_unresolved_ref: 1
+- reference_close (screener vs Yahoo, resolved BEFORE the table was built): agree=30 mismatch=1 unverified=0 stale_reference=1
+- rows_dropped_stale_ref: 1 | rows_dropped_unresolved_ref: 0
 - earnings_field_stale_rows: 0 (the bulk earnings calendar reaches the US only, and this artifact publishes no US row, so the screener's own field is the only source for its dates - a stale date here is POSSIBLE and is not detected)
-- earnings_dates: the published `Last earnings` date by source - catalog (researched) 0, calendar 0, asx 0, screener 28. The chain is researched -> calendar (US) -> ASX feed (AU) -> the screener's field, which is the FALLBACK and the one that lags. This pass publishes the EU/UK rows only, so its dates come from the researched catalog and the screener's field; no bulk calendar or ASX feed reaches a European venue - each bulk feed is consulted only for its own market.
+- earnings_dates: the published `Last earnings` date by source - catalog (researched) 0, calendar 0, asx 0, screener 30. The chain is researched -> calendar (US) -> ASX feed (AU) -> the screener's field, which is the FALLBACK and the one that lags. This pass publishes the EU/UK rows only, so its dates come from the researched catalog and the screener's field; no bulk calendar or ASX feed reaches a European venue - each bulk feed is consulted only for its own market.
 - catalyst_budget: 0 US + 0 EU + 0 AU + 0 APAC/Gulf = 0 lookups - the settlement pass performs NO new catalyst lookups (no research happens in this slot); every catalyst cell is merged from the 08:00 ET run's catalog, and a row may only use a catalog entry from its OWN region.
 - earnings_tiers: fresh=1 near=0 (fresh = the row's earnings event is dated on the session that just settled, near = the previous session; measured over THIS table's rows - the 08:00 scan ranks the US rows by the same key)
-- earnings_date_quality: 1 of 10 markets that publish rows here publish a FRESH earnings date (median age <= 14d); `us` and `au` publish 0 rows BY DESIGN (the US session is open at 12:15 ET and the AU rows belong to the 08:00 scan), not by a failed scan. The table below gives each market's rows, the rows with NO date at all, the median age of the published date and the rows within 7 and 30 days - the reader sees the input quality instead of trusting it
+- earnings_date_quality: 0 of 10 markets that publish rows here publish a FRESH earnings date (median age <= 14d); `us` and `au` publish 0 rows BY DESIGN (the US session is open at 12:15 ET and the AU rows belong to the 08:00 scan), not by a failed scan. The table below gives each market's rows, the rows with NO date at all, the median age of the published date and the rows within 7 and 30 days - the reader sees the input quality instead of trusting it
 | market | rows | no date | median age | <=7d | <=30d |
 |---|---|---|---|---|---|
 | au | 0 | 0 | n/a | 0 | 0 |
@@ -84,17 +96,15 @@
 | germany | 3 | 0 | 27d | 0 | 2 |
 | italy | 1 | 0 | 860d | 0 | 0 |
 | norway | 4 | 0 | 33d | 0 | 0 |
-| poland | 3 | 0 | 11d | 1 | 3 |
+| poland | 4 | 0 | 28d | 1 | 3 |
 | spain | 2 | 0 | 126d | 0 | 1 |
 | sweden | 4 | 1 | 39d | 0 | 0 |
-| uk | 3 | 0 | 104d | 1 | 1 |
+| uk | 4 | 0 | 120d | 1 | 1 |
 | us | 0 | 0 | n/a | 0 | 0 |
-- yahoo_calls: 30 | yahoo_429: 0 | yahoo_errors: 1 | yahoo_breaker: closed
-- degraded_sources: 1
-  (the chat reply's `errors:` MUST equal this number - one entry per degraded
-  source, not one per run)
-  1. yahoo_chart_api.reference_close_unresolved — SHA.DE: the reference close could not be resolved (429 or a bad body)
+- yahoo_calls: 31 | yahoo_429: 0 | yahoo_errors: 0 | yahoo_breaker: closed
+- degraded_sources: 0
+  (none - every source answered for every published row)
 
 ## Audit line
 
-`earnings-reaction mode=settle target=earnings-reactions:2026-12-01 eu_rows=28 scan_matched=23 scan_to_settle_median_pp=0.9949999999999992 catalyst_lookups=16 rows_dropped_stale_ref=1 degraded_sources=1`
+`earnings-reaction mode=settle target=earnings-reactions:2026-12-01 eu_rows=30 scan_matched=23 scan_to_settle_median_pp=0.9949999999999992 catalyst_lookups=16 rows_dropped_stale_ref=1 degraded_sources=0`
