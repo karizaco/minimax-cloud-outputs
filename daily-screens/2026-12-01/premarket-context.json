@@ -1,0 +1,37 @@
+{
+  "catalysts": {
+    "CBRS": {
+      "confirmed": true,
+      "source": "issuer press release (Cerebras IR + NVIDIA newsroom), 12/01/2026, pre-market; also carried by cron #92's 08:30 ET pre-open tape",
+      "note": "multiyear strategic collaboration with NVIDIA: NVIDIA GB300 NVL72 racks for prompt processing paired with Cerebras CS-3 systems for token generation, coordinated by NVIDIA Dynamo; first deployment inside Cerebras Cloud, customer data-centre deployments already underway"
+    },
+    "RBRK": {
+      "confirmed": true,
+      "source": "issuer press release (11/30/2026, 4:09pm ET) and SEC 8-K Item 2.02 filed 11/30/2026",
+      "note": "Q3 FY2027 beat and raise - revenue $461.5M (+32% y/y), adj EPS $0.27 vs $0.08 consensus, subscription ARR $1.78B (+32%) - but the Q4 revenue guide of $456-458M implies a sequential decline on lower hardware and material-rights revenue, and the shares sold off hard after the print"
+    },
+    "IREN": {
+      "confirmed": false,
+      "source": "cron #92 pre-open tape 08:30 ET (scanner price only, no catalyst captured); no issuer release found in this run",
+      "note": "no catalyst confirmed in this run - the driver is CRYPTO_BETA: bitcoin up overnight from the 11-30 16:00 ET mark, with the same move across the crypto complex (HUT, MSTR, PURR, CYPH); IREN also rallied 15.9% in the prior session"
+    },
+    "NVDA": {
+      "confirmed": false,
+      "source": "no issuer release found in this run; sector driver from the proxy set",
+      "note": "no catalyst confirmed in this run - the driver is SECTOR_BETA: the AI/semiconductor bid into Nvidia CEO Jensen Huang's closed-door House testimony at 9:00 ET today (public Senate Banking hearing on 12/03), with the semiconductor proxy and the overnight Philadelphia Semiconductor index both higher"
+    }
+  },
+  "notes": [
+    "The tape's dominant story is an AI and semiconductor bid into Nvidia CEO Jensen Huang's closed-door House testimony at 9:00 ET today (the public Senate Banking hearing is on 12/03). The overnight Philadelphia Semiconductor index gained 2.74% with memory names SK Hynix and Micron leading, and the semiconductor proxy is higher pre-market; the Focus book's AI-linked names (NVDA, INTC, SNDK) are riding that bid.",
+    "The second story is crypto beta: bitcoin rose overnight from the 11-30 16:00 ET mark and the crypto complex (HUT, MSTR, PURR, CYPH) gapped together. That is IREN's driver class, and IREN has no company-specific catalyst confirmed in this run.",
+    "Outside the Focus book, the market's largest gaps are two confirmed catalysts - Cerebras (CBRS) on the NVIDIA collaboration announced pre-market today, and Rubrik (RBRK) down on the Q4 revenue guide after a beat-and-raise print. The Focus list structurally cannot contain either name.",
+    "The tape's newest print is running behind the wall clock, so the gaps below are a snapshot of the pre-market session rather than a live quote; the re-pull wave found 4 of 5 decision-relevant tapes moving."
+  ],
+  "source_health": [
+    {"source": "preopen-feed/2026-12-01-0830.md + .jsonl (cron #92, coverage contract preopen-coverage-v2)", "status": "ok", "role": "the catalysts for the market's gap leaders"},
+    {"source": "web_search (issuer press releases, SEC EDGAR 8-K, wire)", "status": "ok", "role": "confirming the CBRS and RBRK catalysts"},
+    {"source": "Nasdaq extended-trading tape (api.nasdaq.com)", "status": "ok", "role": "the executed pre-market prints"},
+    {"source": "TradingView america scanner", "status": "ok", "role": "the market ladder, the proxies and the cross-check closes"},
+    {"source": "MCP catalog probe (probe_mcp.py)", "status": "catalog_ok total=138 finance_tools=0, bridge packs tradier/marketdata-app/market-recap", "role": "confirming no finance MCP is registered on this runtime"}
+  ]
+}
