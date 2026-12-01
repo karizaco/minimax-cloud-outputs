@@ -84,7 +84,7 @@ import json, subprocess, time, datetime, os, sys, re, html
 
 # Bump this on every behavioural change. The self-heal guard below compares it
 # against the copy in the shared repo.
-SCRIPT_VERSION = "2026-11-20.1"
+SCRIPT_VERSION = "2026-12-01.1"
 # CAPABILITY MARKER. The fetch ladder must demand it: a stale CDN blob can
 # carry an older SCRIPT_VERSION and still parse, so SCRIPT_VERSION alone is
 # not a sufficient test for "this copy has the v2 contract".
@@ -254,6 +254,9 @@ health = {"scanner_calls": 0, "scanner_errors": 0, "yahoo_calls": 0, "yahoo_erro
                                     "screener": 0},
           "earnings_field_stale_rows": 0,
           "pass_b2": {"candidates": 0, "up": 0, "down": 0, "deduped": 0, "published": 0},
+          "eu_venue_duplicates_dropped": 0,
+          "eu_backfilled_rows": 0,
+          "cross_check_fallback_symbols": 0,
           "us_line_index_ok": True}
 DEGRADED = []          # list of (source, detail) - each degraded source counted once
 
@@ -891,6 +894,9 @@ yahoo_breaker = {
     "latched_at_call": None,     # yahoo_calls when the breaker latched
     "skipped": 0,                # Yahoo calls NOT made because the breaker latched
 }
+YAHOO_LAST_STATUS = 0                # HTTP status of the last Yahoo call (0 = none made)
+YAHOO_LAST_NAMES = []                # Yahoo's own name(s) for the symbol of the last call
+COMPANY_SYMBOLS = {}                 # (market, company_key) -> {ticker spellings}
 
 
 def classify_yahoo_response(status, body):
@@ -925,12 +931,15 @@ def _yahoo_get(url, timeout):
     treats that exactly like a failed fetch, so the row-level gate still drops
     and counts the row.
     """
+    global YAHOO_LAST_STATUS
     br = yahoo_breaker
     if br["state"] == "latched":
         br["skipped"] += 1
+        YAHOO_LAST_STATUS = 0          # no call was made - do not read an old status
         return None
     args = ["-A", "Mozilla/5.0", url]
     status, body = _curl_status(args, timeout)
+    YAHOO_LAST_STATUS = status
     health["yahoo_calls"] += 1
     kind = classify_yahoo_response(status, body)
     if kind == "rate_limited":
@@ -957,6 +966,7 @@ def _yahoo_get(url, timeout):
             return None
         br["recovered"] = True
         # fall through: the retry's answer is handled like any other answer
+    YAHOO_LAST_STATUS = status        # the RETRY's status is the current answer
     br["consecutive_429"] = 0         # Yahoo answered: the egress reaches it
     if kind == "error":
         health["yahoo_errors"] += 1
@@ -1080,8 +1090,12 @@ def yahoo_daily_bars(symbol):
                       "?interval=1d&range=3mo", timeout=25)
     if body is None:
         return None
+    YAHOO_LAST_NAMES.clear()
     try:
         res = json.loads(body)["chart"]["result"][0]
+        _meta = res.get("meta") or {}
+        YAHOO_LAST_NAMES[:] = [str(_meta.get(k)) for k in ("longName", "shortName")
+                               if _meta.get(k)]
         q = res["indicators"]["quote"][0]
         stamps = res.get("timestamp") or []
         closes = q.get("close") or []
@@ -1182,7 +1196,8 @@ def yahoo_premarket(symbol, prior_close, now_et=None):
 
 
 
-def cross_check(name, tv_pct, tv_close, suffix, region, live_session=False, venue="US"):
+def cross_check(name, tv_pct, tv_close, suffix, region, live_session=False, venue="US",
+                 description=None):
     """Resolve and validate one row's reference close.
 
     The screener's `change` and `close` are internally consistent, so the
@@ -1203,16 +1218,28 @@ def cross_check(name, tv_pct, tv_close, suffix, region, live_session=False, venu
     published.
     """
     sym = f"{name.replace(' ', '-').replace('_', '-')}{suffix}"
-    y = yahoo_pct(sym, live_session=live_session, now_et=NOW_ET)
+    y, used_sym, missing = resolve_reference_close(
+        name, tv_close, sym, suffix, region, description, live_session)
     if y is None:
         health["cross_check"]["unverified"] += 1
         # The row cannot be published: its base is unverifiable. Count the drop HERE,
         # in the function that decides, so every pass counts it - the US headline,
         # US QUIET, EU and AU passes all drop a row whose cross_check returns None.
         health["rows_dropped_unresolved_ref"] += 1
-        degrade("yahoo_chart_api.reference_close_unresolved",
-                f"{sym}: the reference close could not be resolved (429 or a bad body)")
+        if missing:
+            # A symbol Yahoo does not HAVE is a PERMANENT mapping gap. It used to be
+            # reported as "429 or a bad body", which sent a reader hunting for a
+            # transient outage that never happened (measured 2026-12-01: SHA.DE).
+            degrade("yahoo_chart_api.symbol_missing",
+                    f"{sym}: Yahoo has no such symbol (HTTP 404) and no other spelling "
+                    f"of this company resolved ({', '.join(missing)}) - a PERMANENT "
+                    f"mapping gap, not a transient failure")
+        else:
+            degrade("yahoo_chart_api.reference_close_unresolved",
+                    f"{sym}: the reference close could not be resolved (429 or a bad body)")
         return None
+    if used_sym and used_sym != sym:
+        health["cross_check_fallback_symbols"] += 1
     cc = health["cross_check"]
     drift = tv_pct - y["pct"]
     implied = ref_delta = None
@@ -1393,6 +1420,221 @@ def cap_per_market(rows, cap):
         seen[m] = seen.get(m, 0) + 1
         out.append(r)
     return out, seen
+
+
+# ------------------------------------------------------- company identity
+#
+# A TICKER IS NOT A COMPANY, AND A VENUE'S OWN TICKER IS NOT YAHOO'S SYMBOL.
+#
+# TradingView lists one security under a DIFFERENT ticker on different venues
+# of the same market: Schaeffler AG is `SHA0` on XETR/FWB/HAM/DUS/SWB/MUN/HAN
+# but `SHA` on GETTEX. Yahoo spells that security ONE way - `SHA0.DE` - and
+# `SHA.DE` does not exist (HTTP 404 "symbol may be delisted").
+#
+# The secondary venue's quote is also NOT the official close: it implies a
+# different reference base, and only the primary venue's row survives the
+# 0.5% reference-close tolerance (measured 2026-12-01 - see the module
+# header of the patch that introduced this block).
+PRIMARY_VENUE = {
+    "uk": "LSE", "germany": "XETR", "france": "EURONEXT",
+    "netherlands": "EURONEXT", "belgium": "EURONEXT", "portugal": "EURONEXT",
+    "ireland": "EURONEXT", "italy": "MIL", "switzerland": "SIX",
+    "spain": "BME", "sweden": "OMXSTO", "norway": "OSL", "denmark": "OMXCOP",
+    "finland": "OMXHEX", "poland": "GPW", "austria": "VIE", "greece": "ATHEX",
+}
+# Two venues of the same company can print this far apart and still be the
+# same security; beyond this they are not the same instrument.
+VENUE_PRICE_BAND_PCT = 5.0
+# A fallback symbol must price the SAME instrument, so its close has to match
+# the row's own close closely. Two spellings of one security do; a different
+# share class of the same company does not - and without this guard a
+# GOOGL row could be bound to GOOG's Yahoo data (same company, different
+# instrument, different price).
+SYMBOL_FALLBACK_PRICE_BAND_PCT = 2.0
+LEGAL_FORMS = {
+    "AG", "SA", "NV", "PLC", "LTD", "LIMITED", "INC", "CORP", "CORPORATION",
+    "SE", "ASA", "AB", "OY", "AS", "BV", "KG", "CO", "GMBH", "GROUP",
+    "HOLDING", "HOLDINGS", "PUBLIC", "COMPANY", "AKTIENGESELLSCHAFT",
+    "AKTIEBOLAGET", "THE", "AND", "A", "S",
+}
+
+
+def company_key(description):
+    """Normalised COMPANY identity from a screener `description`.
+
+    Legal-form words are dropped so "Siemens Energy AG" and "Siemens Energy"
+    are one company; what is left is what identifies the issuer.
+    """
+    s = re.sub(r"[^A-Z0-9]+", " ", (description or "").upper()).strip()
+    toks = [t for t in s.split() if t and t not in LEGAL_FORMS]
+    return " ".join(toks) if toks else s
+
+
+def same_company(yahoo_names, description):
+    """True when Yahoo's own name(s) for a symbol are the SAME company.
+
+    Used ONLY to validate a FALLBACK symbol: the primary symbol keeps the
+    pipeline's historical behaviour, so a new rule can never drop a row that
+    publishes today. A token-subset test is used because Yahoo spells some
+    issuers differently ("Bayer Aktiengesellschaft" for "Bayer AG").
+    """
+    want = set(company_key(description).split())
+    if not want:
+        return True                       # nothing to compare against
+    for nm in (yahoo_names or []):
+        got = set(company_key(nm).split())
+        if got and (want <= got or got <= want):
+            return True
+    return False
+
+
+def prefer_primary_venue(rows, market, primary=None):
+    """Keep ONE row per COMPANY, preferring the market's PRIMARY venue.
+
+    `rows` is a list of {"market", "suffix", "d"} dicts - the EU pool's shape.
+    Rows are grouped by (company, market_cap_basic, currency): TradingView
+    replicates ONE company-level cap across all of that company's venue rows,
+    so an equal description AND an equal cap is one security quoted twice. A
+    currency check and a price band (closes within VENUE_PRICE_BAND_PCT) keep
+    two unrelated companies that share a description apart.
+
+    Inside a group the PRIMARY venue's row wins - it is the official print and
+    the only one whose implied base matches the venue's prior close. If the
+    group holds no primary-venue row nothing is dropped: a rule that guesses
+    is worse than a rule that leaves the row alone.
+
+    Returns (kept_rows, dropped_count).
+    """
+    primary = primary or PRIMARY_VENUE.get(market)
+    groups = {}
+    for i, r in enumerate(rows):
+        v = r["d"]
+        key = (company_key(g(v, "description")), g(v, "market_cap_basic"),
+               g(v, "currency"))
+        if not key[0] or key[1] is None:
+            continue
+        groups.setdefault(key, []).append(i)
+    drop = set()
+    for _key, idxs in groups.items():
+        if len(idxs) < 2:
+            continue
+        if len({g(rows[i]["d"], "exchange") for i in idxs}) < 2:
+            continue                       # one venue: not a venue duplicate
+        closes = [g(rows[i]["d"], "close") for i in idxs]
+        if any(c is None for c in closes):
+            continue
+        hi = max(closes)
+        band = [i for i, c in zip(idxs, closes)
+                if hi and abs(c - hi) / hi * 100 <= VENUE_PRICE_BAND_PCT]
+        prim = [i for i in band if g(rows[i]["d"], "exchange") == primary]
+        if not prim:
+            continue                       # no official print in the group
+        prim.sort(key=lambda i: (-(g(rows[i]["d"], "volume") or 0),
+                                 -abs(g(rows[i]["d"], "change") or 0)))
+        keeper = prim[0]
+        for i in band:
+            if i != keeper:
+                drop.add(i)
+    return [r for i, r in enumerate(rows) if i not in drop], len(drop)
+
+
+def company_symbol_alternatives(name, region, description, tv_close=None):
+    """The OTHER ticker spellings TradingView gives this company.
+
+    Only a spelling whose OWN close is within SYMBOL_FALLBACK_PRICE_BAND_PCT
+    of this row's close is offered: two spellings of one security quote the
+    same instrument, a different share class of the same company does not.
+    That is what keeps a fallback from binding a row to another instrument.
+    """
+    if not description:
+        return []
+    names = COMPANY_SYMBOLS.get((region, company_key(description))) or {}
+    out = []
+    for n, c in names.items():
+        if str(n) == str(name):
+            continue
+        if tv_close and c:
+            if abs(c - tv_close) / tv_close * 100 > SYMBOL_FALLBACK_PRICE_BAND_PCT:
+                continue
+        out.append(str(n))
+    return sorted(out)
+
+
+def build_company_index():
+    """Map every COMPANY to the ticker spellings TradingView gives it.
+
+    Built from the pools this run has already collected, so it costs no extra
+    network call. A company quoted on several venues under several tickers
+    appears here under all of them, which is what lets the reference-close
+    gate fall back from a spelling Yahoo does not carry.
+    """
+    idx = {}
+
+    def add(market, name, desc, close=None):
+        if not name or not desc:
+            return
+        idx.setdefault((market, company_key(desc)), {})[str(name).strip()] = close
+
+    for r in eu_rows:
+        d = r["d"]
+        add(r.get("market"), g(d, "name"), g(d, "description"), g(d, "close"))
+    for r in au:
+        d = r["d"]
+        add("AU", g(d, "name"), g(d, "description"), g(d, "close"))
+    for r in apac:
+        d = r["d"]
+        add(r.get("market"), g(d, "name"), g(d, "description"), g(d, "close"))
+    for _sym, c in us.items():
+        add("US", c.get("name"), c.get("desc"), c.get("close"))
+    return idx
+
+
+def resolve_reference_close(name, tv_close, sym, suffix, region, description,
+                            live_session):
+    """Resolve one row's reference close, with a FALLBACK for a missing symbol.
+
+    Returns (meta, symbol_used, missing_symbols).
+
+    The PRIMARY symbol behaves exactly as it always has. Only when Yahoo says
+    the symbol does not exist (HTTP 404) are the company's OTHER ticker
+    spellings tried - TradingView lists one security under a different ticker
+    on different venues (Schaeffler AG is `SHA0` on XETR and `SHA` on GETTEX)
+    while Yahoo carries one spelling only (`SHA0.DE`; `SHA.DE` does not
+    exist). A fallback is accepted only when Yahoo's OWN name for it is the
+    same company, so a fallback can never bind a row to a different issuer.
+
+    The fallback costs extra Yahoo calls, so it runs only on a 404: a transient
+    failure is not retried under another spelling, because that would multiply
+    the very calls that are already failing.
+    """
+    y = yahoo_pct(sym, live_session=live_session, now_et=NOW_ET)
+    if y is not None:
+        return y, sym, []
+    missing = [sym] if YAHOO_LAST_STATUS == 404 else []
+    if not missing:
+        return None, None, []
+    for alt in company_symbol_alternatives(name, region, description, tv_close):
+        cand = f"{alt.replace(' ', '-').replace('_', '-')}{suffix}"
+        if cand == sym or cand in missing:
+            continue
+        y2 = yahoo_pct(cand, live_session=live_session, now_et=NOW_ET)
+        if y2 is None:
+            missing.append(cand)
+            if YAHOO_LAST_STATUS != 404:
+                break
+            continue
+        if not same_company(YAHOO_LAST_NAMES, description):
+            missing.append(cand)
+            continue
+        # The resolved symbol must price the SAME instrument as this row.
+        if tv_close and y2.get("last_close"):
+            drift = abs(y2["last_close"] - tv_close) / tv_close * 100
+            if drift > SYMBOL_FALLBACK_PRICE_BAND_PCT:
+                missing.append(cand)
+                continue
+        return y2, cand, missing
+    return None, None, missing
+
 
 
 # --------------------------------------------------------------- catalyst merge
@@ -1860,6 +2102,24 @@ for mkt, (home, venues, suffix) in EU_MARKETS.items():
         for r in d["data"]:
             eu_rows.append({"market": mkt, "suffix": suffix, "d": r["d"]})
 
+# ONE COMPANY, ONE VENUE, BEFORE THE CAP IS SPENT. A company listed on
+# several venues of the same market under several tickers (Schaeffler AG is
+# `SHA0` on XETR and `SHA` on GETTEX) otherwise enters the pool twice, and the
+# secondary venue's row - a stale print that implies the wrong reference base
+# - can sort above the official one and take a per-market slot it cannot
+# survive. Only the primary venue's row is kept. See prefer_primary_venue.
+_eu_pool = eu_rows
+eu_rows = []
+for _mkt in EU_MARKETS:
+    _part = [r for r in _eu_pool if r.get("market") == _mkt]
+    _kept, _dropped = prefer_primary_venue(_part, _mkt)
+    health["eu_venue_duplicates_dropped"] += _dropped
+    eu_rows.extend(_kept)
+_kept_ids = {id(r) for r in eu_rows}
+for r in _eu_pool:                     # safety net: a row from an unknown market
+    if id(r) not in _kept_ids:
+        eu_rows.append(r)
+
 seen = set()
 eu_dedup = []
 for r in eu_rows:
@@ -1874,6 +2134,14 @@ eu_dedup.sort(key=lambda r: -abs(g(r["d"], "change")))
 eu_capped, eu_rows_per_market = cap_per_market(eu_dedup, EU_MARKET_CAP)
 eu_final = eu_capped[:30]
 health["rows_per_market"] = eu_rows_per_market
+# The candidates BEYOND each market's cap, in |move| order, kept for the
+# backfill below: a row that dies at the reference-close gate must not take
+# its market's slot with it.
+eu_spare = {}
+_capped_ids = {id(r) for r in eu_capped}
+for r0 in eu_dedup:
+    if id(r0) not in _capped_ids:
+        eu_spare.setdefault(r0.get("market"), []).append(r0)
 
 # ------------------------------------------------------------------ Pass D
 pd_up = scan_or_empty("australia",
@@ -2059,10 +2327,15 @@ def attach_us(row, c):
     return row
 
 
+# Every company's ticker spellings, for the reference-close fallback. Built
+# from the pools this run has already collected - no extra network call.
+COMPANY_SYMBOLS = build_company_index()
+
 us_ref = {}
 tagged_keep = []
 for sym, c in tagged:
-    r = cross_check(c["name"], c["change"], c["close"], "", "US", live_session=False, venue="US")
+    r = cross_check(c["name"], c["change"], c["close"], "", "US", live_session=False, venue="US",
+                description=c.get("desc"))
     # The reference close is a HARD GATE: a row whose base could not be resolved
     # cannot be published (it would carry '—' in the Ref close / Ref source /
     # Ref asof / US tradeable columns and break ARTIFACT FORMAT CONTRACT v2).
@@ -2078,7 +2351,8 @@ for sym, c in tagged:
 tagged = tagged_keep
 quiet_keep = []
 for sym, c in quiet[:15]:
-    r = cross_check(c["name"], c["change"], c["close"], "", "US", live_session=False, venue="US")
+    r = cross_check(c["name"], c["change"], c["close"], "", "US", live_session=False, venue="US",
+                description=c.get("desc"))
     if r:
         us_ref[sym] = r
         attach_us(r, c)
@@ -2099,22 +2373,59 @@ B2_STATS = {"candidates": len(b2_dedup) + len(b2_only),
 health["pass_b2"] = B2_STATS
 
 eu_res, eu_keep = {}, []
+eu_dead = {}
 for r0 in eu_final:
     d = r0["d"]
     r = cross_check(g(d, "name"), g(d, "change"), g(d, "close"), r0["suffix"],
-                    r0["market"], live_session=not SETTLE_MODE, venue=r0["market"])
+                    r0["market"], live_session=not SETTLE_MODE, venue=r0["market"],
+                    description=g(d, "description"))
     if r:
         eu_res[g(d, "name")] = r
         r0["ref"] = r
         eu_keep.append(r0)
+    else:
+        # The row died at the gate. It must not take its market's slot with it.
+        eu_dead[r0["market"]] = eu_dead.get(r0["market"], 0) + 1
     time.sleep(0.35)
-eu_final = eu_keep
+
+# BACKFILL. A row dropped at the reference-close gate would otherwise leave
+# its market one row short of its cap for the whole run - the slot is spent on
+# a name that is never published (measured 2026-12-01: GFIN.L died on a stale
+# reference and the UK published 3 of its 4). Each market that lost a row
+# gets its next candidate, gated exactly the same way. The cost is ONE extra
+# Yahoo call per DEAD row, and no extra call at all when nothing dies.
+for _mkt, _n in eu_dead.items():
+    _have = len([x for x in eu_keep if x.get("market") == _mkt])
+    for r0 in eu_spare.get(_mkt, [])[:_n]:
+        if _have >= EU_MARKET_CAP:
+            break
+        d = r0["d"]
+        r = cross_check(g(d, "name"), g(d, "change"), g(d, "close"), r0["suffix"],
+                        _mkt, live_session=not SETTLE_MODE, venue=_mkt,
+                        description=g(d, "description"))
+        if r:
+            eu_res[g(d, "name")] = r
+            r0["ref"] = r
+            r0["backfilled"] = True
+            eu_keep.append(r0)
+            _have += 1
+        time.sleep(0.35)
+
+# The caps apply to the SURVIVORS: the backfill never exceeds a market's cap,
+# and the global cut is taken after the merge, so a backfilled row is ranked by
+# its own move instead of being appended behind the survivors.
+eu_keep, eu_rows_per_market = cap_per_market(eu_keep, EU_MARKET_CAP)
+eu_keep.sort(key=lambda r0: -abs(g(r0["d"], "change")))
+eu_final = eu_keep[:30]
+health["rows_per_market"] = eu_rows_per_market
+health["eu_backfilled_rows"] = len([r for r in eu_keep if r.get("backfilled")])
 
 au_res, au_keep = {}, []
 for r0 in au:
     d = r0["d"]
     r = cross_check(g(d, "name"), g(d, "change"), g(d, "close"), r0["suffix"],
-                    "AU", live_session=False, venue="AU")
+                    "AU", live_session=False, venue="AU",
+                    description=g(d, "description"))
     if r:
         au_res[g(d, "name")] = r
         r0["ref"] = r
@@ -2127,7 +2438,8 @@ for r0 in apac:
     d = r0["d"]
     r = cross_check(g(d, "name"), g(d, "change"), g(d, "close"),
                     r0.get("yahoo_suffix") or r0["suffix"],
-                    r0["market"], live_session=False, venue=r0["market"])
+                    r0["market"], live_session=False, venue=r0["market"],
+                    description=g(d, "description"))
     if r:
         apac_res[g(d, "name")] = r
         r0["ref"] = r
@@ -2767,6 +3079,16 @@ if SETTLE_MODE:
     B("")
     B(f"- scanner_calls: {health['scanner_calls']} | scanner_errors: {health['scanner_errors']}")
     B(f"- pipeline_version: {SCRIPT_VERSION}")
+    B(f"- eu_venue_duplicates_dropped: {health['eu_venue_duplicates_dropped']} (rows that")
+    B(f"  carried one company quoted on several venues of the same market; the market's")
+    B(f"  PRIMARY venue is kept - its print is the official close and the only one whose")
+    B(f"  implied reference base matches the venue's own prior close)")
+    B(f"- eu_backfilled_rows: {health['eu_backfilled_rows']} (rows published because a")
+    B(f"  market's slot was freed by a row that died at the reference-close gate - a dead")
+    B(f"  row must not take its market's slot with it)")
+    B(f"- reference_close_fallback_symbols: {health['cross_check_fallback_symbols']} (rows whose")
+    B(f"  Yahoo symbol does not exist, resolved through another spelling of the SAME company")
+    B(f"  - checked against Yahoo's own name for it, never a guess)")
     B(f"- settlement: the EU/UK session is CLOSED at this fire, so every row's `Settle`")
     B(f"  cell reads `settled` and its move is the session's own move.")
     B(f"- morning_artifact: {INPUT_PROV['morning']}")
@@ -3067,6 +3389,16 @@ A(f"- pipeline_version: {SCRIPT_VERSION}" +
   (f" | self-healed at start of run from {SELF_HEALED['from']} to {SELF_HEALED['to']} "
    f"via {SELF_HEALED['source']} (the cron's fetch served a stale copy)"
    if SELF_HEALED["done"] else ""))
+A(f"- eu_venue_duplicates_dropped: {health['eu_venue_duplicates_dropped']} (rows that "
+  f"carried one company quoted on several venues of the same market; the market's "
+  f"PRIMARY venue is kept - its print is the official close and the only one whose "
+  f"implied reference base matches the venue's own prior close)")
+A(f"- eu_backfilled_rows: {health['eu_backfilled_rows']} (rows published because a "
+  f"market's slot was freed by a row that died at the reference-close gate - a dead "
+  f"row must not take its market's slot with it)")
+A(f"- reference_close_fallback_symbols: {health['cross_check_fallback_symbols']} (rows "
+  f"whose Yahoo symbol does not exist, resolved through another spelling of the SAME "
+  f"company - checked against Yahoo's own name for it, never a guess)")
 A("- et_clock: zoneinfo America/New_York (DST-aware; a fixed UTC-4 mislabels every "
   "winter fire)")
 A("- premarket_window: 04:00-09:30 ET, resolved with zoneinfo (09:00-14:30 UTC in "
@@ -3183,11 +3515,24 @@ A(f"- asx_announcements: {health['asx_ann_rows']} results-classified "
   f"and the meeting/AGM/offer/assay headlines are excluded because they are not "
   f"reports")
 _q = earnings_date_quality()
-_fresh_mkts = sum(1 for _m, _r, _n, _med, _l7, _l30 in _q if _med is not None and _med <= 14)
-A(f"- earnings_date_quality: {_fresh_mkts} of {len(_q)} markets publish a FRESH earnings "
-  f"date (median age <= 14d); the table below gives each market's rows, the rows "
-  f"with NO date at all, the median age of the published date and the rows within "
-  f"7 and 30 days - the reader sees the input quality instead of trusting it")
+_qseen = {_m for _m, *_ in _q}
+for _m in ("us", "au"):
+    # The checker's quality gate requires BOTH of these markets to be in the
+    # table whether or not they published a row. The settle pass already adds
+    # the zero rows; the scan pass did not, so a scan run whose ASX table came
+    # out EMPTY failed the checker and published nothing (measured 2026-12-01).
+    # A zero row is the truth: 0 rows published, not a failed scan.
+    if _m not in _qseen:
+        _q.append((_m, 0, 0, None, 0, 0))
+_q.sort()
+_q_with_rows = [x for x in _q if x[1]]
+_fresh_mkts = sum(1 for _m, _r, _n, _med, _l7, _l30 in _q_with_rows
+                  if _med is not None and _med <= 14)
+A(f"- earnings_date_quality: {_fresh_mkts} of {len(_q_with_rows)} markets that publish "
+  f"rows publish a FRESH earnings date (median age <= 14d); the table below gives each "
+  f"market's rows, the rows with NO date at all, the median age of the published date "
+  f"and the rows within 7 and 30 days - the reader sees the input quality instead of "
+  f"trusting it")
 A("| market | rows | no date | median age | <=7d | <=30d |")
 A("|---|---|---|---|---|---|")
 for _m, _r, _n, _med, _l7, _l30 in _q:
