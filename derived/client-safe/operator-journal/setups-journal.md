@@ -11,13 +11,13 @@
 - **The audit trail is one flag away.** Every feature a published verdict READS — the 48 columns the branch predicates and the reversal gates actually use —
 - is in the contract's `input` group and is published with `--with-verdict-inputs`. It is off by default. One of those inputs was itself missing and has been added:
 - `close_20d_ago`, the F8_trend gate's number, was computed by the matcher but never written, so the verdict used to ship without it.
-- **Which branch definitions the verdicts use.** **Ten** of the eleven branches are on `main` today.
-- Seven shipped as they stood, plus three that changed on **2026-11-30** and are now on `main`:
-- the Anticipation coil re-specified as an eight-leg contraction, `U_stockbee_dep` (the delayed entry point) and `D_qullamaggie_ep_smallmid` (the small/mid-cap tier of the gap-up screen).
-- **The eleventh — `V_peoplewish_shoryuken` (the shoryuken screen) — is NOT on `main`.** It exists on an unlanded branch, so it does not ship today.
-- **14 rows in this file (1 international, 13 US) match it and nothing else**, and they are counted in the coverage figures below:
-- AIRS, ALTO, DFDV, DVLT, FAB, GEOS, KULR, MBX, ONCY, QBTS, SHLS, VNCE.
-- **Without it the coverage is 373 (37.1%) international and 1,094 (69.3%) US, not 374 (37.2%) and 1,107 (70.2%).** The shoryuken screen's definition and the O'Neill high-tight-flag definition are both recorded in the migration repo's improvement record of 2026-11-30;
+- **Which branch definitions the verdicts use.** **All eleven are on `main`.** Seven shipped as they stood, plus four that changed on **2026-11-30**:
+- the Anticipation coil re-specified as an eight-leg contraction, `U_stockbee_dep` (the delayed entry point), `D_qullamaggie_ep_smallmid` (the small/mid-cap tier of the gap-up screen) and `V_peoplewish_shoryuken` (the shoryuken screen).
+- **The eleventh — `V_peoplewish_shoryuken` (the shoryuken screen) —
+- landed on `main` on 2026-12-01.** Until it did, **14 rows in this file (1 international, 13 US) matched it and nothing else** —
+- AIRS, ALTO, DFDV, DVLT, FAB, GEOS, KULR, MBX, ONCY, QBTS, SHLS, VNCE — and the coverage figures below would have read 373 (37.1%) international and 1,094 (69.3%) US.
+- The definitions these verdicts were measured against are byte-identical to the ones now shipping.
+- The shoryuken screen's definition and the O'Neill high-tight-flag definition are both recorded in the migration repo's improvement record of 2026-11-30;
 - the finding, the landing, and the numbers above are the same record.
 
 **Summary**
@@ -72,7 +72,7 @@ Enriched rows only: 1,578 US and 1,006 international.
 - **branch**: `D_qullamaggie_ep_smallmid` · **status**: shipped 2026-11-30 · **international**: 13 · **%**: 1.3% (+2 more column(s) in the artifact table)
 - **branch**: `K_stockbee_anticipation` · **status**: re-specified 2026-11-30 · **international**: 1 · **%**: 0.1% (+2 more column(s) in the artifact table)
 - **branch**: `G_peoplewish` · **status**: shipped · **international**: 16 · **%**: 1.6% (+2 more column(s) in the artifact table)
-- **branch**: `V_peoplewish_shoryuken` · **status**: not landed (unlanded branch) · **international**: 3 · **%**: 0.3% (+2 more column(s) in the artifact table)
+- **branch**: `V_peoplewish_shoryuken` · **status**: shipped 2026-12-01 · **international**: 3 · **%**: 0.3% (+2 more column(s) in the artifact table)
 - **branch**: any branch · **international**: 374 · **%**: 37.2% · **US**: 1,107 (+1 more column(s) in the artifact table)
 
 - `F_qullamaggie_5d_losers` is not in the table because it matches nothing in this journal — a 5-day loser is the opposite of what this book holds.
@@ -85,8 +85,8 @@ Enriched rows only: 1,578 US and 1,006 international.
 - Two rows of that table are corrections to the previous version of this brief. `G_peoplewish` was excluded on the belief that it reads shibui's ownership and IPO tables;
 - it is an ADR% + dollar-volume screen (`filters.md` §G) and a price history does express it, so it is now in the table —
 - it matches 16 international and 326 US rows, 20 of them US rows that no other branch matches.
-- `V_peoplewish_shoryuken` matches 25 US rows, 13 of them that no other branch matches. Together they move the US rate from 68.1% to 70.2% —
-- **but the shoryuken half of that move is not on `main` yet**: `G_peoplewish` alone puts the US rate at 69.3%, and it is `main` that ships today.
+- `V_peoplewish_shoryuken` matches 25 US rows, 13 of them that no other branch matches. Together they move the US rate from 68.1% to 70.2%.
+- `G_peoplewish` is on `main`; `V_peoplewish_shoryuken` reached `main` on 2026-12-01, and while it was unlanded the US rate would have read 69.3%.
 
 - Every row above measures a branch that ships today. Four of them changed on 2026-11-30 — the coil was re-specified and three branches were added —
 - and the coverage numbers barely moved:
@@ -181,9 +181,9 @@ Joining `derived/setup-journal.csv` would turn description into measurement. It 
 - all 2,584 enriched rows reproduce their own stored verdict, with no mismatches.
 
 - **Screen definitions:
-- ten of the eleven ship.** The coverage table above measures the branches as they stand after 2026-11-30, when the Anticipation coil was re-specified as an eight-leg contraction and three branches were added:
+- all eleven ship.** The coverage table above measures the branches as they stand after 2026-11-30, when the Anticipation coil was re-specified as an eight-leg contraction and three branches were added:
 - `U_stockbee_dep` (the delayed entry point), `D_qullamaggie_ep_smallmid` (the small/mid-cap tier of the gap-up screen) and `V_peoplewish_shoryuken` (the shoryuken screen).
-- The first two are on `main`; **the shoryuken screen is not**, so 14 rows in this file measure a screen that does not ship today.
+- All eleven are on `main` as of 2026-12-01, so every row in this file measures a screen that ships today.
 - The finding, the landing and the measurement are all recorded in the migration repo's improvement record of 2026-11-30.
 
 **Source health**

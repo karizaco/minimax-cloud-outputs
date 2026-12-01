@@ -14,38 +14,18 @@
       "G_peoplewish",
       "V_peoplewish_shoryuken"
     ],
-    "impact_if_not_landed": {
-      "coverage_with_the_branch": {
-        "international": "374 (37.2%)",
-        "us": "1,107 (70.2%)"
-      },
-      "coverage_without_it": {
-        "international": "373 (37.1%)",
-        "us": "1,094 (69.3%)"
-      },
-      "international": 1,
-      "rows_matching_only_the_unlanded_branch": 14,
-      "tickers": [
-        "AIRS",
-        "ALTO",
-        "DFDV",
-        "DVLT",
-        "FAB",
-        "GEOS",
-        "KULR",
-        "MBX",
-        "ONCY",
-        "QBTS",
-        "SHLS",
-        "VNCE"
-      ],
-      "us": 13
+    "landed_at_revision": "ac8400f",
+    "landed_on": "2026-12-01",
+    "landing_history": {
+      "V_peoplewish_shoryuken": {
+        "landed_on": "2026-12-01",
+        "note": "The eleventh branch was on an UNLANDED branch when these verdicts were first published, so 14 rows (1 international, 13 US) matched a screen that did not ship: AIRS, ALTO, DFDV, DVLT, FAB, GEOS, KULR, MBX, ONCY, QBTS, SHLS, VNCE. While it was unlanded the published coverage read 70.2% US / 37.2% international WITH it, against 69.3% / 37.1% without it. It is on main now, and the measured definitions are byte-identical to the shipped ones."
+      }
     },
     "measured_at": "2026-11-27",
-    "not_on_main": [
-      "V_peoplewish_shoryuken"
-    ],
-    "note": "A verdict is only meaningful against a known set of branch definitions. This file records WHICH set produced the numbers in the published artifact, and which of them ship today.",
+    "measured_at_revision": "cf5e784",
+    "not_on_main": [],
+    "note": "A verdict is only meaningful against a known set of branch definitions. This file records WHICH set produced the numbers in the published artifact, and whether those branches ship. The definitions measured against are byte-identical to the ones now on main.",
     "on_main": [
       "A_stockbee_4pct",
       "B_stockbee_ep9m",
@@ -56,11 +36,10 @@
       "D_qullamaggie_ep_smallmid",
       "E_qullamaggie_5d_gainers",
       "F_qullamaggie_5d_losers",
-      "G_peoplewish"
+      "G_peoplewish",
+      "V_peoplewish_shoryuken"
     ],
-    "source_branch": "feat/cron09-shoryuken-htf",
-    "source_repo": "karizaco/maxhermes-migration",
-    "source_revision": "cf5e784"
+    "source_repo": "karizaco/maxhermes-migration"
   },
   "built_by": "scripts/build_journal_view.py",
   "columns": 59,
@@ -447,7 +426,7 @@
     "client_safe_twin": "derived/client-safe/operator-journal/setups-journal.md",
     "client_safe_twin_sha256": "dea9cfb6504830c16cb39251130a33fd1d8dfbac571fc9c721b6febace9b6e94",
     "narrative": "setups-journal.md",
-    "narrative_sha256": "7303fd51cf93e12a716e01543e927c207adac840f8da7b85c07fb1e84fe55a7d",
+    "narrative_sha256": "72ab4d80024abb13b9a0d9d3a5194a2408c3d273a709c762c0ddbbac397890a4",
     "schema": "schema.csv",
     "schema_sha256": "81dba03c66ff3fe0962dfa0c374744f1164ef37d95e78c3a831bae649c6e1c2e",
     "view": "setups-journal.csv",
