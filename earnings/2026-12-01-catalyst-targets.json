@@ -1,0 +1,106 @@
+{
+  "us": [
+    {
+      "name": "CPRT",
+      "tag": "PRE_GAP",
+      "last_earnings": "2026-12-01",
+      "event_freshness": 0,
+      "premarket_pct": -4.381846635367758
+    },
+    {
+      "name": "MRVL",
+      "tag": "PRE_GAP",
+      "last_earnings": "2026-12-01",
+      "event_freshness": 0,
+      "premarket_pct": 4.35665493686607
+    },
+    {
+      "name": "CRDO",
+      "tag": "PRE_GAP",
+      "last_earnings": "2026-12-01",
+      "event_freshness": 0,
+      "premarket_pct": 4.118575105870625
+    },
+    {
+      "name": "RBRK",
+      "tag": "PRE_GAP",
+      "last_earnings": "2026-11-30",
+      "event_freshness": 1,
+      "premarket_pct": -16.765184614066655
+    }
+  ],
+  "eu": [
+    {
+      "name": "DBG",
+      "chg": 5.75
+    },
+    {
+      "name": "WAF",
+      "chg": 5.78
+    },
+    {
+      "name": "HLUN_B",
+      "chg": 15.67
+    },
+    {
+      "name": "VWS",
+      "chg": 7.23
+    },
+    {
+      "name": "GN",
+      "chg": 6.67
+    },
+    {
+      "name": "KFAST_B",
+      "chg": 8.54
+    },
+    {
+      "name": "MGN",
+      "chg": 8.1
+    }
+  ],
+  "au": [
+    {
+      "name": "SRL",
+      "chg": 22.98
+    },
+    {
+      "name": "SLX",
+      "chg": 16.91
+    }
+  ],
+  "apac": [
+    {
+      "name": "MTARTECH",
+      "market": "india",
+      "chg": 20.0
+    },
+    {
+      "name": "HEGAM",
+      "market": "india",
+      "chg": 19.74
+    },
+    {
+      "name": "VSL",
+      "market": "newzealand",
+      "chg": 6.87
+    }
+  ],
+  "budget": {
+    "US": 4,
+    "EU": 7,
+    "AU": 2,
+    "APAC": 3
+  },
+  "budget_total": 16,
+  "budget_cap": 16,
+  "budget_rule": "the US slice covers the rows whose earnings event can still explain today's move (fresh = the report is dated on the scan date), the EU/AU/APAC floors are never squeezed, and the leftover goes to the region with the most unexplained rows",
+  "earnings_calendar_rows": 104,
+  "asx_announcement_rows": 2,
+  "asx_fresh": [
+    "ASP",
+    "WNR"
+  ],
+  "earnings_field_stale_rows": 2,
+  "catalyst_file": "/workspace/catalog/catalysts/2026-12-01.md"
+}
