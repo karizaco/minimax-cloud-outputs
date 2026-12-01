@@ -190,9 +190,9 @@
       "pct": 0.0
     },
     "co_traders": {
-      "filled": 0,
+      "filled": 28,
       "of": 2967,
-      "pct": 0.0
+      "pct": 0.9
     },
     "comment": {
       "filled": 0,
@@ -375,9 +375,9 @@
       "pct": 61.4
     },
     "setup_raw": {
-      "filled": 0,
+      "filled": 623,
       "of": 2967,
-      "pct": 0.0
+      "pct": 21.0
     },
     "stop_level": {
       "filled": 0,
@@ -424,13 +424,13 @@
     "archetypes": "setup-archetypes.csv",
     "archetypes_sha256": "8ab3090a62bbc0731ad44d082e4629c6b63ad789e71e7733212a50ab3f3ba501",
     "client_safe_twin": "derived/client-safe/operator-journal/setups-journal.md",
-    "client_safe_twin_sha256": "dea9cfb6504830c16cb39251130a33fd1d8dfbac571fc9c721b6febace9b6e94",
+    "client_safe_twin_sha256": "cf6d90c00406bd1815141903f9c07d01ec070f004b1125de5d9e7e6e4f5bc993",
     "narrative": "setups-journal.md",
-    "narrative_sha256": "72ab4d80024abb13b9a0d9d3a5194a2408c3d273a709c762c0ddbbac397890a4",
+    "narrative_sha256": "37861c32c0af14c613f37743363e8b240c2fda74b0004d9f1c5fb228ae2660a7",
     "schema": "schema.csv",
-    "schema_sha256": "81dba03c66ff3fe0962dfa0c374744f1164ef37d95e78c3a831bae649c6e1c2e",
+    "schema_sha256": "13a6880022c96ec01cd00dba858a65555da5fda7b50444c6cc4f3e1803d210b5",
     "view": "setups-journal.csv",
-    "view_sha256": "f2e96126dad2b7b1ed5ac19a8d1fef87a1290ca778c6b8f3bf4535e3f0482f4a"
+    "view_sha256": "cecd5c0078455208f27ca7a0090350ddccd348bc3d6098455a3b7ce10400a55f"
   },
   "publish_contract": {
     "count": 59,
@@ -566,24 +566,20 @@
   "redaction": {
     "columns_emptied": [
       "comment",
-      "setup_raw",
-      "co_traders",
       "notes_raw",
       "outcome_note",
       "catalyst_text",
       "theme"
     ],
-    "note": "the journal owner's own words - the free-text comment, the raw setup label, the co-trader names, the scratch column, the outcome note and the catalyst/theme text - are emptied before publication; the columns are kept so the schema does not move; the archetype spelling list is not published either, only the count of distinct spellings",
+    "note": "the journal owner's own PROSE - the free-text comment, the scratch column, the outcome note and the catalyst/theme text - is emptied before publication; the columns are kept so the schema does not move; the raw setup label and the co-trader name are PUBLISHED (the owner's decision of 2026-12-01 - the redaction guarded nothing, because those cells were already fetchable from the repository's history by SHA); the archetype spelling list is not published either, only the count of distinct spellings",
     "per_column": {
       "catalyst_text": 0,
-      "co_traders": 28,
       "comment": 76,
       "notes_raw": 6,
       "outcome_note": 0,
-      "setup_raw": 623,
       "theme": 0
     },
-    "rows_affected": 666
+    "rows_affected": 82
   },
   "rows": 2967,
   "source": {
@@ -591,6 +587,6 @@
     "input_sha256": "40105fef304e4a120c91400cdb61e20bbdeb0ec8abe84e20e38fa4265c5ddf46",
     "origin": "the trading journal itself, enriched upstream with daily price history; the spreadsheet is the upstream source of truth and the private input is not published",
     "schema": "RECOMMENDED_SCHEMA.csv",
-    "schema_sha256": "81dba03c66ff3fe0962dfa0c374744f1164ef37d95e78c3a831bae649c6e1c2e"
+    "schema_sha256": "13a6880022c96ec01cd00dba858a65555da5fda7b50444c6cc4f3e1803d210b5"
   }
 }

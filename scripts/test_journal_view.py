@@ -43,10 +43,15 @@ CONTRACT_WITH_INPUTS = [c for c, _, _ in B.contract(with_verdict_inputs=True)]
 # The owner's own words, as the builder knows them.
 PRIVATE = list(B.REDACT_COLUMNS)
 
-# A handful of values that must never reach a published artifact.
-NEEDLES = ("true EP", "earnings EP", "zH",
-           "a private note about this setup", "another private note",
+# A handful of values that must never reach a published artifact: the
+# owner's own PROSE.
+NEEDLES = ("a private note about this setup", "another private note",
            "a scratch note", "a catalyst note", "a theme note")
+
+# The raw setup label and the co-trader's name. The owner decided on
+# 2026-12-01 that these are NOT sensitive, so they must be PUBLISHED - a
+# needle list that forbade them would assert the opposite policy.
+PUBLISHED_LABELS = ("true EP", "earnings EP", "zH")
 
 BASE = {
     "ticker": "AAA", "exchange": "NYSE", "archetype": "EP_CLASSIC",
@@ -234,12 +239,13 @@ class JournalViewTest(unittest.TestCase):
                                  "column %s was altered" % c)
 
     def test_the_redaction_is_counted_not_silent(self):
-        """Three rows of four carried at least one owner word. The manifest
-        must say so, per column."""
+        """Two rows of four carried at least one owner PROSE word. The
+        manifest must say so, per column. The third row carried only the
+        raw setup label and the co-trader's name, and those are published."""
         with open(os.path.join(self.out, "_manifest.json"), encoding="utf-8") as fh:
             m = json.load(fh)
         self.assertEqual(m["redaction"]["columns_emptied"], PRIVATE)
-        self.assertEqual(m["redaction"]["rows_affected"], 3)
+        self.assertEqual(m["redaction"]["rows_affected"], 2)
         # and the count for each column separately
         for c in PRIVATE:
             want = sum(1 for r in ROWS if (r.get(c) or "").strip())
@@ -296,6 +302,32 @@ class JournalViewTest(unittest.TestCase):
                                  "%s still carries the owner's words: %r"
                                  % (name, n))
 
+    def test_the_label_columns_are_published_not_emptied(self):
+        """The owner's decision of 2026-12-01: the raw setup label and the
+        co-trader's name are not sensitive, so they are PUBLISHED.
+
+        A test that cannot fail is a claim, so this one asserts the values
+        are actually IN the published bytes - and that the archetype table
+        still carries no spelling list of its own.
+        """
+        for c in ("setup_raw", "co_traders"):
+            self.assertNotIn(c, B.REDACT_COLUMNS,
+                             "%s is redacted: the owner decided on 2026-12-01 "
+                             "that it is not sensitive" % c)
+        with open(os.path.join(self.out, "setups-journal.csv"),
+                  encoding="utf-8") as f:
+            body = f.read()
+        for n in PUBLISHED_LABELS:
+            self.assertIn(n, body,
+                          "the published view does not carry %r, so the "
+                          "decision to publish it is not in force" % n)
+        with open(os.path.join(self.out, "setup-archetypes.csv"),
+                  encoding="utf-8") as f:
+            archetypes = f.read()
+        for n in PUBLISHED_LABELS:
+            self.assertNotIn(n, archetypes,
+                             "the archetype table carries the spelling %r" % n)
+
     def test_archetype_rows_sum_to_the_labelled_rows(self):
         with open(os.path.join(self.out, "setup-archetypes.csv"), newline="",
                   encoding="utf-8") as f:
@@ -350,16 +382,22 @@ class JournalViewTest(unittest.TestCase):
 
         Break the redaction on purpose and prove the redaction checks catch
         it. If REDACT_COLUMNS were emptied, the published artifact would carry
-        the owner's notes and their third parties' names, and these tests would
-        still pass - so this test fails loudly when that happens.
+        the owner's free-text notes verbatim, and these tests would still
+        pass - so this test fails loudly when that happens.
         """
         self.assertTrue(B.REDACT_COLUMNS,
                         "REDACT_COLUMNS is empty: the publisher would publish the "
                         "owner's free-text notes verbatim")
-        for c in ("comment", "setup_raw", "co_traders"):
+        for c in ("comment", "notes_raw", "outcome_note", "catalyst_text",
+                  "theme"):
             self.assertIn(c, B.REDACT_COLUMNS,
-                          "%s is not redacted: it carries the owner's own words "
-                          "or a third party's name" % c)
+                          "%s is not redacted: it carries the owner's own words"
+                          % c)
+        # and the two the owner cleared on 2026-12-01 must stay published
+        for c in ("setup_raw", "co_traders"):
+            self.assertNotIn(c, B.REDACT_COLUMNS,
+                             "%s is redacted again: the owner decided on "
+                             "2026-12-01 that it is not sensitive" % c)
 
         original = B.REDACT_COLUMNS
         try:

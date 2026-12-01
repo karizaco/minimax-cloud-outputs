@@ -42,15 +42,15 @@ checked without a network or the private input.
 
 REDACTION
 ---------
-Three columns carry the journal owner's own words and are emptied before
+Five columns carry the journal owner's own PROSE and are emptied before
 publication:
 
     comment       free-text notes - their words about a setup, sizing notes,
                   references to private communities
-    setup_raw     the raw setup label as the owner wrote it, including their
-                  private shorthands, named third parties and position notes
-    co_traders    the name of the co-trader or setup family an entry came
-                  from - a third party's name
+    notes_raw     the journal's own scratch column - the one with no header
+    outcome_note  parsed out of the comment
+    catalyst_text the owner's catalyst description
+    theme         the owner's theme
 
 Every one of those columns is present-and-empty, never dropped: dropping one
 would move every column after it and break the schema. The derived columns
@@ -61,10 +61,19 @@ The redaction is counted, not silent. `_manifest.json` records how many rows
 carried each emptied column, and the narrative brief publishes the same
 counts, so a reader can see what was removed rather than infer it.
 
-The archetype vocabulary keeps its counts and loses its spelling list:
-`distinct_labels` records how many spellings each archetype collapsed, and
-the spellings themselves - the owner's private shorthand - are not published.
-The counts are computed on the input, before the redaction is applied, so
+TWO COLUMNS THAT USED TO BE EMPTIED
+------------------------------------
+`setup_raw` (623 rows - the raw setup label as the owner wrote it) and
+`co_traders` (28 rows - the co-trader or setup family an entry came from)
+were emptied in the first publication. The owner decided on 2026-12-01 that
+neither is sensitive, and the redaction was guarding nothing: those cells
+were already fetchable from the repository's history by SHA, and the
+published `setup-archetypes.csv` already names the same families. They are
+published as they stand.
+
+The archetype vocabulary still keeps its counts and does not list the
+spellings: `distinct_labels` records how many spellings each archetype
+collapsed. The counts are computed on the input, before any redaction, so
 they stay true.
 
 USAGE
@@ -92,9 +101,14 @@ import sys
 # `notes_raw` is the journal's own 18th column, which has no header in the
 # source file; `outcome_note` is parsed out of the comment; `catalyst_text`
 # and `theme` are the owner's own words about the entry. All five carry the
-# journal owner's own prose and none of it is published.
-REDACT_COLUMNS = ("comment", "setup_raw", "co_traders", "notes_raw",
-                  "outcome_note", "catalyst_text", "theme")
+# journal owner's own PROSE and none of it is published.
+#
+# `setup_raw` and `co_traders` were on this list until 2026-12-01 and are
+# NOT on it now: the owner decided neither is sensitive, and the redaction
+# guarded nothing - those cells were fetchable from the repository's history
+# by SHA, and the published archetype vocabulary already names the families.
+REDACT_COLUMNS = ("comment", "notes_raw", "outcome_note", "catalyst_text",
+                  "theme")
 
 # ---------------------------------------------------------------------------
 # THE PUBLISHED COLUMN CONTRACT
@@ -128,7 +142,7 @@ OWNER_COLUMNS = (
     ("exchange", "the venue"),
     ("row_type", "trade | watchlist | annual_list - the machine-readable row kind"),
     ("traded", "the journal owner's own flag"),
-    ("setup_raw", "the raw setup label - EMPTIED before publication"),
+    ("setup_raw", "the raw setup label as the owner wrote it - PUBLISHED"),
     ("archetype", "the canonical setup class"),
     ("archetype_source", "the stylist family the archetype came from"),
     ("auto_label", "the auto-assigned label"),
@@ -136,7 +150,7 @@ OWNER_COLUMNS = (
     ("auto_label_basis", "how the label was reached"),
     ("rating", "the journal owner's own rating"),
     ("comment", "the journal owner's own notes - EMPTIED"),
-    ("co_traders", "the co-trader's name - EMPTIED"),
+    ("co_traders", "the co-trader or setup family the entry came from - PUBLISHED"),
     ("notes_raw", "the journal's own scratch column - EMPTIED"),
     ("joplin", "the Joplin flag"),
     ("entry_date_raw", "the date as the owner wrote it"),
@@ -366,13 +380,16 @@ def build_manifest(fieldnames, rows, out_dir, files, redactions, source, schema_
             "columns_emptied": list(REDACT_COLUMNS),
             "rows_affected": redacted_rows,
             "per_column": per_column,
-            "note": "the journal owner's own words - the free-text comment, "
-                    "the raw setup label, the co-trader names, the scratch "
-                    "column, the outcome note and the catalyst/theme text - "
-                    "are emptied before publication; the columns are kept so "
-                    "the schema does not move; the archetype spelling list "
-                    "is not published either, only the count of distinct "
-                    "spellings",
+            "note": "the journal owner's own PROSE - the free-text comment, "
+                    "the scratch column, the outcome note and the "
+                    "catalyst/theme text - is emptied before publication; "
+                    "the columns are kept so the schema does not move; the "
+                    "raw setup label and the co-trader name are PUBLISHED "
+                    "(the owner's decision of 2026-12-01 - the redaction "
+                    "guarded nothing, because those cells were already "
+                    "fetchable from the repository's history by SHA); the "
+                    "archetype spelling list is not published either, only "
+                    "the count of distinct spellings",
         },
         "coverage": covered,
     }

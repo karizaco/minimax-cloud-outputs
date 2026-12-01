@@ -10,7 +10,7 @@ date_quality,backfilled,exact | year_only | missing,set by this run,yes
 entry_date_actual,backfilled,ISO date,the session the entry was mapped to,yes
 entry_offset_days,backfilled,int,how far the entry was from that session,yes
 setup,provided,free text,623 rows; collapses to 15 archetypes; the owner's own label - emptied before publication,yes
-setup_raw,provided,free text,the owner's own label - EMPTIED before publication,yes
+setup_raw,provided,free text,the owner's own label - PUBLISHED (cleared by the owner on 2026-12-01),yes
 archetype,backfilled,15 closed classes,set by this run — the canonical setup column,yes
 archetype_source,backfilled,text,the stylist family the archetype came from,yes
 auto_label,backfilled,archetype + confidence,"triage only; 87% agreement on EP_CLASSIC, ≤15% elsewhere",yes
@@ -37,7 +37,7 @@ sector,backfilled,GICS-ish,TradingView,yes
 industry,backfilled,GICS-ish,TradingView,yes
 mcap [M$],backfilled,float,TradingView market_cap_basic,yes
 rating,provided,1-10,398 rows; median 10 on EP families,yes
-co_traders,backfilled,list,28 rows; names a third party - EMPTIED before publication,yes
+co_traders,backfilled,list,28 rows; names a third party - PUBLISHED (cleared by the owner on 2026-12-01),yes
 comment,provided,free text,76 rows; the owner's own notes - EMPTIED before publication,yes
 notes_raw,provided,free text,6 rows; the journal's own scratch column - EMPTIED before publication,yes
 outcome_note,derivable,free text,parsed out of the (emptied) comment column - EMPTIED,yes
