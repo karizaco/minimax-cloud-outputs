@@ -25,8 +25,8 @@
       "extension_pct": -2.23
     }
   },
-  "_vix_source": "Yahoo chart API (^VIX / ^VIX3M) - FALLBACK: the Cboe delayed-quote CDN answered HTTP 403 (Cloudflare) from this egress; both symbols read from the SAME 13:55-stamped 5m bar, the last COMPLETED bar at the 14:00:00 ET fire clock",
-  "_vix_quote_time_et": "2026-12-02 13:55:00 ET",
+  "_vix_source": "Yahoo chart API (^VIX / ^VIX3M) - FALLBACK: the Cboe delayed-quote CDN answered HTTP 403 (Cloudflare) from this egress; both symbols read from the SAME 13:55-stamped 5m bar, which CLOSED at the 14:00:00 ET fire clock",
+  "_vix_quote_time_et": "2026-12-02 14:00:00 ET",
   "_vix_session_mode": "reconstruction - the print is the 13:55-stamped 5m bar of 2026-12-02, the last completed bar at the 14:00:00 ET fire clock; the platform blocked this fire for 61 minutes before the first tool call, so the feed now carries later bars for the same session and the fire-clock print is no longer the live one",
   "_data_date": "2026-12-01"
 }

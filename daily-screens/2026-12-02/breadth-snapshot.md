@@ -6,7 +6,7 @@ fire_time_et: "2026-12-02 14:00:00 ET"
 data_date: "2026-12-01"
 live_date: "2026-12-02"
 breadth_universe: "NYSE/NASDAQ/AMEX, market cap > $10B, 891 names"
-vix_quote_time: "2026-12-02 13:55:00 ET (Yahoo chart API ^VIX/^VIX3M, 5-minute bar - the last COMPLETED bar at the 14:00:00 ET fire clock; the Cboe delayed-quote CDN answered HTTP 403 from this egress)"
+vix_quote_time: "2026-12-02 14:00:00 ET (close of the 13:55-stamped 5-minute bar, the last COMPLETED bar at the 14:00:00 ET fire clock; the Cboe delayed-quote CDN answered HTTP 403 from this egress)"
 vix_pair: "VIX 18.63 / VIX3M 20.54 - single pair, used everywhere in this document"
 cross_reference: "end-of-day counterpart: daily-screens/2026-12-02/breadth.md (cron #09, 18:30 ET)"
 size_cut_pct: 0
@@ -163,7 +163,7 @@ Percentiles are against the trailing 1-year distribution of the same series (261
 
 ## Volatility — single pair, live
 
-**One pair, one source, one moment: VIX 18.63 / VIX3M 20.54, quoted 2026-12-02 13:55:00 ET** - both symbols read from the **same** 5-minute bar, the last completed bar at the 14:00:00 ET fire clock. This is the single volatility reading used everywhere in this document.
+**One pair, one source, one moment: VIX 18.63 / VIX3M 20.54, quoted 2026-12-02 14:00:00 ET** (the close of the 13:55-stamped bar) - both symbols read from the **same** 5-minute bar, the last completed bar at the 14:00:00 ET fire clock. This is the single volatility reading used everywhere in this document.
 
 | | Value | Prior close (2026-12-01) | Change |
 |---|---|---|---|

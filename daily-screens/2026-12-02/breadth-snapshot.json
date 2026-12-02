@@ -1,7 +1,7 @@
 {
   "_contract": "breadth-artifact-v1",
   "_schema": 1,
-  "generated_at_et": "2026-12-02T20:10:09+00:00",
+  "generated_at_et": "2026-12-02T20:14:47+00:00",
   "data_date": "2026-12-01",
   "history": {
     "sessions": 261,
@@ -80,8 +80,8 @@
   "vix": {
     "vix": 18.63,
     "vix3m": 20.54,
-    "quote_time_et": "2026-12-02 13:55:00 ET",
-    "source": "Yahoo chart API (^VIX / ^VIX3M) - FALLBACK: the Cboe delayed-quote CDN answered HTTP 403 (Cloudflare) from this egress; both symbols read from the SAME 13:55-stamped 5m bar, the last COMPLETED bar at the 14:00:00 ET fire clock",
+    "quote_time_et": "2026-12-02 14:00:00 ET",
+    "source": "Yahoo chart API (^VIX / ^VIX3M) - FALLBACK: the Cboe delayed-quote CDN answered HTTP 403 (Cloudflare) from this egress; both symbols read from the SAME 13:55-stamped 5m bar, which CLOSED at the 14:00:00 ET fire clock",
     "session_mode": "reconstruction - the print is the 13:55-stamped 5m bar of 2026-12-02, the last completed bar at the 14:00:00 ET fire clock; the platform blocked this fire for 61 minutes before the first tool call, so the feed now carries later bars for the same session and the fire-clock print is no longer the live one",
     "prev_close": {
       "vix": 19.25,
@@ -94,6 +94,7 @@
     "vix_stable": true,
     "session_bar_date": "2026-12-02",
     "session_bar_stamp_et": "2026-12-02 13:55:00 ET",
+    "session_bar_close_et": "2026-12-02 14:00:00 ET",
     "cboe_blocked": true
   },
   "regime": {
@@ -123,8 +124,8 @@
         "extension_pct": -2.23
       }
     },
-    "_vix_source": "Yahoo chart API (^VIX / ^VIX3M) - FALLBACK: the Cboe delayed-quote CDN answered HTTP 403 (Cloudflare) from this egress; both symbols read from the SAME 13:55-stamped 5m bar, the last COMPLETED bar at the 14:00:00 ET fire clock",
-    "_vix_quote_time_et": "2026-12-02 13:55:00 ET",
+    "_vix_source": "Yahoo chart API (^VIX / ^VIX3M) - FALLBACK: the Cboe delayed-quote CDN answered HTTP 403 (Cloudflare) from this egress; both symbols read from the SAME 13:55-stamped 5m bar, which CLOSED at the 14:00:00 ET fire clock",
+    "_vix_quote_time_et": "2026-12-02 14:00:00 ET",
     "_vix_session_mode": "reconstruction - the print is the 13:55-stamped 5m bar of 2026-12-02, the last completed bar at the 14:00:00 ET fire clock; the platform blocked this fire for 61 minutes before the first tool call, so the feed now carries later bars for the same session and the fire-clock print is no longer the live one",
     "_data_date": "2026-12-01"
   },
