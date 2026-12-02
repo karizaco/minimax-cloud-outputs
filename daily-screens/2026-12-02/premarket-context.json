@@ -1,0 +1,101 @@
+{
+  "catalysts": {
+    "GTLB": {
+      "confirmed": true,
+      "source": "issuer Q3 FY2027 results + wire, Dec 1 after close",
+      "note": "Q3 FY27 adj EPS $0.24 vs $0.20 consensus; revenue $293.6M (+20% y/y) vs $282.25M est; net ARR growth accelerated to 56%; first $100M bookings quarter; FY27 revenue guided $1.156-1.158B and adj EPS $0.90-0.91, both above consensus; JPMorgan raised its target to $59 from $52"
+    },
+    "NAK": {
+      "confirmed": true,
+      "source": "Alaska court ruling on the EPA Pebble veto, Dec 1 22:03 ET (Dow Jones/TipRanks)",
+      "note": "the Alaska court left the EPA veto of the Pebble Project in place; NAK had closed +18.62% on Dec 1 and then reversed hard pre-market on the ruling plus ongoing DOJ litigation and insider selling"
+    },
+    "CXM": {
+      "confirmed": true,
+      "source": "Sprinklr 8-K / issuer release, Dec 2 pre-open",
+      "note": "FQ3 total revenue $215.5M, down 2% y/y; subscription revenue $196.2M, up 3%; Q4 guided to $214-215M revenue and ~$0.11 adj EPS; board added $100M to the buyback (~$168M remaining)"
+    },
+    "MDB": {
+      "confirmed": true,
+      "source": "MongoDB Q3 FY2027 results + wire, Dec 1 after close",
+      "note": "beat-and-raise on the headline (revenue $781.7M +24% y/y vs $762M est; adj EPS $1.68 vs $1.61) but the stock sold off: revenue growth decelerated from 30% to 24%, Atlas added only ~1,300 customers (fewest in two years), $164M net-cash Firebolt acquisition disclosed, CEO search ongoing, and RBC and BTIG cut price targets"
+    },
+    "SIG": {
+      "confirmed": true,
+      "source": "Signet Jewelers Q3 FY2027 release, Dec 2 07:00 ET",
+      "note": "adj EPS $1.32 beat the ~$0.89 consensus but sales of $1.346B missed the ~$1.398B estimate and same-store sales fell 2.2%; Q4 sales guided $2.25-2.35B below the $2.38B consensus and FY27 sales trimmed to $6.7-6.8B from $6.7-6.9B on broad-based jewellery softening, especially Bridal"
+    },
+    "INN": {
+      "confirmed": true,
+      "source": "Summit Hotel Properties pricing release, Dec 2 06:30 ET",
+      "note": "priced an underwritten registered offering of 24,000,000 common shares at $6.55 for $157.2M gross proceeds, expected to close Dec 3 - dilution, not an earnings event"
+    },
+    "CRDO": {
+      "confirmed": true,
+      "source": "Credo Q2 FY2027 results + Reuters/Barron's, Dec 1 16:05 ET",
+      "note": "Q2 revenue $540.2M with Q3 guided to $645-655M, but gross margin showed signs of compressing and the stock was marked down; the whole AI-hardware complex sold off together"
+    },
+    "ALAB": {
+      "confirmed": true,
+      "source": "Reuters, Dec 2 07:44 ET",
+      "note": "fell with the AI-chip complex (no company-specific release) as the AI rebound lost steam and NVDA declined on the fallout from CEO Jensen Huang's congressional testimony"
+    },
+    "MRVL": {
+      "confirmed": true,
+      "source": "Marvell Q3 FY2028 results + Reuters, Dec 1 16:05 ET",
+      "note": "record Q3 revenue of $3.155B and FY28 revenue forecast of $3.9B +/-5%, but the stock slid as investors fretted over its pending acquisition of Lumentum (4.500 MRVL shares per LITE share) filed with the deal registration statement on Dec 1"
+    },
+    "LITE": {
+      "confirmed": true,
+      "source": "Reuters, Dec 2 07:44 ET",
+      "note": "down as deal concerns over the pending Marvell acquisition (4.500 MRVL shares per LITE share) overshadow Marvell's strong forecast; the consideration is Marvell stock, so the offer's value moves with MRVL"
+    },
+    "COHR": {
+      "confirmed": true,
+      "source": "Reuters / StockTitan pre-market scan, Dec 2",
+      "note": "no company-specific news - moved with the AI optical complex (CRDO, ALAB, LITE, MRVL, AAOI, SNDK) as the AI rebound stalled and Huang's testimony weighed on the group"
+    },
+    "AAOI": {
+      "confirmed": true,
+      "source": "Reuters / RootData pre-market quotes, Dec 2",
+      "note": "no company-specific news - moved with the AI optical complex on the same story, not on its own catalyst"
+    },
+    "SNDK": {
+      "confirmed": true,
+      "source": "Reuters, Dec 2 07:44 ET",
+      "note": "fell with the broader AI-linked names and server makers (HP, SMCI, Dell) - a beta move, not a company event"
+    },
+    "SHAZ": {
+      "confirmed": true,
+      "source": "Situational Awareness regulatory filing reported by the wire, Dec 1",
+      "note": "Leopold Aschenbrenner's hedge fund disclosed a ~21% stake in SharonAI; the stock extended a third consecutive gain on Dec 1 with the neocloud complex - no new overnight company news"
+    },
+    "BE": {
+      "confirmed": true,
+      "source": "SpaceX permit filing reported by PreMarket Daily, Dec 1",
+      "note": "SpaceX's permit filing for a 4.3GW solid-oxide fuel-cell installation at Starbase, Texas repriced the whole fuel-cell sector; BE closed Dec 1 +18.09% on that story"
+    },
+    "SMMT": {
+      "confirmed": true,
+      "source": "Summit Therapeutics HARMONi-3 readout + Citi Global Healthcare Conference, Nov 30-Dec 1",
+      "note": "ivonescimab + chemo delayed progression four months longer than Merck's Keytruda in squamous NSCLC (HARMONi-3); AstraZeneca's $2B investment at $18.36/share; the FDA rejection of HARMONi-A in EGFR-mutant NSCLC is the overhang"
+    },
+    "CBIO": {
+      "confirmed": true,
+      "source": "Guggenheim via Stocktwits, Dec 1 14:06 ET",
+      "note": "Summit's lung-cancer trial success read across to Cascade Biotherapeutics, which Guggenheim called a key de-risking event"
+    }
+  },
+  "notes": [
+    "ONE STORY MOVED THE WHOLE AI-OPTICAL COMPLEX: CRDO, ALAB, LITE, MRVL, COHR, AAOI, SNDK and VIAV all gapped lower together on the same two drivers - Credo's margin compression after its print, and the fallout from Jensen Huang's congressional testimony knocking the AI rebound over. The engine's own driver_class calls each of them IDIOSYNCRATIC because the sector ETFs sat more than 1.5pp away, so the real driver is named here rather than in the class column.",
+    "The Focus book structurally cannot hold the day's gappers: the 2026-12-01 sweep's 12 names contain none of the market's real movers, which is why the market ladder is the primary table in this artifact.",
+    "Three Focus names (SHAZ, BE, SMMT) were carried into this morning by catalyst-driven runs on Dec 1 and have faded or reversed pre-market; their prior-session changes are published so the reader can see continuation vs reversal."
+  ],
+  "source_health": [
+    {
+      "source": "web_search (issuer releases and wire)",
+      "status": "ok",
+      "role": "catalyst confirmation for the market ladder leaders and the Focus names"
+    }
+  ]
+}
