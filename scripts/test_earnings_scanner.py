@@ -620,6 +620,55 @@ class BlockedFire(ScannerCase):
         self.assertEqual(len(self.ns["DEGRADED"]), 1)
 
 
+class GapToRaise(ScannerCase):
+    """The gap-to-raise descriptor (2026-12-02).
+
+    The ratio is DERIVED from the pair the agent read off the release and never
+    typed; n/a means the guidance change was not sourced; a price target and a
+    mixed-unit pair publish no ratio at all.
+    """
+
+    def test_the_pair_is_read_from_the_catalyst_cell(self):
+        g = self.ns["parse_guidance_pairs"](
+            "Q3 FY27 beat and raise; FY27 revenue guidance raised to "
+            "$1,156-1,158M from $1,129-1,133M")
+        self.assertIn("rev", g)
+        self.assertAlmostEqual(g["rev"][0], 1131.0, places=3)
+        self.assertAlmostEqual(g["rev"][1], 1157.0, places=3)
+
+    def test_the_delta_and_the_ratio_are_derived(self):
+        g = self.ns["parse_guidance_pairs"](
+            "FY27 revenue guidance raised to $1,156-1,158M from $1,129-1,133M")
+        d = self.ns["guidance_delta_pct"](*g["rev"])
+        self.assertAlmostEqual(d, 2.299, places=2)
+        ratio, label = self.ns["gap_to_raise_ratio"](26.93, d)
+        self.assertAlmostEqual(ratio, 11.71, places=1)
+        self.assertEqual(label, "revenue")
+        self.assertTrue(self.ns["is_reframing"](ratio))
+
+    def test_a_cell_with_no_guidance_change_publishes_no_pair(self):
+        self.assertEqual(self.ns["parse_guidance_pairs"]("no fresh catalyst found"), {})
+        self.assertEqual(self.ns["parse_guidance_pairs"](""), {})
+
+    def test_a_price_target_is_not_a_guidance_change(self):
+        self.assertEqual(
+            self.ns["parse_guidance_pairs"]("price target raised to $180 from $150"), {})
+
+    def test_a_mixed_unit_pair_is_not_comparable(self):
+        self.assertEqual(
+            self.ns["parse_guidance_pairs"](
+                "FY27 revenue guidance raised to $1.156B from $1,131M"), {})
+
+    def test_the_metric_decides_the_denominator(self):
+        g = self.ns["parse_guidance_pairs"](
+            "FY27 EPS guidance raised to $0.905 from $0.86")
+        self.assertIn("eps", g)
+        d = self.ns["guidance_delta_pct"](*g["eps"])
+        ratio, label = self.ns["gap_to_raise_ratio"](26.93, None, d)
+        self.assertEqual(label, "EPS")
+        self.assertGreater(ratio, 5.0)
+
+
 if __name__ == "__main__":
     unittest.main(verbosity=2 if "-v" in sys.argv else 1,
                   argv=[a for a in sys.argv if a != "-v"])

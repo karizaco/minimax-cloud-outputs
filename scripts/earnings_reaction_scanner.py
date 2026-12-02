@@ -9,7 +9,9 @@ which was verified working on 2026-10-24.
 Emits the artifact to /workspace/earnings/<date>-reactions.md and a catalyst
 target list to /workspace/earnings/<date>-catalyst-targets.json.
 
-ARTIFACT CONTRACT v2 (REACTION_ARTIFACT_V2) — the contract lives in the REPO
+ARTIFACT CONTRACT v3 (REACTION_ARTIFACT_V3) - REACTION_ARTIFACT_V2 is the
+grandfathered predecessor and the fetch ladder accepts either - the contract
+lives in the REPO
 skill `cloud-prompts/skills/earnings-reaction-scanner/SKILL.md`, which the cron
 fetches at RUN time, so an edit there lands on the next fire with no redeploy.
 This file is the executable form of that contract:
@@ -30,7 +32,8 @@ PRE-MARKET gap scan ("gapped today, flat yesterday"), added after the measured
 not a $20bn mega-cap (LFTO, SBC) fell through Pass A and Pass B and was
 missed by the routine that exists to catch same-session earnings reactions.
 The ARTIFACT FORMAT is unchanged - only the coverage grew, so the capability
-marker REACTION_ARTIFACT_V2 does NOT change.
+marker moved to REACTION_ARTIFACT_V3 with the `Move vs guidance change`
+descriptor (2026-12-02).
 
 Verified behaviours this script encodes (see memory topic
 `earnings-calendar-data-path`):
@@ -56,6 +59,186 @@ Verified behaviours this script encodes (see memory topic
 import json, subprocess, time, datetime, os, sys, re, html
 
 # ==== PURE-HELPERS-BEGIN ============================================================
+# ==== THE GAP-TO-RAISE DESCRIPTOR (2026-12-02) ============================
+# The arithmetic lives in ONE place in the fleet - cloud-prompts/_shared/
+# gap_fundamentals.py in the migration repo - so the routines that publish it
+# cannot drift. This pipeline is fetched STANDALONE (one file, into
+# /workspace/scripts/), so it loads the helper from disk and falls back to the
+# identical local definition when the helper is not there: the measure must
+# never be missing from a board.
+GAP_FUNDAMENTALS_MARKER = "GAP_FUNDAMENTALS_V1"
+
+
+def _load_gap_fundamentals():
+    """Import the shared helper from the usual places, or None."""
+    import importlib.util
+    here = os.path.dirname(os.path.abspath(__file__))
+    for cand in (os.path.join(here, "gap_fundamentals.py"),
+                 "/workspace/gap_fundamentals.py",
+                 "/workspace/scripts/gap_fundamentals.py",
+                 "/workspace/_shared/gap_fundamentals.py"):
+        if not os.path.exists(cand):
+            continue
+        try:
+            spec = importlib.util.spec_from_file_location("gap_fundamentals", cand)
+            mod = importlib.util.module_from_spec(spec)
+            spec.loader.exec_module(mod)
+            if getattr(mod, "GAP_FUNDAMENTALS_V1", None) == GAP_FUNDAMENTALS_MARKER:
+                return mod
+        except Exception:
+            continue
+    return None
+
+
+_GF = _load_gap_fundamentals()
+REFRAME_RATIO = 5.0
+
+
+def _num(v):
+    """A number out of a cell, or None. Never raises."""
+    if v is None:
+        return None
+    try:
+        return float(str(v).strip().replace(",", "").replace("$", "").replace("%", ""))
+    except Exception:
+        return None
+
+
+def guidance_delta_pct(prior, new):
+    """The % change in a guided metric, from its two midpoints.
+
+    None when either midpoint is missing or the prior is zero - a % change off
+    a zero base is not a number, and publishing one would be a fabrication.
+    """
+    p, n = _num(prior), _num(new)
+    if p is None or n is None or p == 0:
+        return None
+    return (n - p) / abs(p) * 100.0
+
+
+def gap_to_raise_ratio(gap_pct, revenue_delta_pct=None, eps_delta_pct=None):
+    """The move measured against the guidance change it prices.
+
+    Returns (ratio, denominator_label) or (None, None). The denominator is
+    NAMED, because 11.7x of a revenue raise is not 11.7x of an EPS raise. The
+    revenue raise is preferred; the EPS raise is the fallback.
+    """
+    g = _num(gap_pct)
+    if g is None:
+        return None, None
+    rd = _num(revenue_delta_pct)
+    if rd is not None and rd != 0:
+        return abs(g) / abs(rd), "revenue"
+    ed = _num(eps_delta_pct)
+    if ed is not None and ed != 0:
+        return abs(g) / abs(ed), "EPS"
+    return None, None
+
+
+def is_reframing(ratio):
+    """A move this many times the guidance change is a RE-RATING of the story."""
+    r = _num(ratio)
+    return r is not None and r >= REFRAME_RATIO
+
+
+if _GF is not None:
+    # The canonical helper wins when it is on disk: ONE definition of the
+    # arithmetic, so the number cannot drift between the routines.
+    guidance_delta_pct = _GF.guidance_delta_pct
+    gap_to_raise_ratio = _GF.gap_to_raise_ratio
+    is_reframing = _GF.is_reframing
+    REFRAME_RATIO = getattr(_GF, "REFRAME_RATIO", REFRAME_RATIO)
+
+
+# THE GUIDANCE CHANGE IN THE CATALYST CELL. The agent read the issuer's own
+# release, so the cell names the PRIOR and the NEW guide; the delta and the
+# ratio are DERIVED here, never typed. A cell that names no guidance change
+# carries no pair, a price target is not a guidance change, and a pair whose
+# two sides carry different units is not comparable - all three publish
+# n/a, never 0%.
+_GUID_WORD = re.compile(r"guidance|guide|outlook|forecast", re.I)
+_GUID_METRIC = re.compile(r"(revenue|sales|top[- ]?line|eps|earnings per share)", re.I)
+_GUID_NUM = (r"\$?-?\d[\d,]*(?:\.\d+)?"
+             r"(?:\s*[-\u2013]\s*\$?-?\d[\d,]*(?:\.\d+)?)?[MBmk]?")
+_GUID_PAIR = re.compile(
+    r"(" + _GUID_NUM + r")\s*(->|\u2192|\bto\b|\bfrom\b)\s*(" + _GUID_NUM + r")",
+    re.I)
+
+
+def _midpoint(tok):
+    """The midpoint of a number or a range, and the unit it carried."""
+    s = tok.strip()
+    unit = ""
+    m = re.search(r"([MBmk])\s*$", s)
+    if m:
+        unit = m.group(1).upper()
+        s = s[:m.start()].strip()
+    vals = [v for v in (_num(p) for p in re.split(r"\s*[-\u2013]\s*", s)) if v is not None]
+    if not vals:
+        return None, ""
+    return sum(vals) / len(vals), unit
+
+
+def parse_guidance_pairs(text):
+    """The guidance changes a name was moved by, from its catalyst cell.
+
+    Returns {"rev": (prior, new), "eps": (prior, new)} - the midpoints the
+    agent read off the release. An empty dict means the cell named no
+    guidance change, which publishes as n/a.
+    """
+    out = {}
+    if not text:
+        return out
+    t = str(text)
+    if not _GUID_WORD.search(t):
+        return out
+    if re.search(r"price\s*target|target\s*price", t, re.I):
+        return out
+    for m in _GUID_PAIR.finditer(t):
+        # The ORDER depends on the connector: "from A to B" and "A -> B" give
+        # (prior, new), while "raised to B from A" gives (new, prior).
+        prior, unit_p = _midpoint(m.group(1))
+        new, unit_n = _midpoint(m.group(3))
+        if m.group(2).lower().startswith("from"):
+            prior, new = new, prior
+            unit_p, unit_n = unit_n, unit_p
+        if prior is None or new is None or prior == 0:
+            continue
+        if unit_p != unit_n:
+            continue
+        ctx = t[max(0, m.start() - 60):m.start()]
+        mm = None
+        for mm in _GUID_METRIC.finditer(ctx):
+            pass
+        metric = mm.group(1).lower() if mm else ""
+        key = "rev" if metric in ("revenue", "sales", "top-line", "top line") else (
+            "eps" if metric in ("eps", "earnings per share") else None)
+        if key is None:
+            continue
+        out.setdefault(key, (prior, new))
+    return out
+
+
+def guidance_ratio_cell(name, region, move):
+    """Move vs guidance change: the reaction against the guidance change it prices.
+
+    A DESCRIPTOR, never a filter: the name is published either way and the
+    reader decides. n/a means the guidance change was not sourced - it is
+    never 0%, because a zero is a claim the source did not make.
+    """
+    e = catalog_entry(name, region)
+    if not e:
+        return "n/a"
+    g = e.get("guid") or {}
+    rev = guidance_delta_pct(*g["rev"]) if g.get("rev") else None
+    eps = guidance_delta_pct(*g["eps"]) if g.get("eps") else None
+    ratio, label = gap_to_raise_ratio(move, rev, eps)
+    if ratio is None:
+        return "n/a"
+    cell = "%.1fx %s" % (ratio, label)
+    if is_reframing(ratio):
+        cell += " RE-RATING"
+    return cell
 # Everything between these two markers is side-effect free: no network call is
 # made, no file is written and no process is re-executed (the self-heal CALL
 # sits below the END marker). The regression tests import THIS EXACT BLOCK, so
@@ -84,11 +267,11 @@ import json, subprocess, time, datetime, os, sys, re, html
 
 # Bump this on every behavioural change. The self-heal guard below compares it
 # against the copy in the shared repo.
-SCRIPT_VERSION = "2026-12-01.1"
+SCRIPT_VERSION = "2026-12-02.1"
 # CAPABILITY MARKER. The fetch ladder must demand it: a stale CDN blob can
 # carry an older SCRIPT_VERSION and still parse, so SCRIPT_VERSION alone is
 # not a sufficient test for "this copy has the v2 contract".
-ARTIFACT_CONTRACT = "REACTION_ARTIFACT_V2"
+ARTIFACT_CONTRACT = "REACTION_ARTIFACT_V3"
 SELF_HEALED = {"done": False, "from": None, "to": None, "source": None}
 
 RAW_REPO = "https://raw.githubusercontent.com/karizaco/minimax-cloud-outputs"
@@ -1691,6 +1874,10 @@ def parse_catalyst_file(path):
                     {"catalyst": cells[2],
                      "earn": cells[3] if cells[3] else "—",
                      "rdate": rdate,
+                     # THE GUIDANCE CHANGE the name was moved by, read off the
+                     # catalyst cell the agent researched. The pair is the
+                     # midpoints; the delta and the ratio are derived from them.
+                     "guid": parse_guidance_pairs(cells[2]),
                      "region": (cells[1] if len(cells) > 1 else "") or ""})
             elif s and not note and not s.startswith("#"):
                 note = s
@@ -3053,8 +3240,8 @@ if SETTLE_MODE:
     B("")
     B("## EU/UK — Settled table")
     B("")
-    B("| Ticker | Market | Venue | Close | Chg % | Move @08:00 | Δ vs scan | Currency | Move vs avg daily | Ref close | Ref source | Ref asof | Session asof | Settle | US tradeable | Last earnings | Earn | Catalyst |")
-    B("|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|")
+    B("| Ticker | Market | Venue | Close | Chg % | Move @08:00 | Δ vs scan | Currency | Move vs avg daily | Move vs guidance change | Ref close | Ref source | Ref asof | Session asof | Settle | US tradeable | Last earnings | Earn | Catalyst |")
+    B("|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|")
     for r0 in eu_final:
         d = r0["d"]
         r = r0["ref"]
@@ -3069,11 +3256,12 @@ if SETTLE_MODE:
           f"{'—' if scan_move is None else f'{scan_move:+.2f}'} | "
           f"{'—' if delta is None else f'{delta:+.2f}'} | "
           f"{g(d,'currency')} | {multiple(settled, (r or {}).get('avg_daily_move'))} | "
+          f"{guidance_ratio_cell(nm, 'EU', settled)} | "
           f"{rc} | {rs} | {ra} | {sa} | {settle_state(r)} | "
           f"{us_tradeable_foreign(nm, g(d,'country'))} | "
           f"{er_cell(g(d,'name'), 'EU', g(d,'earnings_release_date'), r0.get('market'))} | {earn} | {cat} |")
     if not eu_final:
-        B("| — | — | — | — | — | — | — | — | — | — | — | — | — | — | — | — | — | — |")
+        B("— | — | — | — | — | — | — | — | — | — | — | — | — | — | — | — | — | — | —")
     B("")
     B("## Source health")
     B("")
@@ -3312,20 +3500,22 @@ for key in ("US", "EU", "AU"):
 A("")
 A("## US — Headline table")
 A("")
-A("| Ticker | Venue | Close | Chg % | Pre-mkt % | Post-mkt % | Move vs avg daily | Ref close | Ref source | Ref asof | US tradeable | Last earnings | Tag | Earn | Catalyst |")
-A("|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|")
+A("| Ticker | Venue | Close | Chg % | Pre-mkt % | Post-mkt % | Move vs avg daily | Move vs guidance change | Ref close | Ref source | Ref asof | US tradeable | Last earnings | Tag | Earn | Catalyst |")
+A("|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|")
 for sym, c in tagged:
     r = us_ref.get(sym)
     rc, rs, ra, sa = ref_cols(r)
     cat, earn = catalyst_cell(c["name"], "US")
     A(f"| {c['name']} | {c['ex']} | {c['close']} | {c['change']:.2f} | "
       f"{pct(c['pm'])} | {pct(c['po'])} | {multiple(headline_move(c), (r or {}).get('avg_daily_move'))} | "
+      f"{guidance_ratio_cell(c['name'], 'US', headline_move(c))} | "
+      f"{guidance_ratio_cell(c['name'], 'US', headline_move(c))} | "
       f"{rc} | {rs} | {ra} | {c.get('us_tradeable','—')} | {er_cell(c['name'], 'US', c.get('er'), 'US')} | {c['tag']} | {earn} | {cat} |")
 A("")
 A("## US — QUIET one-liners")
 A("")
-A("| Ticker | Venue | Chg % | Pre-mkt % | Post-mkt % | Move vs avg daily | Ref close | Ref source | Ref asof | US tradeable | Earn | Catalyst |")
-A("|---|---|---|---|---|---|---|---|---|---|---|---|")
+A("| Ticker | Venue | Chg % | Pre-mkt % | Post-mkt % | Move vs avg daily | Move vs guidance change | Ref close | Ref source | Ref asof | US tradeable | Earn | Catalyst |")
+A("|---|---|---|---|---|---|---|---|---|---|---|---|---|")
 for sym, c in quiet[:15]:
     r = us_ref.get(sym)
     rc, rs, ra, sa = ref_cols(r)
@@ -3334,12 +3524,12 @@ for sym, c in quiet[:15]:
       f"{multiple(headline_move(c), (r or {}).get('avg_daily_move'))} | "
       f"{rc} | {rs} | {ra} | {c.get('us_tradeable','—')} | {earn} | {cat} |")
 if not quiet:
-    A("| — | — | — | — | — | — | — | — | — | — | — | — |")
+    A("— | — | — | — | — | — | — | — | — | — | — | — | —")
 A("")
 A("## EU/UK — Headline table")
 A("")
-A("| Ticker | Market | Venue | Close | Chg % | Currency | Move vs avg daily | Ref close | Ref source | Ref asof | Session asof | Settle | US tradeable | Last earnings | Earn | Catalyst |")
-A("|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|")
+A("| Ticker | Market | Venue | Close | Chg % | Currency | Move vs avg daily | Move vs guidance change | Ref close | Ref source | Ref asof | Session asof | Settle | US tradeable | Last earnings | Earn | Catalyst |")
+A("|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|")
 for r0 in eu_final:
     d = r0["d"]
     r = r0["ref"]
@@ -3347,13 +3537,16 @@ for r0 in eu_final:
     cat, earn = catalyst_cell(g(d, "name"), "EU")
     A(f"| {g(d,'name')} | {r0['market']} | {g(d,'exchange')} | {g(d,'close')} | "
       f"{g(d,'change'):+.2f} | {g(d,'currency')} | {multiple(g(d,'change'), (r or {}).get('avg_daily_move'))} | "
+      f"{guidance_ratio_cell(g(d,'name'), 'APAC/Gulf', g(d,'change'))} | "
+      f"{guidance_ratio_cell(g(d,'name'), 'AU', g(d,'change'))} | "
+      f"{guidance_ratio_cell(g(d,'name'), 'EU', g(d,'change'))} | "
       f"{rc} | {rs} | {ra} | {sa} | {settle_state(r)} | {us_tradeable_foreign(g(d,'name'), g(d,'country'))} | "
       f"{er_cell(g(d,'name'), 'EU', g(d,'earnings_release_date'), r0.get('market'))} | {earn} | {cat} |")
 A("")
 A("## AU (ASX) — Headline table")
 A("")
-A("| Ticker | Venue | Close | Chg % | Currency | Move vs avg daily | Ref close | Ref source | Ref asof | Session asof | Settle | US tradeable | Last earnings | Earn | Catalyst |")
-A("|---|---|---|---|---|---|---|---|---|---|---|---|---|---|")
+A("| Ticker | Venue | Close | Chg % | Currency | Move vs avg daily | Move vs guidance change | Ref close | Ref source | Ref asof | Session asof | Settle | US tradeable | Last earnings | Earn | Catalyst |")
+A("|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|")
 for r0 in au:
     d = r0["d"]
     r = r0["ref"]
@@ -3366,8 +3559,8 @@ for r0 in au:
 A("")
 A("## APAC/Gulf — Headline table")
 A("")
-A("| Ticker | Market | Venue | Close | Chg % | Currency | Move vs avg daily | Ref close | Ref source | Ref asof | Session asof | Settle | US tradeable | Last earnings | Earn | Catalyst |")
-A("|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|")
+A("| Ticker | Market | Venue | Close | Chg % | Currency | Move vs avg daily | Move vs guidance change | Ref close | Ref source | Ref asof | Session asof | Settle | US tradeable | Last earnings | Earn | Catalyst |")
+A("|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|")
 for r0 in apac:
     d = r0["d"]
     r = r0["ref"]
@@ -3378,7 +3571,7 @@ for r0 in apac:
       f"{rc} | {rs} | {ra} | {sa} | {settle_state(r)} | {us_tradeable_foreign(g(d,'name'), g(d,'country'))} | "
       f"{er_cell(g(d,'name'), 'APAC/Gulf', g(d,'earnings_release_date'), r0.get('market'))} | {earn} | {cat} |")
 if not apac:
-    A("| — | — | — | — | — | — | — | — | — | — | — | — | — | — | — |")
+    A("— | — | — | — | — | — | — | — | — | — | — | — | — | — | — | — | —")
 A("")
 A("## Source health")
 A("")
