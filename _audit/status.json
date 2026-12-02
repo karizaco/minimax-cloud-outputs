@@ -1,187 +1,196 @@
 {
- "audit_date_et": "2026-11-30",
- "audit_run_et": "2026-12-01T07:03:04-05:00",
- "origin_main_sha": "d17009b",
- "due": 21,
- "delivered": 21,
- "missing": 0,
- "skipped_by_design_count": 0,
- "stale_routines": 0,
- "never_delivered": [],
- "not_yet_fired": [],
- "written_off": [],
- "skipped_by_design": [],
- "roster_gap": [],
- "gaps": [],
- "routines": {
-  "01-weekly-mcp-health-check": {
-   "routine": "01-weekly-mcp-health-check",
-   "state": "not_due",
-   "streak": 0,
-   "delivery_latency_min": null
+  "audit_date_et": "2026-12-01",
+  "audit_run_et": "2026-12-02T07:04:40-0500",
+  "origin_main_sha": "4ec4204",
+  "due": 21,
+  "delivered": 21,
+  "missing": 0,
+  "skipped_by_design_count": 0,
+  "stale_routines": 0,
+  "never_delivered": [],
+  "not_yet_fired": [],
+  "written_off": [],
+  "skipped_by_design": [],
+  "roster_gap": [],
+  "gaps": [
+    {
+      "routine": "02-asia-pre-market-reactions",
+      "path": "asia-pre-market/2026-12-01.md",
+      "label": "stalled",
+      "cause": "slow_run",
+      "gap_age_hours": 25.1,
+      "streak": 0
+    }
+  ],
+  "routines": {
+    "01-weekly-mcp-health-check": {
+      "routine": "01-weekly-mcp-health-check",
+      "state": "not_due",
+      "streak": 0,
+      "delivery_latency_min": null
+    },
+    "19-earnings-reminder-daily": {
+      "routine": "19-earnings-reminder-daily",
+      "state": "delivered",
+      "streak": 0,
+      "delivery_latency_min": 11.6
+    },
+    "02-asia-pre-market-reactions": {
+      "routine": "02-asia-pre-market-reactions",
+      "state": "delivered_late",
+      "streak": 0,
+      "delivery_latency_min": 47.8
+    },
+    "91-schedule-drift-guard": {
+      "routine": "91-schedule-drift-guard",
+      "state": "not_due",
+      "streak": 0,
+      "delivery_latency_min": null
+    },
+    "90-delivery-auditor": {
+      "routine": "90-delivery-auditor",
+      "state": "not_due",
+      "streak": 0,
+      "delivery_latency_min": null
+    },
+    "15-earnings-reaction-scanner": {
+      "routine": "15-earnings-reaction-scanner",
+      "state": "delivered",
+      "streak": 0,
+      "delivery_latency_min": 14.4
+    },
+    "26-agentic-pre-market-brief": {
+      "routine": "26-agentic-pre-market-brief",
+      "state": "delivered",
+      "streak": 0,
+      "delivery_latency_min": 18.6
+    },
+    "08-pre-market-gapper": {
+      "routine": "08-pre-market-gapper",
+      "state": "delivered",
+      "streak": 0,
+      "delivery_latency_min": 4.4
+    },
+    "92a-preopen-catalyst-capture": {
+      "routine": "92a-preopen-catalyst-capture",
+      "state": "delivered",
+      "streak": 0,
+      "delivery_latency_min": 4.7
+    },
+    "25-ntrt-gap-brief-daily": {
+      "routine": "25-ntrt-gap-brief-daily",
+      "state": "delivered",
+      "streak": 0,
+      "delivery_latency_min": 8.4
+    },
+    "26b-agentic-pre-market-brief-refresh": {
+      "routine": "26b-agentic-pre-market-brief-refresh",
+      "state": "delivered",
+      "streak": 0,
+      "delivery_latency_min": 5.9
+    },
+    "07-focus-rvol-09:45": {
+      "routine": "07-focus-rvol-09:45",
+      "state": "delivered",
+      "streak": 0,
+      "delivery_latency_min": 10.9
+    },
+    "92b-preopen-catalyst-capture": {
+      "routine": "92b-preopen-catalyst-capture",
+      "state": "delivered",
+      "streak": 0,
+      "delivery_latency_min": 4.5
+    },
+    "17-us-stocks-in-play-open": {
+      "routine": "17-us-stocks-in-play-open",
+      "state": "delivered",
+      "streak": 0,
+      "delivery_latency_min": 43.9
+    },
+    "12-cross-asset-correlation": {
+      "routine": "12-cross-asset-correlation",
+      "state": "delivered",
+      "streak": 0,
+      "delivery_latency_min": 3.8
+    },
+    "15b-earnings-reaction-settlement": {
+      "routine": "15b-earnings-reaction-settlement",
+      "state": "delivered",
+      "streak": 0,
+      "delivery_latency_min": 2.5
+    },
+    "10-breadth-snapshot": {
+      "routine": "10-breadth-snapshot",
+      "state": "delivered",
+      "streak": 0,
+      "delivery_latency_min": 8.0
+    },
+    "13-macro-calendar-midweek": {
+      "routine": "13-macro-calendar-midweek",
+      "state": "not_due",
+      "streak": 0,
+      "delivery_latency_min": null
+    },
+    "14-macro-calendar-week-ahead": {
+      "routine": "14-macro-calendar-week-ahead",
+      "state": "not_due",
+      "streak": 0,
+      "delivery_latency_min": null
+    },
+    "06-pattern-study-backlog": {
+      "routine": "06-pattern-study-backlog",
+      "state": "not_due",
+      "streak": 0,
+      "delivery_latency_min": null
+    },
+    "17-us-stocks-in-play": {
+      "routine": "17-us-stocks-in-play",
+      "state": "delivered",
+      "streak": 0,
+      "delivery_latency_min": 15.5
+    },
+    "04-reversal-bullish-3:55": {
+      "routine": "04-reversal-bullish-3:55",
+      "state": "delivered",
+      "streak": 0,
+      "delivery_latency_min": 4.2
+    },
+    "20-eod-watchlist-csv": {
+      "routine": "20-eod-watchlist-csv",
+      "state": "delivered",
+      "streak": 0,
+      "delivery_latency_min": 86.0
+    },
+    "05-eod-international-daily": {
+      "routine": "05-eod-international-daily",
+      "state": "delivered",
+      "streak": 0,
+      "delivery_latency_min": 14.9
+    },
+    "16-unusual-options-flow": {
+      "routine": "16-unusual-options-flow",
+      "state": "delivered",
+      "streak": 0,
+      "delivery_latency_min": 2.7
+    },
+    "22-weekly-market-recap-preview": {
+      "routine": "22-weekly-market-recap-preview",
+      "state": "not_due",
+      "streak": 0,
+      "delivery_latency_min": null
+    },
+    "09-daily-sweep-18:30": {
+      "routine": "09-daily-sweep-18:30",
+      "state": "delivered",
+      "streak": 0,
+      "delivery_latency_min": 5.1
+    },
+    "23-agentic-post-market-brief": {
+      "routine": "23-agentic-post-market-brief",
+      "state": "delivered",
+      "streak": 0,
+      "delivery_latency_min": 28.1
+    }
   },
-  "19-earnings-reminder-daily": {
-   "routine": "19-earnings-reminder-daily",
-   "state": "delivered",
-   "streak": 0,
-   "delivery_latency_min": 39.4
-  },
-  "02-asia-pre-market-reactions": {
-   "routine": "02-asia-pre-market-reactions",
-   "state": "delivered",
-   "streak": 0,
-   "delivery_latency_min": 14.2
-  },
-  "91-schedule-drift-guard": {
-   "routine": "91-schedule-drift-guard",
-   "state": "not_due",
-   "streak": 0,
-   "delivery_latency_min": null
-  },
-  "90-delivery-auditor": {
-   "routine": "90-delivery-auditor",
-   "state": "not_due",
-   "streak": 0,
-   "delivery_latency_min": null
-  },
-  "15-earnings-reaction-scanner": {
-   "routine": "15-earnings-reaction-scanner",
-   "state": "delivered",
-   "streak": 0,
-   "delivery_latency_min": 9.7
-  },
-  "26-agentic-pre-market-brief": {
-   "routine": "26-agentic-pre-market-brief",
-   "state": "delivered",
-   "streak": 0,
-   "delivery_latency_min": 18.1
-  },
-  "08-pre-market-gapper": {
-   "routine": "08-pre-market-gapper",
-   "state": "delivered",
-   "streak": 0,
-   "delivery_latency_min": 5.6
-  },
-  "92a-preopen-catalyst-capture": {
-   "routine": "92a-preopen-catalyst-capture",
-   "state": "delivered",
-   "streak": 0,
-   "delivery_latency_min": 3.3
-  },
-  "25-ntrt-gap-brief-daily": {
-   "routine": "25-ntrt-gap-brief-daily",
-   "state": "delivered",
-   "streak": 0,
-   "delivery_latency_min": 55.5
-  },
-  "26b-agentic-pre-market-brief-refresh": {
-   "routine": "26b-agentic-pre-market-brief-refresh",
-   "state": "delivered",
-   "streak": 0,
-   "delivery_latency_min": 6.4
-  },
-  "07-focus-rvol-09:45": {
-   "routine": "07-focus-rvol-09:45",
-   "state": "delivered",
-   "streak": 0,
-   "delivery_latency_min": 10.1
-  },
-  "92b-preopen-catalyst-capture": {
-   "routine": "92b-preopen-catalyst-capture",
-   "state": "delivered",
-   "streak": 0,
-   "delivery_latency_min": 4.2
-  },
-  "17-us-stocks-in-play-open": {
-   "routine": "17-us-stocks-in-play-open",
-   "state": "delivered",
-   "streak": 0,
-   "delivery_latency_min": 20.1
-  },
-  "12-cross-asset-correlation": {
-   "routine": "12-cross-asset-correlation",
-   "state": "delivered",
-   "streak": 0,
-   "delivery_latency_min": 3.0
-  },
-  "15b-earnings-reaction-settlement": {
-   "routine": "15b-earnings-reaction-settlement",
-   "state": "delivered",
-   "streak": 0,
-   "delivery_latency_min": 4.7
-  },
-  "10-breadth-snapshot": {
-   "routine": "10-breadth-snapshot",
-   "state": "delivered",
-   "streak": 0,
-   "delivery_latency_min": 4.8
-  },
-  "13-macro-calendar-midweek": {
-   "routine": "13-macro-calendar-midweek",
-   "state": "not_due",
-   "streak": 0,
-   "delivery_latency_min": null
-  },
-  "14-macro-calendar-week-ahead": {
-   "routine": "14-macro-calendar-week-ahead",
-   "state": "not_due",
-   "streak": 0,
-   "delivery_latency_min": null
-  },
-  "06-pattern-study-backlog": {
-   "routine": "06-pattern-study-backlog",
-   "state": "not_due",
-   "streak": 0,
-   "delivery_latency_min": null
-  },
-  "17-us-stocks-in-play": {
-   "routine": "17-us-stocks-in-play",
-   "state": "delivered",
-   "streak": 0,
-   "delivery_latency_min": 18.5
-  },
-  "04-reversal-bullish-3:55": {
-   "routine": "04-reversal-bullish-3:55",
-   "state": "delivered",
-   "streak": 0,
-   "delivery_latency_min": 4.5
-  },
-  "20-eod-watchlist-csv": {
-   "routine": "20-eod-watchlist-csv",
-   "state": "delivered",
-   "streak": 0,
-   "delivery_latency_min": 96.1
-  },
-  "05-eod-international-daily": {
-   "routine": "05-eod-international-daily",
-   "state": "delivered",
-   "streak": 0,
-   "delivery_latency_min": 11.7
-  },
-  "16-unusual-options-flow": {
-   "routine": "16-unusual-options-flow",
-   "state": "delivered",
-   "streak": 0,
-   "delivery_latency_min": 4.0
-  },
-  "22-weekly-market-recap-preview": {
-   "routine": "22-weekly-market-recap-preview",
-   "state": "not_due",
-   "streak": 0,
-   "delivery_latency_min": null
-  },
-  "09-daily-sweep-18:30": {
-   "routine": "09-daily-sweep-18:30",
-   "state": "delivered",
-   "streak": 0,
-   "delivery_latency_min": 6.4
-  },
-  "23-agentic-post-market-brief": {
-   "routine": "23-agentic-post-market-brief",
-   "state": "delivered",
-   "streak": 0,
-   "delivery_latency_min": 13.9
-  }
- },
- "audit_status": "ok"
+  "audit_status": "gaps_found"
 }
