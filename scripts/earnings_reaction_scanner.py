@@ -267,7 +267,7 @@ def guidance_ratio_cell(name, region, move):
 
 # Bump this on every behavioural change. The self-heal guard below compares it
 # against the copy in the shared repo.
-SCRIPT_VERSION = "2026-12-02.1"
+SCRIPT_VERSION = "2026-12-03.1"
 # CAPABILITY MARKER. The fetch ladder must demand it: a stale CDN blob can
 # carry an older SCRIPT_VERSION and still parse, so SCRIPT_VERSION alone is
 # not a sufficient test for "this copy has the v2 contract".
@@ -3481,10 +3481,11 @@ A(f"- **Move vs this name's own history.** The `Move vs avg daily` column divide
 A(f"  reaction by the name's own mean absolute daily move over its last")
 A(f"  {AVG_MOVE_WINDOW} completed sessions. A -27% move in a name that averages +-3% is a")
 A(f"  different event from a -8% move in a name that averages +-7%.")
-A(f"- **US-listed and tradeable vs foreign-only.** {us_published} published US rows are on a")
-A(f"  US venue; {adr_n} more foreign reactions have a US ADR line")
+A(f"- **US-actionable rows (US-returnable) vs foreign-only.** {us_published} published US rows are on a")
+A(f"  US venue and are the US-actionable rows of this artifact; {adr_n} more foreign reactions have a US ADR line")
 A(f"  (the `US tradeable` column carries the ticker); {foreign_only_n} are foreign-only and")
-A(f"  cannot be bought directly by a US reader.")
+A(f"  cannot be bought directly by a US reader. The EU/UK rows are a mid-session LIVE snapshot at")
+A(f"  08:00 ET and the ASX/APAC rows are closed-session rows: none of them is a US-actionable entry.")
 for key in ("US", "EU", "AU"):
     h = hypotheses[key]
     if not h:
@@ -3500,7 +3501,7 @@ for key in ("US", "EU", "AU"):
 A("")
 A("## US — Headline table")
 A("")
-A("| Ticker | Venue | Close | Chg % | Pre-mkt % | Post-mkt % | Move vs avg daily | Move vs guidance change | Ref close | Ref source | Ref asof | US tradeable | Last earnings | Tag | Earn | Catalyst |")
+A("| Ticker | Venue | Close | prior sess % | Pre-mkt % | Post-mkt % | Move vs avg daily | Move vs guidance change | Ref close | Ref source | Ref asof | US tradeable | Last earnings | Tag | Earn | Catalyst |")
 A("|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|")
 for sym, c in tagged:
     r = us_ref.get(sym)
@@ -3509,12 +3510,11 @@ for sym, c in tagged:
     A(f"| {c['name']} | {c['ex']} | {c['close']} | {c['change']:.2f} | "
       f"{pct(c['pm'])} | {pct(c['po'])} | {multiple(headline_move(c), (r or {}).get('avg_daily_move'))} | "
       f"{guidance_ratio_cell(c['name'], 'US', headline_move(c))} | "
-      f"{guidance_ratio_cell(c['name'], 'US', headline_move(c))} | "
       f"{rc} | {rs} | {ra} | {c.get('us_tradeable','—')} | {er_cell(c['name'], 'US', c.get('er'), 'US')} | {c['tag']} | {earn} | {cat} |")
 A("")
 A("## US — QUIET one-liners")
 A("")
-A("| Ticker | Venue | Chg % | Pre-mkt % | Post-mkt % | Move vs avg daily | Move vs guidance change | Ref close | Ref source | Ref asof | US tradeable | Earn | Catalyst |")
+A("| Ticker | Venue | prior sess % | Pre-mkt % | Post-mkt % | Move vs avg daily | Move vs guidance change | Ref close | Ref source | Ref asof | US tradeable | Earn | Catalyst |")
 A("|---|---|---|---|---|---|---|---|---|---|---|---|---|")
 for sym, c in quiet[:15]:
     r = us_ref.get(sym)
@@ -3522,6 +3522,7 @@ for sym, c in quiet[:15]:
     cat, earn = catalyst_cell(c["name"], "US")
     A(f"| {c['name']} | {c['ex']} | {c['change']:.2f} | {pct(c['pm'])} | {pct(c['po'])} | "
       f"{multiple(headline_move(c), (r or {}).get('avg_daily_move'))} | "
+      f"{guidance_ratio_cell(c['name'], 'US', headline_move(c))} | "
       f"{rc} | {rs} | {ra} | {c.get('us_tradeable','—')} | {earn} | {cat} |")
 if not quiet:
     A("— | — | — | — | — | — | — | — | — | — | — | — | —")
@@ -3537,8 +3538,6 @@ for r0 in eu_final:
     cat, earn = catalyst_cell(g(d, "name"), "EU")
     A(f"| {g(d,'name')} | {r0['market']} | {g(d,'exchange')} | {g(d,'close')} | "
       f"{g(d,'change'):+.2f} | {g(d,'currency')} | {multiple(g(d,'change'), (r or {}).get('avg_daily_move'))} | "
-      f"{guidance_ratio_cell(g(d,'name'), 'APAC/Gulf', g(d,'change'))} | "
-      f"{guidance_ratio_cell(g(d,'name'), 'AU', g(d,'change'))} | "
       f"{guidance_ratio_cell(g(d,'name'), 'EU', g(d,'change'))} | "
       f"{rc} | {rs} | {ra} | {sa} | {settle_state(r)} | {us_tradeable_foreign(g(d,'name'), g(d,'country'))} | "
       f"{er_cell(g(d,'name'), 'EU', g(d,'earnings_release_date'), r0.get('market'))} | {earn} | {cat} |")
@@ -3554,6 +3553,7 @@ for r0 in au:
     cat, earn = catalyst_cell(g(d, "name"), "AU")
     A(f"| {g(d,'name')} | {g(d,'exchange')} | {g(d,'close')} | {g(d,'change'):+.2f} | "
       f"{g(d,'currency')} | {multiple(g(d,'change'), (r or {}).get('avg_daily_move'))} | "
+      f"{guidance_ratio_cell(g(d,'name'), 'AU', g(d,'change'))} | "
       f"{rc} | {rs} | {ra} | {sa} | {settle_state(r)} | {us_tradeable_foreign(g(d,'name'), g(d,'country'))} | "
       f"{er_cell(g(d,'name'), 'AU', g(d,'earnings_release_date'), 'AU')} | {earn} | {cat} |")
 A("")
@@ -3568,6 +3568,7 @@ for r0 in apac:
     cat, earn = catalyst_cell(g(d, "name"), "APAC/Gulf")
     A(f"| {g(d,'name')} | {r0['market']} | {g(d,'exchange')} | {g(d,'close')} | "
       f"{g(d,'change'):+.2f} | {g(d,'currency')} | {multiple(g(d,'change'), (r or {}).get('avg_daily_move'))} | "
+      f"{guidance_ratio_cell(g(d,'name'), 'APAC/Gulf', g(d,'change'))} | "
       f"{rc} | {rs} | {ra} | {sa} | {settle_state(r)} | {us_tradeable_foreign(g(d,'name'), g(d,'country'))} | "
       f"{er_cell(g(d,'name'), 'APAC/Gulf', g(d,'earnings_release_date'), r0.get('market'))} | {earn} | {cat} |")
 if not apac:
