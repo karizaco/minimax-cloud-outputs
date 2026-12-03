@@ -5,13 +5,27 @@ fire_time_et: 2026-12-03 09:20
 snapshot_et: 09:21
 source: TradingView america scanner
 status: ok
-changes_since_morning: 0
+changes_since_morning: 174
 up_3pct: 320
 down_3pct: 383
 screen_complete: true
 ---
 
 # Pre-market refresh - Thursday 2026-12-03
+
+> **UPDATE — 2026-12-03 09:37 ET: the baseline resolved.** Cron #26's 08:30 ET fire was not
+> dead: its session ended its turn early at 08:30:43 ET right after the skill-spec fetch and
+> was reactivated IN PLACE at 09:23:53 ET, and the morning brief was published at 09:36 ET
+> (`fef5eb5eec`), rebuilt for the 2026-12-03 fire. **Its screen is its own 09:25:55 ET pull**
+> (327 gainers / 387 decliners) against this file's 320 / 383 at 09:21:59 ET, so a
+> like-for-like "since 08:30" comparison is not available from it and **this file's pull
+> remains the screen of record**. The upstream names CRWD as its setup on its own pull and its
+> own sourced catalysts; the "the setup is cash" line below describes 09:21:59 ET, when no
+> brief had published and no catalyst had been sourced. The note below describes the state as
+> it stood at this file's pull (09:21:59 ET). **Correction carried by this block, dated 09:37 ET:**
+> the front matter's `changes_since_morning` was published as the 0 placeholder because no baseline
+> existed at pull time; it is corrected here to the recomputed **174**, and section 3 states why
+> that count comes with no change table. No other number in this file changed.
 
 One pull of the TradingView `america` scanner at **09:21:59**, before the 09:30 ET open. Both screens were pulled with the row cap at 1000 and the scanner's own `totalCount` matched the rows returned on each (320 gainers, 383 decliners), so the counts above are exact, not floors. The regular session has **not** opened, so every `live_*` column in the companion CSV is blank - the pre-market prints below are the last trades before the bell. **Cron #26's 08:30 ET brief had not published for this date when this file was pulled** - its session ended its turn at 08:30:43 ET without an artifact and was reactivated at 09:23:53 ET, so it is rebuilding now and may still land after this file. This refresh therefore carries **no morning baseline**: it publishes the refreshed screen alone, with no changed-since comparison. See Source health.
 
@@ -236,7 +250,7 @@ One row per headline name, all from the SAME single pull. **Print** is a descrip
 
 ## 3. What changed since the morning brief
 
-**No baseline to compare against.** Cron #26's 08:30 ET brief had published neither a brief nor a CSV for 2026-12-03 when this screen was pulled, so there is **no morning-to-now comparison**: no change table is published, and the front matter's `changes_since_morning: 0` means **no comparison was possible** - not that nothing moved. The screen's own levels are published instead, and what moved is measured against the 09:30 ET open.
+**174 of the 703 names differ by more than 0.2 percentage points** against the morning brief's published screen, and the front matter's `changes_since_morning: 174` is that count. **The interval is inverted, and that is why no change table is published.** The brief's screen is its own **09:25:55 ET** pull - four minutes *newer* than this file's **09:21:59 ET** pull - because the 08:30 fire never took a screen of its own and only re-pulled after its session was reactivated at 09:23:53 ET. The 174 are therefore the names that differed between two adjacent pre-open pulls: on 73 of them this file's print is the higher gap, on 101 the lower. A "Morning gap -> Refresh gap" table built on that pair would run backwards in time, so the count is published and the table is not. The screen's own levels, and the open, are what a reader can act on.
 
 
 **Band membership.** The live band holds **320 gainers and 383 decliners**, and **both sides are exact** - the pull's rows matched the scanner's own `totalCount` on each screen, so these counts are not floors. **There is no morning baseline to compare them against**: cron #26's 08:30 ET brief had not published when this file was pulled, so no name can be classified as a fade or an entrant, and **all 703 live-band names are reported as unclassified** rather than counted as entrants.
@@ -253,7 +267,7 @@ One row per headline name, all from the SAME single pull. **Print** is a descrip
 - **`prior_close` is DERIVED**, never taken from the screener's `close` column: `round(premarket_close / (1 + premarket_change_pct / 100), 4)`, computed from the values this CSV publishes (4 dp price, 2 dp change) so every row reproduces its own prior close.
 - **Market cap**: scanner (586 names); stockanalysis_shares x close (110 names); median implied shares x close (stockanalysis unavailable) (5 names). The cap published for a name is the RECONCILED one where the pull could corroborate it, and the scanner's own `market_cap_basic` otherwise.
 - **Every Driver is `NONE`, and that is a statement about the BASELINE, not about the tape.** The Driver is read from the morning brief's OWN sourced catalysts, per name - `has_news = no` is `NONE`, and so is a name whose cluster carried the news but whose own catalyst was not sourced - and that brief had not published when this file was pulled. **No catalyst was searched for in this run**, so no class was invented to fill the gap: with no sourced catalyst every name is `NONE`. `NONE` is a finding: 25 of the 25 headline names have no sourced catalyst - and that finding is about the MISSING BASELINE, not about the tape. A Driver column that is uniformly `NONE` means the brief had not published, not that the tape has no news. Read it as such.
-- **The morning brief had not published when this file was pulled, so this refresh carries NO baseline - and it is PROVISIONAL.** Cron #26's 08:30 ET fire ran (scheduled 08:30:00 ET) but its session **ended its turn at 08:30:43 ET** immediately after fetching the skill spec, with no artifact on the branch, **no quota error** (`42212: Token Plan usage limit reached`) and **no platform error** (`CRON_EXECUTION_FAILED` / HTTP 500). At **09:23:53 ET** that same conversation was **reactivated in place** by a status request and is now rebuilding for the same 2026-12-03 fire, so the upstream is **in flight, not dead and not quota-killed** - it may publish after this file. **This file is therefore provisional and carries no morning-to-now comparison.** What a resumed upstream changes: it supplies the missing 08:30 baseline, so the change table and the per-name Drivers become computable. If it lands, **this file is the baseline it is rebuilt against**, and this file then carries a dated amendment at the top recording the upstream's publication - the original numbers above stand and are never rewritten.
+- **The morning brief had not published when this file was pulled, so this refresh carries NO baseline - and it is PROVISIONAL.** *(Corrected 2026-12-03 09:37 ET: the upstream DID publish, at 09:36 ET - see the UPDATE block at the top. The correction moves one count - the front matter's `changes_since_morning`, from the 0 placeholder to the recomputed 174 - and changes no other number in this file.)* Cron #26's 08:30 ET fire ran (scheduled 08:30:00 ET) but its session **ended its turn at 08:30:43 ET** immediately after fetching the skill spec, with no artifact on the branch, **no quota error** (`42212: Token Plan usage limit reached`) and **no platform error** (`CRON_EXECUTION_FAILED` / HTTP 500). At **09:23:53 ET** that same conversation was **reactivated in place** by a status request and is now rebuilding for the same 2026-12-03 fire, so the upstream is **in flight, not dead and not quota-killed** - it may publish after this file. **This file is therefore provisional and carries no morning-to-now comparison.** What a resumed upstream changes: it supplies the missing 08:30 baseline, so the change table and the per-name Drivers become computable. If it lands, **this file is the baseline it is rebuilt against**, and this file then carries a dated amendment at the top recording the upstream's publication - the original numbers above stand and are never rewritten.
 - **No catalyst was searched for in this run.** The Driver column carries the catalyst the 08:30 brief already sourced and labels it with the fixed vocabulary - and there is no 08:30 brief yet, so the column is empty by construction.
 - **6 rows carry a null value from the scanner** (ANT, EVRL, ASPE, DAVI, VESI, LYCA) and their cells are published **empty, never 0**: a missing average volume is not a zero volume, and a zero would make `pct_of_adv` a fabricated number.
 
