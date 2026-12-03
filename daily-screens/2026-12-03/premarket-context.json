@@ -1,0 +1,92 @@
+{
+  "catalysts": {
+    "ARQQ": {
+      "confirmed": true,
+      "source": "CNBC / Benzinga, 12/03",
+      "note": "post-quantum cryptography shift urged by the NSA and eight tech giants — quantum-security bid"
+    },
+    "LAES": {
+      "confirmed": true,
+      "source": "GuruFocus / IBD, 12/03",
+      "note": "sells post-quantum cryptography — the theme's direct play; no company-specific release"
+    },
+    "QNC": {
+      "confirmed": true,
+      "source": "Blockonomi, 12/03",
+      "note": "NSA accelerates the post-quantum security transition — quantum-hardware bid"
+    },
+    "NET": {
+      "confirmed": true,
+      "source": "CNBC, 12/03",
+      "note": "one of the eight signatories urging an accelerated post-quantum migration"
+    },
+    "MSTR": {
+      "confirmed": true,
+      "source": "Bitcoin Magazine / CNBC, 12/03",
+      "note": "crypto beta — bitcoin to a two-year low below $51,000 on quantum-security fears"
+    },
+    "COIN": {
+      "confirmed": true,
+      "source": "Bitcoin Magazine / CNBC, 12/03",
+      "note": "crypto beta — bitcoin to a two-year low below $51,000 on quantum-security fears"
+    },
+    "CRCL": {
+      "confirmed": true,
+      "source": "Bitcoin Magazine / CNBC, 12/03",
+      "note": "crypto beta — bitcoin to a two-year low below $51,000 on quantum-security fears"
+    },
+    "CLSK": {
+      "confirmed": true,
+      "source": "Bitcoin Magazine / CNBC, 12/03",
+      "note": "crypto beta — bitcoin to a two-year low below $51,000 on quantum-security fears"
+    },
+    "GLXY": {
+      "confirmed": true,
+      "source": "Bitcoin Magazine / CNBC, 12/03",
+      "note": "crypto beta — bitcoin to a two-year low below $51,000 on quantum-security fears"
+    },
+    "BTDR": {
+      "confirmed": true,
+      "source": "Bitcoin Magazine / CNBC, 12/03",
+      "note": "crypto beta — bitcoin to a two-year low below $51,000 on quantum-security fears"
+    },
+    "ABTC": {
+      "confirmed": true,
+      "source": "Bitcoin Magazine / CNBC, 12/03",
+      "note": "American Bitcoin — CRYPTO_BETA, not idiosyncratic: bitcoin crashed to a two-year low below $51,000 overnight on quantum-security fears and more than $2bn of leveraged crypto positions were liquidated"
+    }
+  },
+  "notes": [
+    "ONE story drove both sides of the tape. On Wednesday 12/02 the NSA, CISA and the White House cyber office warned that AI companies had disclosed discoveries that 'impact the security of some cryptography currently in use' and urged an accelerated migration to NIST post-quantum standards; on Thursday 12/03 eight tech giants (Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, Oracle) issued a joint statement backing the NSA guidance.",
+    "The crypto complex read the SAME news the other way: bitcoin fell to a two-year low below $51,000 overnight and more than $2bn of leveraged crypto positions were liquidated. The engine's driver_class is computed from the index/sector proxies alone, so some of the crypto names are printed as IDIOSYNCRATIC — the structural driver for that whole group, including American Bitcoin (ABTC), is CRYPTO_BETA.",
+    "The reference close for every Focus name is the 2026-12-02 sweep's own focus.csv (today_close column), confirmed for all 12 names by Nasdaq's session-exact history plus TradingView. The CSV's screen_close_resolved column belongs to the 2026-12-01 data date and was deliberately NOT used as the denominator.",
+    "Every gap in the Focus table comes from the last EXECUTED print on the Nasdaq extended-trading tape; the live quote is published separately in the Quote % column, so a name above the bar on the quote but below it on the tape is visible as BORDERLINE_TAPE_ONLY."
+  ],
+  "source_health": [
+    {
+      "source": "web_search (CNBC, Benzinga, GuruFocus, Blockonomi, Bitcoin Magazine)",
+      "status": "ok",
+      "role": "the catalysts and the story behind the gaps"
+    },
+    {
+      "source": "Nasdaq extended-trading tape (api.nasdaq.com)",
+      "status": "ok",
+      "role": "the pre-market prints, volumes and the executed size behind each gap"
+    },
+    {
+      "source": "Cboe delayed-quote CDN",
+      "status": "ok",
+      "role": "independent price cross-check"
+    },
+    {
+      "source": "TradingView america scanner",
+      "status": "ok",
+      "role": "the market-wide gap-leader ladder and the reference-close cross-check"
+    },
+    {
+      "source": "Nasdaq /historical (session-exact)",
+      "status": "ok",
+      "role": "session-exact reference close confirmation"
+    }
+  ]
+}
