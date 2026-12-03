@@ -6,7 +6,7 @@ fire_time_et: 2026-12-03 08:30
 snapshot_et: 09:25
 source: TradingView america scanner (one merged pull, brief26-pull-v3) + MCP-bridge market-recap + issuer/SEC releases + cron #19 earnings roster
 status: ok
-degraded_sources: 2
+degraded_sources: 0
 themes: 6
 up_3pct: 327
 down_3pct: 387
@@ -350,9 +350,9 @@ The shape is a risk-off tape with a bid under it: futures are lower, bitcoin is 
 
 ## 8. Macro calendar
 
-- **08:30 ET - NY Empire State manufacturing survey (December):** released, and the New York Fed page still carries the **2026-11** release (**7.8**, new orders 3.0, shipments 8.8) at 09:27 ET; the December print had not posted at fetch time.
-- **08:30 ET - Employment Situation (December):** released, and the BLS API's newest payroll observation is still **2026-10** (**+165.0k** nonfarm, unemployment **4.1%**); the December print had not posted at fetch time.
-- Both numbers are read from the issuer's own source, not from a calendar aggregator and not from FRED - the last one publishes the previous vintage of a same-day print.
+- **No 08:30 ET release is scheduled today.** The New York Fed's release calendar puts the December Empire State Manufacturing Survey on **Tuesday 2026-12-15** at 08:30 ET, so the latest published reading is the **2026-11** release (**7.8**, new orders 3.0, shipments 8.8).
+- **The Employment Situation for November 2026 is due tomorrow**, Friday **2026-12-04** at 08:30 ET - a schedule fact from the BLS December release calendar, not a forecast. The BLS API's newest published payroll observation is still **2026-10** (**+165.0k** nonfarm, unemployment **4.1%**).
+- **Tomorrow's payrolls are the day's real macro event.** Every figure here is read from the issuer's own source - never from a calendar aggregator and never from FRED, which serves the previous vintage of a same-day print.
 
 ## 9. Earnings today
 
@@ -392,9 +392,10 @@ The only roster names with a pre-market print this morning are the Canadian bank
 | StockTwits trending (bridge) | ok | 15 symbols with their thesis text, read as a lead indicator and priced off the same pull |
 | cron #19 earnings roster | ok | earnings/2026-12-03-reminders.md - 9 US reporters with BMO/AMC split, EPS and revenue estimates |
 | cron #15 earnings reactions | ok | earnings/2026-12-03-reactions.md read and cross-checked; its PRE_GAP flags for HOOD and SNOW agree with this screen |
+| macro_actual.py (primary-source macro reader) | ok, schedule resolved | The helper resolves which release it is reading; on this date neither series was scheduled, so it returned the latest published vintage (Empire State 2026-11, payrolls 2026-10) and the two release calendars were read directly to confirm the dates |
 | cron #10 breadth snapshot | not published for today | daily-screens/2026-12-03/breadth-snapshot.md returns 404 because cron #10 fires at 09:45 ET, after this routine; the 2026-12-02 snapshot (the previous session) was read instead |
-| NY Fed Empire State | not_yet_posted | The page carries the 2026-11 release (7.8) at 09:27 ET; the December release was due at 08:30 ET and had not posted at fetch time |
-| BLS Employment Situation | not_yet_posted | The API's newest payroll observation is 2026-10 (165.0k, unemployment 4.1%); the December release was due at 08:30 ET and had not posted at fetch time |
+| NY Fed Empire State | ok | The December 2026 Empire State Manufacturing Survey is scheduled for 2026-12-15 at 08:30 ET on the New York Fed release calendar; the latest published reading is the 2026-11 release (7.8) |
+| BLS Employment Situation | ok | The Employment Situation for November 2026 is scheduled for 2026-12-04 at 08:30 ET on the BLS December release calendar; the API's newest published payroll observation is 2026-10 (165.0k, unemployment 4.1%) |
 | Published watchlist | ok | refs/watchlist.yaml - 8 names, all priced in this pull |
 | Issuer and SEC releases | ok | Victoria's Secret Q3 2026 release read from EDGAR; Snowflake FY2027 guidance read from the company's reported outlook |
 
