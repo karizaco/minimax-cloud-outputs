@@ -1,0 +1,115 @@
+{
+  "us": [
+    {
+      "name": "BBW",
+      "tag": "PRE_GAP",
+      "last_earnings": "2026-12-03",
+      "event_freshness": 0,
+      "premarket_pct": -25.29761904761905
+    },
+    {
+      "name": "VSXY",
+      "tag": "PRE_GAP",
+      "last_earnings": "2026-12-03",
+      "event_freshness": 0,
+      "premarket_pct": -20.83203973921142
+    },
+    {
+      "name": "CSIQ",
+      "tag": "PRE_GAP",
+      "last_earnings": "2026-12-03",
+      "event_freshness": 0,
+      "premarket_pct": -7.714025500910758
+    },
+    {
+      "name": "S",
+      "tag": "PRE_GAP",
+      "last_earnings": "2026-12-03",
+      "event_freshness": 0,
+      "premarket_pct": 7.4131876706984094
+    },
+    {
+      "name": "HRL",
+      "tag": "PRE_GAP",
+      "last_earnings": "2026-12-03",
+      "event_freshness": 0,
+      "premarket_pct": -6.434073402809251
+    },
+    {
+      "name": "RY",
+      "tag": "PRE_GAP",
+      "last_earnings": "2026-12-03",
+      "event_freshness": 0,
+      "premarket_pct": -3.1263269639065894
+    },
+    {
+      "name": "DOCU",
+      "tag": "PRE_GAP",
+      "last_earnings": "2026-12-03",
+      "event_freshness": 0,
+      "premarket_pct": -2.8236744759556007
+    },
+    {
+      "name": "BLBD",
+      "tag": "PRE_GAP",
+      "last_earnings": "2026-12-02",
+      "event_freshness": 1,
+      "premarket_pct": -23.316600311580416
+    }
+  ],
+  "eu": [
+    {
+      "name": "STORY_B",
+      "chg": -5.85
+    },
+    {
+      "name": "HLUN_B",
+      "chg": 4.29
+    },
+    {
+      "name": "YUBICO",
+      "chg": 18.46
+    }
+  ],
+  "au": [
+    {
+      "name": "DRO",
+      "chg": 9.85
+    },
+    {
+      "name": "SRL",
+      "chg": 10.28
+    }
+  ],
+  "apac": [
+    {
+      "name": "2281",
+      "market": "ksa",
+      "chg": 9.96
+    },
+    {
+      "name": "NAT",
+      "market": "thailand",
+      "chg": 10.68
+    },
+    {
+      "name": "SUM",
+      "market": "newzealand",
+      "chg": -3.76
+    }
+  ],
+  "budget": {
+    "US": 8,
+    "EU": 3,
+    "AU": 2,
+    "APAC": 3
+  },
+  "budget_total": 16,
+  "budget_cap": 16,
+  "budget_rule": "the US slice covers the rows whose earnings event can still explain today's move (fresh = the report is dated on the scan date), the EU/AU/APAC floors are never squeezed, and the leftover goes to the region with the most unexplained rows",
+  "earnings_calendar_rows": 120,
+  "asx_announcement_rows": 0,
+  "asx_fresh": [],
+  "earnings_field_stale_rows": 4,
+  "catalyst_file": "/workspace/catalog/catalysts/2026-12-03.md"
+}
