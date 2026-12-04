@@ -1,0 +1,93 @@
+{
+  "catalysts": {
+    "LAES": {
+      "confirmed": true,
+      "source": "issuer disclosure reported 2026-12-04 (SEALSQ Corp / QuintessenceLabs)",
+      "note": "SEALSQ disclosed it is negotiating to acquire Australian quantum-cybersecurity firm QuintessenceLabs for ~$100M-$105M upfront (~$55M cash plus $45M-$50M in shares), with an earn-out of up to $40M in shares if revenue targets are met; 60-day exclusivity to complete due diligence, targeted close in H1 2027. Price is still under discussion.",
+      "driver_note": "The name ran +17.28% on 2026-12-03 and is giving that back pre-market - the acquisition is being paid for out of a small-cap balance sheet that also raises dilution questions."
+    },
+    "USAR": {
+      "confirmed": true,
+      "source": "analyst action reported 2026-12-03/04 (StoneX, Subash Chandra)",
+      "note": "StoneX cut USA Rare Earth to Hold from Buy and removed its price target, cutting Q4 and 2027 earnings estimates after a slower-than-expected revenue ramp, with limited visibility and shareholder-dilution risk also cited."
+    },
+    "CHPT": {
+      "confirmed": true,
+      "source": "issuer 8-K EX-99.1, 2026-12-03 (ChargePoint Q3 FY2027 results)",
+      "note": "Q3 FY2027 revenue $120.7M, +14% y/y and above the guided range; first-ever positive quarterly non-GAAP adjusted EBITDA (+$1.3M vs -$19.4M a year ago); GAAP net loss -$25.2M, improved 52% y/y; Q4 FY2027 revenue guided to $110M-$120M; Express Solo charger guided to a Q4 production sellout.",
+      "guidance_note": "ChargePoint guides revenue quarterly, not by full year, and published no prior full-year FY27 revenue guide - so no prior/new pair can be sourced for this run."
+    },
+    "ALVO": {
+      "confirmed": true,
+      "source": "FDA approval reported 2026-12-04 (Alvotech / Teva)",
+      "note": "The FDA approved Alvotech's Eylea biosimilar (Jyelei), partnered with Teva."
+    },
+    "SWBI": {
+      "confirmed": true,
+      "source": "issuer Q2 FY2027 results reported 2026-12-03 (Smith & Wesson Brands)",
+      "note": "Adjusted EPS $0.15 vs $0.09 consensus; sales +21.8% y/y to $151.8M vs $136.5M consensus; gross margin +370bp to 28%; adjusted EBITDA +48% to $21.5M; FY2027 sales outlook raised to $681M from $550.04M-$560.51M; quarterly dividend $0.13 declared.",
+      "guidance_prior": 555.275,
+      "guidance_new": 681,
+      "guidance_metric": "FY2027 sales ($M)"
+    },
+    "S": {
+      "confirmed": true,
+      "source": "issuer release 2026-12-03 (SentinelOne Q3 FY2027 results)",
+      "note": "Revenue $314.7M, +22% y/y vs $310.17M consensus; ARR $1.276B, +21% y/y; adjusted diluted EPS $0.11 vs $0.09 consensus; record 14% non-GAAP operating margin; FY2027 revenue outlook raised to $1.209B from $1.202B-$1.207B; $300M share repurchase programme announced.",
+      "guidance_prior": 1204.5,
+      "guidance_new": 1209,
+      "guidance_metric": "FY2027 revenue ($M)"
+    },
+    "DOCU": {
+      "confirmed": true,
+      "source": "issuer 8-K EX-99.1, 2026-12-03 (DocuSign Q3 FY2027 results)",
+      "note": "Revenue $896.9M, +9.6% y/y vs $889M consensus; non-GAAP EPS $1.25 vs $1.18 consensus; record 33.4% non-GAAP operating margin; free cash flow ~$331M, +26% y/y; $274.7M of buybacks in the quarter; FY2027 revenue guidance raised to $3,513M-$3,515M from $3,499M-$3,507M; Jefferies, JP Morgan and Piper Sandler raised price targets to $85/$84/$82 from $75.",
+      "guidance_prior": 3503,
+      "guidance_new": 3514,
+      "guidance_metric": "FY2027 revenue ($M)"
+    },
+    "PATH": {
+      "confirmed": true,
+      "source": "issuer Q3 FY2027 results reported 2026-12-04 (UiPath)",
+      "note": "Q3 FY2027 revenue $461.45M vs $443M consensus and EPS $0.21 vs $0.19, but Q4 FY2027 revenue guided to $502M-$507M, below consensus - a beat with a soft guide."
+    }
+  },
+  "notes": [
+    "The Focus book is the 2026-12-03 18:30 ET sweep's universe, so it structurally cannot hold the day's gappers: the market ladder is the primary table, and the two books barely overlap.",
+    "Semiconductor and AI-hardware beta is the dominant driver class in the Focus book - the chip ETF is the sharpest pre-market proxy weakness, and the focus names tagged SECTOR_BETA are repricing with that complex rather than on their own news.",
+    "Thin tape dominates the near-miss band: several focus names print a bar-level gap on fewer than 25 executed shares, and one reads BORDERLINE_TAPE_ONLY - the live quote is above the bar while the executed tape is below it. On those names the quote is not a market.",
+    "The ladder's top movers are all post-close events the Focus book was built before - an earnings beat-and-raise cycle (CHPT, SWBI) and an FDA approval (ALVO). Two of them re-rated far beyond the size of the guidance change that caused the move."
+  ],
+  "source_health": [
+    {
+      "source": "SEC EDGAR 8-K EX-99.1 (CHPT, S, DOCU)",
+      "status": "ok",
+      "role": "the issuer releases behind the largest ladder catalysts and the guidance pairs"
+    },
+    {
+      "source": "web_search (issuer results and wire reporting: Benzinga, GuruFocus, Investing.com, Seeking Alpha, Stocktwits)",
+      "status": "ok",
+      "role": "the catalysts on LAES, USAR, ALVO, SWBI, PATH"
+    },
+    {
+      "source": "Nasdaq extended-trading tape (api.nasdaq.com)",
+      "status": "ok",
+      "role": "the executed prints behind every published gap"
+    },
+    {
+      "source": "TradingView america scanner",
+      "status": "ok",
+      "role": "the market ladder, the index/sector/crypto proxies and the driver classes"
+    },
+    {
+      "source": "Nasdaq per-symbol history",
+      "status": "ok",
+      "role": "the session-exact denominator close cross-check"
+    },
+    {
+      "source": "prior sweep focus.csv (2026-12-03)",
+      "status": "ok",
+      "role": "the universe, the reference close column and the screen provenance"
+    }
+  ]
+}
