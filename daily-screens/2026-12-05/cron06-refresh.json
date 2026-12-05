@@ -8772,5 +8772,18 @@
    "status": "n/a",
    "result": "not invoked \u2014 primary path succeeded"
   }
- ]
+ ],
+ "screen_gate_set": [
+  "short_percent_float > 20%",
+  "type = 'Common Stock'",
+  "market_cap > $1B (valuation row on the resolved date)",
+  "volume > 1,000,000 on the resolved date"
+ ],
+ "gate_decomposition": {
+  "short_only": 365,
+  "plus_common_stock": 353,
+  "plus_volume": 209,
+  "plus_market_cap": 119,
+  "published": 119
+ }
 }
