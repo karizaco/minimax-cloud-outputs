@@ -1,45 +1,35 @@
 {
- "audit_date_et": "2026-12-03",
- "audit_date_dow": "Thu",
+ "audit_date_et": "2026-12-04",
+ "audit_date_dow": "Fri",
  "market_closed": false,
- "origin_main_sha": "3ca3894",
+ "origin_main_sha": "66904a9",
  "prior_gaps": [
   {
    "routine": "13-macro-calendar-midweek",
    "path": "macro-calendar/2026-12-02-midweek.md",
    "label": "MISSING",
    "cause": "quota_2056",
-   "gap_age_hours": 17.9,
+   "gap_age_hours": 41.0,
    "streak": 1,
    "path_present": false,
    "reconstruction": false
   },
   {
-   "routine": "23-agentic-post-market-brief",
-   "path": "daily-briefs/2026-12-02-post-market.md",
-   "label": "MISSING",
-   "cause": "push_failure",
-   "gap_age_hours": 9.4,
-   "streak": 1,
+   "routine": "26-agentic-pre-market-brief",
+   "path": "daily-briefs/2026-12-03-pre-market.md",
+   "label": "stalled",
+   "cause": "slow_run",
+   "gap_age_hours": 22.5,
+   "streak": 0,
    "path_present": true,
    "reconstruction": false
   },
   {
-   "routine": "15b-earnings-reaction-settlement",
-   "path": "earnings/2026-12-02-reactions-settled.md",
+   "routine": "17-us-stocks-in-play-open",
+   "path": "us-stocks-in-play/2026-12-03-open.md",
    "label": "stalled",
-   "cause": "quota_2056",
-   "gap_age_hours": 19.7,
-   "streak": 0,
-   "path_present": true,
-   "reconstruction": true
-  },
-  {
-   "routine": "10-breadth-snapshot",
-   "path": "daily-screens/2026-12-02/breadth-snapshot.md",
-   "label": "stalled",
-   "cause": "quota_2056",
-   "gap_age_hours": 17.9,
+   "cause": "slow_run",
+   "gap_age_hours": 21.2,
    "streak": 0,
    "path_present": true,
    "reconstruction": false
@@ -47,55 +37,54 @@
  ],
  "path_presence": {
   "mcp-health/2026-W49.md": false,
-  "asia-pre-market/2026-12-03.md": true,
-  "cross-asset/2026-12-03.md": true,
-  "daily-briefs/2026-12-03-post-market.md": true,
-  "daily-briefs/2026-12-03-pre-market-refresh.md": true,
-  "daily-briefs/2026-12-03-pre-market.md": true,
-  "daily-screens/2026-12-03/_summary.md": true,
-  "daily-screens/2026-12-03/ariel-hernandez.md": true,
-  "daily-screens/2026-12-03/breadth-snapshot.md": true,
-  "daily-screens/2026-12-03/breadth.md": true,
-  "daily-screens/2026-12-03/daily-sweep.md": true,
-  "daily-screens/2026-12-03/focus-rvol-snapshot.md": true,
-  "daily-screens/2026-12-03/focus.md": true,
-  "earnings/2026-12-03-reminders.md": true,
+  "asia-pre-market/2026-12-04.md": true,
+  "catalog/catalysts/2026-12-04.md": true,
+  "cross-asset/2026-12-04.md": true,
+  "daily-briefs/2026-12-04-post-market.md": true,
+  "daily-briefs/2026-12-04-pre-market-refresh.md": true,
+  "daily-briefs/2026-12-04-pre-market.md": true,
+  "daily-screens/2026-12-04/_summary.md": true,
+  "daily-screens/2026-12-04/ariel-hernandez.md": true,
+  "daily-screens/2026-12-04/breadth-snapshot.md": true,
+  "daily-screens/2026-12-04/breadth.md": true,
+  "daily-screens/2026-12-04/daily-sweep.md": true,
+  "daily-screens/2026-12-04/focus-rvol-snapshot.md": true,
+  "earnings/2026-12-04-reminders.md": true,
   "_audit/status.json (audit/status branch)": false,
-  "earnings/2026-12-03-reactions.md": true,
-  "daily-screens/2026-12-03/pre-market-gapper.md": true,
-  "preopen-feed/2026-12-03-0830.md": true,
-  "preopen-feed/2026-12-03-0830.jsonl": true,
-  "ntrt/2026-12-03.md": true,
-  "preopen-feed/2026-12-03-0950.md": true,
-  "preopen-feed/2026-12-03-0950.jsonl": true,
-  "us-stocks-in-play/2026-12-03-open.md": true,
-  "earnings/2026-12-03-reactions-settled.md": true,
-  "macro-calendar/2026-12-03-midweek.md": false,
-  "macro-calendar/2026-12-03-week-ahead.md": false,
-  "daily-screens/2026-12-03/weekly-ipo.md": false,
-  "us-stocks-in-play/2026-12-03.md": true,
-  "daily-screens/2026-12-03/reversal-bullish-3_55.md": true,
-  "us-eod/2026-12-03.csv": true,
-  "daily-briefs/2026-12-03-pre-market-refresh.csv": true,
-  "daily-briefs/2026-12-03-pre-market.csv": true,
-  "daily-screens/2026-12-03/breadth-snapshot.csv": true,
-  "daily-screens/2026-12-03/focus-rvol-snapshot.csv": true,
-  "daily-screens/2026-12-03/focus.csv": true,
-  "daily-screens/2026-12-03/long-reversal-candidates.csv": true,
-  "daily-screens/2026-12-03/master.csv": true,
-  "daily-screens/2026-12-03/pre-market-gapper.csv": true,
-  "daily-screens/2026-12-03/reversal-bullish-3_55.csv": true,
-  "daily-screens/2026-12-03/short-candidates.csv": true,
-  "daily-screens/2026-12-03/tier-a.csv": true,
-  "international-eod/2026-12-03/au.csv": true,
-  "international-eod/2026-12-03": false,
-  "options-flow/2026-12-03.md": true,
-  "us-stocks-in-play/2026-12-03-settled.md": true,
-  "weekly/2026-12-03-preview.md": false,
+  "earnings/2026-12-04-reactions.md": true,
+  "daily-screens/2026-12-04/pre-market-gapper.md": true,
+  "preopen-feed/2026-12-04-0830.md": true,
+  "preopen-feed/2026-12-04-0830.jsonl": true,
+  "ntrt/2026-12-04.md": true,
+  "preopen-feed/2026-12-04-0950.md": true,
+  "preopen-feed/2026-12-04-0950.jsonl": true,
+  "us-stocks-in-play/2026-12-04-open.md": true,
+  "earnings/2026-12-04-reactions-settled.md": true,
+  "macro-calendar/2026-12-04-midweek.md": false,
+  "macro-calendar/2026-12-04-week-ahead.md": false,
+  "daily-screens/2026-12-04/weekly-ipo.md": false,
+  "us-stocks-in-play/2026-12-04.md": true,
+  "daily-screens/2026-12-04/reversal-bullish-3_55.md": true,
+  "us-eod/2026-12-04.csv": true,
+  "daily-briefs/2026-12-04-pre-market-refresh.csv": true,
+  "daily-briefs/2026-12-04-pre-market.csv": true,
+  "daily-screens/2026-12-04/breadth-snapshot.csv": true,
+  "daily-screens/2026-12-04/focus-rvol-snapshot.csv": true,
+  "daily-screens/2026-12-04/focus.csv": true,
+  "daily-screens/2026-12-04/long-reversal-candidates.csv": true,
+  "daily-screens/2026-12-04/master.csv": true,
+  "daily-screens/2026-12-04/pre-market-gapper.csv": true,
+  "daily-screens/2026-12-04/reversal-bullish-3_55.csv": true,
+  "daily-screens/2026-12-04/short-candidates.csv": true,
+  "daily-screens/2026-12-04/tier-a.csv": true,
+  "international-eod/2026-12-04/au.csv": true,
+  "international-eod/2026-12-04": false,
+  "options-flow/2026-12-04.md": true,
+  "us-stocks-in-play/2026-12-04-settled.md": true,
+  "weekly/2026-12-04-preview.md": false,
   "macro-calendar/2026-12-02-midweek.md": false,
-  "daily-briefs/2026-12-02-post-market.md": true,
-  "earnings/2026-12-02-reactions-settled.md": true,
-  "daily-screens/2026-12-02/breadth-snapshot.md": true
+  "daily-briefs/2026-12-03-pre-market.md": true,
+  "us-stocks-in-play/2026-12-03-open.md": true
  },
  "rows": [
   {
@@ -109,18 +98,18 @@
    "roster_schedule_agreement": true,
    "expected_path": "mcp-health/2026-W49.md",
    "alternates": [
-    "asia-pre-market/2026-12-03.md",
-    "cross-asset/2026-12-03.md",
-    "daily-briefs/2026-12-03-post-market.md",
-    "daily-briefs/2026-12-03-pre-market-refresh.md",
-    "daily-briefs/2026-12-03-pre-market.md",
-    "daily-screens/2026-12-03/_summary.md",
-    "daily-screens/2026-12-03/ariel-hernandez.md",
-    "daily-screens/2026-12-03/breadth-snapshot.md",
-    "daily-screens/2026-12-03/breadth.md",
-    "daily-screens/2026-12-03/daily-sweep.md",
-    "daily-screens/2026-12-03/focus-rvol-snapshot.md",
-    "daily-screens/2026-12-03/focus.md"
+    "asia-pre-market/2026-12-04.md",
+    "catalog/catalysts/2026-12-04.md",
+    "cross-asset/2026-12-04.md",
+    "daily-briefs/2026-12-04-post-market.md",
+    "daily-briefs/2026-12-04-pre-market-refresh.md",
+    "daily-briefs/2026-12-04-pre-market.md",
+    "daily-screens/2026-12-04/_summary.md",
+    "daily-screens/2026-12-04/ariel-hernandez.md",
+    "daily-screens/2026-12-04/breadth-snapshot.md",
+    "daily-screens/2026-12-04/breadth.md",
+    "daily-screens/2026-12-04/daily-sweep.md",
+    "daily-screens/2026-12-04/focus-rvol-snapshot.md"
    ],
    "scheduled_times": [
     "02:00"
@@ -133,7 +122,7 @@
    "size_bytes": null,
    "near_miss": [],
    "last_delivered": "2026-12-04",
-   "age_days": -1,
+   "age_days": 0,
    "tolerance_days": 7,
    "prior_state": "not_due",
    "prior_streak": 0,
@@ -148,9 +137,9 @@
    "notes": [],
    "ground_truth_schedule": "0 6 * * 1-5",
    "roster_schedule_agreement": true,
-   "expected_path": "earnings/2026-12-03-reminders.md",
+   "expected_path": "earnings/2026-12-04-reminders.md",
    "alternates": [
-    "earnings/2026-12-03-reminders.md"
+    "earnings/2026-12-04-reminders.md"
    ],
    "scheduled_times": [
     "06:00"
@@ -160,18 +149,18 @@
    "market_closed": false,
    "present": true,
    "is_directory": false,
-   "size_bytes": 15396,
-   "delivery_latency_min": 8.1,
-   "added_epoch": 1796296088,
-   "added_et": "06:08:08",
+   "size_bytes": 14708,
+   "delivery_latency_min": 18.4,
+   "added_epoch": 1796383104,
+   "added_et": "06:18:24",
    "last_delivered": "2026-12-04",
-   "age_days": -1,
+   "age_days": 0,
    "tolerance_days": null,
    "health": "ok",
-   "lines": 193,
+   "lines": 194,
    "prior_state": "delivered",
    "prior_streak": 0,
-   "prior_latency_min": 10.7
+   "prior_latency_min": 8.1
   },
   {
    "routine": "02-asia-pre-market-reactions",
@@ -182,20 +171,20 @@
    "notes": [],
    "ground_truth_schedule": "30 6 * * 1-5",
    "roster_schedule_agreement": true,
-   "expected_path": "asia-pre-market/2026-12-03.md",
+   "expected_path": "asia-pre-market/2026-12-04.md",
    "alternates": [
-    "asia-pre-market/2026-12-03.md",
-    "cross-asset/2026-12-03.md",
-    "daily-briefs/2026-12-03-post-market.md",
-    "daily-briefs/2026-12-03-pre-market-refresh.md",
-    "daily-briefs/2026-12-03-pre-market.md",
-    "daily-screens/2026-12-03/_summary.md",
-    "daily-screens/2026-12-03/ariel-hernandez.md",
-    "daily-screens/2026-12-03/breadth-snapshot.md",
-    "daily-screens/2026-12-03/breadth.md",
-    "daily-screens/2026-12-03/daily-sweep.md",
-    "daily-screens/2026-12-03/focus-rvol-snapshot.md",
-    "daily-screens/2026-12-03/focus.md"
+    "asia-pre-market/2026-12-04.md",
+    "catalog/catalysts/2026-12-04.md",
+    "cross-asset/2026-12-04.md",
+    "daily-briefs/2026-12-04-post-market.md",
+    "daily-briefs/2026-12-04-pre-market-refresh.md",
+    "daily-briefs/2026-12-04-pre-market.md",
+    "daily-screens/2026-12-04/_summary.md",
+    "daily-screens/2026-12-04/ariel-hernandez.md",
+    "daily-screens/2026-12-04/breadth-snapshot.md",
+    "daily-screens/2026-12-04/breadth.md",
+    "daily-screens/2026-12-04/daily-sweep.md",
+    "daily-screens/2026-12-04/focus-rvol-snapshot.md"
    ],
    "scheduled_times": [
     "06:30"
@@ -205,18 +194,18 @@
    "market_closed": false,
    "present": true,
    "is_directory": false,
-   "size_bytes": 49767,
-   "delivery_latency_min": 42.4,
-   "added_epoch": 1796299942,
-   "added_et": "07:12:22",
+   "size_bytes": 52628,
+   "delivery_latency_min": 182.9,
+   "added_epoch": 1796394772,
+   "added_et": "09:32:52",
    "last_delivered": "2026-12-04",
-   "age_days": -1,
+   "age_days": 0,
    "tolerance_days": null,
    "health": "ok",
-   "lines": 234,
+   "lines": 230,
    "prior_state": "delivered",
    "prior_streak": 0,
-   "prior_latency_min": 10.8
+   "prior_latency_min": 42.4
   },
   {
    "routine": "91-schedule-drift-guard",
@@ -279,9 +268,9 @@
    "notes": [],
    "ground_truth_schedule": "0 8 * * 1-5",
    "roster_schedule_agreement": true,
-   "expected_path": "earnings/2026-12-03-reactions.md",
+   "expected_path": "earnings/2026-12-04-reactions.md",
    "alternates": [
-    "earnings/2026-12-03-reactions.md"
+    "earnings/2026-12-04-reactions.md"
    ],
    "scheduled_times": [
     "08:00"
@@ -291,18 +280,18 @@
    "market_closed": false,
    "present": true,
    "is_directory": false,
-   "size_bytes": 66417,
-   "delivery_latency_min": 15.7,
-   "added_epoch": 1796303741,
-   "added_et": "08:15:41",
-   "last_delivered": "2026-12-03",
+   "size_bytes": 61346,
+   "delivery_latency_min": 8.4,
+   "added_epoch": 1796389705,
+   "added_et": "08:08:25",
+   "last_delivered": "2026-12-04",
    "age_days": 0,
    "tolerance_days": null,
    "health": "ok",
-   "lines": 421,
+   "lines": 388,
    "prior_state": "delivered",
    "prior_streak": 0,
-   "prior_latency_min": 16.1
+   "prior_latency_min": 15.7
   },
   {
    "routine": "26-agentic-pre-market-brief",
@@ -313,9 +302,9 @@
    "notes": [],
    "ground_truth_schedule": "30 8 * * 1-5",
    "roster_schedule_agreement": true,
-   "expected_path": "daily-briefs/2026-12-03-pre-market.md",
+   "expected_path": "daily-briefs/2026-12-04-pre-market.md",
    "alternates": [
-    "daily-briefs/2026-12-03-pre-market.md"
+    "daily-briefs/2026-12-04-pre-market.md"
    ],
    "scheduled_times": [
     "08:30"
@@ -325,18 +314,18 @@
    "market_closed": false,
    "present": true,
    "is_directory": false,
-   "size_bytes": 51046,
-   "delivery_latency_min": 66.4,
-   "added_epoch": 1796308583,
-   "added_et": "09:36:23",
-   "last_delivered": "2026-12-03",
+   "size_bytes": 52134,
+   "delivery_latency_min": 27.5,
+   "added_epoch": 1796392649,
+   "added_et": "08:57:29",
+   "last_delivered": "2026-12-04",
    "age_days": 0,
    "tolerance_days": null,
    "health": "ok",
-   "lines": 411,
-   "prior_state": "delivered",
+   "lines": 412,
+   "prior_state": "delivered_late",
    "prior_streak": 0,
-   "prior_latency_min": 25.4
+   "prior_latency_min": 66.4
   },
   {
    "routine": "08-pre-market-gapper",
@@ -347,9 +336,9 @@
    "notes": [],
    "ground_truth_schedule": "34 8 * * 1-5",
    "roster_schedule_agreement": true,
-   "expected_path": "daily-screens/2026-12-03/pre-market-gapper.md",
+   "expected_path": "daily-screens/2026-12-04/pre-market-gapper.md",
    "alternates": [
-    "daily-screens/2026-12-03/pre-market-gapper.md"
+    "daily-screens/2026-12-04/pre-market-gapper.md"
    ],
    "scheduled_times": [
     "08:34"
@@ -359,18 +348,18 @@
    "market_closed": false,
    "present": true,
    "is_directory": false,
-   "size_bytes": 18335,
-   "delivery_latency_min": 4.1,
-   "added_epoch": 1796305086,
-   "added_et": "08:38:06",
-   "last_delivered": "2026-12-03",
+   "size_bytes": 20604,
+   "delivery_latency_min": 9.9,
+   "added_epoch": 1796391833,
+   "added_et": "08:43:53",
+   "last_delivered": "2026-12-04",
    "age_days": 0,
    "tolerance_days": null,
    "health": "ok",
-   "lines": 149,
+   "lines": 151,
    "prior_state": "delivered",
    "prior_streak": 0,
-   "prior_latency_min": 4.8
+   "prior_latency_min": 4.1
   },
   {
    "routine": "92a-preopen-catalyst-capture",
@@ -381,10 +370,10 @@
    "notes": [],
    "ground_truth_schedule": "30 8 * * 1-5",
    "roster_schedule_agreement": true,
-   "expected_path": "preopen-feed/2026-12-03-0830.md",
+   "expected_path": "preopen-feed/2026-12-04-0830.md",
    "alternates": [
-    "preopen-feed/2026-12-03-0830.jsonl",
-    "preopen-feed/2026-12-03-0830.md"
+    "preopen-feed/2026-12-04-0830.jsonl",
+    "preopen-feed/2026-12-04-0830.md"
    ],
    "scheduled_times": [
     "08:30"
@@ -394,18 +383,18 @@
    "market_closed": false,
    "present": true,
    "is_directory": false,
-   "size_bytes": 4691,
-   "delivery_latency_min": 9.4,
-   "added_epoch": 1796305164,
-   "added_et": "08:39:24",
-   "last_delivered": "2026-12-03",
+   "size_bytes": 4309,
+   "delivery_latency_min": 3.1,
+   "added_epoch": 1796391188,
+   "added_et": "08:33:08",
+   "last_delivered": "2026-12-04",
    "age_days": 0,
    "tolerance_days": null,
    "health": "ok",
-   "lines": 38,
+   "lines": 37,
    "prior_state": "delivered",
    "prior_streak": 0,
-   "prior_latency_min": 4.1
+   "prior_latency_min": 9.4
   },
   {
    "routine": "25-ntrt-gap-brief-daily",
@@ -416,20 +405,20 @@
    "notes": [],
    "ground_truth_schedule": "45 8 * * 1-5",
    "roster_schedule_agreement": true,
-   "expected_path": "ntrt/2026-12-03.md",
+   "expected_path": "ntrt/2026-12-04.md",
    "alternates": [
-    "asia-pre-market/2026-12-03.md",
-    "cross-asset/2026-12-03.md",
-    "daily-briefs/2026-12-03-post-market.md",
-    "daily-briefs/2026-12-03-pre-market-refresh.md",
-    "daily-briefs/2026-12-03-pre-market.md",
-    "daily-screens/2026-12-03/_summary.md",
-    "daily-screens/2026-12-03/ariel-hernandez.md",
-    "daily-screens/2026-12-03/breadth-snapshot.md",
-    "daily-screens/2026-12-03/breadth.md",
-    "daily-screens/2026-12-03/daily-sweep.md",
-    "daily-screens/2026-12-03/focus-rvol-snapshot.md",
-    "daily-screens/2026-12-03/focus.md"
+    "asia-pre-market/2026-12-04.md",
+    "catalog/catalysts/2026-12-04.md",
+    "cross-asset/2026-12-04.md",
+    "daily-briefs/2026-12-04-post-market.md",
+    "daily-briefs/2026-12-04-pre-market-refresh.md",
+    "daily-briefs/2026-12-04-pre-market.md",
+    "daily-screens/2026-12-04/_summary.md",
+    "daily-screens/2026-12-04/ariel-hernandez.md",
+    "daily-screens/2026-12-04/breadth-snapshot.md",
+    "daily-screens/2026-12-04/breadth.md",
+    "daily-screens/2026-12-04/daily-sweep.md",
+    "daily-screens/2026-12-04/focus-rvol-snapshot.md"
    ],
    "scheduled_times": [
     "08:45"
@@ -439,18 +428,18 @@
    "market_closed": false,
    "present": true,
    "is_directory": false,
-   "size_bytes": 19860,
-   "delivery_latency_min": 14.2,
-   "added_epoch": 1796306351,
-   "added_et": "08:59:11",
+   "size_bytes": 13049,
+   "delivery_latency_min": 15.5,
+   "added_epoch": 1796392832,
+   "added_et": "09:00:32",
    "last_delivered": "2026-12-04",
-   "age_days": -1,
+   "age_days": 0,
    "tolerance_days": null,
    "health": "ok",
-   "lines": 186,
+   "lines": 146,
    "prior_state": "delivered",
    "prior_streak": 0,
-   "prior_latency_min": 45.5
+   "prior_latency_min": 14.2
   },
   {
    "routine": "26b-agentic-pre-market-brief-refresh",
@@ -461,9 +450,9 @@
    "notes": [],
    "ground_truth_schedule": "20 9 * * 1-5",
    "roster_schedule_agreement": true,
-   "expected_path": "daily-briefs/2026-12-03-pre-market-refresh.md",
+   "expected_path": "daily-briefs/2026-12-04-pre-market-refresh.md",
    "alternates": [
-    "daily-briefs/2026-12-03-pre-market-refresh.md"
+    "daily-briefs/2026-12-04-pre-market-refresh.md"
    ],
    "scheduled_times": [
     "09:20"
@@ -473,18 +462,18 @@
    "market_closed": false,
    "present": true,
    "is_directory": false,
-   "size_bytes": 30406,
-   "delivery_latency_min": 6.9,
-   "added_epoch": 1796308016,
-   "added_et": "09:26:56",
-   "last_delivered": "2026-12-03",
+   "size_bytes": 29171,
+   "delivery_latency_min": 9.3,
+   "added_epoch": 1796394560,
+   "added_et": "09:29:20",
+   "last_delivered": "2026-12-04",
    "age_days": 0,
    "tolerance_days": null,
    "health": "ok",
-   "lines": 277,
+   "lines": 295,
    "prior_state": "delivered",
    "prior_streak": 0,
-   "prior_latency_min": 5.9
+   "prior_latency_min": 6.9
   },
   {
    "routine": "07-focus-rvol-09:45",
@@ -495,9 +484,9 @@
    "notes": [],
    "ground_truth_schedule": "45 9 * * 1-5",
    "roster_schedule_agreement": true,
-   "expected_path": "daily-screens/2026-12-03/focus-rvol-snapshot.md",
+   "expected_path": "daily-screens/2026-12-04/focus-rvol-snapshot.md",
    "alternates": [
-    "daily-screens/2026-12-03/focus-rvol-snapshot.md"
+    "daily-screens/2026-12-04/focus-rvol-snapshot.md"
    ],
    "scheduled_times": [
     "09:45"
@@ -507,18 +496,18 @@
    "market_closed": false,
    "present": true,
    "is_directory": false,
-   "size_bytes": 29552,
-   "delivery_latency_min": 8.6,
-   "added_epoch": 1796309614,
-   "added_et": "09:53:34",
-   "last_delivered": "2026-12-03",
+   "size_bytes": 32053,
+   "delivery_latency_min": 10.7,
+   "added_epoch": 1796396143,
+   "added_et": "09:55:43",
+   "last_delivered": "2026-12-04",
    "age_days": 0,
    "tolerance_days": null,
    "health": "ok",
-   "lines": 236,
+   "lines": 261,
    "prior_state": "delivered",
    "prior_streak": 0,
-   "prior_latency_min": 8.5
+   "prior_latency_min": 8.6
   },
   {
    "routine": "92b-preopen-catalyst-capture",
@@ -529,10 +518,10 @@
    "notes": [],
    "ground_truth_schedule": "50 9 * * 1-5",
    "roster_schedule_agreement": true,
-   "expected_path": "preopen-feed/2026-12-03-0950.md",
+   "expected_path": "preopen-feed/2026-12-04-0950.md",
    "alternates": [
-    "preopen-feed/2026-12-03-0950.jsonl",
-    "preopen-feed/2026-12-03-0950.md"
+    "preopen-feed/2026-12-04-0950.jsonl",
+    "preopen-feed/2026-12-04-0950.md"
    ],
    "scheduled_times": [
     "09:50"
@@ -542,18 +531,18 @@
    "market_closed": false,
    "present": true,
    "is_directory": false,
-   "size_bytes": 4675,
-   "delivery_latency_min": 4.4,
-   "added_epoch": 1796309663,
-   "added_et": "09:54:23",
-   "last_delivered": "2026-12-03",
+   "size_bytes": 4665,
+   "delivery_latency_min": 4.8,
+   "added_epoch": 1796396090,
+   "added_et": "09:54:50",
+   "last_delivered": "2026-12-04",
    "age_days": 0,
    "tolerance_days": null,
    "health": "ok",
-   "lines": 38,
+   "lines": 37,
    "prior_state": "delivered",
    "prior_streak": 0,
-   "prior_latency_min": 4.6
+   "prior_latency_min": 4.4
   },
   {
    "routine": "17-us-stocks-in-play-open",
@@ -565,20 +554,20 @@
    "ground_truth_schedule": "50 9,15 * * 1-5",
    "roster_schedule_agreement": true,
    "slot_regex": "^\\d{4}-\\d{2}-\\d{2}-open\\.md$",
-   "expected_path": "us-stocks-in-play/2026-12-03-open.md",
+   "expected_path": "us-stocks-in-play/2026-12-04-open.md",
    "alternates": [
-    "asia-pre-market/2026-12-03.md",
-    "cross-asset/2026-12-03.md",
-    "daily-briefs/2026-12-03-post-market.md",
-    "daily-briefs/2026-12-03-pre-market-refresh.md",
-    "daily-briefs/2026-12-03-pre-market.md",
-    "daily-screens/2026-12-03/_summary.md",
-    "daily-screens/2026-12-03/ariel-hernandez.md",
-    "daily-screens/2026-12-03/breadth-snapshot.md",
-    "daily-screens/2026-12-03/breadth.md",
-    "daily-screens/2026-12-03/daily-sweep.md",
-    "daily-screens/2026-12-03/focus-rvol-snapshot.md",
-    "daily-screens/2026-12-03/focus.md"
+    "asia-pre-market/2026-12-04.md",
+    "catalog/catalysts/2026-12-04.md",
+    "cross-asset/2026-12-04.md",
+    "daily-briefs/2026-12-04-post-market.md",
+    "daily-briefs/2026-12-04-pre-market-refresh.md",
+    "daily-briefs/2026-12-04-pre-market.md",
+    "daily-screens/2026-12-04/_summary.md",
+    "daily-screens/2026-12-04/ariel-hernandez.md",
+    "daily-screens/2026-12-04/breadth-snapshot.md",
+    "daily-screens/2026-12-04/breadth.md",
+    "daily-screens/2026-12-04/daily-sweep.md",
+    "daily-screens/2026-12-04/focus-rvol-snapshot.md"
    ],
    "scheduled_times": [
     "09:50",
@@ -589,18 +578,18 @@
    "market_closed": false,
    "present": true,
    "is_directory": false,
-   "size_bytes": 52505,
-   "delivery_latency_min": 327.3,
-   "added_epoch": 1796329036,
-   "added_et": "15:17:16",
-   "last_delivered": "2026-12-03",
+   "size_bytes": 62893,
+   "delivery_latency_min": 54.7,
+   "added_epoch": 1796399083,
+   "added_et": "10:44:43",
+   "last_delivered": "2026-12-04",
    "age_days": 0,
    "tolerance_days": null,
    "health": "ok",
-   "lines": 322,
-   "prior_state": "delivered",
+   "lines": 313,
+   "prior_state": "delivered_late",
    "prior_streak": 0,
-   "prior_latency_min": 12.9
+   "prior_latency_min": 327.3
   },
   {
    "routine": "12-cross-asset-correlation",
@@ -611,20 +600,20 @@
    "notes": [],
    "ground_truth_schedule": "0 10 * * 1-5",
    "roster_schedule_agreement": true,
-   "expected_path": "cross-asset/2026-12-03.md",
+   "expected_path": "cross-asset/2026-12-04.md",
    "alternates": [
-    "asia-pre-market/2026-12-03.md",
-    "cross-asset/2026-12-03.md",
-    "daily-briefs/2026-12-03-post-market.md",
-    "daily-briefs/2026-12-03-pre-market-refresh.md",
-    "daily-briefs/2026-12-03-pre-market.md",
-    "daily-screens/2026-12-03/_summary.md",
-    "daily-screens/2026-12-03/ariel-hernandez.md",
-    "daily-screens/2026-12-03/breadth-snapshot.md",
-    "daily-screens/2026-12-03/breadth.md",
-    "daily-screens/2026-12-03/daily-sweep.md",
-    "daily-screens/2026-12-03/focus-rvol-snapshot.md",
-    "daily-screens/2026-12-03/focus.md"
+    "asia-pre-market/2026-12-04.md",
+    "catalog/catalysts/2026-12-04.md",
+    "cross-asset/2026-12-04.md",
+    "daily-briefs/2026-12-04-post-market.md",
+    "daily-briefs/2026-12-04-pre-market-refresh.md",
+    "daily-briefs/2026-12-04-pre-market.md",
+    "daily-screens/2026-12-04/_summary.md",
+    "daily-screens/2026-12-04/ariel-hernandez.md",
+    "daily-screens/2026-12-04/breadth-snapshot.md",
+    "daily-screens/2026-12-04/breadth.md",
+    "daily-screens/2026-12-04/daily-sweep.md",
+    "daily-screens/2026-12-04/focus-rvol-snapshot.md"
    ],
    "scheduled_times": [
     "10:00"
@@ -634,18 +623,18 @@
    "market_closed": false,
    "present": true,
    "is_directory": false,
-   "size_bytes": 14022,
-   "delivery_latency_min": 2.3,
-   "added_epoch": 1796310137,
-   "added_et": "10:02:17",
+   "size_bytes": 13438,
+   "delivery_latency_min": 2.5,
+   "added_epoch": 1796396552,
+   "added_et": "10:02:32",
    "last_delivered": "2026-12-04",
-   "age_days": -1,
+   "age_days": 0,
    "tolerance_days": null,
    "health": "ok",
-   "lines": 221,
+   "lines": 216,
    "prior_state": "delivered",
    "prior_streak": 0,
-   "prior_latency_min": 3.9
+   "prior_latency_min": 2.3
   },
   {
    "routine": "15b-earnings-reaction-settlement",
@@ -656,9 +645,9 @@
    "notes": [],
    "ground_truth_schedule": "15 12 * * 1-5",
    "roster_schedule_agreement": true,
-   "expected_path": "earnings/2026-12-03-reactions-settled.md",
+   "expected_path": "earnings/2026-12-04-reactions-settled.md",
    "alternates": [
-    "earnings/2026-12-03-reactions-settled.md"
+    "earnings/2026-12-04-reactions-settled.md"
    ],
    "scheduled_times": [
     "12:15"
@@ -668,18 +657,18 @@
    "market_closed": false,
    "present": true,
    "is_directory": false,
-   "size_bytes": 29590,
-   "delivery_latency_min": 4.9,
-   "added_epoch": 1796318393,
-   "added_et": "12:19:53",
-   "last_delivered": "2026-12-03",
+   "size_bytes": 27162,
+   "delivery_latency_min": 4.1,
+   "added_epoch": 1796404745,
+   "added_et": "12:19:05",
+   "last_delivered": "2026-12-04",
    "age_days": 0,
    "tolerance_days": null,
    "health": "ok",
-   "lines": 326,
-   "prior_state": "delivered_late",
+   "lines": 298,
+   "prior_state": "delivered",
    "prior_streak": 0,
-   "prior_latency_min": 173.1
+   "prior_latency_min": 4.9
   },
   {
    "routine": "10-breadth-snapshot",
@@ -690,9 +679,9 @@
    "notes": [],
    "ground_truth_schedule": "0 14 * * 1-5",
    "roster_schedule_agreement": true,
-   "expected_path": "daily-screens/2026-12-03/breadth-snapshot.md",
+   "expected_path": "daily-screens/2026-12-04/breadth-snapshot.md",
    "alternates": [
-    "daily-screens/2026-12-03/breadth-snapshot.md"
+    "daily-screens/2026-12-04/breadth-snapshot.md"
    ],
    "scheduled_times": [
     "14:00"
@@ -702,18 +691,18 @@
    "market_closed": false,
    "present": true,
    "is_directory": false,
-   "size_bytes": 14713,
-   "delivery_latency_min": 5.8,
-   "added_epoch": 1796324745,
-   "added_et": "14:05:45",
-   "last_delivered": "2026-12-03",
+   "size_bytes": 17321,
+   "delivery_latency_min": 4.1,
+   "added_epoch": 1796411044,
+   "added_et": "14:04:04",
+   "last_delivered": "2026-12-04",
    "age_days": 0,
    "tolerance_days": null,
    "health": "ok",
-   "lines": 188,
-   "prior_state": "delivered_late",
+   "lines": 212,
+   "prior_state": "delivered",
    "prior_streak": 0,
-   "prior_latency_min": 71.1
+   "prior_latency_min": 5.8
   },
   {
    "routine": "13-macro-calendar-midweek",
@@ -722,11 +711,11 @@
    "fires_on": "Wed",
    "self_check": false,
    "notes": [
-    "STALE: last delivered 2026-11-25 (8 days, tolerance 7)"
+    "STALE: last delivered 2026-11-25 (9 days, tolerance 7)"
    ],
    "ground_truth_schedule": "0 14 * * 3",
    "roster_schedule_agreement": true,
-   "expected_path": "macro-calendar/2026-12-03-midweek.md",
+   "expected_path": "macro-calendar/2026-12-04-midweek.md",
    "alternates": [],
    "scheduled_times": [
     "14:00"
@@ -739,7 +728,7 @@
    "size_bytes": null,
    "near_miss": [],
    "last_delivered": "2026-11-25",
-   "age_days": 8,
+   "age_days": 9,
    "tolerance_days": 7,
    "stale": true,
    "prior_state": "missing",
@@ -755,7 +744,7 @@
    "notes": [],
    "ground_truth_schedule": "0 15 * * 0",
    "roster_schedule_agreement": true,
-   "expected_path": "macro-calendar/2026-12-03-week-ahead.md",
+   "expected_path": "macro-calendar/2026-12-04-week-ahead.md",
    "alternates": [],
    "scheduled_times": [
     "15:00"
@@ -768,7 +757,7 @@
    "size_bytes": null,
    "near_miss": [],
    "last_delivered": "2026-11-29",
-   "age_days": 4,
+   "age_days": 5,
    "tolerance_days": 7,
    "prior_state": "not_due",
    "prior_streak": 0,
@@ -783,7 +772,7 @@
    "notes": [],
    "ground_truth_schedule": "0 15 * * 6",
    "roster_schedule_agreement": true,
-   "expected_path": "daily-screens/2026-12-03/weekly-ipo.md",
+   "expected_path": "daily-screens/2026-12-04/weekly-ipo.md",
    "alternates": [],
    "scheduled_times": [
     "15:00"
@@ -796,7 +785,7 @@
    "size_bytes": null,
    "near_miss": [],
    "last_delivered": "2026-11-28",
-   "age_days": 5,
+   "age_days": 6,
    "tolerance_days": 7,
    "prior_state": "not_due",
    "prior_streak": 0,
@@ -812,20 +801,20 @@
    "ground_truth_schedule": "50 9,15 * * 1-5",
    "roster_schedule_agreement": true,
    "slot_regex": "^\\d{4}-\\d{2}-\\d{2}\\.md$",
-   "expected_path": "us-stocks-in-play/2026-12-03.md",
+   "expected_path": "us-stocks-in-play/2026-12-04.md",
    "alternates": [
-    "asia-pre-market/2026-12-03.md",
-    "cross-asset/2026-12-03.md",
-    "daily-briefs/2026-12-03-post-market.md",
-    "daily-briefs/2026-12-03-pre-market-refresh.md",
-    "daily-briefs/2026-12-03-pre-market.md",
-    "daily-screens/2026-12-03/_summary.md",
-    "daily-screens/2026-12-03/ariel-hernandez.md",
-    "daily-screens/2026-12-03/breadth-snapshot.md",
-    "daily-screens/2026-12-03/breadth.md",
-    "daily-screens/2026-12-03/daily-sweep.md",
-    "daily-screens/2026-12-03/focus-rvol-snapshot.md",
-    "daily-screens/2026-12-03/focus.md"
+    "asia-pre-market/2026-12-04.md",
+    "catalog/catalysts/2026-12-04.md",
+    "cross-asset/2026-12-04.md",
+    "daily-briefs/2026-12-04-post-market.md",
+    "daily-briefs/2026-12-04-pre-market-refresh.md",
+    "daily-briefs/2026-12-04-pre-market.md",
+    "daily-screens/2026-12-04/_summary.md",
+    "daily-screens/2026-12-04/ariel-hernandez.md",
+    "daily-screens/2026-12-04/breadth-snapshot.md",
+    "daily-screens/2026-12-04/breadth.md",
+    "daily-screens/2026-12-04/daily-sweep.md",
+    "daily-screens/2026-12-04/focus-rvol-snapshot.md"
    ],
    "scheduled_times": [
     "09:50",
@@ -836,18 +825,18 @@
    "market_closed": false,
    "present": true,
    "is_directory": false,
-   "size_bytes": 62192,
-   "delivery_latency_min": 17.6,
-   "added_epoch": 1796332056,
-   "added_et": "16:07:36",
-   "last_delivered": "2026-12-03",
+   "size_bytes": 59085,
+   "delivery_latency_min": 20.2,
+   "added_epoch": 1796418615,
+   "added_et": "16:10:15",
+   "last_delivered": "2026-12-04",
    "age_days": 0,
    "tolerance_days": null,
    "health": "ok",
-   "lines": 410,
+   "lines": 400,
    "prior_state": "delivered",
    "prior_streak": 0,
-   "prior_latency_min": 23.6
+   "prior_latency_min": 17.6
   },
   {
    "routine": "04-reversal-bullish-3:55",
@@ -858,9 +847,9 @@
    "notes": [],
    "ground_truth_schedule": "55 15 * * 1-5",
    "roster_schedule_agreement": true,
-   "expected_path": "daily-screens/2026-12-03/reversal-bullish-3_55.md",
+   "expected_path": "daily-screens/2026-12-04/reversal-bullish-3_55.md",
    "alternates": [
-    "daily-screens/2026-12-03/reversal-bullish-3_55.md"
+    "daily-screens/2026-12-04/reversal-bullish-3_55.md"
    ],
    "scheduled_times": [
     "15:55"
@@ -870,18 +859,18 @@
    "market_closed": false,
    "present": true,
    "is_directory": false,
-   "size_bytes": 10900,
-   "delivery_latency_min": 2.4,
-   "added_epoch": 1796331443,
-   "added_et": "15:57:23",
-   "last_delivered": "2026-12-03",
+   "size_bytes": 10717,
+   "delivery_latency_min": 29.9,
+   "added_epoch": 1796419493,
+   "added_et": "16:24:53",
+   "last_delivered": "2026-12-04",
    "age_days": 0,
    "tolerance_days": null,
    "health": "ok",
-   "lines": 74,
+   "lines": 68,
    "prior_state": "delivered",
    "prior_streak": 0,
-   "prior_latency_min": 3.7
+   "prior_latency_min": 2.4
   },
   {
    "routine": "20-eod-watchlist-csv",
@@ -892,20 +881,20 @@
    "notes": [],
    "ground_truth_schedule": "0 16 * * 1-5",
    "roster_schedule_agreement": true,
-   "expected_path": "us-eod/2026-12-03.csv",
+   "expected_path": "us-eod/2026-12-04.csv",
    "alternates": [
-    "daily-briefs/2026-12-03-pre-market-refresh.csv",
-    "daily-briefs/2026-12-03-pre-market.csv",
-    "daily-screens/2026-12-03/breadth-snapshot.csv",
-    "daily-screens/2026-12-03/focus-rvol-snapshot.csv",
-    "daily-screens/2026-12-03/focus.csv",
-    "daily-screens/2026-12-03/long-reversal-candidates.csv",
-    "daily-screens/2026-12-03/master.csv",
-    "daily-screens/2026-12-03/pre-market-gapper.csv",
-    "daily-screens/2026-12-03/reversal-bullish-3_55.csv",
-    "daily-screens/2026-12-03/short-candidates.csv",
-    "daily-screens/2026-12-03/tier-a.csv",
-    "international-eod/2026-12-03/au.csv"
+    "daily-briefs/2026-12-04-pre-market-refresh.csv",
+    "daily-briefs/2026-12-04-pre-market.csv",
+    "daily-screens/2026-12-04/breadth-snapshot.csv",
+    "daily-screens/2026-12-04/focus-rvol-snapshot.csv",
+    "daily-screens/2026-12-04/focus.csv",
+    "daily-screens/2026-12-04/long-reversal-candidates.csv",
+    "daily-screens/2026-12-04/master.csv",
+    "daily-screens/2026-12-04/pre-market-gapper.csv",
+    "daily-screens/2026-12-04/reversal-bullish-3_55.csv",
+    "daily-screens/2026-12-04/short-candidates.csv",
+    "daily-screens/2026-12-04/tier-a.csv",
+    "international-eod/2026-12-04/au.csv"
    ],
    "scheduled_times": [
     "16:00"
@@ -915,18 +904,18 @@
    "market_closed": false,
    "present": true,
    "is_directory": false,
-   "size_bytes": 1121445,
-   "delivery_latency_min": 34.2,
-   "added_epoch": 1796333654,
-   "added_et": "16:34:14",
-   "last_delivered": "2026-12-03",
+   "size_bytes": 1120593,
+   "delivery_latency_min": 112.3,
+   "added_epoch": 1796424741,
+   "added_et": "17:52:21",
+   "last_delivered": "2026-12-04",
    "age_days": 0,
    "tolerance_days": null,
    "health": "ok",
    "lines": 872,
    "prior_state": "delivered",
    "prior_streak": 0,
-   "prior_latency_min": 84.0
+   "prior_latency_min": 34.2
   },
   {
    "routine": "05-eod-international-daily",
@@ -937,20 +926,20 @@
    "notes": [],
    "ground_truth_schedule": "30 16 * * 1-5",
    "roster_schedule_agreement": true,
-   "expected_path": "international-eod/2026-12-03",
+   "expected_path": "international-eod/2026-12-04",
    "alternates": [
-    "daily-briefs/2026-12-03-pre-market-refresh.csv",
-    "daily-briefs/2026-12-03-pre-market.csv",
-    "daily-screens/2026-12-03/breadth-snapshot.csv",
-    "daily-screens/2026-12-03/focus-rvol-snapshot.csv",
-    "daily-screens/2026-12-03/focus.csv",
-    "daily-screens/2026-12-03/long-reversal-candidates.csv",
-    "daily-screens/2026-12-03/master.csv",
-    "daily-screens/2026-12-03/pre-market-gapper.csv",
-    "daily-screens/2026-12-03/reversal-bullish-3_55.csv",
-    "daily-screens/2026-12-03/short-candidates.csv",
-    "daily-screens/2026-12-03/tier-a.csv",
-    "international-eod/2026-12-03/au.csv"
+    "daily-briefs/2026-12-04-pre-market-refresh.csv",
+    "daily-briefs/2026-12-04-pre-market.csv",
+    "daily-screens/2026-12-04/breadth-snapshot.csv",
+    "daily-screens/2026-12-04/focus-rvol-snapshot.csv",
+    "daily-screens/2026-12-04/focus.csv",
+    "daily-screens/2026-12-04/long-reversal-candidates.csv",
+    "daily-screens/2026-12-04/master.csv",
+    "daily-screens/2026-12-04/pre-market-gapper.csv",
+    "daily-screens/2026-12-04/reversal-bullish-3_55.csv",
+    "daily-screens/2026-12-04/short-candidates.csv",
+    "daily-screens/2026-12-04/tier-a.csv",
+    "international-eod/2026-12-04/au.csv"
    ],
    "scheduled_times": [
     "16:30"
@@ -961,30 +950,30 @@
    "present": true,
    "is_directory": true,
    "files_under": [
-    "international-eod/2026-12-03/_carryover.json",
-    "international-eod/2026-12-03/_excluded.json",
-    "international-eod/2026-12-03/_manifest.json",
-    "international-eod/2026-12-03/au.csv",
-    "international-eod/2026-12-03/ca.csv",
-    "international-eod/2026-12-03/eu-at.csv",
-    "international-eod/2026-12-03/eu-be.csv",
-    "international-eod/2026-12-03/eu-de.csv",
-    "international-eod/2026-12-03/eu-dk.csv",
-    "international-eod/2026-12-03/eu-es.csv",
-    "international-eod/2026-12-03/eu-fi.csv",
-    "international-eod/2026-12-03/eu-fr.csv"
+    "international-eod/2026-12-04/_carryover.json",
+    "international-eod/2026-12-04/_excluded.json",
+    "international-eod/2026-12-04/_manifest.json",
+    "international-eod/2026-12-04/au.csv",
+    "international-eod/2026-12-04/ca.csv",
+    "international-eod/2026-12-04/eu-at.csv",
+    "international-eod/2026-12-04/eu-be.csv",
+    "international-eod/2026-12-04/eu-de.csv",
+    "international-eod/2026-12-04/eu-dk.csv",
+    "international-eod/2026-12-04/eu-es.csv",
+    "international-eod/2026-12-04/eu-fi.csv",
+    "international-eod/2026-12-04/eu-fr.csv"
    ],
-   "size_bytes": 2596628,
-   "delivery_latency_min": 7.6,
-   "added_epoch": 1796333857,
-   "added_et": "16:37:37",
-   "last_delivered": "2026-12-03",
+   "size_bytes": 2598824,
+   "delivery_latency_min": 9.5,
+   "added_epoch": 1796420369,
+   "added_et": "16:39:29",
+   "last_delivered": "2026-12-04",
    "age_days": 0,
    "tolerance_days": null,
    "health": "ok",
    "prior_state": "delivered",
    "prior_streak": 0,
-   "prior_latency_min": 12.1
+   "prior_latency_min": 7.6
   },
   {
    "routine": "16-unusual-options-flow",
@@ -995,20 +984,20 @@
    "notes": [],
    "ground_truth_schedule": "35 16 * * 1-5",
    "roster_schedule_agreement": true,
-   "expected_path": "options-flow/2026-12-03.md",
+   "expected_path": "options-flow/2026-12-04.md",
    "alternates": [
-    "asia-pre-market/2026-12-03.md",
-    "cross-asset/2026-12-03.md",
-    "daily-briefs/2026-12-03-post-market.md",
-    "daily-briefs/2026-12-03-pre-market-refresh.md",
-    "daily-briefs/2026-12-03-pre-market.md",
-    "daily-screens/2026-12-03/_summary.md",
-    "daily-screens/2026-12-03/ariel-hernandez.md",
-    "daily-screens/2026-12-03/breadth-snapshot.md",
-    "daily-screens/2026-12-03/breadth.md",
-    "daily-screens/2026-12-03/daily-sweep.md",
-    "daily-screens/2026-12-03/focus-rvol-snapshot.md",
-    "daily-screens/2026-12-03/focus.md"
+    "asia-pre-market/2026-12-04.md",
+    "catalog/catalysts/2026-12-04.md",
+    "cross-asset/2026-12-04.md",
+    "daily-briefs/2026-12-04-post-market.md",
+    "daily-briefs/2026-12-04-pre-market-refresh.md",
+    "daily-briefs/2026-12-04-pre-market.md",
+    "daily-screens/2026-12-04/_summary.md",
+    "daily-screens/2026-12-04/ariel-hernandez.md",
+    "daily-screens/2026-12-04/breadth-snapshot.md",
+    "daily-screens/2026-12-04/breadth.md",
+    "daily-screens/2026-12-04/daily-sweep.md",
+    "daily-screens/2026-12-04/focus-rvol-snapshot.md"
    ],
    "scheduled_times": [
     "16:35"
@@ -1018,18 +1007,18 @@
    "market_closed": false,
    "present": true,
    "is_directory": false,
-   "size_bytes": 24927,
-   "delivery_latency_min": 4.1,
-   "added_epoch": 1796333945,
-   "added_et": "16:39:05",
+   "size_bytes": 24972,
+   "delivery_latency_min": 2.9,
+   "added_epoch": 1796420272,
+   "added_et": "16:37:52",
    "last_delivered": "2026-12-04",
-   "age_days": -1,
+   "age_days": 0,
    "tolerance_days": null,
    "health": "ok",
    "lines": 249,
    "prior_state": "delivered",
    "prior_streak": 0,
-   "prior_latency_min": 2.9
+   "prior_latency_min": 4.1
   },
   {
    "routine": "17b-us-stocks-in-play-settlement",
@@ -1040,10 +1029,10 @@
    "notes": [],
    "ground_truth_schedule": "10 17 * * 1-5",
    "roster_schedule_agreement": true,
-   "expected_path": "us-stocks-in-play/2026-12-03-settled.md",
+   "expected_path": "us-stocks-in-play/2026-12-04-settled.md",
    "alternates": [
-    "earnings/2026-12-03-reactions-settled.md",
-    "us-stocks-in-play/2026-12-03-settled.md"
+    "earnings/2026-12-04-reactions-settled.md",
+    "us-stocks-in-play/2026-12-04-settled.md"
    ],
    "scheduled_times": [
     "17:10"
@@ -1053,18 +1042,18 @@
    "market_closed": false,
    "present": true,
    "is_directory": false,
-   "size_bytes": 114877,
-   "delivery_latency_min": 22.8,
-   "added_epoch": 1796337169,
-   "added_et": "17:32:49",
-   "last_delivered": "2026-12-03",
+   "size_bytes": 114129,
+   "delivery_latency_min": 14.9,
+   "added_epoch": 1796423093,
+   "added_et": "17:24:53",
+   "last_delivered": "2026-12-04",
    "age_days": 0,
    "tolerance_days": null,
    "health": "ok",
-   "lines": 1163,
-   "prior_state": null,
+   "lines": 1137,
+   "prior_state": "delivered",
    "prior_streak": 0,
-   "prior_latency_min": null
+   "prior_latency_min": 22.8
   },
   {
    "routine": "22-weekly-market-recap-preview",
@@ -1075,7 +1064,7 @@
    "notes": [],
    "ground_truth_schedule": "47 17 * * 0",
    "roster_schedule_agreement": true,
-   "expected_path": "weekly/2026-12-03-preview.md",
+   "expected_path": "weekly/2026-12-04-preview.md",
    "alternates": [],
    "scheduled_times": [
     "17:47"
@@ -1088,7 +1077,7 @@
    "size_bytes": null,
    "near_miss": [],
    "last_delivered": "2026-11-29",
-   "age_days": 4,
+   "age_days": 5,
    "tolerance_days": 7,
    "prior_state": "not_due",
    "prior_streak": 0,
@@ -1103,9 +1092,9 @@
    "notes": [],
    "ground_truth_schedule": "30 18 * * 1-5",
    "roster_schedule_agreement": true,
-   "expected_path": "daily-screens/2026-12-03/daily-sweep.md",
+   "expected_path": "daily-screens/2026-12-04/daily-sweep.md",
    "alternates": [
-    "daily-screens/2026-12-03/daily-sweep.md"
+    "daily-screens/2026-12-04/daily-sweep.md"
    ],
    "scheduled_times": [
     "18:30"
@@ -1115,18 +1104,18 @@
    "market_closed": false,
    "present": true,
    "is_directory": false,
-   "size_bytes": 29426,
-   "delivery_latency_min": 10.3,
-   "added_epoch": 1796341218,
-   "added_et": "18:40:18",
-   "last_delivered": "2026-12-03",
+   "size_bytes": 31704,
+   "delivery_latency_min": 3.7,
+   "added_epoch": 1796427220,
+   "added_et": "18:33:40",
+   "last_delivered": "2026-12-04",
    "age_days": 0,
    "tolerance_days": null,
    "health": "ok",
-   "lines": 320,
+   "lines": 340,
    "prior_state": "delivered",
    "prior_streak": 0,
-   "prior_latency_min": 4.3
+   "prior_latency_min": 10.3
   },
   {
    "routine": "23-agentic-post-market-brief",
@@ -1137,9 +1126,9 @@
    "notes": [],
    "ground_truth_schedule": "30 22 * * 1-5",
    "roster_schedule_agreement": true,
-   "expected_path": "daily-briefs/2026-12-03-post-market.md",
+   "expected_path": "daily-briefs/2026-12-04-post-market.md",
    "alternates": [
-    "daily-briefs/2026-12-03-post-market.md"
+    "daily-briefs/2026-12-04-post-market.md"
    ],
    "scheduled_times": [
     "22:30"
@@ -1149,18 +1138,18 @@
    "market_closed": false,
    "present": true,
    "is_directory": false,
-   "size_bytes": 27914,
-   "delivery_latency_min": 9.4,
-   "added_epoch": 1796355563,
-   "added_et": "22:39:23",
-   "last_delivered": "2026-12-03",
+   "size_bytes": 24282,
+   "delivery_latency_min": 6.2,
+   "added_epoch": 1796441772,
+   "added_et": "22:36:12",
+   "last_delivered": "2026-12-04",
    "age_days": 0,
    "tolerance_days": null,
    "health": "ok",
-   "lines": 278,
-   "prior_state": "missing",
-   "prior_streak": 1,
-   "prior_latency_min": null
+   "lines": 253,
+   "prior_state": "delivered",
+   "prior_streak": 0,
+   "prior_latency_min": 9.4
   }
  ]
 }
