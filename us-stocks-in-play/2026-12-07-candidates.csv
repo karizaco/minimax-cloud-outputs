@@ -1,0 +1,993 @@
+ticker,name,tier,close,chg_pct,gap_pct,session_vol,avg_vol_10d,rvol,session_dollar_vol,market_cap,prior_close,gap_verdict,gap_given_back_pct,tier_gate_status,catalyst,has_catalyst_timestamp,reason_without_timestamp,exchange
+TSLA,"Tesla, Inc.",A,368.12,-10.3568,-9.7504,72153907,34779833.37,2.0746,26561295892.53,1452322343585.1658,410.65,held,0.0,,issuer,yes,"Tesla and SpaceX called off their merger discussions after failing to agree on terms including valuation; Tesla said in a securities filing that its special committee evaluating the merger has been dissolved and the engagements of its advisers terminated (WSJ and ABC News, 2026-12-07 07:05 ET)",NASDAQ
+BHF,"Brighthouse Financial, Inc.",A,35.76,-18.3189,-16.2631,8334665,1041181.51,8.005,298047606.41,2037946621.647556,43.78,held,0.0,,issuer,yes,"Brighthouse Financial terminated its merger agreement with an affiliate of Aquarian Capital, which would have taken the insurer private, after it determined there was no clear path to closing because Aquarian could not provide binding commitment letters supporting a fully funded deal beyond the December 6 outside date (Reuters and Brighthouse's Form 8-K, 2026-12-07)",NASDAQ
+SM,SM Energy Company,A,31.73,7.1959,2.3649,6699322,2590247.91,2.5864,212569483.99,7453637270.932432,29.6,held,0.0,,issuer,yes,"SM Energy agreed to sell its remaining South Texas assets - about 95,000 net acres and 350 producing wells in Dimmit and Webb counties, roughly 46 MBoe/d and 36% oil - to a subsidiary of BKV Corp for $2bn in cash, with 100% of the net proceeds going to debt repayment and an estimated $120m of annual interest savings (SM Energy press release, 2026-12-07)",NYSE
+MMSI,"Merit Medical Systems, Inc.",A,91.09,10.0387,0.0,1845496,427153.21,4.3205,168106223.88,5470842484.181687,82.78,no_move,,,issuer,yes,"Merit Medical Systems agreed to buy Boston Scientific's interventional coil portfolio for $750m (SEC filing, 2026-12-07 07:06 ET)",NASDAQ
+EPRX,Eupraxia Pharmaceuticals Inc.,A,2.56,-59.1707,-62.0415,34457878,653083.81,52.7618,88212165.71,418981228.10300004,6.27,held,4.6,,issuer,yes,"Eupraxia reported interim Phase 2b RESOLVE results for EP-104GI in eosinophilic esophagitis - the primary endpoint was met in the 120mg dose group at 24 weeks, with improvements across secondary endpoints - and the stock fell 59% anyway, because the tape read the size of the eosinophilic-esophagitis opportunity rather than the headline (RTTNews and the company's release, 2026-12-07 07:53 ET)",NASDAQ
+NVDA,NVIDIA Corporation,SOFT_A,130.87,-5.7201,-6.635,318651093,368821561.65,0.864,41701866985.0,3135166534858.227,138.81,held,13.8,,issuer,yes,"Nvidia said it CANNOT file its fiscal Q3 2027 Form 10-Q on time and disclosed material weaknesses in its internal control over financial reporting, tied to the conduct of CEO Jensen Huang and a former executive; it extended Friday's 7.8% drop and is the session's heaviest weight on the market (Reuters and AP, 2026-12-07)",NASDAQ
+ANT,"Anthropic, PBC Class A",SOFT_A,115.68,-8.1905,-5.7222,107728989,246399770.76,0.4372,12462089480.4,1556545493960.7095,126.0,held,0.0,,soft,yes,"Anthropic's Class A shares fell after a report that CEO Dario Amodei is pushing for laws that could slow the company's own growth (Liberty Stock News, 2026-12-07)",NASDAQ
+META,"Meta Platforms, Inc.",SOFT_A,650.6,3.9795,1.9746,15021245,15730262.33,0.9549,9772821630.27,1668816442230.1875,625.7,no_move,0.0,,soft,yes,"Meta rose after Morgan Stanley reiterated Overweight with a $720 target on the Muse AI agent platform and Meta launched Muse in the EU, where the agent can book travel, manage calendars, send email and make purchases; communication services gained 1.9% (Reuters and Investing.com, 2026-12-07 09:47 ET)",NASDAQ
+GEV,GE Vernova Inc.,SOFT_A,731.41,-6.8469,-7.1539,3730944,3852099.7,0.9685,2728849650.84,192123782300.0054,785.17,held,4.3,,soft,yes,"GE Vernova fell after JPMorgan downgraded the stock to neutral, extending the AI-power unwind - the industrials were close behind the chips (stockanalysis.com, 2026-12-07 13:22 ET)",NYSE
+SHOP,Shopify Inc.,SOFT_A,147.02,3.7764,5.174,14317710,8044341.99,1.7798,2104989785.37,190147947285.28702,141.67,held,27.0,AT_GATE,soft,yes,"Shopify rose with the AI-commerce complex after Meta expanded Muse, lifting the read-through for AI-shopping platforms (Investing.com, 2026-12-07 09:33 ET)",NASDAQ
+RBLX,Roblox Corporation,SOFT_A,64.54,8.0348,10.4955,20135228,9737284.26,2.0678,1299527633.55,45429905298.19551,59.74,held,23.4,,soft,yes,"Roblox rose after Bank of America upgraded the stock to Buy, citing the company's AI game-development tools (Yahoo Finance, 2026-12-07 09:01 ET)",NYSE
+CHPT,"ChargePoint Holdings, Inc.",SOFT_A,7.465,-20.5851,-1.9149,2899325,1672530.1,1.7335,21643461.57,224209532.24468085,9.4,no_move,0.0,AT_GATE,soft,yes,"ChargePoint is giving back Friday's +42.24% move, which followed Q3 FY27 revenue of $120.7m (up 14% YoY and above the guide) and its first positive adjusted EBITDA of $1.3m; no new company news today (ChargePoint IR, 2026-12-03; the 2026-12-04 open board)",NYSE
+NTHI,"NeOnc Technologies Holdings, Inc.",SOFT_A,1.92,-3.5176,25.1256,11236317,270147.2,41.5933,21573728.16,55248875.90452261,1.99,reverse,100.0,,soft,yes,"NeOnc Technologies jumped 25% at the open on a Form 4 disclosure that CEO Amir Heshmatpour bought 184,720 shares, with an early-January FDA Type B meeting and Israeli trial clearances ahead - and gave the whole move back into the bell, closing -3.52% (Market Chameleon, 2026-12-07 09:51 ET)",NASDAQ
+ALVO,Alvotech,SOFT_A,3.565,-15.3207,-5.9382,3922901,2299824.0,1.7057,13985142.29,1278418033.1638956,4.21,held,0.0,AT_GATE,soft,yes,"Barclays downgraded Alvotech to Underweight on litigation risks, and the name is giving back Friday's FDA-driven +19.3% move (Investing.com, 2026-12-07 04:26 ET)",NASDAQ
+ORCL,Oracle Corporation,TECH_WATCH,94.77,-2.8199,-3.1378,34877763,33393304.02,1.0445,3305365482.43,292476493696.855,97.52,held,10.1,,none,yes,"the AI and semiconductor complex sold off after Nvidia said it cannot file its fiscal Q3 10-Q on time and disclosed material weaknesses in its internal controls, in the first session of the Nasdaq's new 23-hour trading day (Reuters and AP, 2026-12-07)",NYSE
+COIN,"Coinbase Global, Inc.",TECH_WATCH,98.55,7.9172,-0.9198,14836723,11426211.02,1.2985,1462159096.93,25903847850,91.32,no_move,100.0,,none,yes,"the crypto equity complex is lower with bitcoin near a three-year low at about $46,300, hurt by the AI threat to encryption that the federal post-quantum migration order set off (MarketScreener, 2026-12-07)",NASDAQ
+FTNT,"Fortinet, Inc.",TECH_WATCH,168.39,-5.5316,0.7798,7551275,5922093.33,1.2751,1271559192.64,123434916225.08553,178.25,no_move,100.0,,,no,no same-session company catalyst located,NASDAQ
+VRT,"Vertiv Holdings, LLC",TECH_WATCH,174.76,-8.7606,-7.5128,6804052,6641402.84,1.0245,1189076090.14,66956224314.107994,191.54,held,0.0,,none,yes,"the AI and semiconductor complex sold off after Nvidia said it cannot file its fiscal Q3 10-Q on time and disclosed material weaknesses in its internal controls, in the first session of the Nasdaq's new 23-hour trading day (Reuters and AP, 2026-12-07)",NYSE
+CMCSA,Comcast Corporation,TECH_WATCH,25.16,2.9039,1.2679,44830796,28397626.48,1.5787,1127942820.52,89432098639.66624,24.45,no_move,0.0,,,no,no same-session company catalyst located,NASDAQ
+OKTA,"Okta, Inc.",TECH_WATCH,208.74,-8.6117,1.436,4664287,4421456.09,1.0549,973623294.0,35984419093.83256,228.41,no_move,100.0,,,no,no same-session company catalyst located,NASDAQ
+ROST,"Ross Stores, Inc.",TECH_WATCH,196.77,-4.0287,0.4975,4098936,3147249.13,1.3024,806547654.23,62802886735.65944,205.03,no_move,100.0,,,no,no same-session company catalyst located,NASDAQ
+FFIV,"F5, Inc.",TECH_WATCH,395.88,-0.005,6.0874,2019844,1073057.54,1.8823,799615852.58,22548114124.96047,395.9,reverse,100.0,,,no,no same-session company catalyst located,NASDAQ
+AAL,"American Airlines Group, Inc.",TECH_WATCH,11.72,-4.4046,-0.8972,64897652,62686802.48,1.0353,760600498.77,7706252231.050572,12.26,no_move,0.0,,,no,no same-session company catalyst located,NASDAQ
+LSCC,Lattice Semiconductor Corporation,TECH_WATCH,139.93,-2.8466,0.4305,5213330,4006035.55,1.3014,729501228.72,19782171436.775463,144.03,no_move,100.0,,,no,no same-session company catalyst located,NASDAQ
+CHTR,"Charter Communications, Inc.",TECH_WATCH,160.02,6.4742,0.2129,4413939,3503061.94,1.26,706318537.64,20553957480.220375,150.29,no_move,0.0,,,no,no same-session company catalyst located,NASDAQ
+CLS,"Celestica, Inc.",TECH_WATCH,188.74,-7.9766,-5.8996,3599686,3147741.09,1.1436,679404755.41,23682534345.104797,205.1,held,0.0,,none,yes,"the AI and semiconductor complex sold off after Nvidia said it cannot file its fiscal Q3 10-Q on time and disclosed material weaknesses in its internal controls, in the first session of the Nasdaq's new 23-hour trading day (Reuters and AP, 2026-12-07)",NYSE
+DXCM,"DexCom, Inc.",TECH_WATCH,76.23,5.1158,-1.0756,7372345,5180467.74,1.4231,561993884.1,28407670850.201187,72.52,no_move,100.0,,,no,no same-session company catalyst located,NASDAQ
+TSCO,Tractor Supply Company,TECH_WATCH,34.79,-6.9537,-1.578,15506036,10392900.44,1.492,539455006.64,18178599685.614338,37.39,no_move,0.0,,,no,no same-session company catalyst located,NASDAQ
+CRL,"Charles River Laboratories International, Inc.",TECH_WATCH,343.87,-5.3977,-3.227,1556443,794107.94,1.96,535214046.81,16543026561.785799,363.49,held,0.0,,,no,no same-session company catalyst located,NYSE
+B,Barrick Mining Corporation,TECH_WATCH,36.56,-3.6881,-2.9241,14126955,13581952.41,1.0401,516481494.2,59502097194.74253,37.96,held,0.0,,,no,no same-session company catalyst located,NYSE
+NTSK,"Netskope, Inc.",TECH_WATCH,34.96,-5.2831,-2.2487,13389232,11622336.97,1.152,468087538.46,14396958497.465189,36.91,held,0.0,,,no,no same-session company catalyst located,NASDAQ
+TSEM,Tower Semiconductor Ltd.,TECH_WATCH,123.58,-7.1874,-4.018,3421930,2869276.07,1.1926,422882115.67,13991051206.227938,133.15,held,0.0,,,no,no same-session company catalyst located,NASDAQ
+TLN,Talen Energy Corporation,TECH_WATCH,368.77,-3.1541,-2.0983,1131737,1003721.54,1.1275,417350641.06,16008650295.055101,380.78,held,0.0,,,no,no same-session company catalyst located,NASDAQ
+LYB,LyondellBasell Industries NV,TECH_WATCH,53.37,-3.6295,-0.0361,7474438,5327030.54,1.4031,398910748.08,17277311567.091007,55.38,no_move,0.0,,,no,no same-session company catalyst located,NYSE
+LULU,lululemon athletica inc.,TECH_WATCH,96.89,-5.5285,0.7215,4064458,2813661.87,1.4445,393805333.14,11284990943.95992,102.56,no_move,100.0,,,no,no same-session company catalyst located,NASDAQ
+DECK,Deckers Outdoor Corporation,TECH_WATCH,75.95,-5.429,-0.4856,5056043,4904834.47,1.0308,384006450.42,10144478207.645372,80.31,no_move,0.0,,,no,no same-session company catalyst located,NYSE
+TWLO,Twilio Inc.,TECH_WATCH,182.01,-3.5606,-0.8425,2081122,1723865.29,1.2072,378785003.79,28098150790.326023,188.73,no_move,0.0,,,no,no same-session company catalyst located,NYSE
+TEVA,Teva Pharmaceutical Industries Limited,TECH_WATCH,39.05,-3.2698,-0.5945,8707014,6435803.7,1.3529,340008890.06,45173697819.08447,40.37,no_move,0.0,,,no,no same-session company catalyst located,NYSE
+FDX,FedEx Corporation,TECH_WATCH,309.21,-4.6472,0.0031,1075033,1037413.68,1.0363,332410944.74,72402730658.88261,324.28,no_move,100.0,,,no,no same-session company catalyst located,NYSE
+FIVE,"Five Below, Inc.",TECH_WATCH,192.53,-8.7449,-0.9622,1612230,1459610.06,1.1046,310402639.93,10275133729.674093,210.98,no_move,0.0,,,no,no same-session company catalyst located,NASDAQ
+NVT,nVent Electric plc,TECH_WATCH,109.3,-2.4891,-3.8273,2797964,2524814.39,1.1082,305817473.74,17623884746.236237,112.09,held,35.0,,,no,no same-session company catalyst located,NYSE
+TTD,"The Trade Desk, Inc.",TECH_WATCH,14.19,-5.2104,0.7014,21235879,16972102.61,1.2512,301337114.1,6738655748.647294,14.97,no_move,100.0,,,no,no same-session company catalyst located,NASDAQ
+SAIL,"SailPoint, Inc.",TECH_WATCH,23.57,-10.2779,3.8447,12018492,6043273.23,1.9887,283275852.77,13433550677.99429,26.27,reverse,100.0,,,no,no same-session company catalyst located,NASDAQ
+CELH,"Celsius Holdings, Inc.",TECH_WATCH,35.69,5.4669,-0.5319,7906672,7577095.14,1.0435,282189112.82,8912287806.480202,33.84,no_move,100.0,,,no,no same-session company catalyst located,NASDAQ
+QBTS,D-Wave Quantum Inc.,TECH_WATCH,9.86,3.6803,1.2093,27256510,25183987.93,1.0823,268749179.24,3737919674.2896957,9.51,no_move,0.0,,none,yes,"the quantum complex bid after OpenAI denied the P=BQP claim that had fuelled it - Martin Shkreli, who made the original claim, acknowledged he was mistaken (TradingView/invezz and ntrt gap brief, 09:00 ET)",NASDAQ
+RL,Ralph Lauren Corporation,TECH_WATCH,387.81,-3.0402,0.8613,663361,544526.19,1.2182,257258027.79,22809254048.331924,399.97,no_move,100.0,,,no,no same-session company catalyst located,NYSE
+JD,"JD.com, Inc.",TECH_WATCH,25.91,3.0628,3.0628,9893238,9499954.03,1.0414,256333795.07,30473260660.1236,25.14,held,0.0,,,no,no same-session company catalyst located,NASDAQ
+LAES,SEALSQ Corp,TECH_WATCH,3.72,10.3858,7.27,65684055,55933446.37,1.1743,244344686.48,865583048.4658754,3.37,held,0.0,,,no,no same-session company catalyst located,NASDAQ
+FROG,JFrog Ltd.,TECH_WATCH,111.31,-7.3189,-0.9159,2127015,1945062.94,1.0935,236758034.46,13917842054.42398,120.1,no_move,0.0,,,no,no same-session company catalyst located,NASDAQ
+MAT,"Mattel, Inc.",TECH_WATCH,14.78,7.4128,0.7267,14884317,4147953.17,3.5884,219990201.29,4243957570.21984,13.76,no_move,0.0,,,no,no same-session company catalyst located,NASDAQ
+OWL,Blue Owl Capital Inc.,TECH_WATCH,9.155,-5.4236,-0.6198,23807467,18349543.05,1.2974,217957354.03,14217849746.249998,9.68,no_move,0.0,,,no,no same-session company catalyst located,NYSE
+MARA,"MARA Holdings, Inc.",TECH_WATCH,4.75,-6.4961,-1.4173,43511464,39238333.65,1.1089,206679454.0,1795628608.2886698,5.08,no_move,0.0,,none,yes,"the crypto equity complex is lower with bitcoin near a three-year low at about $46,300, hurt by the AI threat to encryption that the federal post-quantum migration order set off (MarketScreener, 2026-12-07)",NASDAQ
+INFY,Infosys Limited,TECH_WATCH,13.195,1.8919,3.7838,15469843,15011035.64,1.0306,204124573.66,51029313410.997284,12.95,held,50.0,,,no,no same-session company catalyst located,NYSE
+QLYS,"Qualys, Inc.",TECH_WATCH,232.26,-4.7373,1.7186,868368,712455.62,1.2188,201687146.91,8120103786.159468,243.81,no_move,100.0,,,no,no same-session company catalyst located,NASDAQ
+JHX,James Hardie Industries plc.,TECH_WATCH,27.075,-4.3624,-0.3179,7259223,6917600.99,1.0494,196543468.26,15829723052.095724,28.31,no_move,0.0,,,no,no same-session company catalyst located,NYSE
+MGNI,"Magnite, Inc.",TECH_WATCH,30.25,4.8164,3.8981,5975460,2230102.34,2.6795,180757665.0,4324011131.825364,28.86,held,0.0,,,no,no same-session company catalyst located,NASDAQ
+HEI.A,Heico Corporation,TECH_WATCH,253.78,-4.7229,0.0864,699467,301264.58,2.3218,177510734.41,40725670920.45581,266.36,no_move,100.0,,,no,no same-session company catalyst located,NYSE
+ASO,"Academy Sports and Outdoors, Inc.",TECH_WATCH,62.03,-6.6376,-0.2559,2848161,1307278.85,2.1787,176671423.35,3817275639.6571345,66.44,no_move,0.0,,,no,no same-session company catalyst located,NASDAQ
+VG,"Venture Global, Inc.",TECH_WATCH,11.69,-4.4935,-0.3268,14437606,9539680.5,1.5134,168775608.08,29418728174.54534,12.24,no_move,0.0,,,no,no same-session company catalyst located,NYSE
+TCOM,Trip.com Group Limited,TECH_WATCH,42.19,6.1117,4.3763,3966601,3096534.16,1.281,167350890.74,25661772946.9552,39.76,held,0.0,,,no,no same-session company catalyst located,NASDAQ
+CAKE,The Cheesecake Factory Incorporated,TECH_WATCH,104.51,-3.704,-0.0092,1595060,1137506.78,1.4022,166699724.01,5197925544.892288,108.53,no_move,0.0,,,no,no same-session company catalyst located,NASDAQ
+PBLS,"Parabilis Medicines, Inc.",TECH_WATCH,36.56,-12.703,-1.5759,4525176,746235.33,6.064,165440440.77,4586315579.739971,41.88,no_move,0.0,,,no,no same-session company catalyst located,NASDAQ
+JLHL,Julong Holding Limited,TECH_WATCH,9.42,122.8531,11.4265,17463108,54787.41,318.7431,164502478.69,103344374,4.227,held,0.0,,none,yes,"Julong Holding rose 122.85% on 17.5m shares - a relative volume near 319 on a Nasdaq-listed Chinese issuer - with no company release located on the tape; the move is a tape event with no located catalyst (Perplexity Finance quote, 2026-12-07)",NASDAQ
+TPG,TPG Inc.,TECH_WATCH,46.79,-3.8232,0.0,3451730,2384303.03,1.4477,161506449.86,17982448832.407814,48.65,no_move,,,,no,no same-session company catalyst located,NASDAQ
+OKLO,Oklo Inc.,TECH_WATCH,18.52,-6.2753,-2.5304,8569100,8552668.63,1.0019,158699735.92,3607975338.495699,19.76,held,0.0,,,no,no same-session company catalyst located,NYSE
+BBWI,"Bath & Body Works, Inc.",TECH_WATCH,17.03,-5.8075,-4.7566,9266016,6578336.85,1.4086,157800258.84,3344227690.4734516,18.08,held,0.0,,,no,no same-session company catalyst located,NYSE
+FIGR,"Figure Technology Solutions, Inc.",TECH_WATCH,27.37,3.9104,4.328,5721186,3723638.32,1.5365,156588865.62,6213583022.501898,26.34,held,9.6,,,no,no same-session company catalyst located,NASDAQ
+BKV,BKV Corporation,TECH_WATCH,11.4399,-35.767,-13.251,13648888,1139012.39,11.9831,156141919.27,1249464010.5766425,17.81,held,0.0,,none,yes,"DILUTION - BKV Corporation agreed to acquire SM Energy's Eagle Ford Shale upstream assets - about 95,000 net acres, 278 MMcfe/d and roughly 500 gross development locations - for $2bn, with a Citi commitment for up to $1.475bn of senior unsecured 364-day bridge term loans and a concurrent public offering of common stock; the tape is selling the financing, not the assets (BKV press release and Business Wire, 2026-12-07)",NYSE
+FRO,Frontline Plc,TECH_WATCH,50.42,4.346,2.1109,3052031,3003599.29,1.0161,153883397.43,11160085620.114239,48.32,held,0.0,,,no,no same-session company catalyst located,NYSE
+TGTX,"TG Therapeutics, Inc.",TECH_WATCH,66.18,-6.101,-1.2486,2256770,2028400.16,1.1126,149353039.29,10036971940.023056,70.48,no_move,0.0,,,no,no same-session company catalyst located,NASDAQ
+DDS,"Dillard's, Inc.",TECH_WATCH,503.24,-12.6865,-1.1,296375,165410.74,1.7918,149147752.11,7900338737.159589,576.36,no_move,0.0,,,no,no same-session company catalyst located,AMEX
+FCNCA,"First Citizens BancShares, Inc.",TECH_WATCH,2022.58,-3.1522,-0.3548,73167,68149.62,1.0736,147986107.64,21943464571.90342,2088.4099,no_move,0.0,,,no,no same-session company catalyst located,NASDAQ
+ARE,"Alexandria Real Estate Equities, Inc.",TECH_WATCH,38.28,-3.3821,-0.2776,3814961,2778415.17,1.3731,146036702.42,6665127686.231703,39.62,no_move,0.0,,,no,no same-session company catalyst located,NYSE
+CVLT,"Commvault Systems, Inc.",TECH_WATCH,174.05,-3.445,1.3758,814159,641913.6,1.2683,141704376.43,7111017056.350494,180.26,no_move,100.0,,,no,no same-session company catalyst located,NASDAQ
+AVAV,"AeroVironment, Inc.",TECH_WATCH,99.59,-4.2956,-2.7484,1409031,1180939.09,1.1931,140325392.13,5066823830.240246,104.06,held,0.0,,,no,no same-session company catalyst located,NASDAQ
+RH,RH,TECH_WATCH,90.455,-7.5764,-1.6859,1542274,938783.53,1.6428,139506397.49,1710232289.0837846,97.87,no_move,0.0,,,no,no same-session company catalyst located,NYSE
+LB,LandBridge Corporation,TECH_WATCH,81.045,-3.3337,0.8826,1718833,431326.16,3.985,139302817.34,6228779576.135495,83.84,no_move,100.0,,,no,no same-session company catalyst located,NYSE
+AAON,"AAON, Inc.",TECH_WATCH,81.51,3.9138,0.7522,1628025,1177538.7,1.3826,132700321.23,6739662953.874937,78.44,no_move,0.0,,,no,no same-session company catalyst located,NASDAQ
+ETON,"Eton Pharmaceuticals, Inc.",TECH_WATCH,61.54,-14.7173,-0.7345,2144857,707294.56,3.0325,131994501.74,1748415136.809867,72.16,no_move,0.0,,,no,no same-session company catalyst located,NASDAQ
+VMI,"Valmont Industries, Inc.",TECH_WATCH,414.21,-4.1669,-1.0851,315815,221776.21,1.424,130813728.45,7951584580.17388,432.22,no_move,0.0,,,no,no same-session company catalyst located,NYSE
+CNM,"Core & Main, Inc.",TECH_WATCH,38.64,-4.0477,0.298,3372664,2409962.17,1.3995,130319734.9,7245908446.652719,40.27,no_move,100.0,,,no,no same-session company catalyst located,NYSE
+HOG,"Harley-Davidson, Inc.",TECH_WATCH,32.077,-5.8221,1.6148,4049932,1718350.79,2.3569,129909667.4,3258518476.8329415,34.06,no_move,100.0,,,no,no same-session company catalyst located,NYSE
+VKTX,"Viking Therapeutics, Inc.",TECH_WATCH,32.03,-6.9436,-1.8013,3596245,3488970.95,1.0307,115187722.96,4059030973.124346,34.42,no_move,0.0,,,no,no same-session company catalyst located,NASDAQ
+ATEN,"A10 Networks, Inc.",TECH_WATCH,36.66,4.1182,4.459,3112410,1485024.65,2.0959,114100950.13,2618352493.584777,35.21,held,7.6,,,no,no same-session company catalyst located,NYSE
+LEU,Centrus Energy Corp.,TECH_WATCH,74.525,-10.7485,2.994,1446015,741623.14,1.9498,107764270.08,1543600261.9397604,83.5,reverse,100.0,,,no,no same-session company catalyst located,NYSE
+WHR,Whirlpool Corporation,TECH_WATCH,23.075,-5.3139,0.6155,4596429,3532026.74,1.3014,106062602.68,1512273056.3126793,24.37,no_move,100.0,,,no,no same-session company catalyst located,NYSE
+AGX,"Argan, Inc.",TECH_WATCH,303.0,-3.6995,-4.3383,349883,313815.36,1.1149,106014549.0,4211385847.2503967,314.64,held,14.7,,,no,no same-session company catalyst located,NYSE
+BLLN,"BillionToOne, Inc.",TECH_WATCH,98.77,-5.5013,-1.837,1067261,549009.89,1.944,105413365.39,4713944073.77612,104.52,no_move,0.0,,,no,no same-session company catalyst located,NASDAQ
+NXST,"Nexstar Media Group, Inc.",TECH_WATCH,217.32,4.1054,0.8958,460508,358487.25,1.2846,100077601.93,6739325929.058874,208.75,no_move,0.0,,,no,no same-session company catalyst located,NASDAQ
+HRB,"H&R Block, Inc.",TECH_WATCH,51.02,3.9527,3.6471,1912076,1902943.5,1.0048,97554118.4,6188875958.901283,49.08,held,0.0,,,no,no same-session company catalyst located,NYSE
+ATRC,"AtriCure, Inc.",TECH_WATCH,61.51,-6.8313,-0.0757,1524951,781424.93,1.9515,93799733.45,3128664684.418055,66.02,no_move,0.0,,,no,no same-session company catalyst located,NASDAQ
+PURR,Hyperliquid Strategies Inc,TECH_WATCH,7.13,-3.9084,-3.0997,12669543,12602440.75,1.0053,90333843.04,1962606858.1610513,7.42,held,0.0,,,no,no same-session company catalyst located,NASDAQ
+NVMI,Nova Ltd.,TECH_WATCH,320.26,-1.824,-3.2678,274765,260235.53,1.0558,87996241.58,10198962989.774012,326.21,held,44.2,,,no,no same-session company catalyst located,NASDAQ
+KRMN,Karman Holdings Inc.,TECH_WATCH,29.775,-5.1449,-3.4724,2897724,2738700.59,1.0581,86279730.99,4018421907.636828,31.39,held,0.0,,,no,no same-session company catalyst located,NYSE
+IRTC,"iRhythm Holdings, Inc.",TECH_WATCH,107.53,6.4653,0.0495,798660,793784.98,1.0061,85879908.83,3588736977.6930695,101.0,no_move,0.0,,,no,no same-session company catalyst located,NASDAQ
+ARXS,"Arxis, Inc.",TECH_WATCH,51.5,-7.4739,-6.1265,1596787,772946.08,2.0658,82234530.5,22104647435.922386,55.66,held,0.0,,,no,no same-session company catalyst located,NASDAQ
+CORT,Corcept Therapeutics Incorporated,TECH_WATCH,71.62,-3.2816,-0.9048,1077159,954367.33,1.1287,77146130.54,7781405271.26536,74.05,no_move,0.0,,,no,no same-session company catalyst located,NASDAQ
+FRHC,Freedom Holding Corp.,TECH_WATCH,143.02,9.1672,-2.6029,514585,286324.42,1.7972,73595948.9,8761673987.21197,131.01,reverse,100.0,,,no,no same-session company catalyst located,NASDAQ
+AI,"C3.ai, Inc.",TECH_WATCH,6.095,-9.4354,-3.4175,11854879,8498492.81,1.3949,72255485.02,942892772.4583952,6.73,held,0.0,,,no,no same-session company catalyst located,NYSE
+TMDX,"TransMedics Group, Inc.",TECH_WATCH,94.46,-3.9748,-0.7218,761299,751702.8,1.0128,71912302.84,3283394042.911558,98.37,no_move,0.0,,,no,no same-session company catalyst located,NASDAQ
+LNC,Lincoln National Corporation,TECH_WATCH,38.955,-4.1697,-0.3936,1822192,1625083.99,1.1213,70983492.7,7447446358.6199255,40.65,no_move,0.0,,,no,no same-session company catalyst located,NYSE
+IBRX,"ImmunityBio, Inc.",TECH_WATCH,5.09,-5.3903,-4.2751,13903123,10069186.08,1.3808,70766898.19,5356364888.923792,5.38,held,0.0,,,no,no same-session company catalyst located,NASDAQ
+MORN,"Morningstar, Inc.",TECH_WATCH,241.05,2.0922,4.1887,289492,220145.88,1.315,69782047.48,8934718568.941595,236.11,faded,50.1,,,no,no same-session company catalyst located,NASDAQ
+COLM,Columbia Sportswear Company,TECH_WATCH,70.48,-6.6984,-0.4236,987189,678835.42,1.4542,69577084.03,3551934932.41942,75.54,no_move,0.0,,,no,no same-session company catalyst located,NASDAQ
+CPRI,Capri Holdings Limited,TECH_WATCH,16.215,-6.5956,-3.9171,4282193,3379286.43,1.2672,69435760.15,1670647974.0619242,17.36,held,0.0,,,no,no same-session company catalyst located,NYSE
+SFNC,Simmons First National Corporation,TECH_WATCH,19.84,-3.6425,0.2428,3460013,1851025.83,1.8692,68646658.45,2871247989.620204,20.59,no_move,100.0,,,no,no same-session company catalyst located,NASDAQ
+CBC,"Central Bancompany, Inc.",TECH_WATCH,34.87,-5.064,-0.245,1938767,870165.8,2.228,67604803.22,8387954397.268718,36.73,no_move,0.0,,,no,no same-session company catalyst located,NASDAQ
+HLNE,Hamilton Lane Incorporated,TECH_WATCH,83.05,-5.1074,-0.457,806321,544696.18,1.4803,66964961.51,4652223865.14351,87.52,no_move,0.0,,,no,no same-session company catalyst located,NASDAQ
+VIA,"Via Transportation, Inc.",TECH_WATCH,41.52,-6.9684,0.4481,1610214,933152.48,1.7256,66856086.02,3398243456.260587,44.63,no_move,100.0,,,no,no same-session company catalyst located,NYSE
+FRPT,"Freshpet, Inc.",TECH_WATCH,63.86,-2.9631,0.1216,1035096,987434.82,1.0483,66101231.19,3084972269.1569667,65.81,no_move,100.0,,,no,no same-session company catalyst located,NASDAQ
+VC,Visteon Corporation,TECH_WATCH,89.91,-5.1682,-0.327,734624,606442.83,1.2114,66050046.53,2239527201.2969093,94.81,no_move,0.0,,,no,no same-session company catalyst located,NASDAQ
+VERA,"Vera Therapeutics, Inc.",TECH_WATCH,31.95,-8.8185,-5.8219,1992978,1533114.34,1.3,63675648.62,2320790728.8013697,35.04,held,0.0,,,no,no same-session company catalyst located,NASDAQ
+WGS,GeneDx Holdings Corp.,TECH_WATCH,64.98,7.994,5.4512,964403,790639.83,1.2198,62666910.18,1925432841.6234002,60.17,held,0.0,,,no,no same-session company catalyst located,NASDAQ
+WU,Western Union Company (The),TECH_WATCH,6.375,-3.2625,1.0622,9393533,9308296.53,1.0092,59883772.88,1986234736.2276175,6.59,no_move,100.0,,,no,no same-session company catalyst located,NYSE
+XRAY,DENTSPLY SIRONA Inc.,TECH_WATCH,8.53,5.3086,-0.9877,6840493,4633266.85,1.4764,58349403.46,1669444759.2006173,8.1,no_move,100.0,,,no,no same-session company catalyst located,NASDAQ
+XE,"X-Energy, Inc.",TECH_WATCH,7.41,-13.1301,-2.3447,7827861,7567024.89,1.0345,58004448.82,2999831735.092028,8.53,held,0.0,,,no,no same-session company catalyst located,NASDAQ
+PRVA,"Privia Health Group, Inc.",TECH_WATCH,26.47,-0.9727,3.4231,2133498,1382482.62,1.5432,56473690.6,3353278652.54003,26.73,reverse,100.0,,,no,no same-session company catalyst located,NASDAQ
+DMRA,"Damora Therapeutics, Inc.",TECH_WATCH,27.06,2.6555,-0.8346,2018087,579738.3,3.481,54609433.14,1693404288.889985,26.36,no_move,100.0,,,no,no same-session company catalyst located,NASDAQ
+BLSH,Bullish,TECH_WATCH,19.99,14.2286,-1.0286,2725394,1958587.68,1.3915,54480625.44,2988007742.8159995,17.5,no_move,100.0,,,no,no same-session company catalyst located,NYSE
+ARQQ,Arqit Quantum Inc.,TECH_WATCH,20.77,-13.1689,1.5886,2542981,1990419.96,1.2776,52817716.53,363014284.63461536,23.92,no_move,100.0,,none,yes,"the quantum complex bid after OpenAI denied the P=BQP claim that had fuelled it - Martin Shkreli, who made the original claim, acknowledged he was mistaken (TradingView/invezz and ntrt gap brief, 09:00 ET)",NASDAQ
+SILC,Silicom Ltd,TECH_WATCH,45.36,10.7152,5.1257,1138225,397062.0,2.8666,51629886.69,264447592.58774713,40.97,held,0.0,,,no,no same-session company catalyst located,NASDAQ
+LBTYA,Liberty Global Ltd.,TECH_WATCH,10.88,3.0303,1.1364,4614633,3617022.78,1.2758,50207207.57,3635152193.9389195,10.56,no_move,0.0,,,no,no same-session company catalyst located,NASDAQ
+VSTM,"Verastem, Inc.",TECH_WATCH,8.1,-10.7929,-3.0121,6120081,3064549.96,1.9971,49572658.43,1004968030.0000001,9.08,held,0.0,,,no,no same-session company catalyst located,NASDAQ
+ALGT,Allegiant Travel Company,TECH_WATCH,87.74,-5.2279,-1.4906,551882,473635.63,1.1652,48422125.5,2409609882.670123,92.58,no_move,0.0,,,no,no same-session company catalyst located,NASDAQ
+LCID,"Lucid Group, Inc.",TECH_WATCH,2.36,-14.1818,-1.8182,19490467,10273455.75,1.8972,45997500.08,919306584.5818181,2.75,no_move,0.0,,,no,no same-session company catalyst located,NASDAQ
+SLM,SLM Corporation,TECH_WATCH,15.46,-3.676,0.5607,2926520,2732966.73,1.0708,45243999.31,2845611329.2158875,16.05,no_move,100.0,,,no,no same-session company catalyst located,NASDAQ
+LGN,Legence Corp.,TECH_WATCH,32.59,-7.0451,-5.4193,1384587,1207395.49,1.1468,45123690.54,3525516569.478037,35.06,held,0.0,,,no,no same-session company catalyst located,NASDAQ
+OLED,Universal Display Corporation,TECH_WATCH,74.45,-7.2505,-0.6104,590652,554698.43,1.0648,43974039.6,3365191793.3058124,80.27,no_move,0.0,,,no,no same-session company catalyst located,NASDAQ
+CRTO,Criteo S.A.,TECH_WATCH,22.36,12.4183,1.3072,1946060,652160.2,2.984,43513902.79,1082712711.4370587,19.89,no_move,0.0,,,no,no same-session company catalyst located,NASDAQ
+PRM,Perimeter Group Inc.,TECH_WATCH,28.58,-7.7767,-1.5166,1518330,968655.0,1.5675,43393871.28,4670562752.629235,30.99,no_move,0.0,,,no,no same-session company catalyst located,NYSE
+MEOH,Methanex Corporation,TECH_WATCH,61.93,-7.0539,-3.0317,700534,507104.35,1.3814,43384070.83,4791942786.826537,66.63,held,0.0,,,no,no same-session company catalyst located,NASDAQ
+TDS,"Telephone and Data Systems, Inc.",TECH_WATCH,34.68,0.6092,5.28,1223948,963428.66,1.2704,42446517.01,3764386080.1803017,34.47,faded,88.5,,,no,no same-session company catalyst located,NYSE
+NAT,Nordic American Tankers Limited,TECH_WATCH,7.15,4.6852,1.4641,5920616,4705823.26,1.2581,42332404.96,1504530744.9074671,6.83,no_move,0.0,,,no,no same-session company catalyst located,NYSE
+QDEL,QuidelOrtho Corporation,TECH_WATCH,9.75,9.3049,-1.7377,4331478,2109852.44,2.053,42231910.5,661425344.0403588,8.92,no_move,100.0,,,no,no same-session company catalyst located,NASDAQ
+DJT,Trump Media & Technology Group Corp.,TECH_WATCH,3.45,-12.4365,-2.7919,12200183,6269179.01,1.9461,42090631.93,967538193.4454317,3.94,held,0.0,,,no,no same-session company catalyst located,NASDAQ
+ABG,Asbury Automotive Group Inc,TECH_WATCH,202.29,3.6428,1.0606,201063,172585.41,1.165,40673032.92,3615692094.24982,195.18,no_move,0.0,,,no,no same-session company catalyst located,NYSE
+ZLAB,Zai Lab Limited,TECH_WATCH,24.97,5.6261,-1.0998,1612237,669640.29,2.4076,40257556.78,2907430365.1404,23.64,no_move,100.0,,,no,no same-session company catalyst located,NASDAQ
+BTU,Peabody Energy Corporation,TECH_WATCH,15.27,-4.0226,-1.1942,2584971,2384746.29,1.084,39472508.35,1847394505.7152734,15.91,no_move,0.0,,,no,no same-session company catalyst located,NYSE
+ABCL,AbCellera Biologics Inc.,TECH_WATCH,11.41,-8.5004,-1.7642,3395249,2538238.74,1.3376,38739790.57,3751206890.9595027,12.47,no_move,0.0,,,no,no same-session company catalyst located,NASDAQ
+BXMT,"Blackstone Mortgage Trust, Inc.",TECH_WATCH,10.53,-3.8356,0.2749,3606348,3241481.42,1.1126,37974843.48,1753662291.8237443,10.95,no_move,100.0,,,no,no same-session company catalyst located,NYSE
+AGLT,"Agility Robotics, Inc.",TECH_WATCH,8.87,3.8642,1.6393,3999108,3181967.8,1.2568,35472087.5,2148547624.516979,8.54,no_move,0.0,,,no,no same-session company catalyst located,NASDAQ
+UNFI,"United Natural Foods, Inc.",TECH_WATCH,48.735,-4.0272,-0.2166,727147,537264.64,1.3534,35437509.49,2928792249.3938556,50.78,no_move,0.0,,,no,no same-session company catalyst located,NYSE
+BHVN,Biohaven Ltd.,TECH_WATCH,15.315,6.2067,2.0111,2270119,1888776.83,1.2019,34766871.53,2277966367.262136,14.42,held,0.0,,,no,no same-session company catalyst located,NYSE
+CRML,Critical Metals Corp.,TECH_WATCH,2.61,-13.0,-3.0,12842675,10057973.8,1.2769,33519380.4,514681992.1166666,3.0,held,0.0,,,no,no same-session company catalyst located,NASDAQ
+WLTH,Wealthfront Corporation,TECH_WATCH,9.95,-3.4918,-2.4248,3303722,1889168.22,1.7488,32872033.27,1557184172.201746,10.31,held,0.0,,,no,no same-session company catalyst located,NASDAQ
+AMR,"Alpha Metallurgical Resources, Inc.",TECH_WATCH,133.5,-4.0879,-1.7171,234295,232134.51,1.0093,31278382.5,1688483794.1112866,139.19,no_move,0.0,,,no,no same-session company catalyst located,NYSE
+PD,"PagerDuty, Inc.",TECH_WATCH,16.88,8.6229,0.9009,1814133,1753358.79,1.0347,30622563.52,1300384481.4774776,15.54,no_move,0.0,,,no,no same-session company catalyst located,NYSE
+FTRE,Fortrea Holdings Inc.,TECH_WATCH,20.91,-5.256,-1.4499,1434655,1238637.41,1.1583,29998635.83,2037114972.2614408,22.07,no_move,0.0,,,no,no same-session company catalyst located,NASDAQ
+BYND,"Beyond Meat, Inc.",TECH_WATCH,7.42,-6.6667,0.2516,3969939,2519660.27,1.5756,29456947.68,136541736.83522013,7.95,no_move,100.0,,,no,no same-session company catalyst located,NASDAQ
+UPWK,Upwork Inc.,TECH_WATCH,8.15,5.8442,1.1688,3446753,3163771.0,1.0894,28091035.64,1023825876.2571429,7.7,no_move,0.0,,,no,no same-session company catalyst located,NASDAQ
+INOD,Innodata Inc.,TECH_WATCH,29.5,-5.9311,-2.7423,952035,926202.95,1.0279,28085032.5,1016723000.5367568,31.36,held,0.0,,,no,no same-session company catalyst located,NASDAQ
+THRM,Gentherm Inc,TECH_WATCH,28.05,-8.7805,-1.7561,987109,679177.75,1.4534,27688406.7,1477739512.2068293,30.75,no_move,0.0,,,no,no same-session company catalyst located,NASDAQ
+JMIA,Jumia Technologies AG,TECH_WATCH,4.605,6.5972,-0.463,5740511,5450171.99,1.0533,26435053.26,538133233,4.32,no_move,100.0,,,no,no same-session company catalyst located,NYSE
+FMC,FMC Corporation,TECH_WATCH,3.75,-8.5366,-1.4634,6970599,5360359.54,1.3004,26139746.25,583344026.5243905,4.1,no_move,0.0,,,no,no same-session company catalyst located,NYSE
+PLUS,ePlus inc.,TECH_WATCH,100.24,-3.6154,-0.0096,254087,192988.92,1.3166,25469680.34,2604093671.7223077,104.0,no_move,0.0,,,no,no same-session company catalyst located,NASDAQ
+RPD,"Rapid7, Inc.",TECH_WATCH,17.48,-6.072,0.4836,1448385,1404551.63,1.0312,25317769.14,1193207735.3992476,18.61,no_move,100.0,,,no,no same-session company catalyst located,NASDAQ
+AD,"Array Digital Infrastructure, Inc.",TECH_WATCH,34.15,6.8858,7.9812,733742,301187.15,2.4362,25057290.42,2998730561.6084504,31.95,held,13.7,,,no,no same-session company catalyst located,NYSE
+SKYW,"SkyWest, Inc.",TECH_WATCH,77.19,-3.6811,-0.1747,323372,280199.07,1.1541,24961085.47,2921783903.3748436,80.14,no_move,0.0,,,no,no same-session company catalyst located,NASDAQ
+IDT,IDT Corporation,TECH_WATCH,80.14,8.9895,1.904,307585,193024.51,1.5935,24649861.71,1993130357.4622602,73.53,no_move,0.0,,,no,no same-session company catalyst located,NYSE
+HRMY,"Harmony Biosciences Holdings, Inc.",TECH_WATCH,34.74,-4.4817,-0.4399,693831,675343.89,1.0274,24103690.1,2028886428.9056916,36.37,no_move,0.0,,,no,no same-session company catalyst located,NASDAQ
+RVLV,"Revolve Group, Inc.",TECH_WATCH,19.75,3.729,-0.3151,1213416,1194167.99,1.0161,23964966.0,1400584361.9065127,19.04,no_move,100.0,,,no,no same-session company catalyst located,NYSE
+RDWR,Radware Ltd.,TECH_WATCH,41.29,-3.1887,-0.1172,578952,453498.19,1.2766,23904928.61,1715282313.9029307,42.65,no_move,0.0,,,no,no same-session company catalyst located,NASDAQ
+NNE,Nano Nuclear Energy Inc.,TECH_WATCH,7.825,-8.6931,-1.9837,2962361,2486270.18,1.1915,23180474.26,421053443.7339556,8.57,no_move,0.0,,,no,no same-session company catalyst located,NASDAQ
+WERN,"Werner Enterprises, Inc.",TECH_WATCH,25.86,-3.9019,-0.1486,852466,715138.48,1.192,22044771.28,1562404946.7521367,26.91,no_move,0.0,,,no,no same-session company catalyst located,NASDAQ
+LZB,La-Z-Boy Incorporated,TECH_WATCH,27.95,3.1746,0.2584,781047,715714.22,1.0913,21830264.25,1092484396.3012183,27.09,no_move,0.0,,,no,no same-session company catalyst located,NYSE
+GSHD,"Goosehead Insurance, Inc.",TECH_WATCH,47.0,4.3285,2.3529,454811,321609.37,1.4142,21376117.0,1658588063.1786904,45.05,held,0.0,,,no,no same-session company catalyst located,NASDAQ
+KALU,Kaiser Aluminum Corporation,TECH_WATCH,99.85,-3.4706,-2.8036,210521,203196.73,1.036,21020521.53,1629593170.534996,103.44,held,0.0,,,no,no same-session company catalyst located,NASDAQ
+SWBI,"Smith & Wesson Brands, Inc.",TECH_WATCH,15.82,-4.0631,-1.5767,1310882,991065.18,1.3227,20738152.84,848164456.7077017,16.49,no_move,0.0,,,no,no same-session company catalyst located,NASDAQ
+OXM,"Oxford Industries, Inc.",TECH_WATCH,22.005,-4.0759,0.1308,938295,685377.55,1.369,20647180.69,331169653.0213601,22.94,no_move,100.0,,,no,no same-session company catalyst located,NYSE
+PUBM,"PubMatic, Inc.",TECH_WATCH,22.26,3.4868,0.0,923170,789070.21,1.1699,20549764.41,1021058169.1945606,21.51,no_move,,,,no,no same-session company catalyst located,NASDAQ
+CYPH,Cypherpunk Technologies Inc.,TECH_WATCH,1.49,-23.1959,-12.3711,13682166,13644531.72,1.0028,20386427.47,222071984.00000003,1.94,held,0.0,,,no,no same-session company catalyst located,NASDAQ
+BBNX,"Beta Bionics, Inc.",TECH_WATCH,17.33,4.5866,0.0,1166159,933611.06,1.2491,20209535.38,943812238.9185275,16.57,no_move,,,,no,no same-session company catalyst located,NASDAQ
+UNIT,Uniti Group Inc.,TECH_WATCH,3.92,0.2558,5.1151,5098919,4381509.4,1.1637,19987762.87,950666993.0907928,3.91,faded,95.0,,,no,no same-session company catalyst located,NASDAQ
+PRK,Park National Corporation,TECH_WATCH,164.975,-2.6466,-0.2242,119864,84015.98,1.4267,19774564.13,2955402221.725776,169.46,no_move,0.0,,,no,no same-session company catalyst located,AMEX
+MFP,"Midera Food Processing, Inc.",TECH_WATCH,46.35,-4.2949,-0.8879,418239,315972.25,1.3237,19385377.01,2071553684.5583315,48.43,no_move,0.0,,,no,no same-session company catalyst located,NASDAQ
+RGR,"Sturm, Ruger & Company, Inc.",TECH_WATCH,51.895,-4.1467,-0.628,372484,166781.57,2.2334,19330057.35,829910618.7122276,54.14,no_move,0.0,,,no,no same-session company catalyst located,NYSE
+LNN,Lindsay Corporation,TECH_WATCH,96.97,-4.6509,0.0885,195698,110071.98,1.7779,18976835.3,993604012.7559489,101.7,no_move,100.0,,,no,no same-session company catalyst located,NYSE
+COAG,"Hemab Therapeutics Holdings, Inc.",TECH_WATCH,43.56,-3.006,-0.7125,431018,379912.1,1.1345,18775144.67,2027641156.2095304,44.91,no_move,0.0,,,no,no same-session company catalyst located,NASDAQ
+BWLP,BW LPG Limited,TECH_WATCH,23.16,3.6242,1.1186,802068,630470.69,1.2722,18575894.76,3484366973.902466,22.35,no_move,0.0,,,no,no same-session company catalyst located,NYSE
+KRUS,"Kura Sushi USA, Inc.",TECH_WATCH,20.75,-11.211,-1.1553,856745,416291.83,2.058,17777458.75,248299376.7804878,23.37,no_move,0.0,,,no,no same-session company catalyst located,NASDAQ
+OCGN,"Ocugen, Inc.",TECH_WATCH,1.16,4.5045,-14.8649,15000643,13348018.46,1.1238,17400745.38,381719906.7567568,1.11,reverse,100.0,,,no,no same-session company catalyst located,NASDAQ
+HSAI,Hesai Group,TECH_WATCH,12.27,-5.4699,-3.5054,1390927,1251300.66,1.1116,17066674.93,2038871305.1344001,12.98,held,0.0,,,no,no same-session company catalyst located,NASDAQ
+MNRO,"Monro, Inc.",TECH_WATCH,6.5,-8.8359,0.561,2578431,1861778.45,1.3849,16759801.5,204721472.06030858,7.13,no_move,100.0,,,no,no same-session company catalyst located,NASDAQ
+XTND,"Xtend AI Robotics, Inc.",TECH_WATCH,2.46,33.6957,-0.5435,6796079,1567336.0,4.3361,16718354.6,630807481.3695652,1.84,no_move,100.0,,,no,no same-session company catalyst located,NYSE
+CLOV,"Clover Health Investments, Corp.",TECH_WATCH,3.95,-2.7094,-0.2463,4231983,4143899.2,1.0213,16716333.05,2106889872.3312812,4.06,no_move,0.0,,,no,no same-session company catalyst located,NASDAQ
+KOP,Koppers Holdings Inc.,TECH_WATCH,32.08,0.9122,4.8128,510775,193155.12,2.6444,16385662.94,602471997.1625513,31.79,faded,81.0,,,no,no same-session company catalyst located,NYSE
+LILAK,Liberty Latin America Ltd.,TECH_WATCH,10.2,4.6154,1.2308,1503881,1461602.99,1.0289,15339585.91,1906931104.4871795,9.75,no_move,0.0,,,no,no same-session company catalyst located,NASDAQ
+QNST,"QuinStreet, Inc.",TECH_WATCH,20.26,3.4201,1.5824,746286,627161.09,1.1899,15119754.53,1163619429.346095,19.59,no_move,0.0,,,no,no same-session company catalyst located,NASDAQ
+ANVS,"Annovis Bio, Inc.",TECH_WATCH,1.855,15.2174,-1.8634,7806840,3695772.58,2.1124,14481688.35,113191096.50621118,1.61,no_move,100.0,,,no,no same-session company catalyst located,NYSE
+PACB,"Pacific Biosciences of California, Inc.",TECH_WATCH,1.63,-5.2326,-2.907,8714941,8473587.62,1.0285,14205353.79,513199841.3953487,1.72,held,0.0,,,no,no same-session company catalyst located,NASDAQ
+GIII,"G-III Apparel Group, LTD.",TECH_WATCH,28.97,-3.3689,0.3336,490025,348789.91,1.4049,14196023.91,1242561147.862575,29.98,no_move,100.0,,,no,no same-session company catalyst located,NASDAQ
+ROCK,"Gibraltar Industries, Inc.",TECH_WATCH,29.24,-5.3722,-1.4563,485290,461423.12,1.0517,14189879.49,866536064.6611652,30.9,no_move,0.0,,,no,no same-session company catalyst located,NASDAQ
+RZLV,Rezolve AI PLC,TECH_WATCH,1.04,-13.3333,-4.1667,13580863,12056316.35,1.1265,14124097.0,431459325.3,1.2,held,0.0,,,no,no same-session company catalyst located,NASDAQ
+TRNS,"Transcat, Inc.",TECH_WATCH,106.29,-3.0996,-1.7458,132092,121913.51,1.0835,14040058.8,990283201.2636977,109.69,no_move,0.0,,,no,no same-session company catalyst located,NASDAQ
+MATW,Matthews International Corporation,TECH_WATCH,16.94,-3.4758,-0.2279,813010,740508.37,1.0979,13772389.83,524381282.3247863,17.55,no_move,0.0,,,no,no same-session company catalyst located,NASDAQ
+BLSM,"BlossomHill Therapeutics, Inc.",TECH_WATCH,11.49,-20.0974,-1.7385,1143294,171861.63,6.6524,13136447.8,359646240.2833796,14.38,no_move,0.0,,,no,no same-session company catalyst located,NASDAQ
+CRVS,"Corvus Pharmaceuticals, Inc.",TECH_WATCH,11.4,-8.0645,-1.371,1131330,1034607.95,1.0935,12897161.57,963734441.1471775,12.4,no_move,0.0,,,no,no same-session company catalyst located,NASDAQ
+LRMR,"Larimar Therapeutics, Inc.",TECH_WATCH,3.13,-6.006,-1.8018,4115630,1267939.8,3.2459,12881922.37,322797797.51201206,3.33,no_move,0.0,,,no,no same-session company catalyst located,NASDAQ
+DAKT,"Daktronics, Inc.",TECH_WATCH,17.23,-9.6013,-0.4197,733180,728825.84,1.006,12632691.06,831521853.1862539,19.06,no_move,0.0,,,no,no same-session company catalyst located,NASDAQ
+GCO,Genesco Inc.,TECH_WATCH,26.88,-6.9252,-0.2424,466644,276164.85,1.6897,12543390.33,292360506.3289474,28.88,no_move,0.0,,,no,no same-session company catalyst located,NYSE
+LGIH,"LGI Homes, Inc.",TECH_WATCH,37.42,-5.0736,0.3805,333205,235365.55,1.4157,12468530.49,871707538.1166922,39.42,no_move,100.0,,,no,no same-session company catalyst located,NASDAQ
+UWMC,UWM Holdings Corporation,TECH_WATCH,1.07,-6.1403,0.0,11597535,8803866.15,1.3173,12409363.06,1727616894.5833335,1.14,no_move,,,,no,no same-session company catalyst located,NYSE
+TREE,"LendingTree, Inc.",TECH_WATCH,39.57,3.0737,1.5629,311573,278745.76,1.1178,12328943.51,565489164.4562385,38.39,no_move,0.0,,,no,no same-session company catalyst located,NASDAQ
+PTLO,Portillo's Inc.,TECH_WATCH,5.77,-10.5426,0.6202,2132070,1648930.95,1.293,12302043.86,440005230.24418604,6.45,no_move,100.0,,,no,no same-session company catalyst located,NASDAQ
+XIFR,"XPLR Infrastructure, LP",TECH_WATCH,6.03,-6.8006,0.0,2032226,1886011.88,1.0775,12254323.21,1168945732.148377,6.47,no_move,,,,no,no same-session company catalyst located,NYSE
+PCT,"PureCycle Technologies, Inc.",TECH_WATCH,2.06,1.4778,3.4483,5861225,5492411.14,1.0671,12074123.16,415069279.5344828,2.03,faded,57.1,,,no,no same-session company catalyst located,NASDAQ
+SECZ,Securitize Corp.,TECH_WATCH,5.775,1.4938,4.7452,2079968,1832454.75,1.1351,12011815.4,934609356.8857642,5.69,faded,68.5,,,no,no same-session company catalyst located,NYSE
+SGHT,"Sight Sciences, Inc.",TECH_WATCH,12.31,-4.4255,0.1553,962049,518468.42,1.8556,11842823.59,685844565.871118,12.88,no_move,100.0,,,no,no same-session company catalyst located,NASDAQ
+ARVN,"Arvinas, Inc.",TECH_WATCH,8.35,2.3284,-0.1226,1411950,1088490.95,1.2972,11789783.04,550728908.7463236,8.16,no_move,100.0,,,no,no same-session company catalyst located,NASDAQ
+LZ,"LegalZoom.com, Inc.",TECH_WATCH,4.53,5.3488,0.6977,2566853,1664270.73,1.5423,11627844.63,745693660.95,4.3,no_move,0.0,,,no,no same-session company catalyst located,NASDAQ
+CHT,"Chunghwa Telecom Co., Ltd.",TECH_WATCH,50.66,2.9466,1.5444,228961,208094.45,1.1003,11599164.23,37744483272.58112,49.21,no_move,0.0,,,no,no same-session company catalyst located,NYSE
+SIND,Sinda Ltd.,TECH_WATCH,11.39,3.3575,-2.0871,999586,600327.33,1.6651,11385284.88,1803864626.061706,11.02,reverse,100.0,,,no,no same-session company catalyst located,NYSE
+HOV,"Hovnanian Enterprises, Inc.",TECH_WATCH,63.46,-6.6215,0.0883,179172,142679.33,1.2558,11370254.96,389095711.2718511,67.96,no_move,100.0,,,no,no same-session company catalyst located,NYSE
+RGNX,REGENXBIO Inc.,TECH_WATCH,6.99,-11.1817,-2.1601,1586228,981742.16,1.6157,11087733.36,455254124.6207116,7.87,held,0.0,,,no,no same-session company catalyst located,NASDAQ
+LIME,"Neutron Holdings, Inc.",TECH_WATCH,17.75,-10.3535,-0.9091,618431,313398.12,1.9733,10977150.25,1163051074.9393938,19.8,no_move,0.0,,,no,no same-session company catalyst located,NASDAQ
+STFS,Star Fashion Culture Holdings Limited,TECH_WATCH,5.97,3.6458,1.0417,1828391,663948.07,2.7538,10915493.89,91010726.80902778,5.76,no_move,0.0,,,no,no same-session company catalyst located,NASDAQ
+VVVV,vVARDIS Holding AG,TECH_WATCH,15.71,-9.868,0.9753,677788,271210.03,2.4991,10648049.51,2865062696.735996,17.43,no_move,100.0,,,no,no same-session company catalyst located,NYSE
+TKC,Turkcell Iletisim Hizmetleri AS,TECH_WATCH,4.03,-4.2755,-4.6318,2616249,2268543.72,1.1533,10543484.02,3573072326.634381,4.21,held,7.7,,,no,no same-session company catalyst located,NYSE
+KIDS,OrthoPediatrics Corp.,TECH_WATCH,33.11,-3.0454,0.4685,316359,188934.51,1.6744,10474646.68,863734632.8726208,34.15,no_move,100.0,,,no,no same-session company catalyst located,NASDAQ
+ODC,Oil-Dri Corporation Of America,TECH_WATCH,64.75,-4.3998,-0.9449,160729,76318.33,2.106,10407202.75,868692679.1356326,67.73,no_move,0.0,,,no,no same-session company catalyst located,NYSE
+WVE,"Wave Life Sciences, Inc.",TECH_WATCH,2.97,-5.414,-0.9554,3474606,3439517.15,1.0102,10319579.92,586756215.3105096,3.14,no_move,0.0,,,no,no same-session company catalyst located,NASDAQ
+RIGL,"Rigel Pharmaceuticals, Inc.",TECH_WATCH,40.35,-3.6763,-0.3342,252856,249574.21,1.0131,10202739.21,746608427.5853424,41.89,no_move,0.0,,,no,no same-session company catalyst located,NASDAQ
+MNTN,"MNTN, Inc.",TECH_WATCH,5.625,1.3513,3.2432,1783118,1464940.46,1.2172,10030038.75,430106629.3018018,5.55,faded,58.3,,,no,no same-session company catalyst located,NYSE
+ADRX,"ADARx Pharmaceuticals, Inc.",TECH_WATCH,16.08,-3.1325,0.6626,619450,425803.93,1.4548,9960755.95,1790214478.078313,16.6,no_move,100.0,,,no,no same-session company catalyst located,NASDAQ
+VRRM,Verra Mobility Corporation,TECH_WATCH,1.35,-0.7353,1.4706,7100930,5249520.95,1.3527,9586255.67,199892281.71323523,1.36,no_move,100.0,,,no,no same-session company catalyst located,NASDAQ
+ADAM,"Adamas Trust, Inc.",TECH_WATCH,4.64,-4.7228,-2.2587,2063626,1235870.81,1.6698,9575224.36,418562464.3798768,4.87,held,0.0,,,no,no same-session company catalyst located,NASDAQ
+DNUT,"Krispy Kreme, Inc.",TECH_WATCH,3.08,-4.4961,1.3954,3092702,2791068.39,1.1081,9525521.92,542187483.5271317,3.225,no_move,100.0,,,no,no same-session company catalyst located,NASDAQ
+UROY,Uranium Royalty Corp.,TECH_WATCH,2.53,0.3968,-4.1667,3721701,3523318.88,1.0563,9415903.42,958384321.3769842,2.52,reverse,100.0,,,no,no same-session company catalyst located,NASDAQ
+HNRG,Hallador Energy Company,TECH_WATCH,8.95,-10.5,-5.3,1047502,740172.81,1.4152,9375142.7,420771341.97,10.0,held,0.0,,,no,no same-session company catalyst located,NASDAQ
+MEC,"Mayville Engineering Company, Inc.",TECH_WATCH,11.235,-9.9038,-2.5662,827116,400421.28,2.0656,9292647.98,288544397.5364875,12.47,held,0.0,,,no,no same-session company catalyst located,NYSE
+IEP,Icahn Enterprises L.P.,TECH_WATCH,2.375,1.9313,-4.2918,3906486,3733819.34,1.0462,9277904.25,1828061341.5321887,2.33,reverse,100.0,,,no,no same-session company catalyst located,NASDAQ
+GEMI,"Gemini Space Station, Inc.",TECH_WATCH,1.54,10.0,0.0,5852046,2274340.79,2.5731,9012150.62,205710270.50000003,1.4,no_move,,,,no,no same-session company catalyst located,NASDAQ
+KLRA,"Kailera Therapeutics, Inc.",TECH_WATCH,13.65,-5.4054,-0.2079,637648,617955.58,1.0319,8703894.96,1773757581.980596,14.43,no_move,0.0,,,no,no same-session company catalyst located,NASDAQ
+ROOT,"Root, Inc.",TECH_WATCH,39.03,-7.9698,0.5895,218753,207776.36,1.0528,8537929.32,589307337.7130394,42.41,no_move,100.0,,,no,no same-session company catalyst located,NASDAQ
+OOMA,"Ooma, Inc.",TECH_WATCH,20.9,6.2532,1.5252,406329,327226.08,1.2417,8492275.94,572424010.5439755,19.67,no_move,0.0,,,no,no same-session company catalyst located,NYSE
+SMWB,Similarweb Ltd.,TECH_WATCH,8.105,4.4459,1.8041,1047413,585099.27,1.7901,8489281.89,706060374.8350517,7.76,no_move,0.0,,,no,no same-session company catalyst located,NYSE
+DSGN,"Design Therapeutics, Inc.",TECH_WATCH,8.85,-10.061,-1.1179,943712,360231.52,2.6197,8351851.56,568321973.996443,9.84,no_move,0.0,,,no,no same-session company catalyst located,NASDAQ
+BVS,Bioventus Inc.,TECH_WATCH,10.19,-5.2093,0.2326,819176,676558.82,1.2108,8347403.1,857776545.3376744,10.75,no_move,100.0,,,no,no same-session company catalyst located,NASDAQ
+GDRX,"GoodRx Holdings, Inc.",TECH_WATCH,2.1,-3.6697,-3.6651,3966363,3563110.36,1.1132,8329361.92,724838869.0871558,2.18,held,0.0,,,no,no same-session company catalyst located,NASDAQ
+FWDI,"Forward Industries, Inc.",TECH_WATCH,2.93,-11.2121,-6.0606,2841209,2255160.56,1.2599,8324742.56,223905909.6909091,3.3,held,0.0,,,no,no same-session company catalyst located,NASDAQ
+ZIP,"ZipRecruiter, Inc.",TECH_WATCH,6.41,-4.3284,-0.1493,1286855,1066637.99,1.2065,8248740.35,527995655.5141791,6.7,no_move,0.0,,,no,no same-session company catalyst located,NYSE
+YSS,York Space Systems Inc.,TECH_WATCH,3.665,-14.3692,-1.6355,2186889,2150143.4,1.0171,8014948.1,502284639.98481303,4.28,no_move,0.0,,,no,no same-session company catalyst located,NYSE
+VNDA,Vanda Pharmaceuticals Inc.,TECH_WATCH,4.25,-2.5229,0.9174,1815590,1515544.22,1.198,7716257.5,254879744.89678895,4.36,no_move,100.0,,,no,no same-session company catalyst located,NASDAQ
+AGNT,"AGNT, Inc.",TECH_WATCH,2.38,-4.4177,0.0,2989176,1582030.38,1.8895,7114239.22,391195798.6445783,2.49,no_move,,,,no,no same-session company catalyst located,NASDAQ
+FTH,"Faeth Therapeutics, Inc.",TECH_WATCH,8.19,-12.1245,-0.3219,850844,562606.18,1.5123,6968412.0,213341754.9919528,9.32,no_move,0.0,,,no,no same-session company catalyst located,NASDAQ
+LXU,"LSB Industries, Inc.",TECH_WATCH,9.725,-4.4695,-0.1965,692500,656928.89,1.0541,6734562.76,700225990.0147347,10.18,no_move,0.0,,,no,no same-session company catalyst located,NYSE
+GEVO,"Gevo, Inc.",TECH_WATCH,1.6,-4.7619,-1.1905,3948248,3002768.78,1.3149,6317196.89,395801964.7619048,1.68,no_move,0.0,,,no,no same-session company catalyst located,NASDAQ
+GOOS,Canada Goose Holdings Inc. Subordinate Voting Shares,TECH_WATCH,7.35,-5.2835,-1.8041,857868,763771.92,1.1232,6305329.72,692330762.6929773,7.76,no_move,0.0,,,no,no same-session company catalyst located,NYSE
+LXRX,"Lexicon Pharmaceuticals, Inc.",TECH_WATCH,2.02,-5.1643,-1.4085,3088112,3037086.32,1.0168,6237986.18,879338299.7652583,2.13,no_move,0.0,,,no,no same-session company catalyst located,NASDAQ
+NVCT,"Nuvectis Pharma, Inc.",TECH_WATCH,22.68,-4.3038,-0.8861,274485,183480.02,1.496,6225319.88,769623709.4810126,23.7,no_move,0.0,,,no,no same-session company catalyst located,NASDAQ
+IQMX,IQM Quantum Computers Oyj,TECH_WATCH,8.85,-2.1018,5.6416,701142,648233.49,1.0816,6205106.97,1713045784,9.04,reverse,100.0,,,no,no same-session company catalyst located,NASDAQ
+AREC,American Resources Corporation,TECH_WATCH,1.43,-15.8824,-4.1177,4315057,3757856.25,1.1483,6170531.28,150870606.3,1.7,held,0.0,,,no,no same-session company catalyst located,NASDAQ
+FIP,FTAI Infrastructure Inc.,TECH_WATCH,3.38,-4.7887,-1.4084,1825137,1808296.09,1.0093,6168963.27,401226975.7408451,3.55,no_move,0.0,,,no,no same-session company catalyst located,NASDAQ
+SRTA,"Strata Critical Medical, Inc.",TECH_WATCH,4.64,-4.1322,-0.8264,1328134,1020819.37,1.301,6162541.58,416230571.28512406,4.84,no_move,0.0,,,no,no same-session company catalyst located,NASDAQ
+WLFC,Willis Lease Finance Corporation,TECH_WATCH,39.33,-3.271,-0.9592,156074,138453.5,1.1273,6138390.71,893583850.7065914,40.66,no_move,0.0,,,no,no same-session company catalyst located,NASDAQ
+SWMR,"Swarmer, Inc",TECH_WATCH,6.57,-10.8548,-1.6282,919215,553537.19,1.6606,6039242.71,126357302.02001359,7.37,no_move,0.0,,,no,no same-session company catalyst located,NASDAQ
+TTAM,Titan America SA,TECH_WATCH,10.56,-3.9126,0.182,567933,365493.6,1.5539,5997372.72,1955163980.5509555,10.99,no_move,100.0,,,no,no same-session company catalyst located,NYSE
+DDD,3D Systems Corporation,TECH_WATCH,1.245,-4.9618,0.0,4787156,3473657.16,1.3781,5960009.24,203780598.72137406,1.31,no_move,,,,no,no same-session company catalyst located,NYSE
+MEI,"Methode Electronics, Inc.",TECH_WATCH,9.715,-4.1913,-4.0434,612852,598653.8,1.0237,5953857.27,349499764.56508875,10.14,held,0.0,,,no,no same-session company catalyst located,NYSE
+NBTX,Nanobiotix S.A.,TECH_WATCH,32.86,5.0176,4.666,180756,96998.84,1.8635,5939642.27,1627076264.9618402,31.29,held,0.0,,,no,no same-session company catalyst located,NASDAQ
+TOP,TOP Financial Group Limited,TECH_WATCH,17.0,0.3542,-3.3058,348554,336632.9,1.0354,5925418.0,2103010648.5242033,16.94,reverse,100.0,,,no,no same-session company catalyst located,NASDAQ
+OEC,Orion S.A.,TECH_WATCH,2.71,5.0388,0.3876,2166301,756647.3,2.863,5870675.79,151763438.05232558,2.58,no_move,0.0,,,no,no same-session company catalyst located,NYSE
+AKTS,"Aktis Oncology, Inc.",TECH_WATCH,17.22,-4.8619,-0.4972,337332,284666.03,1.185,5808856.81,956654047.3151932,18.1,no_move,0.0,,,no,no same-session company catalyst located,NASDAQ
+FVRR,Fiverr International Ltd.,TECH_WATCH,7.53,5.4622,0.9804,750388,667304.1,1.1245,5650421.8,271248219.5966387,7.14,no_move,0.0,,,no,no same-session company catalyst located,NYSE
+DBVT,DBV Technologies S.A.,TECH_WATCH,8.18,-10.307,-3.0702,687097,469452.75,1.4636,5620453.67,565649384.92496,9.12,held,0.0,,,no,no same-session company catalyst located,NASDAQ
+QNC,Quantum eMotion Corp.,TECH_WATCH,1.63,3.1646,3.6076,3388680,2723989.28,1.244,5523548.38,383587561.9486607,1.58,held,12.3,,none,yes,"the quantum complex bid after OpenAI denied the P=BQP claim that had fuelled it - Martin Shkreli, who made the original claim, acknowledged he was mistaken (TradingView/invezz and ntrt gap brief, 09:00 ET)",AMEX
+VELO,"Velo3D, Inc.",TECH_WATCH,2.83,-13.1902,-2.454,1923181,1427107.01,1.3476,5442602.08,90007821.99386504,3.26,held,0.0,,,no,no same-session company catalyst located,NASDAQ
+EVMN,"Evommune, Inc.",TECH_WATCH,9.1,7.3113,10.6132,586005,332557.95,1.7621,5332645.72,375043220.78773576,8.48,held,31.1,,,no,no same-session company catalyst located,NYSE
+IMUX,"Immunic, Inc.",TECH_WATCH,7.7,-15.4775,5.3787,691061,480975.21,1.4368,5321169.57,126411340.1317234,9.11,reverse,100.0,,,no,no same-session company catalyst located,NASDAQ
+OFIX,Orthofix Medical Inc.,TECH_WATCH,6.49,5.3571,-0.3247,811872,501347.62,1.6194,5269049.09,260658914.7711039,6.16,no_move,100.0,,,no,no same-session company catalyst located,NASDAQ
+HPP,"Hudson Pacific Properties, Inc.",TECH_WATCH,7.1,-3.5326,0.0,738443,727956.1,1.0144,5242945.23,383571852.79593754,7.36,no_move,,,,no,no same-session company catalyst located,NYSE
+SCTX,Scribe Therapeutics Inc.,TECH_WATCH,13.74,-14.5522,-0.8706,365171,312182.04,1.1697,5017449.46,259822760.23631844,16.08,no_move,0.0,,,no,no same-session company catalyst located,NASDAQ
+DTIL,"Precision BioSciences, Inc.",TECH_WATCH,7.47,-7.7778,0.0,648507,350607.04,1.8497,4844347.15,286662687.6024691,8.1,no_move,,,,no,no same-session company catalyst located,NASDAQ
+PALI,"Palisade Bio, Inc.",TECH_WATCH,1.22,-10.9489,0.0,3936973,2615558.96,1.5052,4803107.17,217822548.28467155,1.37,no_move,,,,no,no same-session company catalyst located,NASDAQ
+UNCY,"Unicycive Therapeutics, Inc.",TECH_WATCH,4.04,-7.3395,0.0,1164532,773953.78,1.5047,4704709.24,117029885.46788989,4.36,no_move,,,,no,no same-session company catalyst located,NASDAQ
+GDOT,Green Dot Corporation,TECH_WATCH,10.38,-3.7106,-0.6493,453127,382534.57,1.1845,4703458.31,594662489.8896104,10.78,no_move,0.0,,,no,no same-session company catalyst located,NYSE
+AURA,"Aura Biosciences, Inc.",TECH_WATCH,7.47,-6.7416,-0.9988,623338,590881.01,1.0549,4656334.73,772231347.6853932,8.01,no_move,0.0,,,no,no same-session company catalyst located,NASDAQ
+CHRN,ChronoScale Holdings Corporation,TECH_WATCH,11.36,-8.3132,-0.3228,401210,280616.59,1.4297,4557745.46,1664005328.9039547,12.39,no_move,0.0,,,no,no same-session company catalyst located,NASDAQ
+ZUMZ,Zumiez Inc.,TECH_WATCH,11.49,-10.7919,0.0,384157,319298.85,1.2031,4413963.84,176937647.98757765,12.88,no_move,,,,no,no same-session company catalyst located,NASDAQ
+ETRA,"Electra Therapeutics, Inc.",TECH_WATCH,8.72,-13.7488,0.7913,481033,333024.37,1.4444,4194607.89,541283083.2759644,10.11,no_move,100.0,,,no,no same-session company catalyst located,NASDAQ
+SPRB,"Spruce Biosciences, Inc.",TECH_WATCH,44.56,-6.3472,1.2085,92471,68438.59,1.3512,4120507.89,128583343.93316522,47.58,no_move,100.0,,,no,no same-session company catalyst located,NASDAQ
+AEBI,Aebi Schmidt Holding AG,TECH_WATCH,9.12,-3.6959,0.3168,446589,340718.24,1.3107,4072891.63,708258837.0000001,9.47,no_move,100.0,,,no,no same-session company catalyst located,NASDAQ
+OPFI,OppFi Inc.,TECH_WATCH,6.175,4.3074,1.3514,659172,610415.13,1.0799,4070387.23,525746789.6207771,5.92,no_move,0.0,,,no,no same-session company catalyst located,NYSE
+CAN,Canaan Inc.,TECH_WATCH,1.95,-23.2283,-5.5118,2087286,398240.79,5.2413,4070207.8,72649076,2.54,held,0.0,,,no,no same-session company catalyst located,NASDAQ
+FISN,"Deep Fission, Inc.",TECH_WATCH,3.23,-16.3212,-2.5907,1240876,598298.6,2.074,4008029.5,173194195.05699483,3.86,held,0.0,,,no,no same-session company catalyst located,NASDAQ
+ITG,"ITG, Inc.",TECH_WATCH,6.44,-5.2941,-2.9412,610883,500890.64,1.2196,3934086.55,786666654.5963235,6.8,held,0.0,,,no,no same-session company catalyst located,NASDAQ
+TITN,Titan Machinery Inc.,TECH_WATCH,20.6,-9.6491,1.4325,187285,177208.44,1.0569,3858071.07,487385734.65833336,22.8,no_move,100.0,,,no,no same-session company catalyst located,NASDAQ
+USNA,"USANA Health Sciences, Inc.",TECH_WATCH,15.15,10.5839,2.9197,248427,182304.82,1.3627,3763668.96,275389962.77956206,13.7,held,0.0,,,no,no same-session company catalyst located,NYSE
+STRO,"Sutro Biopharma, Inc.",TECH_WATCH,11.06,-3.3217,-1.7483,337817,309459.16,1.0916,3736256.16,179793262.3479021,11.44,no_move,0.0,,,no,no same-session company catalyst located,NASDAQ
+TTEC,"TTEC Holdings, Inc.",TECH_WATCH,3.75,-10.5012,2.148,970952,779754.64,1.2452,3641070.0,183951845.6921241,4.19,reverse,100.0,,,no,no same-session company catalyst located,NASDAQ
+JILL,"J. Jill, Inc.",TECH_WATCH,17.595,-5.9594,-0.5879,203766,189254.69,1.0767,3585262.63,262182902.33458045,18.71,no_move,0.0,,,no,no same-session company catalyst located,NYSE
+CYH,"Community Health Systems, Inc.",TECH_WATCH,1.235,-14.2361,0.0,2689980,1868010.26,1.44,3322125.34,181924394.625,1.44,no_move,,,,no,no same-session company catalyst located,NYSE
+KREF,KKR Real Estate Finance Trust Inc.,TECH_WATCH,5.1,-4.4944,-0.1873,646309,568808.98,1.1362,3296175.84,294759123.6320225,5.34,no_move,0.0,,,no,no same-session company catalyst located,NYSE
+INDP,"Indaptus Therapeutics, Inc.",TECH_WATCH,4.2,26.506,0.9036,778346,263980.14,2.9485,3269053.05,632842636.3012049,3.32,no_move,0.0,,,no,no same-session company catalyst located,NASDAQ
+WSBF,"Waterstone Financial, Inc.",TECH_WATCH,16.75,-4.1762,0.8581,190618,79548.53,2.3962,3192851.5,302550210.91418767,17.48,no_move,100.0,,,no,no same-session company catalyst located,NASDAQ
+VUZI,Vuzix Corporation,TECH_WATCH,1.36,-2.8571,7.8571,2287640,1407558.44,1.6253,3111190.43,115387564.65714288,1.4,reverse,100.0,,,no,no same-session company catalyst located,NASDAQ
+USAU,U.S. Gold Corp.,TECH_WATCH,9.06,5.4715,-1.7462,342044,298948.02,1.1442,3098918.78,150162894.71420258,8.59,no_move,100.0,,,no,no same-session company catalyst located,NASDAQ
+HMR,Heidmar Maritime Holdings Corp.,TECH_WATCH,1.96,9.4972,0.5587,1554234,485548.62,3.201,3046298.7,114739431.30726255,1.79,no_move,0.0,,,no,no same-session company catalyst located,NASDAQ
+AGCC,Agencia Comercial Spirits Ltd,TECH_WATCH,9.71,-9.8422,-5.1068,309333,139844.59,2.212,3003623.44,574010744.8857939,10.77,held,0.0,,,no,no same-session company catalyst located,NASDAQ
+BSRR,Sierra Bancorp,TECH_WATCH,38.93,-3.7339,-0.5687,76869,56657.1,1.3567,2992510.19,505948804.4945599,40.44,no_move,0.0,,,no,no same-session company catalyst located,NASDAQ
+KPLT,"Katapult Holdings, Inc.",TECH_WATCH,9.84,17.0036,3.3056,303316,278132.91,1.0905,2984629.49,829823717.7217597,8.41,held,0.0,,,no,no same-session company catalyst located,NASDAQ
+CDXS,"Codexis, Inc.",TECH_WATCH,1.22,-13.4752,0.7092,2446228,1445842.65,1.6919,2984398.23,132065025.95744683,1.41,no_move,100.0,,,no,no same-session company catalyst located,NASDAQ
+AVBC,"Avidia Bancorp, Inc.",TECH_WATCH,20.34,-4.147,0.0,146720,137787.7,1.0648,2984284.82,397385908.494345,21.22,no_move,,,,no,no same-session company catalyst located,NYSE
+RPAY,Repay Holdings Corporation,TECH_WATCH,3.62,-12.7711,-1.4458,784013,459554.44,1.706,2838126.97,350091456.4108434,4.15,no_move,0.0,,,no,no same-session company catalyst located,NASDAQ
+LODE,Comstock Inc.,TECH_WATCH,1.255,-6.3433,-8.209,2239277,1414156.02,1.5835,2810292.62,96592013.73880595,1.34,held,22.7,,,no,no same-session company catalyst located,AMEX
+BWMX,"Betterware de Mexico, S.A.P.I. de C.V.",TECH_WATCH,15.09,-0.4617,4.1557,185224,100403.99,1.8448,2795030.19,595434608.7097626,15.16,reverse,100.0,,,no,no same-session company catalyst located,NYSE
+EGHT,8x8 Inc,TECH_WATCH,2.1,4.4776,0.0,1316864,989981.01,1.3302,2765414.27,304197158.8432836,2.01,no_move,,,,no,no same-session company catalyst located,NASDAQ
+ZNTL,"Zentalis Pharmaceuticals, Inc.",TECH_WATCH,1.48,-10.8434,3.7108,1796179,1096569.27,1.638,2658344.95,140028849.98493978,1.66,reverse,100.0,,,no,no same-session company catalyst located,NASDAQ
+NNDM,Nano Dimension Ltd.,TECH_WATCH,1.07,-6.9565,-0.8696,2458312,1936626.51,1.2694,2630393.97,234604440,1.15,no_move,0.0,,,no,no same-session company catalyst located,NASDAQ
+HCKT,"The Hackett Group, Inc.",TECH_WATCH,12.42,-4.2406,1.0023,206275,193691.13,1.065,2561935.52,309310892.0362374,12.97,no_move,100.0,,,no,no same-session company catalyst located,NASDAQ
+PUSA,Powerus Corporation,TECH_WATCH,1.64,1.2346,4.321,1557038,934098.81,1.6669,2553542.3,284446409.8055555,1.62,faded,71.4,,,no,no same-session company catalyst located,NASDAQ
+CD,Chaince Digital Holdings Inc. - American,TECH_WATCH,4.99,29.9479,-1.5625,503758,491695.69,1.0245,2513752.3,517017845.3125,3.84,no_move,100.0,,,no,no same-session company catalyst located,NASDAQ
+VNCE,Vince Holding Corp.,TECH_WATCH,9.41,-6.1815,-1.1964,265078,242671.85,1.0923,2494383.94,117732488.10169493,10.03,no_move,0.0,,,no,no same-session company catalyst located,NASDAQ
+AZ,A2Z Cust2Mate Solutions Corp.,TECH_WATCH,4.95,8.0786,2.6201,502281,348130.83,1.4428,2486290.85,220134591.66157204,4.58,held,0.0,,,no,no same-session company catalyst located,NASDAQ
+LENZ,"LENZ Therapeutics, Inc.",TECH_WATCH,2.69,-11.5132,-0.3289,909894,487442.55,1.8667,2447614.91,83892952.81578948,3.04,no_move,0.0,,,no,no same-session company catalyst located,NASDAQ
+TLX,Telix Pharmaceuticals Limited,TECH_WATCH,8.86,-4.7312,-3.1183,273075,246315.56,1.1086,2419444.41,3121355058.822,9.3,held,0.0,,,no,no same-session company catalyst located,NASDAQ
+NKTX,"Nkarta, Inc.",TECH_WATCH,1.37,-0.7246,-0.7246,1759707,1069676.77,1.6451,2410798.6,93574250.51086958,1.38,no_move,0.0,,,no,no same-session company catalyst located,NASDAQ
+GORO,Goldgroup Mining Inc.,TECH_WATCH,2.9177,-5.2695,0.6494,819654,570305.93,1.4372,2391504.52,471753654.3056818,3.08,no_move,100.0,,,no,no same-session company catalyst located,AMEX
+KNOP,KNOT Offshore Partners LP,TECH_WATCH,10.04,6.019,3.6959,235926,186104.73,1.2677,2368697.03,347257922.7402323,9.47,held,0.0,,,no,no same-session company catalyst located,NYSE
+NGEN,NervGen Pharma Corp.,TECH_WATCH,2.3,3.139,1.7175,1020649,892786.05,1.1432,2347492.65,247732994.09147984,2.23,no_move,0.0,,,no,no same-session company catalyst located,NASDAQ
+ACRE,Ares Commercial Real Estate Corporation,TECH_WATCH,3.43,-4.9861,0.277,676508,451975.91,1.4968,2320422.49,192274383.81440443,3.61,no_move,100.0,,,no,no same-session company catalyst located,NYSE
+BBOT,"BridgeBio Oncology Therapeutics, Inc.",TECH_WATCH,1.46,-6.4103,-0.641,1578829,1342638.98,1.1759,2305090.4,115561819.38461538,1.56,no_move,0.0,,,no,no same-session company catalyst located,NASDAQ
+HWBK,"Hawthorn Bancshares, Inc.",TECH_WATCH,40.28,-2.3988,-0.8844,57189,29798.0,1.9192,2303572.85,289612333.69008964,41.27,no_move,0.0,,,no,no same-session company catalyst located,NASDAQ
+BWAY,BrainsWay Ltd.,TECH_WATCH,9.88,4.2744,1.5303,228566,117624.02,1.9432,2258232.11,390052455.55006,9.475,no_move,0.0,,,no,no same-session company catalyst located,NASDAQ
+ELDN,"Eledon Pharmaceuticals, Inc.",TECH_WATCH,1.69,-9.6257,-1.0695,1302141,956250.21,1.3617,2200618.36,141892312.171123,1.87,no_move,0.0,,,no,no same-session company catalyst located,NASDAQ
+AGPU,Axe Compute Inc.,TECH_WATCH,5.36,-12.8455,-8.1301,410122,250079.86,1.64,2198253.97,72892679.27804877,6.15,held,0.0,,,no,no same-session company catalyst located,NASDAQ
+CRBP,"Corbus Pharmaceuticals Holdings, Inc.",TECH_WATCH,2.89,-3.6667,-1.0,754881,609266.59,1.239,2181606.17,56359488.59999999,3.0,no_move,0.0,,,no,no same-session company catalyst located,NASDAQ
+EVI,"EVI Industries, Inc.",TECH_WATCH,20.595,-3.7167,-0.6545,105766,92869.37,1.1389,2178250.7,301536443.4801309,21.39,no_move,0.0,,,no,no same-session company catalyst located,AMEX
+ATER,"Aterian, Inc.",TECH_WATCH,1.77,22.9167,1.3889,1186532,261713.42,4.5337,2100161.62,463531894.7083334,1.44,no_move,0.0,,,no,no same-session company catalyst located,NASDAQ
+AMRO,Amaero Inc.,TECH_WATCH,6.75,8.1731,3.2051,306915,70030.28,4.3826,2071676.25,198603853.78846157,6.24,held,0.0,,,no,no same-session company catalyst located,NASDAQ
+SSTK,"Shutterstock, Inc.",TECH_WATCH,2.045,-6.1927,0.0,1010635,872923.69,1.1578,2066748.65,76481987.55733944,2.18,no_move,,,,no,no same-session company catalyst located,NYSE
+INSE,"Inspired Entertainment, Inc.",TECH_WATCH,3.36,4.3478,0.0,611773,476809.95,1.2831,2055557.22,89119392.4658385,3.22,no_move,,,,no,no same-session company catalyst located,NASDAQ
+MGNX,"MacroGenics, Inc.",TECH_WATCH,1.88,-12.963,-2.3148,1092823,881206.0,1.2401,2054507.23,120468369.8773148,2.16,held,0.0,,,no,no same-session company catalyst located,NASDAQ
+MBI,MBIA Inc.,TECH_WATCH,4.065,-2.0482,0.9639,505016,386137.51,1.3079,2052890.07,205348903.84939757,4.15,no_move,100.0,,,no,no same-session company catalyst located,NYSE
+MU,"Micron Technology, Inc.",B,678.12,-6.7338,-7.9833,29916161,41152857.36,0.727,20286746951.24,863958199951.8951,727.08,held,15.7,,none,yes,"the AI and semiconductor complex sold off after Nvidia said it cannot file its fiscal Q3 10-Q on time and disclosed material weaknesses in its internal controls, in the first session of the Nasdaq's new 23-hour trading day (Reuters and AP, 2026-12-07)",NASDAQ
+SNDK,Sandisk Corporation,B,90.83,-11.3508,-12.3609,115164085,127117093.48,0.906,10460354051.42,103273611061.454,102.46,held,8.2,AT_GATE,,no,no same-session company catalyst located,NASDAQ
+AMD,"Advanced Micro Devices, Inc.",B,428.69,-4.9763,-5.7155,21678277,38902688.66,0.5572,9293260620.06,700727313249.0596,451.14,held,12.9,,none,yes,"the AI and semiconductor complex sold off after Nvidia said it cannot file its fiscal Q3 10-Q on time and disclosed material weaknesses in its internal controls, in the first session of the Nasdaq's new 23-hour trading day (Reuters and AP, 2026-12-07)",NASDAQ
+AVGO,Broadcom Inc.,B,310.22,-2.1943,-3.3278,19577351,30853964.48,0.6345,6073285851.12,1477789276401.8682,317.18,held,34.1,,none,yes,"the AI and semiconductor complex sold off after Nvidia said it cannot file its fiscal Q3 10-Q on time and disclosed material weaknesses in its internal controls, in the first session of the Nasdaq's new 23-hour trading day (Reuters and AP, 2026-12-07)",NASDAQ
+TSM,Taiwan Semiconductor Manufacturing Company Ltd.,B,340.728,-4.9335,-4.3079,15479805,18215763.15,0.8498,5274402948.91,1771166408633.2031,358.41,held,0.0,AT_GATE,none,yes,"the AI and semiconductor complex sold off after Nvidia said it cannot file its fiscal Q3 10-Q on time and disclosed material weaknesses in its internal controls, in the first session of the Nasdaq's new 23-hour trading day (Reuters and AP, 2026-12-07)",NYSE
+INTC,Intel Corporation,B,55.64,-4.9051,-4.3326,77137656,124632286.37,0.6189,4291939132.76,294955916538.69604,58.51,held,0.0,,none,yes,"the AI and semiconductor complex sold off after Nvidia said it cannot file its fiscal Q3 10-Q on time and disclosed material weaknesses in its internal controls, in the first session of the Nasdaq's new 23-hour trading day (Reuters and AP, 2026-12-07)",NASDAQ
+MRVL,"Marvell Technology, Inc.",B,146.71,-3.4231,-5.4802,22657128,35500201.17,0.6382,3324027401.0,128520183884.268,151.91,held,37.5,,none,yes,"the AI and semiconductor complex sold off after Nvidia said it cannot file its fiscal Q3 10-Q on time and disclosed material weaknesses in its internal controls, in the first session of the Nasdaq's new 23-hour trading day (Reuters and AP, 2026-12-07)",NASDAQ
+CRWD,"CrowdStrike Holdings, Inc.",B,245.47,-8.1703,0.2589,12264375,17040666.05,0.7197,3010536146.22,252980534688.1765,267.31,no_move,100.0,,,no,no same-session company catalyst located,NASDAQ
+BE,Bloom Energy Corporation,B,195.22,-9.4149,-8.5216,13926217,20727953.88,0.6719,2718676099.74,57633832909.73605,215.51,held,0.0,,none,yes,"the AI and semiconductor complex sold off after Nvidia said it cannot file its fiscal Q3 10-Q on time and disclosed material weaknesses in its internal controls, in the first session of the Nasdaq's new 23-hour trading day (Reuters and AP, 2026-12-07)",NYSE
+CRWV,"CoreWeave, Inc.",B,45.23,-5.6529,-3.9216,57909228,62091169.86,0.9326,2619234355.93,25235927325.21727,47.94,held,0.0,AT_GATE,none,yes,"the AI and semiconductor complex sold off after Nvidia said it cannot file its fiscal Q3 10-Q on time and disclosed material weaknesses in its internal controls, in the first session of the Nasdaq's new 23-hour trading day (Reuters and AP, 2026-12-07)",NASDAQ
+DELL,Dell Technologies Inc.,B,334.015,-5.9563,-5.9718,7522283,12893598.88,0.5834,2512555466.43,210854593245.79544,355.17,held,0.3,,none,yes,"the AI and semiconductor complex sold off after Nvidia said it cannot file its fiscal Q3 10-Q on time and disclosed material weaknesses in its internal controls, in the first session of the Nasdaq's new 23-hour trading day (Reuters and AP, 2026-12-07)",NYSE
+NBIS,Nebius Group N.V.,B,93.71,-7.8111,-5.1992,20512544,33085300.9,0.62,1922230479.46,27471316890.423904,101.65,held,0.0,,none,yes,"the AI and semiconductor complex sold off after Nvidia said it cannot file its fiscal Q3 10-Q on time and disclosed material weaknesses in its internal controls, in the first session of the Nasdaq's new 23-hour trading day (Reuters and AP, 2026-12-07)",NASDAQ
+LRCX,Lam Research Corporation,B,190.42,-3.0941,-3.6896,9828661,14756276.21,0.6661,1871573609.62,239016383064.17404,196.5,held,16.1,,none,yes,"the AI and semiconductor complex sold off after Nvidia said it cannot file its fiscal Q3 10-Q on time and disclosed material weaknesses in its internal controls, in the first session of the Nasdaq's new 23-hour trading day (Reuters and AP, 2026-12-07)",NASDAQ
+AMAT,"Applied Materials, Inc.",B,312.06,-2.9664,-3.2898,5948279,9021706.61,0.6593,1856219930.22,247070687000.96,321.6,held,9.8,,none,yes,"the AI and semiconductor complex sold off after Nvidia said it cannot file its fiscal Q3 10-Q on time and disclosed material weaknesses in its internal controls, in the first session of the Nasdaq's new 23-hour trading day (Reuters and AP, 2026-12-07)",NASDAQ
+LITE,Lumentum Holdings Inc.,B,552.29,-4.4266,-6.3561,3360823,4812993.61,0.6983,1856148860.82,50054606893.25416,577.87,held,30.4,,,no,no same-session company catalyst located,NASDAQ
+COHR,Coherent Corp.,B,238.89,-2.2145,-7.104,6999847,9513274.56,0.7358,1672193445.56,47027824419.43237,244.3,faded,68.8,,none,yes,"the AI and semiconductor complex sold off after Nvidia said it cannot file its fiscal Q3 10-Q on time and disclosed material weaknesses in its internal controls, in the first session of the Nasdaq's new 23-hour trading day (Reuters and AP, 2026-12-07)",NYSE
+SKHY,SK hynix Inc.,B,124.67,-5.7814,-4.9577,12409420,24530516.93,0.5059,1547082368.68,667987098587.4026,132.32,held,0.0,,,no,no same-session company catalyst located,NASDAQ
+QCOM,QUALCOMM Incorporated,B,155.93,-3.7291,-1.2965,9410331,14180874.78,0.6636,1467352843.91,166893251257.661,161.97,no_move,0.0,,none,yes,"the AI and semiconductor complex sold off after Nvidia said it cannot file its fiscal Q3 10-Q on time and disclosed material weaknesses in its internal controls, in the first session of the Nasdaq's new 23-hour trading day (Reuters and AP, 2026-12-07)",NASDAQ
+NET,"Cloudflare, Inc.",B,362.3,-5.6535,-2.0859,4045744,4324914.64,0.9355,1465773001.81,128898822299.31223,384.01,held,0.0,AT_GATE,,no,no same-session company catalyst located,NYSE
+STX,Seagate Technology Holdings PLC,B,509.63,-6.1662,-5.6028,2750159,4346525.65,0.6327,1401563544.6,116471272263.88542,543.12,held,0.0,,none,yes,"the AI and semiconductor complex sold off after Nvidia said it cannot file its fiscal Q3 10-Q on time and disclosed material weaknesses in its internal controls, in the first session of the Nasdaq's new 23-hour trading day (Reuters and AP, 2026-12-07)",NASDAQ
+CAT,"Caterpillar, Inc.",B,563.645,-3.887,-3.1444,2295341,3668861.99,0.6256,1293757522.78,257515700258.7169,586.44,held,0.0,,,no,no same-session company catalyst located,NYSE
+IBM,International Business Machines Corporation,B,268.035,-0.9515,3.1078,4516418,6229873.85,0.725,1210558115.17,253318348447.6245,270.61,reverse,100.0,,,no,no same-session company catalyst located,NYSE
+WDC,Western Digital Corporation,B,298.83,-5.3257,-4.9392,3990673,7492218.16,0.5326,1192532759.0,111477219017.92169,315.64,held,0.0,,none,yes,"the AI and semiconductor complex sold off after Nvidia said it cannot file its fiscal Q3 10-Q on time and disclosed material weaknesses in its internal controls, in the first session of the Nasdaq's new 23-hour trading day (Reuters and AP, 2026-12-07)",NASDAQ
+KLAC,KLA Corporation,B,140.18,-3.7556,-2.7738,8469869,14179546.53,0.5973,1187306174.38,183131357975.5026,145.65,held,0.0,,none,yes,"the AI and semiconductor complex sold off after Nvidia said it cannot file its fiscal Q3 10-Q on time and disclosed material weaknesses in its internal controls, in the first session of the Nasdaq's new 23-hour trading day (Reuters and AP, 2026-12-07)",NASDAQ
+SNOW,Snowflake Inc.,B,282.54,-3.6325,-0.9516,4145470,7475046.51,0.5546,1171261129.22,99874149375.63142,293.19,no_move,0.0,,,no,no same-session company catalyst located,NYSE
+ADI,"Analog Devices, Inc.",B,339.26,-3.0935,-2.2037,3354200,7464580.11,0.4493,1137945924.76,163858979706.683,350.09,held,0.0,,,no,no same-session company catalyst located,NASDAQ
+NXPI,NXP Semiconductors N.V.,B,258.26,-3.8496,-0.968,3827769,5890883.76,0.6498,988559659.32,65538816963.1845,268.6,no_move,0.0,,,no,no same-session company catalyst located,NASDAQ
+APH,Amphenol Corporation,B,76.15,-4.0086,-1.6765,12703413,16220443.51,0.7832,967364919.33,187984861814.13617,79.33,no_move,0.0,,,no,no same-session company catalyst located,NYSE
+ACN,Accenture plc,B,248.02,-3.355,1.4379,3751178,4673710.21,0.8026,930367183.59,147003014149.1829,256.63,no_move,100.0,AT_GATE,,no,no same-session company catalyst located,NYSE
+PWR,"Quanta Services, Inc.",B,622.38,-4.9584,-3.0755,1402693,1750571.14,0.8013,873008076.19,93791995391.95326,654.85,held,0.0,AT_GATE,,no,no same-session company catalyst located,NYSE
+MPWR,"Monolithic Power Systems, Inc.",B,1307.28,-2.4229,-3.3395,663977,985435.67,0.6738,868003872.01,63850115172.397156,1339.74,held,27.4,,,no,no same-session company catalyst located,NASDAQ
+DDOG,"Datadog, Inc.",B,174.64,-6.3793,-1.3616,4908693,5345519.87,0.9183,857254142.52,63309914502.57124,186.54,no_move,0.0,AT_GATE,,no,no same-session company catalyst located,NASDAQ
+ANET,"Arista Networks, Inc.",B,191.1,-2.5249,-4.407,4247174,8805622.42,0.4823,811634977.32,240867660585.54553,196.05,held,42.7,,none,yes,"the AI and semiconductor complex sold off after Nvidia said it cannot file its fiscal Q3 10-Q on time and disclosed material weaknesses in its internal controls, in the first session of the Nasdaq's new 23-hour trading day (Reuters and AP, 2026-12-07)",NYSE
+CBRS,Cerebras Systems Inc.,B,98.28,-6.7198,-3.7206,8045623,14428912.96,0.5576,790723818.62,22589439652.452164,105.36,held,0.0,,,no,no same-session company catalyst located,NASDAQ
+DASH,"DoorDash, Inc.",B,180.59,5.3679,0.3851,4340932,5185976.44,0.8371,783928893.98,79012747110.32675,171.39,no_move,0.0,AT_GATE,,no,no same-session company catalyst located,NASDAQ
+ALAB,"Astera Labs, Inc.",B,186.61,-7.3574,-5.3567,4108742,6234131.14,0.6591,766732347.13,32700850941.64571,201.43,held,0.0,,none,yes,"the AI and semiconductor complex sold off after Nvidia said it cannot file its fiscal Q3 10-Q on time and disclosed material weaknesses in its internal controls, in the first session of the Nasdaq's new 23-hour trading day (Reuters and AP, 2026-12-07)",NASDAQ
+IREN,IREN Limited,B,13.27,-8.3563,-3.3011,56864716,90445885.66,0.6287,754594807.35,5620613093.432321,14.48,held,0.0,,,no,no same-session company catalyst located,NASDAQ
+CRDO,Credo Technology Group Holding Ltd,B,94.99,-7.1002,-5.0954,7907588,11171035.31,0.7079,751141767.23,17956172970.164104,102.25,held,0.0,,,no,no same-session company catalyst located,NASDAQ
+ARM,Arm Holdings plc,B,153.85,-4.6719,-4.4922,4863360,6717853.15,0.7239,748227965.68,172687299347,161.39,held,0.0,,none,yes,"the AI and semiconductor complex sold off after Nvidia said it cannot file its fiscal Q3 10-Q on time and disclosed material weaknesses in its internal controls, in the first session of the Nasdaq's new 23-hour trading day (Reuters and AP, 2026-12-07)",NASDAQ
+ETN,"Eaton Corporation, PLC",B,328.17,-4.2622,-3.422,2266226,2930121.14,0.7734,743707416.85,127070579547.71014,342.78,held,0.0,,,no,no same-session company catalyst located,NYSE
+ZS,"Zscaler, Inc.",B,273.85,-7.776,0.4445,2485520,5817164.08,0.4273,680659667.17,44887560688.45828,296.94,no_move,100.0,,,no,no same-session company catalyst located,NASDAQ
+HPE,Hewlett Packard Enterprise Company,B,43.96,-4.8897,-3.9377,15195857,25622653.28,0.5931,668009859.81,57680281522.955,46.22,held,0.0,,none,yes,"the AI and semiconductor complex sold off after Nvidia said it cannot file its fiscal Q3 10-Q on time and disclosed material weaknesses in its internal controls, in the first session of the Nasdaq's new 23-hour trading day (Reuters and AP, 2026-12-07)",NYSE
+TER,"Teradyne, Inc.",B,221.81,-5.8531,-4.1766,2912986,3820509.07,0.7625,646129417.55,34616762389.35452,235.6,held,0.0,,none,yes,"the AI and semiconductor complex sold off after Nvidia said it cannot file its fiscal Q3 10-Q on time and disclosed material weaknesses in its internal controls, in the first session of the Nasdaq's new 23-hour trading day (Reuters and AP, 2026-12-07)",NASDAQ
+SMCI,"Super Micro Computer, Inc.",B,23.08,-5.9111,-4.0766,26764951,37313293.5,0.7173,617735067.04,15167833043.852386,24.53,held,0.0,,none,yes,"the AI and semiconductor complex sold off after Nvidia said it cannot file its fiscal Q3 10-Q on time and disclosed material weaknesses in its internal controls, in the first session of the Nasdaq's new 23-hour trading day (Reuters and AP, 2026-12-07)",NASDAQ
+PDD,PDD Holdings Inc.,B,86.68,3.2642,1.1437,7064119,9799996.46,0.7208,612317837.08,119479902495,83.94,no_move,0.0,,,no,no same-session company catalyst located,NASDAQ
+ON,ON Semiconductor Corporation,B,63.94,-3.6903,-2.7414,9513018,10952019.75,0.8686,608262357.86,24894742577.683384,66.39,held,0.0,AT_GATE,none,yes,"the AI and semiconductor complex sold off after Nvidia said it cannot file its fiscal Q3 10-Q on time and disclosed material weaknesses in its internal controls, in the first session of the Nasdaq's new 23-hour trading day (Reuters and AP, 2026-12-07)",NASDAQ
+CIEN,Ciena Corporation,B,270.22,-2.8021,-5.2192,2222082,2941009.45,0.7556,600451000.75,38164931750.25521,278.01,held,46.3,,,no,no same-session company catalyst located,NYSE
+JCI,Johnson Controls International plc,B,137.02,-5.0385,-3.1534,4230164,4789325.44,0.8832,579617089.35,81873246552.68591,144.29,held,0.0,AT_GATE,,no,no same-session company catalyst located,NYSE
+FIX,"Comfort Systems USA, Inc.",B,1138.25,-3.7966,-3.232,464616,542056.66,0.8571,528849162.0,39570454799.4584,1183.17,held,0.0,AT_GATE,,no,no same-session company catalyst located,NYSE
+AXON,"Axon Enterprise, Inc.",B,380.47,3.6308,-0.0381,1364223,1493739.23,0.9133,519045926.48,31044592791.938774,367.14,no_move,100.0,AT_GATE,,no,no same-session company catalyst located,NASDAQ
+RBRK,"Rubrik, Inc.",B,110.425,-9.9674,-1.3453,4488706,5511607.5,0.8144,495665373.75,23063634740.191437,122.65,no_move,0.0,AT_GATE,,no,no same-session company catalyst located,NYSE
+TT,Trane Technologies plc,B,405.71,-3.9399,-2.6566,1203958,1391187.82,0.8654,488457789.89,88646047107.39877,422.35,held,0.0,AT_GATE,,no,no same-session company catalyst located,NYSE
+WULF,TeraWulf Inc.,B,10.6,-3.8985,-5.485,44369836,49434048.94,0.8976,470320278.53,5190748500.883953,11.03,held,28.9,AT_GATE,none,yes,"the crypto equity complex is lower with bitcoin near a three-year low at about $46,300, hurt by the AI threat to encryption that the federal post-quantum migration order set off (MarketScreener, 2026-12-07)",NASDAQ
+GLW,Corning Incorporated,B,107.08,-5.1802,-5.2333,4192294,9263644.06,0.4526,448910849.2,91808131942.84618,112.93,held,1.0,,,no,no same-session company catalyst located,NYSE
+ENTG,"Entegris, Inc.",B,152.73,-4.1544,-4.3602,2733289,3824291.91,0.7147,417455217.29,23216433353.014496,159.35,held,4.7,,,no,no same-session company catalyst located,NASDAQ
+APLD,Applied Digital Corporation,B,13.18,-9.0407,-4.3478,30784725,31796532.1,0.9682,405742684.89,4008141152.2891655,14.49,held,0.0,AT_GATE,none,yes,"the AI and semiconductor complex sold off after Nvidia said it cannot file its fiscal Q3 10-Q on time and disclosed material weaknesses in its internal controls, in the first session of the Nasdaq's new 23-hour trading day (Reuters and AP, 2026-12-07)",NASDAQ
+STM,STMicroelectronics N.V.,B,40.8,-4.0677,-2.3748,9594072,11552371.96,0.8305,391438130.28,38400450661.20816,42.53,held,0.0,AT_GATE,,no,no same-session company catalyst located,NYSE
+FN,Fabrinet,B,312.61,-3.2557,-4.6483,1141806,1204748.58,0.9478,356939956.93,10957954885.3476,323.13,held,30.0,AT_GATE,,no,no same-session company catalyst located,NYSE
+CMI,Cummins Inc.,B,431.01,-2.9366,-2.0381,784076,1635737.97,0.4793,337944604.42,58948291436.71531,444.05,held,0.0,,,no,no same-session company catalyst located,NYSE
+ROIV,Roivant Sciences Ltd.,B,45.93,-2.6701,-1.2609,7345890,7484786.4,0.9814,337396729.94,33159554362.115704,47.19,no_move,0.0,AT_GATE,,no,no same-session company catalyst located,NASDAQ
+UAL,"United Airlines Holdings, Inc.",B,102.0,-4.6372,-0.6264,3265487,4144458.26,0.7879,333079674.0,33194458383.540398,106.96,no_move,0.0,,,no,no same-session company catalyst located,NASDAQ
+SWKS,"Skyworks Solutions, Inc.",B,78.2,-4.2723,-0.1836,3864308,4189179.56,0.9224,302188873.81,18531205096.234486,81.69,no_move,0.0,AT_GATE,,no,no same-session company catalyst located,NASDAQ
+VMC,Vulcan Materials Company (Holding Company),B,280.91,-3.8473,0.0958,1053628,1134930.74,0.9284,295974645.34,36258581728.67277,292.15,no_move,100.0,AT_GATE,,no,no same-session company catalyst located,NYSE
+CIFR,Cipher Digital Inc.,B,6.8,-2.8571,-5.2857,43460406,49974768.26,0.8696,295530769.09,3055364426.752857,7.0,held,45.9,AT_GATE,none,yes,"the crypto equity complex is lower with bitcoin near a three-year low at about $46,300, hurt by the AI threat to encryption that the federal post-quantum migration order set off (MarketScreener, 2026-12-07)",NASDAQ
+RIVN,"Rivian Automotive, Inc.",B,11.84,-3.818,-2.1527,24762130,28889676.05,0.8571,293183622.98,17411890848.182777,12.31,held,0.0,AT_GATE,,no,no same-session company catalyst located,NASDAQ
+CNC,Centene Corporation,B,62.65,-4.0141,0.5362,4669101,4722357.87,0.9887,292519184.77,31082842352.257088,65.27,no_move,100.0,AT_GATE,,no,no same-session company catalyst located,NYSE
+RIOT,"Riot Platforms, Inc.",B,17.54,-5.8508,-3.6124,16527657,21786383.52,0.7586,289895118.91,6556339404.7785845,18.63,held,0.0,,none,yes,"the crypto equity complex is lower with bitcoin near a three-year low at about $46,300, hurt by the AI threat to encryption that the federal post-quantum migration order set off (MarketScreener, 2026-12-07)",NASDAQ
+KEYS,Keysight Technologies Inc.,B,290.595,-0.3925,-3.4928,981632,1836148.49,0.5346,285257352.24,49323665576.86159,291.74,faded,88.8,,,no,no same-session company catalyst located,NYSE
+AAOI,"Applied Optoelectronics, Inc.",B,35.45,-9.6815,-5.6306,7996220,12378169.51,0.646,283466005.1,3213329464.119937,39.25,held,0.0,,,no,no same-session company catalyst located,NASDAQ
+CARR,Carrier Global Corporation,B,53.85,-3.9079,-1.9986,5206341,7339027.48,0.7094,280361454.91,44062019222.01517,56.04,no_move,0.0,,,no,no same-session company catalyst located,NYSE
+DAL,"Delta Air Lines, Inc.",B,80.6,-3.3341,0.2279,3473076,4631813.22,0.7498,279929920.3,52909309726.747185,83.38,no_move,100.0,,,no,no same-session company catalyst located,NYSE
+FLEX,Flex Ltd.,B,69.55,-5.9881,-3.5956,3949475,5110077.74,0.7729,274685998.3,25705237400.16829,73.98,held,0.0,,,no,no same-session company catalyst located,NASDAQ
+ASTS,"AST SpaceMobile, Inc.",B,26.89,-3.7581,-1.9327,9944298,18744130.4,0.5305,267402167.15,10521257861.871151,27.94,no_move,0.0,,,no,no same-session company catalyst located,NASDAQ
+BURL,"Burlington Stores, Inc.",B,219.11,-3.267,-0.5386,1164148,1888816.03,0.6163,255076468.99,13701118211.577858,226.51,no_move,0.0,,,no,no same-session company catalyst located,NYSE
+ROK,"Rockwell Automation, Inc.",B,391.15,-2.8488,-2.3918,609327,953566.83,0.639,238338252.33,42858566746.26,402.62,held,0.0,,,no,no same-session company catalyst located,NYSE
+MTSI,"MACOM Technology Solutions Holdings, Inc.",B,219.99,-2.8098,-4.3031,1061879,1688256.01,0.629,233602767.04,16857365362.9173,226.35,held,34.7,,,no,no same-session company catalyst located,NASDAQ
+FTAI,FTAI Aviation Ltd.,B,172.93,-3.4666,-3.9299,1319394,1450615.44,0.9095,228162794.76,17666712064.083958,179.14,held,11.8,AT_GATE,,no,no same-session company catalyst located,NASDAQ
+VSXY,Victorias Secret & Co.,B,80.04,5.4268,1.4226,2826160,3144306.59,0.8988,226205848.99,6394619967.077187,75.92,no_move,0.0,AT_GATE,,no,no same-session company catalyst located,NYSE
+KYMR,"Kymera Therapeutics, Inc.",B,165.16,-4.1662,-0.4758,1364132,3164260.07,0.4311,225300046.12,14105062230.574213,172.34,no_move,0.0,,,no,no same-session company catalyst located,NASDAQ
+AXTI,AXT Inc,B,33.72,-8.1199,-7.139,6584825,10456250.94,0.6298,222040307.04,2205642148.2997274,36.7,held,0.0,,none,yes,"the AI and semiconductor complex sold off after Nvidia said it cannot file its fiscal Q3 10-Q on time and disclosed material weaknesses in its internal controls, in the first session of the Nasdaq's new 23-hour trading day (Reuters and AP, 2026-12-07)",NASDAQ
+HUT,Hut 8 Corp.,B,56.6,-4.2787,-4.8199,3916143,6574369.6,0.5957,221653687.82,6729305280.06528,59.13,held,11.2,,none,yes,"the crypto equity complex is lower with bitcoin near a three-year low at about $46,300, hurt by the AI threat to encryption that the federal post-quantum migration order set off (MarketScreener, 2026-12-07)",NASDAQ
+DKS,Dick's Sporting Goods Inc,B,138.855,-2.5852,-0.3648,1573789,3091661.01,0.509,218528464.87,11502504697.735512,142.54,no_move,0.0,,,no,no same-session company catalyst located,NYSE
+JBL,Jabil Inc.,B,236.4,-3.7773,-3.3133,916736,1143510.86,0.8017,216716384.8,24248427954.445778,245.68,held,0.0,AT_GATE,,no,no same-session company catalyst located,NYSE
+NBIX,"Neurocrine Biosciences, Inc.",B,165.43,-5.2846,-0.1303,1296443,2221376.04,0.5836,214470555.99,16756240637.99124,174.66,no_move,0.0,,,no,no same-session company catalyst located,NASDAQ
+ASX,"ASE Technology Holding Co., Ltd.",B,32.15,-5.9116,-5.4287,6544948,13343345.49,0.4905,210420088.19,77256077794.37416,34.17,held,0.0,,,no,no same-session company catalyst located,NYSE
+GNRC,Generac Holdings Inc.,B,214.85,-5.5853,-3.3222,977966,1110611.97,0.8806,210116001.07,12633079680.30058,227.56,held,0.0,AT_GATE,,no,no same-session company catalyst located,NYSE
+ARES,Ares Management Corporation,B,131.93,-4.2251,-0.1452,1536663,1814616.33,0.8468,202731938.34,29624323557.989616,137.75,no_move,0.0,AT_GATE,,no,no same-session company catalyst located,NYSE
+WWD,"Woodward, Inc.",B,354.11,-3.201,-1.5007,559523,970954.99,0.5763,198132681.33,20607875098.70838,365.82,no_move,0.0,,,no,no same-session company catalyst located,NASDAQ
+CRS,Carpenter Technology Corporation,B,288.56,-5.5079,-1.801,682699,1079564.3,0.6324,196999621.77,14336097641.952454,305.38,no_move,0.0,,,no,no same-session company catalyst located,NYSE
+UTHR,United Therapeutics Corporation,B,543.27,-3.8868,-0.95,348030,487884.4,0.7133,189074264.9,23168692454.714687,565.24,no_move,0.0,,,no,no same-session company catalyst located,NASDAQ
+MTZ,"MasTec, Inc.",B,170.04,-6.0864,-3.8993,1072277,1900812.66,0.5641,182329973.88,13680050007.75279,181.06,held,0.0,,,no,no same-session company catalyst located,NYSE
+STRL,"Sterling Infrastructure, Inc.",B,282.42,-6.3377,-3.26,643415,846278.88,0.7603,181713272.94,8570755260.5308275,301.53,held,0.0,,,no,no same-session company catalyst located,NASDAQ
+Q,"Qnity Electronics, Inc.",B,110.43,-4.3648,-4.027,1637225,2298021.92,0.7124,180798757.25,23132739068.417942,115.47,held,0.0,,,no,no same-session company catalyst located,NYSE
+BSP,Bending Spoons S.p.A.,B,42.34,1.9259,-1.3,4216746,5534380.24,0.7619,178537026.28,28203663809.89637,41.54,no_move,100.0,,,no,no same-session company catalyst located,NASDAQ
+BN,Brookfield Corporation Ltd.,B,41.75,-3.5351,-0.6469,4201647,4351785.12,0.9655,175418762.25,73457413152.96077,43.28,no_move,0.0,AT_GATE,,no,no same-session company catalyst located,NYSE
+WCC,"WESCO International, Inc.",B,309.25,-4.2747,-2.5506,561660,742533.28,0.7564,173693355.0,15057470811.395838,323.06,held,0.0,,,no,no same-session company catalyst located,NYSE
+MKSI,MKS Inc.,B,201.57,-3.4719,-3.8358,855249,1519817.51,0.5627,172392547.19,13633302700.008022,208.82,held,9.5,,,no,no same-session company catalyst located,NASDAQ
+TTMI,"TTM Technologies, Inc.",B,60.24,-7.9321,-5.2422,2815426,4053071.46,0.6946,169601266.97,6357305538.737275,65.43,held,0.0,,,no,no same-session company catalyst located,NASDAQ
+SEI,"Solaris Energy Infrastructure, Inc.",B,65.44,-9.9986,-3.7271,2580242,2644623.81,0.9757,168851042.78,5244668321.912253,72.71,held,0.0,AT_GATE,,no,no same-session company catalyst located,NYSE
+TENB,"Tenable Holdings, Inc.",B,54.2,-3.404,1.1228,2999633,3116240.4,0.9626,162580110.89,5675808999.777402,56.11,no_move,100.0,AT_GATE,,no,no same-session company catalyst located,NASDAQ
+M,Macy's Inc,B,19.55,-4.0726,-1.3248,7955423,10912320.57,0.729,155528513.58,5039049180.665604,20.38,no_move,0.0,,,no,no same-session company catalyst located,NYSE
+FPS,"Forgent Power Solutions, Inc.",B,20.32,-7.2146,-5.5708,7638257,8848476.03,0.8632,155209379.91,6192083608.668493,21.9,held,0.0,AT_GATE,,no,no same-session company catalyst located,NYSE
+HEI,Heico Corporation,B,353.56,-3.536,-0.5948,429518,446486.25,0.962,151860383.03,41196102802.83136,366.52,no_move,0.0,AT_GATE,,no,no same-session company catalyst located,NYSE
+VIAV,Viavi Solutions Inc.,B,30.02,-3.0048,-5.1373,5030425,5141528.23,0.9784,151013360.8,7418240906.716478,30.95,held,41.5,AT_GATE,,no,no same-session company catalyst located,NASDAQ
+SMTC,Semtech Corporation,B,101.16,-3.9954,-4.9919,1492431,3575500.43,0.4174,150974325.43,9452092812.527285,105.37,held,20.0,,,no,no same-session company catalyst located,NASDAQ
+BR,"Broadridge Financial Solutions, Inc.",B,186.755,3.3966,1.6997,802907,1111986.19,0.722,149946900.71,21156520065.08554,180.62,no_move,0.0,,,no,no same-session company catalyst located,NYSE
+STLD,"Steel Dynamics, Inc.",B,224.76,-3.4992,0.0859,657182,1092242.53,0.6017,147708222.71,32058665639.66922,232.91,no_move,100.0,,,no,no same-session company catalyst located,NASDAQ
+MP,MP Materials Corp.,B,37.5,-5.4463,-3.2148,3938169,7066145.38,0.5573,147681337.5,6683266351.082956,39.66,held,0.0,,,no,no same-session company catalyst located,NYSE
+NTNX,"Nutanix, Inc.",B,46.07,-4.1606,0.0208,3113702,5218006.28,0.5967,143448250.19,12634577368.502182,48.07,no_move,100.0,,,no,no same-session company catalyst located,NASDAQ
+P,"Everpure, Inc.",B,108.18,-3.763,-5.3687,1324504,3398295.97,0.3898,143284843.12,36055157860.426994,112.41,held,29.9,,,no,no same-session company catalyst located,NYSE
+NXT,Nextpower Inc.,B,71.91,-2.9686,-3.2249,1947004,2915811.61,0.6677,140009064.77,10823369258.08393,74.11,held,7.9,,,no,no same-session company catalyst located,NASDAQ
+CORZ,"Core Scientific, Inc.",B,11.22,-4.1845,-2.4765,12441938,15696166.16,0.7927,139598547.68,3568765655.8582406,11.71,held,0.0,,none,yes,"the AI and semiconductor complex sold off after Nvidia said it cannot file its fiscal Q3 10-Q on time and disclosed material weaknesses in its internal controls, in the first session of the Nasdaq's new 23-hour trading day (Reuters and AP, 2026-12-07)",NASDAQ
+TWST,Twist Bioscience Corporation,B,108.77,-1.19,-4.3423,1250691,1585169.07,0.789,136037655.87,7412728810.82054,110.08,faded,72.6,,,no,no same-session company catalyst located,NASDAQ
+DOCN,"DigitalOcean Holdings, Inc.",B,75.935,-6.114,-4.5129,1773332,2727182.94,0.6502,134657961.09,8980736974.03227,80.88,held,0.0,,,no,no same-session company catalyst located,NYSE
+APG,APi Group Corporation,B,44.75,-5.9676,-0.8615,2898922,3437634.34,0.8433,129726759.5,19252240326.615887,47.59,no_move,0.0,AT_GATE,,no,no same-session company catalyst located,NYSE
+ONDS,Ondas Inc,B,4.07,-6.2212,-2.765,31795381,37987323.81,0.837,129407206.13,2416042468.489631,4.34,held,0.0,AT_GATE,,no,no same-session company catalyst located,NASDAQ
+LUV,Southwest Airlines Company,B,45.47,-3.7264,-0.2117,2818125,3897691.36,0.723,128140147.19,22256247148.102142,47.23,no_move,0.0,,,no,no same-session company catalyst located,NYSE
+SLS,"SELLAS Life Sciences Group, Inc.",B,17.27,-4.4801,-0.4978,7343997,10646168.6,0.6898,126830831.55,3500261785.936948,18.08,no_move,0.0,,,no,no same-session company catalyst located,NASDAQ
+CNH,CNH Industrial N.V.,B,11.92,-4.0258,-1.2077,10634136,14914798.39,0.713,126758901.93,14757015234.643316,12.42,no_move,0.0,,,no,no same-session company catalyst located,NYSE
+COGT,"Cogent Biosciences, Inc.",B,38.47,-3.801,-0.4501,3204836,3641788.79,0.88,123290044.83,6688346777.6744175,39.99,no_move,0.0,AT_GATE,,no,no same-session company catalyst located,NASDAQ
+UMC,United Microelectronics Corporation (NEW),B,13.27,-4.1185,-4.0824,9178153,16793790.1,0.5465,121794094.51,34673025975.328125,13.84,held,0.0,,,no,no same-session company catalyst located,NYSE
+SANM,Sanmina Corporation,B,150.86,-2.0008,-3.6183,791523,838021.65,0.9445,119409160.26,7956728749.967845,153.94,held,44.7,AT_GATE,,no,no same-session company catalyst located,NASDAQ
+TDY,Teledyne Technologies Incorporated,B,649.19,-3.6524,-1.0804,172447,275427.22,0.6261,111950868.35,29938403406.457348,673.8,no_move,0.0,,,no,no same-session company catalyst located,NYSE
+AEO,"American Eagle Outfitters, Inc.",B,20.065,-4.2243,-2.6253,5564153,6752069.62,0.8241,111644732.92,3333033729.75179,20.95,held,0.0,AT_GATE,,no,no same-session company catalyst located,NYSE
+EVR,Evercore Inc.,B,286.32,-3.8162,-0.1982,388602,409475.02,0.949,111264527.49,10894035029.100142,297.68,no_move,0.0,AT_GATE,,no,no same-session company catalyst located,NYSE
+GAP,"Gap, Inc. (The)",B,20.19,-6.0493,-0.698,5482078,9668283.74,0.567,110683157.75,7048647316.521639,21.49,no_move,0.0,,,no,no same-session company catalyst located,NYSE
+KSS,Kohl's Corporation,B,25.22,-5.7549,-0.9342,4371834,5797524.2,0.7541,110257650.48,2785222772.8213754,26.76,no_move,0.0,,,no,no same-session company catalyst located,NYSE
+ABVX,Abivax SA,B,75.62,-4.5925,-2.2584,1430287,2939746.53,0.4865,108158306.87,7065624349.829921,79.26,held,0.0,,,no,no same-session company catalyst located,NASDAQ
+HIMS,"Hims & Hers Health, Inc.",B,14.499,-2.495,-1.7485,7352253,10434901.02,0.7046,106600313.27,3346237170.317754,14.87,no_move,0.0,,,no,no same-session company catalyst located,NYSE
+ZETA,Zeta Global Holdings Corp.,B,33.55,-5.5993,-0.816,3160043,4793462.43,0.6592,106019440.24,8560430217.834834,35.54,no_move,0.0,,,no,no same-session company catalyst located,NYSE
+DVA,DaVita Inc.,B,159.58,-3.5829,1.5044,641899,690078.97,0.9302,102434243.6,10086014909.8994,165.51,no_move,100.0,AT_GATE,,no,no same-session company catalyst located,NYSE
+USAR,"USA Rare Earth, Inc.",B,6.7,-10.7856,-3.7284,14523543,19314176.31,0.752,97307735.33,2525903315.924102,7.51,held,0.0,,,no,no same-session company catalyst located,NASDAQ
+KNX,Knight-Swift Transportation Holdings Inc.,B,61.61,-3.4326,-0.7837,1579028,2337805.74,0.6754,97283916.04,10071826308.62069,63.8,no_move,0.0,,,no,no same-session company catalyst located,NYSE
+ONTO,Onto Innovation Inc.,B,178.176,-5.6421,-4.5014,539265,956101.26,0.564,96084077.88,8752103845.794456,188.83,held,0.0,,,no,no same-session company catalyst located,NYSE
+POWL,"Powell Industries, Inc.",B,162.57,-3.7193,-3.6068,589419,708848.1,0.8315,95821851.15,5886220711.538939,168.85,held,0.0,AT_GATE,,no,no same-session company catalyst located,NASDAQ
+ARWR,"Arrowhead Pharmaceuticals, Inc.",B,49.25,-5.2885,-1.1346,1944689,2203574.75,0.8825,95775933.25,6976510613.039423,52.0,no_move,0.0,AT_GATE,,no,no same-session company catalyst located,NASDAQ
+ELF,"e.l.f. Beauty, Inc.",B,119.735,-3.1662,-0.4772,784338,1413253.55,0.555,93912710.91,7052764253.18981,123.65,no_move,0.0,,,no,no same-session company catalyst located,NYSE
+AMKR,"Amkor Technology, Inc.",B,31.63,-5.0435,-3.7526,2931082,3476785.23,0.843,92710121.2,7830802031.606124,33.31,held,0.0,AT_GATE,,no,no same-session company catalyst located,NASDAQ
+GFS,GlobalFoundries Inc.,B,36.39,-5.701,-3.3687,2447615,3886399.27,0.6298,89068708.36,19916918988.711452,38.59,held,0.0,,,no,no same-session company catalyst located,NASDAQ
+BB,BlackBerry Limited,B,10.235,-4.5243,-1.3993,8697547,13145613.2,0.6616,89019390.56,6014145070.505905,10.72,no_move,0.0,,,no,no same-session company catalyst located,NYSE
+OSCR,"Oscar Health, Inc.",B,24.545,-4.457,-0.8564,3553708,4760598.4,0.7465,87225763.13,6727337396.169717,25.69,no_move,0.0,,,no,no same-session company catalyst located,NYSE
+SMR,NuScale Power Corporation,B,3.25,-8.7079,-2.5281,26668911,29669474.23,0.8989,86673960.75,1401474710.6067414,3.56,held,0.0,AT_GATE,,no,no same-session company catalyst located,NYSE
+DY,"Dycom Industries, Inc.",B,177.5,-5.6754,-3.5232,469653,949204.65,0.4948,83363407.5,5295073298.395154,188.18,held,0.0,,,no,no same-session company catalyst located,NYSE
+PCVX,"Vaxcyte, Inc.",B,49.78,-5.0906,-1.4299,1642514,3491395.69,0.4704,81764344.91,7875424507.716873,52.45,no_move,0.0,,,no,no same-session company catalyst located,NASDAQ
+CLSK,"CleanSpark, Inc.",B,4.73,-4.829,-3.0181,17143120,24313258.05,0.7051,81086957.93,1212672765.8943663,4.97,held,0.0,,,no,no same-session company catalyst located,NASDAQ
+MMED,"MiniMed Group, Inc.",B,18.97,2.7071,0.5414,4229853,5513486.38,0.7672,80240308.51,5355496005.047104,18.47,no_move,0.0,,,no,no same-session company catalyst located,NASDAQ
+ORKA,"Oruka Therapeutics, Inc.",B,99.62,-5.2051,-0.4853,791182,1187707.21,0.6661,78817553.01,6732386050.230803,105.09,no_move,0.0,,,no,no same-session company catalyst located,NASDAQ
+GLXY,Galaxy Digital Inc.,B,9.91,-4.3436,-0.5791,7843100,10470812.76,0.749,77725119.8,3824581497.4864864,10.36,no_move,0.0,,,no,no same-session company catalyst located,NASDAQ
+AUR,"Aurora Innovation, Inc.",B,3.76,-6.0,-2.49,20580181,23852402.95,0.8628,77381480.36,7606985875.6987505,4.0,held,0.0,AT_GATE,,no,no same-session company catalyst located,NASDAQ
+AMBA,"Ambarella, Inc.",B,31.69,-10.6569,-3.4959,2436863,4012323.37,0.6073,77224189.77,1390219965.6701436,35.47,held,0.0,,,no,no same-session company catalyst located,NASDAQ
+CYTK,"Cytokinetics, Incorporated",B,60.23,-3.9853,-1.846,1274030,1912352.93,0.6662,76734826.32,8363772756.417025,62.73,no_move,0.0,,,no,no same-session company catalyst located,NASDAQ
+TKR,Timken Company (The),B,106.07,-3.3267,-1.4947,710403,802035.68,0.8857,75352445.99,7287886848.46974,109.72,no_move,0.0,AT_GATE,,no,no same-session company catalyst located,NYSE
+VICR,Vicor Corporation,B,131.81,-6.3517,-4.4405,568757,907120.98,0.627,74967858.78,6104536742.212435,140.75,held,0.0,,,no,no same-session company catalyst located,NASDAQ
+IESC,"IES Holdings, Inc.",B,183.39,-5.2346,-3.0126,408055,585055.41,0.6975,74833206.2,7349183407.910294,193.52,held,0.0,,,no,no same-session company catalyst located,NASDAQ
+AEIS,"Advanced Energy Industries, Inc.",B,211.2,-4.7103,-3.6997,350902,626243.17,0.5603,74110501.33,8558904883.987885,221.64,held,0.0,,,no,no same-session company catalyst located,NASDAQ
+KVYO,"Klaviyo, Inc. Series A",B,22.67,-4.4266,1.054,3230164,5960354.69,0.5419,73227818.13,6392972613.647767,23.72,no_move,100.0,,,no,no same-session company catalyst located,NYSE
+AEHR,Aehr Test Systems,B,45.89,-10.7719,-6.4554,1570763,2453331.97,0.6403,72082313.11,1509872064.7287574,51.43,held,0.0,,,no,no same-session company catalyst located,NASDAQ
+SIMO,Silicon Motion Technology Corporation,B,147.92,-6.4034,-6.4604,484550,1092768.6,0.4434,71674635.11,5358780582,158.04,held,0.9,,,no,no same-session company catalyst located,NASDAQ
+FDXF,"FedEx Freight Holding Company, Inc.",B,123.86,-3.9547,0.2055,577518,1278594.36,0.4517,71531379.83,18518957953.073822,128.96,no_move,100.0,,,no,no same-session company catalyst located,NYSE
+BOOT,"Boot Barn Holdings, Inc.",B,130.92,-5.813,0.0504,544282,632724.95,0.8602,71257398.44,3883695062.3909354,139.0,no_move,100.0,AT_GATE,,no,no same-session company catalyst located,NYSE
+ALK,"Alaska Air Group, Inc.",B,34.76,-5.6204,-0.543,2037633,2772439.31,0.735,70828119.66,3902063818.5989685,36.83,no_move,0.0,,,no,no same-session company catalyst located,NYSE
+MXL,"MaxLinear, Inc",B,42.6,-8.1897,-5.6035,1658616,2157221.98,0.7689,70657039.07,3866135451.403125,46.4,held,0.0,,,no,no same-session company catalyst located,NASDAQ
+KTOS,"Kratos Defense & Security Solutions, Inc.",B,29.66,-3.9819,-2.2985,2371547,3809877.72,0.6225,70340083.66,5597371454.32114,30.89,held,0.0,,,no,no same-session company catalyst located,NASDAQ
+LECO,"Lincoln Electric Holdings, Inc.",B,261.86,-3.735,-0.7904,266820,334055.42,0.7987,69869481.29,14152298087.747814,272.02,no_move,0.0,,,no,no same-session company catalyst located,NASDAQ
+SPXC,"SPX Technologies, Inc.",B,140.54,-3.7463,-2.0547,493970,508256.14,0.9719,69422540.48,7048601918.464558,146.01,held,0.0,AT_GATE,,no,no same-session company catalyst located,NYSE
+SEZL,Sezzle Inc.,B,159.27,5.5677,0.0597,429159,604513.91,0.7099,68352155.76,5322574732.656592,150.87,no_move,0.0,,,no,no same-session company catalyst located,NASDAQ
+SUPN,"Supernus, Inc.",B,30.31,-3.2557,0.0319,2252933,2511584.09,0.897,68286398.03,6274306140.667411,31.33,no_move,100.0,AT_GATE,,no,no same-session company catalyst located,NASDAQ
+INIO,INNIO N.V.,B,14.3,-3.9624,-4.7011,4759158,5694889.88,0.8357,68055960.31,10563750243.105776,14.89,held,15.7,AT_GATE,,no,no same-session company catalyst located,NASDAQ
+PLUG,"Plug Power, Inc.",B,1.16,-4.918,-2.459,58124101,86550554.52,0.6716,67423955.22,1622691362.4691353,1.22,held,0.0,,,no,no same-session company catalyst located,NASDAQ
+NSIT,"Insight Enterprises, Inc.",B,164.6,-3.4604,-0.5748,407452,583358.39,0.6985,67066601.69,4727940709.623695,170.5,no_move,0.0,,,no,no same-session company catalyst located,NASDAQ
+CRUS,"Cirrus Logic, Inc.",B,105.44,-5.8487,-0.5893,629076,741785.0,0.8481,66329774.98,5269919869.616662,111.99,no_move,0.0,AT_GATE,,no,no same-session company catalyst located,NASDAQ
+DHT,"DHT Holdings, Inc.",B,22.91,4.1364,1.5,2848825,3815023.27,0.7467,65266580.32,3674558878.5590906,22.0,no_move,0.0,,,no,no same-session company catalyst located,NYSE
+MSM,"MSC Industrial Direct Company, Inc.",B,117.555,-3.0794,-0.8657,547878,980083.05,0.559,64405798.46,6560551921.009151,121.29,no_move,0.0,,,no,no same-session company catalyst located,NYSE
+FORM,"FormFactor, Inc.",B,76.47,-4.2089,-5.3439,831503,1457156.19,0.5706,63585035.43,5990782102.863585,79.83,held,21.2,,,no,no same-session company catalyst located,NASDAQ
+ESI,Element Solutions Inc.,B,31.65,-3.1518,-3.213,2005295,3619867.21,0.554,63467585.99,7677171905.950123,32.68,held,1.9,,,no,no same-session company catalyst located,NYSE
+FLR,Fluor Corporation,B,50.44,-3.5564,-1.7017,1257620,1781217.86,0.706,63434351.07,6463691475.369502,52.3,no_move,0.0,,,no,no same-session company catalyst located,NYSE
+ACHR,Archer Aviation Inc.,B,3.175,-6.0651,-1.7752,19953692,25107120.91,0.7947,63352971.15,2988568293.153846,3.38,no_move,0.0,,none,yes,"the quantum complex bid after OpenAI denied the P=BQP claim that had fuelled it - Martin Shkreli, who made the original claim, acknowledged he was mistaken (TradingView/invezz and ntrt gap brief, 09:00 ET)",NYSE
+CX,"Cemex, S.A.B. de C.V. Sponsored",B,9.87,-4.3605,-0.4845,6400444,8454911.95,0.757,63172381.55,15732483277.68,10.32,no_move,0.0,,,no,no same-session company catalyst located,NYSE
+DAVE,Dave Inc.,B,236.11,3.9354,0.0044,266845,329128.72,0.8108,63004773.11,3021594430.902452,227.17,no_move,0.0,AT_GATE,,no,no same-session company catalyst located,NASDAQ
+IDCC,"InterDigital, Inc.",B,254.66,-4.9279,-1.5008,243114,286418.67,0.8488,61911412.13,6547504013.423729,267.86,no_move,0.0,AT_GATE,,no,no same-session company catalyst located,NASDAQ
+SYM,Symbotic Inc.,B,36.95,-5.9796,-2.4682,1668814,2750553.72,0.6067,61662678.57,22329256667.41387,39.3,held,0.0,,,no,no same-session company catalyst located,NASDAQ
+NUAI,"New Era Energy & Digital, Inc.",B,5.73,5.1376,-2.0183,10691438,11689420.14,0.9146,61261939.94,799840274.3816514,5.45,reverse,100.0,AT_GATE,,no,no same-session company catalyst located,NASDAQ
+ENS,EnerSys,B,132.4,-3.4915,-2.9375,457856,603636.91,0.7585,60620131.61,4693711963.22447,137.19,held,0.0,,,no,no same-session company catalyst located,NYSE
+EWTX,"Edgewise Therapeutics, Inc.",B,46.37,-4.115,-1.4475,1304222,1416677.31,0.9206,60476772.75,5048797781.019024,48.36,no_move,0.0,AT_GATE,,no,no same-session company catalyst located,NASDAQ
+JBLU,JetBlue Airways Corporation,B,3.58,-8.4399,-0.7673,16847539,20105760.06,0.8379,60314188.33,1337712292.3836315,3.91,no_move,0.0,AT_GATE,,no,no same-session company catalyst located,NASDAQ
+NVTS,Navitas Semiconductor Corporation,B,7.37,-8.8999,-4.9444,8129823,13232822.07,0.6144,59916794.58,1995703355.118665,8.09,held,0.0,,,no,no same-session company catalyst located,NASDAQ
+ENPH,"Enphase Energy, Inc.",B,21.13,-3.4278,-2.6965,2802357,5180886.01,0.5409,59213801.06,2792492883.8370657,21.88,held,0.0,,,no,no same-session company catalyst located,NASDAQ
+LUNR,"Intuitive Machines, Inc.",B,9.87,-5.7307,-3.0372,5973574,9016425.87,0.6625,58959174.7,2288289864.58787,10.47,held,0.0,,none,yes,"the quantum complex bid after OpenAI denied the P=BQP claim that had fuelled it - Martin Shkreli, who made the original claim, acknowledged he was mistaken (TradingView/invezz and ntrt gap brief, 09:00 ET)",NASDAQ
+MWH,"SOLV Energy, Inc.",B,27.89,-11.6006,-7.1632,2092700,2605404.0,0.8032,58365401.72,5661356118.359429,31.55,held,0.0,AT_GATE,,no,no same-session company catalyst located,NASDAQ
+MFG,"Mizuho Financial Group, Inc. Sponosred",B,9.65,-3.4034,-3.6036,5911814,5963037.84,0.9914,57049002.84,120127588906.24998,9.99,held,5.6,AT_GATE,,no,no same-session company catalyst located,NYSE
+BLDR,"Builders FirstSource, Inc.",B,56.8315,-3.8709,0.4229,1003688,1689153.44,0.5942,57041095.58,6137326535.098527,59.12,no_move,100.0,,,no,no same-session company catalyst located,NYSE
+RDW,Redwire Corporation,B,6.625,-3.4257,-2.1866,8531702,11508227.9,0.7414,56522525.75,1648970336.697245,6.86,held,0.0,,,no,no same-session company catalyst located,NYSE
+PTON,"Peloton Interactive, Inc.",B,5.64,-4.8904,0.3373,10016937,10904707.91,0.9186,56495523.34,2510137794.72344,5.93,no_move,100.0,AT_GATE,,no,no same-session company catalyst located,NASDAQ
+FOUR,"Shift4 Payments, Inc.",B,42.08,-3.7731,1.0748,1333219,1683050.68,0.7921,56101857.96,3177623312.7463984,43.73,no_move,100.0,,,no,no same-session company catalyst located,NYSE
+RAL,Ralliant Corporation,B,73.33,-3.4369,-2.0411,763290,1446852.04,0.5276,55972057.1,8125306587.221491,75.94,held,0.0,,,no,no same-session company catalyst located,NYSE
+AIT,"Applied Industrial Technologies, Inc.",B,291.88,-3.5012,-0.9753,191444,238119.94,0.804,55878675.65,10682092384.99071,302.47,no_move,0.0,AT_GATE,,no,no same-session company catalyst located,NYSE
+LFUS,"Littelfuse, Inc.",B,379.13,-3.0779,-2.6357,144893,219823.54,0.6591,54933283.8,9601271026.350054,391.17,held,0.0,,,no,no same-session company catalyst located,NASDAQ
+FSLY,"Fastly, Inc.",B,18.91,-4.7355,-1.7128,2877858,4656753.73,0.618,54420294.34,3064412000.957683,19.85,no_move,0.0,,,no,no same-session company catalyst located,NASDAQ
+IOVA,"Iovance Biotherapeutics, Inc.",B,6.88,-3.9106,-0.838,7874531,9116572.48,0.8638,54176774.18,3164561167.7262564,7.16,no_move,0.0,AT_GATE,,no,no same-session company catalyst located,NASDAQ
+PL,Planet Labs PBC,B,10.74,-5.0398,-2.2989,5023488,6117806.85,0.8211,53952259.97,3924100642.8103447,11.31,held,0.0,AT_GATE,,no,no same-session company catalyst located,NYSE
+ACMR,"ACM Research, Inc.",B,39.7,-4.6132,-5.0216,1299249,1349292.8,0.9629,51580186.29,2785043719.998078,41.62,held,8.1,AT_GATE,,no,no same-session company catalyst located,NASDAQ
+AGCO,AGCO Corporation,B,102.09,-4.571,-0.8039,501745,729067.96,0.6882,51223145.21,7086767164.956815,106.98,no_move,0.0,,,no,no same-session company catalyst located,NYSE
+RXRX,"Recursion Pharmaceuticals, Inc.",B,3.11,-3.1153,-3.4268,16381926,23544625.97,0.6958,50947788.14,1916856214.9065423,3.21,held,9.1,,,no,no same-session company catalyst located,NASDAQ
+ALSN,"Allison Transmission Holdings, Inc.",B,127.18,-3.7463,-0.946,399552,649237.02,0.6154,50815023.48,10484397064.996216,132.13,no_move,0.0,,,no,no same-session company catalyst located,NYSE
+XNCR,"Xencor, Inc.",B,38.7,-4.5858,-2.5888,1308509,1517858.0,0.8621,50639299.3,2901409639.207224,40.56,held,0.0,AT_GATE,,no,no same-session company catalyst located,NASDAQ
+FCEL,"FuelCell Energy, Inc.",B,9.145,-11.1273,-4.4704,5446841,7238451.06,0.7525,49811363.44,736378115.766764,10.29,held,0.0,,,no,no same-session company catalyst located,NASDAQ
+PENG,"Penguin Solutions, Inc.",B,40.71,-7.0548,-5.1142,1216008,2224215.92,0.5467,49503684.57,2440078705.0779686,43.8,held,0.0,,,no,no same-session company catalyst located,NASDAQ
+LEVI,Levi Strauss & Co,B,23.13,-3.1001,-0.2095,2131459,2511809.34,0.8486,49300644.88,8844729706.931084,23.87,no_move,0.0,AT_GATE,,no,no same-session company catalyst located,NYSE
+BRBR,"BellRing Brands, Inc.",B,17.485,4.2014,1.7878,2790658,4243193.08,0.6577,48794656.83,2018165365.501788,16.78,no_move,0.0,,,no,no same-session company catalyst located,NYSE
+ROAD,"Construction Partners, Inc.",B,72.64,-3.7371,-1.9215,656260,658791.69,0.9962,47670726.0,4184363212.5389614,75.46,no_move,0.0,AT_GATE,,no,no same-session company catalyst located,NASDAQ
+ECO,Okeanis Eco Tankers Corp.,B,84.41,5.2231,2.169,561877,611578.54,0.9187,47428039.63,3221296100.5235596,80.22,held,0.0,AT_GATE,,no,no same-session company catalyst located,NYSE
+PRIM,Primoris Services Corporation,B,64.135,-4.7028,-3.4175,735208,1219063.16,0.6031,47152566.65,3375231885.831352,67.3,held,0.0,,,no,no same-session company catalyst located,NYSE
+OUST,"Ouster, Inc.",B,29.64,-5.8749,-4.7317,1587803,2711531.05,0.5856,47062479.95,2163636088.397587,31.49,held,0.0,,,no,no same-session company catalyst located,NASDAQ
+TEX,Terex Corporation,B,58.885,-4.2053,-1.7407,781766,1851583.76,0.4222,46034289.6,6634410221.81186,61.47,no_move,0.0,,,no,no same-session company catalyst located,NYSE
+TARS,"Tarsus Pharmaceuticals, Inc.",B,80.91,-3.3102,-0.0717,565468,641963.15,0.8808,45752017.95,3968603703.148064,83.68,no_move,0.0,AT_GATE,,no,no same-session company catalyst located,NASDAQ
+LAZ,"Lazard, Inc.",B,37.02,-3.7942,-0.5977,1216120,1453613.26,0.8366,45020762.96,3628155255.966736,38.48,no_move,0.0,AT_GATE,,no,no same-session company catalyst located,NYSE
+KGS,"Kodiak Gas Services, Inc.",B,45.14,-4.2833,-1.7812,994047,1754983.48,0.5664,44871280.97,4542724843.833758,47.16,no_move,0.0,,,no,no same-session company catalyst located,NYSE
+COCO,"The Vita Coco Company, Inc.",B,59.6,-3.6067,1.9489,750663,1296082.19,0.5792,44739513.65,3400720720.507278,61.83,no_move,100.0,,,no,no same-session company catalyst located,NASDAQ
+ALM,Almonty Industries Inc.,B,7.095,-3.4694,-3.898,6206269,6420576.31,0.9666,44033477.25,2020429060.1659863,7.35,held,11.0,AT_GATE,,no,no same-session company catalyst located,NASDAQ
+CENX,Century Aluminum Company,B,29.58,-3.7736,-1.3338,1486937,1546866.69,0.9613,43983596.35,2928716574.5406637,30.74,no_move,0.0,AT_GATE,,no,no same-session company catalyst located,NASDAQ
+CTRI,"Centuri Holdings, Inc.",B,19.705,-9.7756,-2.4725,2214783,4085101.31,0.5422,43642298.85,1991080895.025641,21.84,held,0.0,,,no,no same-session company catalyst located,NYSE
+NCNO,"nCino, Inc.",B,20.32,3.3571,0.2035,2134159,2256408.12,0.9458,43366110.23,2137775763.4328592,19.66,no_move,0.0,AT_GATE,,no,no same-session company catalyst located,NASDAQ
+BKD,Brookdale Senior Living Inc.,B,9.0,-5.5614,-0.3148,4701809,4782457.85,0.9831,42316281.0,2162220361.4826865,9.53,no_move,0.0,AT_GATE,,no,no same-session company catalyst located,NYSE
+QS,QuantumScape Corporation,B,2.92,-8.75,-3.4375,14288230,16371735.75,0.8727,41721632.69,1801031220.984375,3.2,held,0.0,AT_GATE,,no,no same-session company catalyst located,NASDAQ
+OSK,Oshkosh Corporation (Holding Company),B,136.255,-3.5499,-1.3096,304668,545591.42,0.5584,41512539.83,8290974901.893819,141.27,no_move,0.0,,,no,no same-session company catalyst located,NYSE
+UUUU,Energy Fuels Inc,B,5.61,-4.5918,-2.7211,7350654,10331340.22,0.7115,41237169.92,1492305481.9583333,5.88,held,0.0,,,no,no same-session company catalyst located,AMEX
+GT,The Goodyear Tire & Rubber Company,B,3.26,-6.5903,0.2292,12642178,12965386.84,0.9751,41213500.16,945923812.8395417,3.49,no_move,100.0,AT_GATE,,no,no same-session company catalyst located,NASDAQ
+UAA,"Under Armour, Inc.",B,4.685,-2.3958,0.0,8781981,10320801.3,0.8509,41143580.48,1957144805.739583,4.8,no_move,,AT_GATE,,no,no same-session company catalyst located,NYSE
+CELC,Celcuity Inc.,B,71.73,-4.2962,-0.7605,572788,958077.09,0.5979,41086085.16,3505162237.063375,74.95,no_move,0.0,,,no,no same-session company catalyst located,NASDAQ
+MYRG,"MYR Group, Inc.",B,278.91,-5.1714,-3.0362,146936,260798.83,0.5634,40981920.3,4337337134.280667,294.12,held,0.0,,,no,no same-session company catalyst located,NASDAQ
+BZ,KANZHUN LIMITED - American Depository Shares,B,14.31,2.8756,1.9411,2823248,5621378.21,0.5022,40400680.06,6655492599.4436,13.91,no_move,0.0,,,no,no same-session company catalyst located,NASDAQ
+ABSI,Absci Corporation,B,10.85,-2.7778,-4.1667,3700928,4791427.33,0.7724,40155070.21,1842334135.705645,11.16,held,33.3,,,no,no same-session company catalyst located,NASDAQ
+DFTX,"Definium Therapeutics, Inc.",B,34.62,-3.3231,-1.5638,1159606,2218202.77,0.5228,40145558.48,4701143874.96677,35.81,no_move,0.0,,,no,no same-session company catalyst located,NASDAQ
+FLO,"Flowers Foods, Inc.",B,4.405,-2.7594,1.9867,9102768,11651028.03,0.7813,40097694.95,927856325.8830023,4.53,no_move,100.0,,,no,no same-session company catalyst located,NYSE
+CAR,"Avis Budget Group, Inc.",B,138.32,-4.5674,-0.1173,286001,461940.97,0.6191,39559660.41,4914431513.210845,144.94,no_move,0.0,,,no,no same-session company catalyst located,NASDAQ
+SHOO,"Steven Madden, Ltd.",B,33.46,-3.2668,-0.7228,1182290,1497530.93,0.7895,39559422.32,2446736314.4718122,34.59,no_move,0.0,,,no,no same-session company catalyst located,NASDAQ
+CVI,CVR Energy Inc.,B,30.05,-4.8147,0.3484,1313700,1646681.59,0.7978,39476684.0,3320270734.5771303,31.57,no_move,100.0,,,no,no same-session company catalyst located,NYSE
+MIR,"Mirion Technologies, Inc.",B,18.615,-3.1478,-1.1446,2108362,3452525.37,0.6107,39247158.15,4552651378.522373,19.22,no_move,0.0,,,no,no same-session company catalyst located,NYSE
+PLXS,Plexus Corp.,B,194.79,-3.0558,-1.8663,197689,260391.15,0.7592,38507838.98,5161492841.483676,200.93,no_move,0.0,,,no,no same-session company catalyst located,NASDAQ
+OLN,Olin Corporation,B,16.155,-4.634,0.059,2379062,2962247.33,0.8031,38433748.24,1832642162.7007082,16.94,no_move,100.0,AT_GATE,,no,no same-session company catalyst located,NYSE
+SHAZ,"SharonAI Holdings, Inc.",B,21.57,-6.502,-4.4213,1773587,3816587.07,0.4647,38256271.05,833440586.3953186,23.07,held,0.0,,,no,no same-session company catalyst located,NASDAQ
+LEGN,Legend Biotech Corporation,B,18.01,-6.5629,-1.4267,2104964,3289314.29,0.6399,37910402.12,3738752719,19.275,no_move,0.0,,,no,no same-session company catalyst located,NASDAQ
+CRI,"Carter's, Inc.",B,33.15,-5.1502,-2.6609,1119270,1147174.36,0.9757,37103802.21,1212962380.2303288,34.95,held,0.0,AT_GATE,,no,no same-session company catalyst located,NYSE
+BTDR,Bitdeer Technologies Group,B,3.01,-6.5217,-4.0373,12251192,20454720.99,0.5989,36876087.8,814277556.0550932,3.22,held,0.0,,none,yes,"the crypto equity complex is lower with bitcoin near a three-year low at about $46,300, hurt by the AI threat to encryption that the federal post-quantum migration order set off (MarketScreener, 2026-12-07)",NASDAQ
+GRDN,"Guardian Pharmacy Services, Inc.",B,52.09,-5.4628,-0.7441,705207,1329073.32,0.5306,36734232.74,3305173917.398548,55.1,no_move,0.0,,,no,no same-session company catalyst located,NYSE
+GDS,GDS Holdings Limited,B,13.04,3.2462,1.5835,2809073,5307338.32,0.5293,36630311.81,2443515518.4087996,12.63,no_move,0.0,,,no,no same-session company catalyst located,NASDAQ
+ALGM,"Allegro MicroSystems, Inc.",B,29.12,-5.0228,-4.077,1257359,2845783.56,0.4418,36614295.14,5411746867.165035,30.66,held,0.0,,,no,no same-session company catalyst located,NASDAQ
+EQPT,EquipmentShare.com Inc,B,16.99,-4.4969,-2.5857,2106054,2511060.24,0.8387,35781856.98,4339975088.591906,17.79,held,0.0,AT_GATE,,no,no same-session company catalyst located,NASDAQ
+APPN,Appian Corporation,B,53.88,-3.8715,0.0535,663664,802710.8,0.8268,35758217.03,3821190503.399465,56.05,no_move,100.0,AT_GATE,,no,no same-session company catalyst located,NASDAQ
+RLAY,"Relay Therapeutics, Inc.",B,19.24,-3.1706,-1.1575,1847919,3066448.57,0.6026,35553961.14,4213697321.4136887,19.87,no_move,0.0,,,no,no same-session company catalyst located,NASDAQ
+VSH,"Vishay Intertechnology, Inc.",B,23.37,-5.3079,-4.9028,1479188,3058546.96,0.4836,34568624.8,3569416142.915032,24.68,held,0.0,,,no,no same-session company catalyst located,NYSE
+TNDM,"Tandem Diabetes Care, Inc.",B,16.6,6.3421,-0.3203,2077093,2464118.46,0.8429,34479744.59,1159533995.8117747,15.61,no_move,100.0,AT_GATE,,no,no same-session company catalyst located,NASDAQ
+ECG,"Everus Construction Group, Inc.",B,83.67,-5.3507,-3.8009,409751,896200.2,0.4572,34283865.42,4290921387.6135745,88.4,held,0.0,,,no,no same-session company catalyst located,NYSE
+WSC,WillScot Holdings Corporation,B,18.12,-2.3707,0.3233,1870308,3946120.19,0.474,33889982.53,3265789108.8442893,18.56,no_move,100.0,,,no,no same-session company catalyst located,NASDAQ
+STEP,StepStone Group Inc.,B,45.7,-4.4533,-0.4181,740694,922550.51,0.8029,33849716.37,5520053659.090321,47.83,no_move,0.0,AT_GATE,,no,no same-session company catalyst located,NASDAQ
+LBRT,Liberty Energy Inc.,B,13.19,-6.2544,-1.919,2562246,4705888.13,0.5445,33796023.66,2138623532.6478326,14.07,no_move,0.0,,,no,no same-session company catalyst located,NYSE
+PJT,PJT Partners Inc.,B,139.0,-4.5461,0.2266,242895,304735.95,0.7971,33762405.0,3507208191.896717,145.62,no_move,100.0,,,no,no same-session company catalyst located,NYSE
+BBAI,"BigBear.ai, Inc.",B,1.7894,-5.3228,-1.5873,18481541,20168441.76,0.9164,33070869.12,861689813.2857143,1.89,no_move,0.0,AT_GATE,,no,no same-session company catalyst located,NYSE
+PI,"Impinj, Inc.",B,177.43,-3.7276,-1.3945,185877,489164.9,0.38,32980154.75,5465540479.993544,184.3,no_move,0.0,,,no,no same-session company catalyst located,NASDAQ
+FSS,Federal Signal Corporation,B,112.835,-3.2456,-1.2605,287295,347208.25,0.8274,32416931.06,6846962267.510976,116.62,no_move,0.0,AT_GATE,,no,no same-session company catalyst located,NYSE
+FLNC,"Fluence Energy, Inc.",B,5.08,-2.1195,-4.5665,6378694,14145711.18,0.4509,32403765.03,943038905.941233,5.19,faded,53.6,,,no,no same-session company catalyst located,NASDAQ
+SHLS,"Shoals Technologies Group, Inc.",B,7.43,5.0919,-2.4045,4282210,5061051.12,0.8461,31816819.56,1245849794.6371992,7.07,reverse,100.0,AT_GATE,,no,no same-session company catalyst located,NASDAQ
+POET,POET Technologies Inc.,B,3.94,-8.3721,-4.1861,8053384,9612846.83,0.8378,31730333.42,680313284.7500001,4.3,held,0.0,AT_GATE,,no,no same-session company catalyst located,NASDAQ
+TAL,TAL Education Group,B,9.4,3.1833,0.2195,3366722,4695361.95,0.717,31647185.52,5052873349,9.11,no_move,0.0,,,no,no same-session company catalyst located,NYSE
+DPC,DPC Holdings PLC,B,33.03,-5.2224,-2.8407,957882,1687267.01,0.5677,31638841.29,4947149661.555667,34.85,held,0.0,,,no,no same-session company catalyst located,NYSE
+UMAC,"Unusual Machines, Inc.",B,10.635,-8.0812,-0.605,2927879,3285135.55,0.8913,31137993.84,550783175.5151253,11.57,no_move,0.0,AT_GATE,,no,no same-session company catalyst located,AMEX
+NAMS,NewAmsterdam Pharma Company N.V.,B,24.41,-3.5178,-1.3834,1269304,1847769.77,0.6869,30983710.45,2916697519.2537546,25.3,no_move,0.0,,,no,no same-session company catalyst located,NASDAQ
+STNE,StoneCo Ltd.,B,7.535,3.931,0.9655,4078693,5870842.02,0.6947,30732951.13,1824211702.7586205,7.25,no_move,0.0,,,no,no same-session company catalyst located,NASDAQ
+SDGR,"Schrodinger, Inc.",B,24.51,-3.7691,-1.4919,1252666,1636920.54,0.7653,30702843.95,1829645881.707499,25.47,no_move,0.0,,,no,no same-session company catalyst located,NASDAQ
+LMND,"Lemonade, Inc.",B,37.86,-3.1961,-2.8382,809454,1409022.37,0.5745,30645928.93,2939967345.8161592,39.11,held,0.0,,,no,no same-session company catalyst located,NYSE
+DIOD,Diodes Incorporated,B,80.34,-4.5617,-3.5757,376336,541569.08,0.6949,30234832.86,3665621552.7593246,84.18,held,0.0,,,no,no same-session company catalyst located,NASDAQ
+DAN,Dana Incorporated,B,19.68,-4.0468,-1.1702,1528740,1945263.51,0.7859,30085603.67,1931522567.175524,20.51,no_move,0.0,,,no,no same-session company catalyst located,NYSE
+CAMT,Camtek Ltd.,B,95.76,-3.4775,-4.2435,312092,472765.47,0.6601,29885930.59,4465531031.321742,99.21,held,18.1,,,no,no same-session company catalyst located,NASDAQ
+HRI,Herc Holdings Inc.,B,145.64,-4.6047,-2.0174,202949,413723.73,0.4905,29557492.24,4893352070.157726,152.67,held,0.0,,,no,no same-session company catalyst located,NYSE
+WOLF,"Wolfspeed, Inc.",B,18.99,-7.3659,-4.878,1549940,3072093.72,0.5045,29433360.25,1020574043.2737074,20.5,held,0.0,,,no,no same-session company catalyst located,NYSE
+CXW,"CoreCivic, Inc.",B,31.15,-3.5305,0.3716,939658,1347196.04,0.6975,29270346.34,2705659937.362651,32.29,no_move,100.0,,,no,no same-session company catalyst located,NYSE
+BNAI,Brand Engagement Network Inc.,B,14.13,13.4029,0.6822,2022519,10687096.36,0.1892,28578193.7,106823877.50361155,12.46,no_move,0.0,,,no,no same-session company catalyst located,NASDAQ
+MBLY,Mobileye Global Inc.,B,4.23,-7.6419,-1.9651,6721104,8531131.01,0.7878,28430270.05,3634484615.8133187,4.58,no_move,0.0,,,no,no same-session company catalyst located,NASDAQ
+BDC,Belden Inc,B,103.466,-7.7596,-1.7919,272905,428434.79,0.637,28236389.66,4066793552.7282696,112.17,no_move,0.0,,,no,no same-session company catalyst located,NYSE
+AMPX,"Amprius Technologies, Inc.",B,6.635,-9.4816,-3.8199,4234042,5911792.08,0.7162,28092869.64,971513943.9972715,7.33,held,0.0,,,no,no same-session company catalyst located,NYSE
+GIL,"Gildan Activewear, Inc.",B,33.62,-3.3352,0.2013,835369,1360854.43,0.6139,28085104.89,6219120975.713128,34.78,no_move,100.0,,,no,no same-session company catalyst located,NYSE
+BLTE,"Belite Bio, Inc",B,139.22,-2.9217,-0.3208,200360,288687.16,0.694,27894119.44,5824476834,143.41,no_move,0.0,,,no,no same-session company catalyst located,NASDAQ
+NUVB,Nuvation Bio Inc.,B,5.23,-5.7658,-0.5405,5291974,6313842.23,0.8382,27677024.12,1860362757.8513513,5.55,no_move,0.0,AT_GATE,,no,no same-session company catalyst located,NYSE
+FRMI,Fermi Inc.,B,2.165,-8.0679,-2.7601,12730884,22856733.92,0.557,27562363.37,1385127304.8577495,2.355,held,0.0,,,no,no same-session company catalyst located,NASDAQ
+COHU,"Cohu, Inc.",B,42.19,-4.8274,-4.6583,642357,962422.51,0.6674,27101040.95,1981060175.3593502,44.33,held,0.0,,,no,no same-session company catalyst located,NASDAQ
+CSW,"CSW Industrials, Inc.",B,287.04,-5.1202,-1.1073,93949,96182.35,0.9768,26967121.76,4680732627.119955,302.53,no_move,0.0,AT_GATE,,no,no same-session company catalyst located,NYSE
+AVPT,"AvePoint, Inc.",B,18.08,-3.4704,0.4271,1481807,2387506.95,0.6207,26791070.45,3789783406.983449,18.73,no_move,100.0,,,no,no same-session company catalyst located,NASDAQ
+MBX,"MBX Biosciences, Inc.",B,58.07,-4.2855,-0.7582,459919,508823.73,0.9039,26707496.19,2911843306.5778804,60.67,no_move,0.0,AT_GATE,,no,no same-session company catalyst located,NASDAQ
+CRK,"Comstock Resources, Inc.",B,11.77,-6.2151,-1.1952,2259674,2619722.53,0.8626,26596364.01,3448492342.178486,12.55,no_move,0.0,AT_GATE,,no,no same-session company catalyst located,NYSE
+HCC,"Warrior Met Coal, Inc.",B,80.835,-2.7139,-0.6379,322360,515976.74,0.6248,26057970.3,4255055902.71236,83.09,no_move,0.0,,,no,no same-session company catalyst located,NYSE
+KLIC,"Kulicke and Soffa Industries, Inc.",B,58.76,-2.6991,-3.4112,442656,793531.27,0.5578,26010465.82,3099983729.3671136,60.39,held,20.9,,,no,no same-session company catalyst located,NASDAQ
+ARRY,"Array Technologies, Inc.",B,4.2861,3.2795,-3.3735,5928726,7646422.18,0.7754,25411111.98,659501543.8734939,4.15,reverse,100.0,,,no,no same-session company catalyst located,NASDAQ
+NVAX,"Novavax, Inc.",B,8.0,-2.3199,-2.3199,3009856,3736428.87,0.8055,24078848.0,1309346624.4025655,8.19,held,0.0,AT_GATE,,no,no same-session company catalyst located,NASDAQ
+ATEX,Anterix Inc.,B,110.89,-3.6242,-1.295,216951,356095.78,0.6092,24057696.26,2167432220.88858,115.06,no_move,0.0,,,no,no same-session company catalyst located,NASDAQ
+KEEL,Keel Infrastructure Corp.,B,1.35,-4.2553,-5.6738,17804347,27917469.95,0.6377,24035868.87,831053758.6950355,1.41,held,25.0,,,no,no same-session company catalyst located,NASDAQ
+ESAB,ESAB Corporation,B,80.13,-5.3955,-1.8536,292853,571196.66,0.5127,23466310.09,4987155033.292207,84.7,no_move,0.0,,,no,no same-session company catalyst located,NYSE
+HAWK,"HawkEye 360, Inc.",B,17.98,-8.8697,-2.9397,1298497,1505936.35,0.8623,23346975.47,1792677754.4450076,19.73,held,0.0,AT_GATE,,no,no same-session company catalyst located,NYSE
+ULCC,"Frontier Group Holdings, Inc.",B,8.28,-3.0445,0.5855,2817001,3745449.22,0.7521,23324767.53,1902096796.9531617,8.54,no_move,100.0,,,no,no same-session company catalyst located,NASDAQ
+PVLA,"Palvella Therapeutics, Inc.",B,156.94,-4.6884,-0.249,148564,169559.45,0.8762,23315634.52,2295243959.6779428,164.66,no_move,0.0,AT_GATE,,no,no same-session company catalyst located,NASDAQ
+RCUS,"Arcus Biosciences, Inc.",B,19.25,-3.7018,-2.4012,1205752,1781316.48,0.6769,23210726.0,2781178713.4102054,19.99,held,0.0,,,no,no same-session company catalyst located,NYSE
+AROC,"Archrock, Inc.",B,27.31,-4.3768,-1.0154,842726,1880031.39,0.4483,23014846.61,4780151304.688375,28.56,no_move,0.0,,,no,no same-session company catalyst located,NYSE
+BELFB,Bel Fuse Inc.,B,209.07,-5.5008,-3.6295,109914,145477.7,0.7555,22979720.79,2935240921.159103,221.24,held,0.0,,,no,no same-session company catalyst located,NASDAQ
+QXL,Quantum X Labs Inc.,B,4.39,-8.3507,2.0877,5230418,14340459.07,0.3647,22961534.32,96249969.31444678,4.79,reverse,100.0,,,no,no same-session company catalyst located,NASDAQ
+VISN,"Vistance Networks, Inc.",B,4.04,-4.038,-0.9501,5563796,6388907.86,0.8709,22477735.63,821463662.604513,4.21,no_move,0.0,AT_GATE,,no,no same-session company catalyst located,NASDAQ
+NPO,Enpro Inc.,B,264.265,-3.5881,-2.4407,84819,195910.39,0.4329,22414694.28,5597197177.611092,274.1,held,0.0,,,no,no same-session company catalyst located,NYSE
+DGII,Digi International Inc.,B,57.22,-3.4262,-0.7764,391248,396531.82,0.9867,22387211.04,2176375302.6470885,59.25,no_move,0.0,AT_GATE,,no,no same-session company catalyst located,NASDAQ
+DRS,"Leonardo DRS, Inc.",B,34.27,-3.3559,-0.705,644140,900254.29,0.7155,22074678.09,9137104646.638466,35.46,no_move,0.0,,,no,no same-session company catalyst located,NASDAQ
+PLAB,"Photronics, Inc.",B,25.04,-4.8994,-3.0452,878854,1293438.93,0.6795,22006504.96,1482008893.1317892,26.33,held,0.0,,,no,no same-session company catalyst located,NASDAQ
+AYA,Aya Gold & Silver Inc.,B,23.59,1.506,-3.0981,929317,1124034.77,0.8268,21922588.17,3391474951.9490447,23.24,reverse,100.0,AT_GATE,,no,no same-session company catalyst located,NASDAQ
+CSIQ,Canadian Solar Inc.,B,3.505,-11.0406,-2.0305,6206893,6498450.1,0.9551,21755160.68,238657084.2791878,3.94,held,0.0,AT_GATE,,no,no same-session company catalyst located,NASDAQ
+NTLA,"Intellia Therapeutics, Inc.",B,10.82,-2.6103,-2.8803,2006400,5937774.91,0.3379,21709247.39,1507450464.0054007,11.11,held,9.4,,,no,no same-session company catalyst located,NASDAQ
+HE,"Hawaiian Electric Industries, Inc.",B,7.555,-3.8804,-0.7634,2872395,3679856.87,0.7806,21700943.73,1306687318.0750635,7.86,no_move,0.0,,,no,no same-session company catalyst located,NYSE
+KMT,Kennametal Inc.,B,21.8,-4.2179,-0.3735,988621,1893676.57,0.5221,21551937.05,1671693535.4393673,22.76,no_move,0.0,,,no,no same-session company catalyst located,NYSE
+PBH,Prestige Consumer Healthcare Inc.,B,50.16,-4.0551,0.6886,429264,537203.81,0.7991,21531882.17,2364641571.8854246,52.28,no_move,100.0,,,no,no same-session company catalyst located,NYSE
+ATMU,Atmus Filtration Technologies Inc.,B,54.105,-4.7615,-2.2883,395176,593672.2,0.6656,21380997.3,4396413295.846153,56.81,held,0.0,,,no,no same-session company catalyst located,NYSE
+LIF,"Life360, Inc.",B,38.3,-4.0341,-2.4806,557838,722130.4,0.7725,21365194.97,3141039293.1275373,39.91,held,0.0,,,no,no same-session company catalyst located,NASDAQ
+IPGP,IPG Photonics Corporation,B,63.92,-5.7783,-3.0366,332502,532320.75,0.6246,21253527.23,2725196854.5494213,67.84,held,0.0,,,no,no same-session company catalyst located,NASDAQ
+AMBQ,"Ambiq Micro, Inc.",B,42.67,-4.6054,-4.5383,497781,580167.56,0.858,21240314.36,1057934616.0697521,44.73,held,0.0,AT_GATE,,no,no same-session company catalyst located,NYSE
+LPG,Dorian LPG Ltd.,B,48.511,4.5045,0.9694,437084,481545.41,0.9077,21203382.62,2070400184.3582509,46.42,no_move,0.0,AT_GATE,,no,no same-session company catalyst located,NYSE
+CSQR,"Csquare, Inc.",B,15.745,-5.9438,-1.7324,1337596,1541767.28,0.8676,21060448.87,2622818925.8745522,16.74,no_move,0.0,AT_GATE,,no,no same-session company catalyst located,NYSE
+QURE,uniQure N.V.,B,22.47,-2.7694,0.0649,925398,1373625.85,0.6737,20793692.42,1568305009.6443098,23.11,no_move,100.0,,,no,no same-session company catalyst located,NASDAQ
+EOSE,"Eos Energy Enterprises, Inc.",B,1.58,-6.5089,-4.142,12995173,21010783.8,0.6185,20532373.9,580686981.2662723,1.69,held,0.0,,,no,no same-session company catalyst located,NASDAQ
+EROC,"ERock, Inc.",B,7.175,-1.4423,-3.8462,2845404,3959342.29,0.7187,20415774.24,1554449609.232143,7.28,faded,62.5,,,no,no same-session company catalyst located,NYSE
+ICHR,Ichor Holdings,B,26.22,-3.3542,-5.4184,777148,1746335.57,0.445,20376820.03,982996118.8883156,27.13,held,38.1,,,no,no same-session company catalyst located,NASDAQ
+GPCR,Structure Therapeutics Inc.,B,18.76,-6.2937,-1.2488,1067003,1253605.79,0.8511,20016976.52,1428680619,20.02,no_move,0.0,AT_GATE,,no,no same-session company catalyst located,NASDAQ
+AESI,Atlas Energy Solutions Inc.,B,5.965,-4.407,-3.6859,3309320,4621762.56,0.716,19740094.3,738394732.889423,6.24,held,0.0,,,no,no same-session company catalyst located,NYSE
+LBTYK,Liberty Global Ltd.,B,10.79,3.0563,1.9102,1818912,2103965.98,0.8645,19626060.41,3642865028.793219,10.47,no_move,0.0,AT_GATE,,no,no same-session company catalyst located,NASDAQ
+SMPL,The Simply Good Foods Company,B,13.22,3.2006,0.9368,1474871,1673982.56,0.8811,19497795.01,1150842950.8256752,12.81,no_move,0.0,AT_GATE,,no,no same-session company catalyst located,NASDAQ
+CC,Chemours Company (The),B,11.715,-4.1326,-0.491,1649609,2891853.93,0.5704,19325169.69,1758995493.8481996,12.22,no_move,0.0,,,no,no same-session company catalyst located,NYSE
+CLDX,"Celldex Therapeutics, Inc.",B,28.88,-3.8295,-1.5651,667917,1032525.87,0.6469,19289442.4,2266417515.2785544,30.03,no_move,0.0,,,no,no same-session company catalyst located,NASDAQ
+TRVI,"Trevi Therapeutics, Inc.",B,14.61,-4.0709,-1.0506,1305142,2148471.83,0.6075,19068124.17,2092059168.0203547,15.23,no_move,0.0,,,no,no same-session company catalyst located,NASDAQ
+KN,Knowles Corporation,B,32.11,-2.9029,-2.2679,592248,601848.03,0.984,19017083.64,2715731162.591775,33.07,held,0.0,AT_GATE,,no,no same-session company catalyst located,NYSE
+IMNM,"Immunome, Inc.",B,18.97,-3.8032,-1.2931,1000864,1061968.27,0.9425,18986389.39,2237482222.8017244,19.72,no_move,0.0,AT_GATE,,no,no same-session company catalyst located,NASDAQ
+TGB,Trekor Metals Limited,B,6.27,-0.318,-3.1796,3027236,4827134.65,0.6271,18980769.66,2290514098.207358,6.29,faded,90.0,,,no,no same-session company catalyst located,AMEX
+ARCB,ArcBest Corporation,B,132.49,-3.7486,-0.85,141704,225977.04,0.6271,18774363.74,2940769612.0710497,137.65,no_move,0.0,,,no,no same-session company catalyst located,NASDAQ
+POWI,"Power Integrations, Inc.",B,41.07,-4.3994,-2.4441,456302,781159.13,0.5841,18740323.0,2293398795.117318,42.96,held,0.0,,,no,no same-session company catalyst located,NASDAQ
+PGEN,"Precigen, Inc.",B,4.44,-4.3103,-1.7241,4198160,4868298.16,0.8623,18639830.64,1563277768.844828,4.64,no_move,0.0,AT_GATE,,no,no same-session company catalyst located,NASDAQ
+MAZE,"Maze Therapeutics, Inc.",B,34.55,-3.3025,0.3918,534168,598363.25,0.8927,18455503.99,1882747440.3336136,35.73,no_move,100.0,AT_GATE,,no,no same-session company catalyst located,NASDAQ
+RHLD,Resolute Holdings Management,B,159.58,-5.7469,-0.3485,114197,133527.03,0.8552,18223557.47,1269276696.39974,169.31,no_move,0.0,AT_GATE,,no,no same-session company catalyst located,NYSE
+PUMP,ProPetro Holding Corp.,B,6.42,-5.4492,-1.9146,2806091,4703754.72,0.5966,18015104.43,785090317.215022,6.79,no_move,0.0,,,no,no same-session company catalyst located,NYSE
+BETA,"Beta Technologies, Inc.",B,17.43,-4.5977,-2.0252,1030603,2124372.07,0.4851,17963410.6,4060162347.1921186,18.27,held,0.0,,,no,no same-session company catalyst located,NYSE
+MTRN,Materion Corporation,B,198.19,-5.3805,-3.9817,89809,167659.66,0.5357,17799245.93,4121829785.315764,209.46,held,0.0,,,no,no same-session company catalyst located,NYSE
+NVCR,NovoCure Limited,B,12.15,3.5806,-1.6198,1431664,1509730.16,0.9483,17394717.05,1419359725.6283038,11.73,no_move,100.0,AT_GATE,,no,no same-session company catalyst located,NASDAQ
+PRME,"Prime Medicine, Inc.",B,4.58,-5.176,-1.0352,3791554,4576044.42,0.8286,17365317.03,831380794.215321,4.83,no_move,0.0,AT_GATE,,no,no same-session company catalyst located,NASDAQ
+NLST,"Netlist, Inc.",B,4.875,-13.7168,-3.3628,3483268,,,16980931.5,1887822393.4716814,5.65,held,0.0,,,no,no same-session company catalyst located,NASDAQ
+GNL,"Global Net Lease, Inc.",B,6.125,-3.0854,-0.3165,2687993,2824926.9,0.9515,16463957.12,1364894547.4090188,6.32,no_move,0.0,AT_GATE,,no,no same-session company catalyst located,NYSE
+ELRY,"Elroy Air, Inc.",B,6.95,78.2051,-1.2821,2346292,,,16306728.95,208982230.34871793,3.9,no_move,100.0,,none,yes,"Elroy Air led the market's gainers intraday at +183.33% to $11.05 at 13:39 ET and gave most of it back into the bell to close +78.21% on 2.35m shares; no company release was located on the tape (Barron's and MetaCap movers, 2026-12-07)",NASDAQ
+BLMN,"Bloomin' Brands, Inc.",B,11.0,-3.6778,0.4378,1481120,2463394.33,0.6013,16292320.0,944133882.543783,11.42,no_move,100.0,,,no,no same-session company catalyst located,NASDAQ
+AMN,AMN Healthcare Services Inc,B,34.575,-4.2509,0.1939,470533,690604.53,0.6813,16268678.83,1344302735.5114927,36.11,no_move,100.0,,,no,no same-session company catalyst located,NYSE
+AIR,AAR Corp.,B,107.82,-3.8609,-1.5961,150454,291245.38,0.5166,16221950.23,4336754352.889032,112.15,no_move,0.0,,,no,no same-session company catalyst located,NYSE
+FSK,FS KKR Capital Corp.,B,11.115,-3.2637,-0.087,1455915,2705308.3,0.5382,16182494.89,3031290627.900783,11.49,no_move,0.0,,,no,no same-session company catalyst located,NYSE
+NN,NextNav Inc.,B,10.06,-4.825,-0.473,1587216,3224171.45,0.4923,15967393.63,1715960792.767266,10.57,no_move,0.0,,,no,no same-session company catalyst located,NASDAQ
+HLIO,"Helios Technologies, Inc.",B,46.21,-3.5282,-1.858,345510,451621.85,0.765,15966016.78,1507143082.7503133,47.9,no_move,0.0,,,no,no same-session company catalyst located,NYSE
+IVR,INVESCO MORTGAGE CAPITAL INC,B,5.39,-4.0925,-0.1779,2917782,6257400.39,0.4663,15726844.59,589181699.8465836,5.62,no_move,0.0,,,no,no same-session company catalyst located,NYSE
+ASPI,ASP Isotopes Inc.,B,2.48,5.9829,-6.3248,6309882,8313661.74,0.759,15648507.48,382573541.17735046,2.34,reverse,100.0,,,no,no same-session company catalyst located,NASDAQ
+FUN,Six Flags Entertainment Corporation,B,11.26,-6.9421,2.1488,1387192,2369768.15,0.5854,15619782.24,1171447499.5619833,12.1,reverse,100.0,,,no,no same-session company catalyst located,NYSE
+APAM,Artisan Partners Asset Management Inc.,B,34.91,-4.0143,-0.4399,443377,730598.79,0.6069,15478291.0,2832716659.282376,36.37,no_move,0.0,,,no,no same-session company catalyst located,NYSE
+ADTN,"ADTRAN Holdings, Inc.",B,5.54,4.3315,7.1563,2785375,2887997.94,0.9645,15430977.39,449042000.16007537,5.31,held,39.5,AT_GATE,,no,no same-session company catalyst located,NASDAQ
+CMBT,CMB.TECH NV,B,19.545,3.4674,1.5352,784334,1005822.91,0.7798,15329808.09,5665564820.110081,18.89,no_move,0.0,,,no,no same-session company catalyst located,NYSE
+SIBN,"SI-BONE, Inc.",B,24.69,-4.1165,0.0777,614137,708270.59,0.8671,15163042.86,1113390980.2112622,25.75,no_move,100.0,AT_GATE,,no,no same-session company catalyst located,NASDAQ
+NAVI,"Navient Holdings, Inc.",B,5.32,-7.1553,-0.8726,2798138,2835163.2,0.9869,14886094.64,495995360.7225131,5.73,no_move,0.0,AT_GATE,,no,no same-session company catalyst located,NASDAQ
+SVRA,"Savara, Inc.",B,4.15,-7.1588,-1.3423,3570790,5827735.01,0.6127,14818778.84,913381329.8255033,4.47,no_move,0.0,,,no,no same-session company catalyst located,NASDAQ
+ESQ,"Esquire Financial Holdings, Inc.",B,125.41,-4.2416,-0.2482,117761,133882.67,0.8796,14768407.44,1526901433.4962778,130.965,no_move,0.0,AT_GATE,,no,no same-session company catalyst located,NASDAQ
+TE,T1 Energy Inc.,B,1.25,-8.0882,-3.6765,11713416,21986455.09,0.5328,14641770.0,378727874.3170588,1.36,held,0.0,,,no,no same-session company catalyst located,NYSE
+AMSC,American Superconductor Corporation,B,23.6,-6.5717,-4.9881,617570,914313.12,0.6754,14574652.24,1138209347.6828978,25.26,held,0.0,,,no,no same-session company catalyst located,NASDAQ
+HUN,Huntsman Corporation,B,8.855,-4.8872,0.4296,1628809,2666217.24,0.6109,14423102.95,1545572370.5230932,9.31,no_move,100.0,,,no,no same-session company catalyst located,NYSE
+VECO,Veeco Instruments Inc.,B,38.56,-2.6017,-3.7383,370716,645702.41,0.5741,14294809.47,2351144699.912478,39.59,held,30.4,,,no,no same-session company catalyst located,NASDAQ
+ADEA,Adeia Inc.,B,15.11,-3.265,-1.3828,937649,1585006.03,0.5916,14167876.07,1665446488.9014084,15.62,no_move,0.0,,,no,no same-session company catalyst located,NASDAQ
+BELFA,Bel Fuse Inc.,B,169.76,-5.0825,-3.9754,83063,125109.53,0.6639,14100774.42,2922942500.798211,178.85,held,0.0,,,no,no same-session company catalyst located,NASDAQ
+ARDX,"Ardelyx, Inc.",B,3.2,-6.9767,-1.4535,4405501,5908093.52,0.7457,14097603.41,806905877.1017442,3.44,no_move,0.0,,,no,no same-session company catalyst located,NASDAQ
+LASR,"nLIGHT, Inc.",B,38.08,-4.5614,-3.5088,368970,771262.35,0.4784,14050378.28,2217554625.3473682,39.9,held,0.0,,,no,no same-session company catalyst located,NASDAQ
+DNOW,DNOW Inc.,B,13.375,-4.3276,-1.3591,1044823,1795511.28,0.5819,13974507.62,2403944786.4903436,13.98,no_move,0.0,,,no,no same-session company catalyst located,NYSE
+BW,"Babcock & Wilcox Enterprises, Inc.",B,4.045,-9.7098,-3.7946,3449170,4832884.18,0.7137,13951892.91,583965689.1037946,4.48,held,0.0,,,no,no same-session company catalyst located,NYSE
+WYFI,"WhiteFiber, Inc.",B,10.01,-0.1994,-3.8883,1374495,2250109.22,0.6109,13758695.26,459670652.8863411,10.03,faded,94.9,,,no,no same-session company catalyst located,NASDAQ
+AEVA,"Aeva Technologies, Inc.",B,9.99,-7.671,-3.9741,1375260,1737144.81,0.7917,13738847.09,693370986.1146026,10.82,held,0.0,,,no,no same-session company catalyst located,NASDAQ
+LPTH,"LightPath Technologies, Inc.",B,5.96,-9.4225,-4.883,2297206,2512867.73,0.9142,13691347.85,419827236.52279633,6.58,held,0.0,AT_GATE,,no,no same-session company catalyst located,NASDAQ
+FEIM,"Frequency Electronics, Inc.",B,58.89,-4.1504,-2.2949,231436,257922.0,0.8973,13629265.9,663996579.1064453,61.44,held,0.0,AT_GATE,,no,no same-session company catalyst located,NASDAQ
+OMER,Omeros Corporation,B,13.87,-6.9752,-0.8719,968042,1334681.13,0.7253,13426742.43,1020895529.3440644,14.91,no_move,0.0,,,no,no same-session company catalyst located,NASDAQ
+NUTX,Nutex Health Inc.,B,165.9,-4.3804,-1.2968,79301,108240.41,0.7326,13156035.42,1145375265.8766282,173.5,no_move,0.0,,,no,no same-session company catalyst located,NASDAQ
+MLYS,"Mineralys Therapeutics, Inc.",B,14.27,-3.1886,-0.4749,919471,1251062.6,0.735,13120851.59,1257067884.2679784,14.74,no_move,0.0,,,no,no same-session company catalyst located,NASDAQ
+PAYS,"Paysign, Inc.",B,13.29,5.1424,1.5688,979952,1115326.77,0.8786,13023562.04,749908709.5379747,12.64,no_move,0.0,AT_GATE,,no,no same-session company catalyst located,NASDAQ
+TH,Target Hospitality Corp.,B,12.39,-2.7472,-3.4144,1048112,1367933.5,0.7662,12986108.04,1206024374.1887755,12.74,held,19.5,,,no,no same-session company catalyst located,NASDAQ
+BFLY,"Butterfly Network, Inc.",B,5.93,-3.2626,-3.752,2175395,3763708.63,0.578,12900091.98,1582037408.6794455,6.13,held,13.0,,,no,no same-session company catalyst located,NYSE
+MBC,"MasterBrand, Inc.",B,6.465,-4.9265,1.0294,1992960,2539445.94,0.7848,12884486.7,1306771366.129412,6.8,no_move,100.0,,,no,no same-session company catalyst located,NYSE
+YSWY,"Yesway, Inc.",B,24.41,4.3162,0.7692,526352,789988.47,0.6663,12848252.24,1534684362.6064103,23.4,no_move,0.0,,,no,no same-session company catalyst located,NASDAQ
+UTG,Reaves Utility Income Fund,B,31.73,-3.0553,-1.0082,401531,414602.51,0.9685,12740578.45,3014734116,32.73,no_move,0.0,AT_GATE,,no,no same-session company catalyst located,AMEX
+ASM,Avino Silver & Gold Mines Ltd.,B,4.18,0.2398,-3.5971,3039831,4957756.35,0.6131,12706493.06,703726505.6275339,4.17,reverse,100.0,,,no,no same-session company catalyst located,AMEX
+BOBS,"Bob's Discount Furniture, Inc.",B,19.85,-4.7962,1.199,629627,725073.62,0.8684,12498096.19,2597467143.6654673,20.85,no_move,100.0,AT_GATE,,no,no same-session company catalyst located,NYSE
+SHOE,"Shoe Station Group, Inc.",B,10.07,-3.0799,0.0,1236396,1293252.56,0.956,12450507.34,271974077.885948,10.39,no_move,,AT_GATE,,no,no same-session company catalyst located,NASDAQ
+PDFS,"PDF Solutions, Inc.",B,33.86,-3.0633,-4.552,362706,485959.47,0.7464,12281225.38,1423028192.3870597,34.93,held,32.7,,,no,no same-session company catalyst located,NASDAQ
+MNKD,MannKind Corporation,B,4.12,-4.6296,1.5972,2937018,3521605.67,0.834,12100513.82,1317116412.3541665,4.32,no_move,100.0,AT_GATE,,no,no same-session company catalyst located,NASDAQ
+PRKS,United Parks & Resorts Inc.,B,36.765,-3.5799,0.7081,327123,441936.66,0.7402,12026676.9,1671862331.7631786,38.13,no_move,100.0,,,no,no same-session company catalyst located,NYSE
+ANRO,"Alto Neuroscience, Inc.",B,31.68,-3.2376,-1.3439,379250,762255.15,0.4975,12014640.12,1263284117.5404704,32.74,no_move,0.0,,,no,no same-session company catalyst located,NYSE
+CRCT,"Cricut, Inc.",B,9.88,6.0086,1.9313,1199694,1245881.52,0.9629,11852976.86,2038251186.9028971,9.32,no_move,0.0,AT_GATE,,no,no same-session company catalyst located,NASDAQ
+TLS,Telos Corporation,B,9.43,-5.7,0.4,1247110,1279961.64,0.9743,11760247.68,694886534.3699999,10.0,no_move,100.0,AT_GATE,,no,no same-session company catalyst located,NASDAQ
+FUBO,FuboTV Inc.,B,6.375,11.6462,1.2259,1842516,2070572.13,0.8899,11746039.5,696996146.0385288,5.71,no_move,0.0,AT_GATE,,no,no same-session company catalyst located,NYSE
+AGXI,"Ace Green Holdings, Inc.",B,130.69,483.9589,-12.6899,88562,,,11574168.0,208789790,22.38,reverse,100.0,,none,yes,"Ace Green Holdings traded up 484% on 88,562 shares - the MCP bridge's settled print, with the bridge's prior close of $22.38 used because Yahoo's prior bar reads $21.20 on this name - and no company release was located on the tape; on this volume the move is a thin-tape squeeze, not an issuer event (bridge quote and Morningstar movers table, 2026-12-07)",NASDAQ
+BLZE,"Backblaze, Inc.",B,8.79,-7.765,-2.5184,1309928,1789400.78,0.732,11514267.07,561449830.6781741,9.53,held,0.0,,,no,no same-session company catalyst located,NASDAQ
+METC,"Ramaco Resources, Inc.",B,5.66,-11.2853,-2.3511,2030430,2379720.81,0.8532,11492233.49,328520666.79545456,6.38,held,0.0,AT_GATE,,no,no same-session company catalyst located,NASDAQ
+WIT,Wipro Limited,B,2.22,0.9091,3.1818,5174203,6126306.65,0.8446,11486730.81,20740970318.553345,2.2,faded,71.4,AT_GATE,,no,no same-session company catalyst located,NYSE
+PLPC,Preformed Line Products Company,B,266.98,-4.1915,-3.4666,43016,65067.1,0.6611,11484412.15,1297507329.3661451,278.66,held,0.0,,,no,no same-session company catalyst located,NASDAQ
+FG,"F&G Annuities & Life, Inc.",B,20.5,-5.3555,0.0,560156,570835.34,0.9813,11483198.0,2717747139.3010154,21.66,no_move,,AT_GATE,,no,no same-session company catalyst located,NYSE
+RDVT,"Red Violet, Inc.",B,70.07,-4.9125,-0.8549,163507,190239.34,0.8595,11456935.44,1128715921.843398,73.69,no_move,0.0,AT_GATE,,no,no same-session company catalyst located,NASDAQ
+AVLN,Avalyn Pharma Inc.,B,33.51,-3.8175,-0.0574,341493,362636.22,0.9417,11443429.86,1471880531.8966703,34.84,no_move,0.0,AT_GATE,,no,no same-session company catalyst located,NASDAQ
+IVA,Inventiva S.A. - American Depository Shares,B,3.36,-4.0,-1.4286,3402662,3444187.97,0.9879,11432943.96,850236852.7682401,3.5,no_move,0.0,AT_GATE,,no,no same-session company catalyst located,NASDAQ
+KURA,"Kura Oncology, Inc.",B,7.87,-4.8368,-1.8138,1449295,1469766.61,0.9861,11405951.48,718950809.52237,8.27,no_move,0.0,AT_GATE,,no,no same-session company catalyst located,NASDAQ
+NKTR,Nektar Therapeutics,B,31.26,-4.3159,-1.8365,359884,663193.32,0.5427,11249973.92,1067840212.8582797,32.67,no_move,0.0,,,no,no same-session company catalyst located,NASDAQ
+BKSY,BlackSky Technology Inc.,B,15.04,-6.4677,-3.4204,738091,1101143.85,0.6703,11100888.61,618910686.7941543,16.08,held,0.0,,,no,no same-session company catalyst located,NYSE
+CYRX,"CryoPort, Inc.",B,19.6,-2.7295,-4.0198,562957,776218.15,0.7253,11033957.41,987137314.6079404,20.15,held,32.1,,,no,no same-session company catalyst located,NASDAQ
+AVEX,AEVEX Corp.,B,15.18,-5.7728,-1.9863,722349,1154420.49,0.6257,10965258.04,1934494646.3563006,16.11,no_move,0.0,,,no,no same-session company catalyst located,NYSE
+DNA,"Ginkgo Bioworks Holdings, Inc.",B,6.99,-3.8514,0.5502,1522046,1835569.3,0.8292,10639101.19,448913225.017194,7.27,no_move,100.0,AT_GATE,,no,no same-session company catalyst located,NYSE
+ALNT,Allient Inc.,B,76.72,-5.8766,-0.3803,138297,150314.06,0.9201,10610146.01,1298477883.9842966,81.51,no_move,0.0,AT_GATE,,no,no same-session company catalyst located,NASDAQ
+SBGI,"Sinclair, Inc.",B,16.73,4.3668,1.4972,633182,721730.84,0.8773,10593134.57,1209920437.5679975,16.03,no_move,0.0,AT_GATE,,no,no same-session company catalyst located,NASDAQ
+WTTR,"Select Water Solutions, Inc.",B,16.11,-3.8783,-1.0143,656137,1400513.15,0.4685,10570367.47,2201988485.713604,16.76,no_move,0.0,,,no,no same-session company catalyst located,NYSE
+KRSA,"Korsana Biosciences, Inc.",B,43.72,-3.0384,-0.1996,241301,362550.49,0.6656,10549680.01,1909553741.3672254,45.09,no_move,0.0,,,no,no same-session company catalyst located,NASDAQ
+TMC,TMC the metals company Inc.,B,2.13,-7.3913,-3.0435,4898915,6932762.76,0.7066,10434689.51,933331575.8347827,2.3,held,0.0,,,no,no same-session company catalyst located,NASDAQ
+DCTH,"Delcath Systems, Inc.",B,20.05,-3.9751,-0.3831,519956,534673.58,0.9725,10425117.4,694717667.4228927,20.88,no_move,0.0,AT_GATE,,no,no same-session company catalyst located,NASDAQ
+HIVE,HIVE Digital Technologies Ltd,B,1.3,-3.7037,-0.7407,7963477,8945190.99,0.8903,10352519.72,358557268.32198954,1.35,no_move,0.0,AT_GATE,,no,no same-session company catalyst located,NASDAQ
+PWP,Perella Weinberg Partners,B,11.51,-4.3225,-0.4156,888573,1355601.34,0.6555,10227475.43,1143216653.0777225,12.03,no_move,0.0,,,no,no same-session company catalyst located,NASDAQ
+DXPE,"DXP Enterprises, Inc.",B,154.87,-4.4661,-1.0178,65530,131762.32,0.4973,10148630.78,2395163159.391755,162.11,no_move,0.0,,,no,no same-session company catalyst located,NASDAQ
+PRSU,"Pursuit Attractions and Hospitality, Inc.",B,48.385,-3.4617,0.4789,206249,216537.26,0.9525,9979357.52,1324429504.1719873,50.12,no_move,100.0,AT_GATE,,no,no same-session company catalyst located,NYSE
+INBX,"Inhibrx Biosciences, Inc.",B,77.21,-6.9423,-1.0727,128925,301189.12,0.4281,9954299.13,1138991185.0664096,82.97,no_move,0.0,,,no,no same-session company catalyst located,NASDAQ
+BHE,"Benchmark Electronics, Inc.",B,57.82,-3.4402,-3.4068,172043,342170.33,0.5028,9947526.21,2062229477.2454908,59.88,held,0.0,,,no,no same-session company catalyst located,NYSE
+ZBIO,"Zenas BioPharma, Inc.",B,24.78,-5.3476,-1.7571,399729,517497.66,0.7724,9905284.89,1669335038.8745224,26.18,no_move,0.0,,,no,no same-session company catalyst located,NASDAQ
+STLN,"Starling Oncology, Inc.",B,3.09,-3.7383,-0.6231,3193500,3976059.07,0.8032,9867914.73,314642301.3130841,3.21,no_move,0.0,AT_GATE,,no,no same-session company catalyst located,NASDAQ
+DXYZ,Destiny Tech100 Inc.,B,24.745,-3.3398,-2.4219,397778,1231527.57,0.323,9843016.94,1220027827.2,25.6,held,0.0,,,no,no same-session company catalyst located,NYSE
+NBN,Northeast Bank,B,119.83,-2.8537,-0.5837,82132,103422.61,0.7941,9841877.71,1018430136.4299959,123.35,no_move,0.0,,,no,no same-session company catalyst located,NASDAQ
+CBIO,"Crescent Biopharma, Inc.",B,22.61,-5.3183,-1.1306,434716,1153052.64,0.377,9828929.03,867757301.714824,23.88,no_move,0.0,,,no,no same-session company catalyst located,NASDAQ
+ASTH,Astrana Health Inc.,B,30.73,-5.794,0.7971,318836,342190.91,0.9317,9797830.13,1523543243.5691292,32.62,no_move,100.0,AT_GATE,,no,no same-session company catalyst located,NASDAQ
+PNTG,"The Pennant Group, Inc.",B,34.52,-4.5882,1.3543,280306,295441.82,0.9488,9676163.25,1205215701.0145106,36.18,no_move,100.0,AT_GATE,,no,no same-session company catalyst located,NASDAQ
+ADIG,ADI Global Distribution Inc.,B,9.0775,-7.9361,-2.0284,1048837,1329879.02,0.7887,9520818.23,685919462.3301216,9.86,held,0.0,,,no,no same-session company catalyst located,NYSE
+AVTX,"Avalo Therapeutics, Inc.",B,7.53,-6.5757,-1.6129,1229768,1980280.57,0.621,9260153.3,433673137.40694785,8.06,no_move,0.0,,,no,no same-session company catalyst located,NASDAQ
+AOSL,Alpha and Omega Semiconductor Limited,B,23.6,-6.7562,-1.1458,387616,561784.92,0.69,9147737.75,717238682.4994074,25.31,no_move,0.0,,,no,no same-session company catalyst located,NASDAQ
+PHR,"Phreesia, Inc.",B,11.56,4.3321,1.083,785704,1008061.72,0.7794,9082738.57,720925159.4151624,11.08,no_move,0.0,,,no,no same-session company catalyst located,NYSE
+RAPP,"Rapport Therapeutics, Inc.",B,24.32,-4.4776,-0.6677,370861,614497.19,0.6035,9019339.41,1444644500.9732914,25.46,no_move,0.0,,,no,no same-session company catalyst located,NASDAQ
+PONY,Pony AI Inc.,B,2.99,-4.1667,-0.641,2978234,4142274.1,0.719,8904919.69,1371641976.452,3.12,no_move,0.0,,,no,no same-session company catalyst located,NASDAQ
+NRGV,"Energy Vault Holdings, Inc.",B,3.395,-3.8244,-4.8159,2604814,5414571.84,0.4811,8843343.48,620608820.2917848,3.53,held,20.6,,,no,no same-session company catalyst located,NYSE
+CIM,Chimera Investment Corporation,B,6.635,-2.4265,0.0,1325866,1647164.32,0.8049,8797121.21,551665349.8029411,6.8,no_move,,AT_GATE,,no,no same-session company catalyst located,NYSE
+FDMT,"4D Molecular Therapeutics, Inc.",B,10.5,-8.8542,-2.691,820154,1409753.97,0.5818,8611617.0,591419952.4401041,11.52,held,0.0,,,no,no same-session company catalyst located,NASDAQ
+SERV,Serve Robotics Inc.,B,2.29,-6.5306,-2.6531,3752945,4039420.34,0.9291,8594243.91,197731904.07579586,2.45,held,0.0,AT_GATE,,no,no same-session company catalyst located,NASDAQ
+CEVA,"CEVA, Inc.",B,24.66,-2.104,-3.8904,348010,483378.39,0.72,8581926.55,699203480.8165939,25.19,held,45.9,,,no,no same-session company catalyst located,NASDAQ
+FOSL,"Fossil Group, Inc.",B,8.96,-3.8627,-2.0386,953954,1379202.35,0.6917,8547427.88,534973351.06491417,9.32,held,0.0,,,no,no same-session company catalyst located,NASDAQ
+RCAT,"Red Cat Holdings, Inc.",B,2.17,-8.0508,-2.7542,3938100,9526174.99,0.4134,8545677.3,330539965.2872882,2.36,held,0.0,,,no,no same-session company catalyst located,NASDAQ
+XRN,Chiron Real Estate Inc.,B,33.365,2.9466,5.8007,255986,296894.05,0.8622,8540973.32,487334621.1848195,32.41,held,49.2,AT_GATE,,no,no same-session company catalyst located,NYSE
+SSMR,Sunshine Silver Mining & Refining Company,B,14.515,4.6503,-1.1536,583117,1420632.39,0.4105,8463943.46,2092897601.884643,13.87,no_move,100.0,,,no,no same-session company catalyst located,NYSE
+WS,"Worthington Steel, Inc.",B,37.88,-4.9435,-2.5094,221203,264432.36,0.8365,8379169.88,1967766114.9505649,39.85,held,0.0,AT_GATE,,no,no same-session company catalyst located,NYSE
+PSIX,"Power Solutions International, Inc.",B,35.71,-2.9356,-2.4327,233939,412406.25,0.5673,8353961.48,816747560.9189997,36.79,held,0.0,,,no,no same-session company catalyst located,NASDAQ
+HIMX,"Himax Technologies, Inc.",B,7.45,-5.2163,-4.4529,1109678,1324780.1,0.8376,8267100.89,1371570023,7.86,held,0.0,AT_GATE,,no,no same-session company catalyst located,NASDAQ
+UAMY,United States Antimony Corporation,B,2.165,-9.4142,-4.6025,3817816,5755720.72,0.6633,8265571.49,326284834.99372387,2.39,held,0.0,,,no,no same-session company catalyst located,NYSE
+ACCV,Accelevation Holdings Corp.,B,10.14,-10.186,-2.3029,812754,978795.7,0.8304,8241325.84,2306439632.325986,11.29,held,0.0,AT_GATE,,no,no same-session company catalyst located,NASDAQ
+XPEL,"XPEL, Inc.",B,37.87,-3.8588,-0.2285,217070,314036.83,0.6912,8220440.67,1042615290.980198,39.39,no_move,0.0,,,no,no same-session company catalyst located,NASDAQ
+AIP,"Arteris, Inc.",B,17.07,-5.2193,-3.9423,480675,842215.18,0.5707,8205122.1,848728838.1277069,18.01,held,0.0,,,no,no same-session company catalyst located,NASDAQ
+RXT,"Rackspace Technology, Inc.",B,1.665,-7.7562,0.277,4852332,6554763.22,0.7403,8079132.59,437976336.8642659,1.805,no_move,100.0,,,no,no same-session company catalyst located,NASDAQ
+IRLA,IRulya Therapeutics Inc.,B,54.99,3.2676,1.3709,146778,147894.65,0.9924,8071322.47,598503338.3910798,53.25,no_move,0.0,AT_GATE,,no,no same-session company catalyst located,NASDAQ
+AVBP,"ArriVent BioPharma, Inc.",B,12.24,-3.7736,-0.7075,657720,1318821.8,0.4987,8050492.65,635159385.1352202,12.72,no_move,0.0,,,no,no same-session company catalyst located,NASDAQ
+CWH,"Camping World Holdings, Inc.",B,5.085,4.8454,0.4124,1564645,1847476.5,0.8469,7956219.88,525049130.44948465,4.85,no_move,0.0,AT_GATE,,no,no same-session company catalyst located,NYSE
+USAS,Americas Gold and Silver Corporation,B,2.2,-3.9301,-4.3668,3584646,8102606.22,0.4424,7886221.37,748693491.5496894,2.29,held,10.0,,,no,no same-session company catalyst located,AMEX
+ENLT,Enlight Renewable Energy Ltd.,B,74.67,-3.6267,-1.6262,105583,199829.23,0.5284,7883882.42,10480795422.15811,77.48,no_move,0.0,,,no,no same-session company catalyst located,NASDAQ
+CGEM,"Cullinan Therapeutics, Inc.",B,10.54,-4.4424,-1.9039,746657,828447.65,0.9013,7869764.75,682968156.0362647,11.03,no_move,0.0,AT_GATE,,no,no same-session company catalyst located,NASDAQ
+BFC,Bank First Corporation,B,135.56,-3.2613,-0.7493,57659,81904.95,0.704,7816253.9,1498941603.0632987,140.13,no_move,0.0,,,no,no same-session company catalyst located,NASDAQ
+KXIAY,KIOXIA HLDGS CORP,B,6.02,-11.2094,-9.882,1278516,,,7696666.3,99784986595.59076,6.78,held,0.0,,,no,no same-session company catalyst located,OTC
+TIC,"TIC Solutions, Inc.",B,10.301,-3.6389,-0.8419,745174,1181045.38,0.6309,7676037.11,2243384817.0327406,10.69,no_move,0.0,,,no,no same-session company catalyst located,NYSE
+CDRE,"Cadre Holdings, Inc.",B,31.95,-3.416,-0.6348,239327,645699.49,0.3706,7646497.83,1363810169.1618803,33.08,no_move,0.0,,,no,no same-session company catalyst located,NYSE
+BRUN,Boost Run Inc.,B,3.815,-12.8995,-4.7945,1955482,3313959.34,0.5901,7460163.94,320730147.5753425,4.38,held,0.0,,,no,no same-session company catalyst located,NASDAQ
+CDNL,Cardinal Infrastructure Group Inc.,B,5.01,-6.7039,-1.676,1473940,1615770.4,0.9122,7384439.74,235549955.86219737,5.37,no_move,0.0,AT_GATE,,no,no same-session company catalyst located,NASDAQ
+PLAY,"Dave & Buster's Entertainment, Inc.",B,5.7,-5.0,0.1667,1289079,1333435.42,0.9667,7347750.05,196793131.0666667,6.0,no_move,100.0,AT_GATE,,no,no same-session company catalyst located,NASDAQ
+WOR,"Worthington Enterprises, Inc.",B,56.76,-3.3708,-0.732,126676,218453.04,0.5799,7190129.55,2783666416.628873,58.74,no_move,0.0,,,no,no same-session company catalyst located,NYSE
+SANA,"Sana Biotechnology, Inc.",B,2.51,-7.7206,-2.2059,2859790,4650107.81,0.615,7178072.87,744592855.3180146,2.72,held,0.0,,,no,no same-session company catalyst located,NASDAQ
+MITK,"Mitek Systems, Inc.",B,18.37,-3.822,0.1571,387747,639138.84,0.6067,7122912.72,826190711.6539267,19.1,no_move,100.0,,,no,no same-session company catalyst located,NASDAQ
+GENB,"Generate Biomedicines, Inc.",B,12.68,-4.3019,-1.9623,558611,674010.76,0.8288,7083187.65,1640818605.195472,13.25,no_move,0.0,AT_GATE,,no,no same-session company catalyst located,NASDAQ
+TIMB,TIM S.A.,B,19.17,1.9139,3.243,369425,468241.13,0.789,7081877.28,8929848063.325,18.81,held,41.0,,,no,no same-session company catalyst located,NYSE
+KOPN,Kopin Corporation,B,2.835,-9.7134,-4.1401,2469923,3766301.0,0.6558,7002231.8,526395908.3853503,3.14,held,0.0,,,no,no same-session company catalyst located,NASDAQ
+SGMT,Sagimet Biosciences Inc. - Series A,B,10.06,-3.8241,-2.0076,680667,909100.32,0.7487,6847510.31,713678743.7858509,10.46,held,0.0,,,no,no same-session company catalyst located,NASDAQ
+ABTC,American Bitcoin Corp.,B,4.92,4.0169,-1.2685,1391577,2413574.56,0.5766,6846558.95,355736964.4175475,4.73,no_move,100.0,,,no,no same-session company catalyst located,NASDAQ
+SATL,Satellogic Inc.,B,2.295,-5.3608,-3.0928,2951696,5065617.27,0.5827,6774142.55,353642908.8061856,2.425,held,0.0,,,no,no same-session company catalyst located,NASDAQ
+MNSO,MINISO Group Holding Limited,B,9.69,2.5397,3.2804,692333,1076312.75,0.6432,6708706.48,2937125612.4628,9.45,held,22.6,,,no,no same-session company catalyst located,NYSE
+FNMAS,Fannie Mae,B,6.49,-5.6686,-0.436,1033483,,,6707304.43,4423894732,6.88,no_move,0.0,,,no,no same-session company catalyst located,OTC
+FRNM,"Freenome, Inc.",B,9.07,-5.8152,-1.0384,735434,829749.37,0.8863,6670386.16,1012428671.7300104,9.63,no_move,0.0,AT_GATE,,no,no same-session company catalyst located,NASDAQ
+GRRR,Gorilla Technology Group Inc.,B,6.75,-1.4599,-3.5036,968933,1446082.27,0.67,6540297.75,179811859.97664234,6.85,faded,58.3,,,no,no same-session company catalyst located,NASDAQ
+GHM,Graham Corporation,B,77.83,-4.5499,-1.9377,84022,114608.44,0.7331,6539432.41,913448714.883002,81.54,no_move,0.0,,,no,no same-session company catalyst located,NYSE
+AIN,Albany International Corporation,B,65.85,-4.1903,-1.3531,99119,166894.28,0.5939,6526986.0,1871844066.1689215,68.73,no_move,0.0,,,no,no same-session company catalyst located,NYSE
+GMRS,GMR Solutions Inc.,B,11.43,-4.2714,0.5863,562343,734133.27,0.766,6427580.66,771034298.8710219,11.94,no_move,100.0,,,no,no same-session company catalyst located,NYSE
+DIDIY,DiDi Global Inc.,B,2.73,-5.5363,-3.8062,2342879,,,6396059.71,13026453128,2.89,held,0.0,,,no,no same-session company catalyst located,OTC
+CADL,"Candel Therapeutics, Inc.",B,2.54,-8.7971,-2.693,2488520,6468396.5,0.3847,6320840.71,201213837.11310592,2.785,held,0.0,,,no,no same-session company catalyst located,NASDAQ
+ANGX,"Angel Studios, Inc.",B,4.21,-4.5351,-0.2268,1491435,1930101.06,0.7727,6278941.41,820414186.8650793,4.41,no_move,0.0,,,no,no same-session company catalyst located,NYSE
+HLIT,Harmonic Inc.,B,10.25,-2.8436,-1.801,612350,1087259.92,0.5632,6276587.5,1099216454.5791469,10.55,no_move,0.0,,,no,no same-session company catalyst located,NASDAQ
+CNNE,"Cannae Holdings, Inc.",B,16.75,-3.291,1.4146,373395,456813.7,0.8174,6254366.25,657060244.9336027,17.32,no_move,100.0,AT_GATE,,no,no same-session company catalyst located,NYSE
+TSAT,Telesat Corporation,B,45.89,3.7531,-1.8653,136106,210115.57,0.6478,6245904.26,700858355.0970874,44.23,no_move,100.0,,,no,no same-session company catalyst located,NASDAQ
+NXRT,"NexPoint Residential Trust, Inc.",B,14.09,-4.0191,0.7493,441627,515532.63,0.8566,6222524.5,359701414.3618529,14.68,no_move,100.0,AT_GATE,,no,no same-session company catalyst located,NYSE
+GHRS,GH Research PLC,B,19.51,-2.8386,-0.5478,317698,350587.67,0.9062,6198288.05,1337119832.1469123,20.08,no_move,0.0,AT_GATE,,no,no same-session company catalyst located,NASDAQ
+CAL,"Caleres, Inc.",B,8.79,-3.724,1.6429,701482,852162.13,0.8232,6166026.75,302953712.475356,9.13,no_move,100.0,AT_GATE,,no,no same-session company catalyst located,NYSE
+EIG,Employers Holdings Inc,B,42.94,-3.5706,0.4716,142670,185136.29,0.7706,6126249.6,757267516.2061532,44.53,no_move,100.0,,,no,no same-session company catalyst located,NYSE
+SGML,Sigma Lithium Corporation,B,3.98,-8.9245,-4.6682,1532818,2767431.84,0.5539,6100615.67,451324695.78605765,4.37,held,0.0,,,no,no same-session company catalyst located,NASDAQ
+CAPR,"Capricor Therapeutics, Inc.",B,1.96,-5.314,-3.8647,3090044,11765842.36,0.2626,6056486.36,112795694.6183575,2.07,held,0.0,,,no,no same-session company catalyst located,NASDAQ
+ALMS,Alumis Inc.,B,4.21,-1.8648,-0.6993,1438422,1706664.02,0.8428,6055756.67,539406119.4055945,4.29,no_move,0.0,AT_GATE,,no,no same-session company catalyst located,NASDAQ
+SABR,Sabre Corporation,B,1.8,-2.7027,-0.5405,3364250,5054495.14,0.6656,6055649.84,720359152.6616217,1.85,no_move,0.0,,,no,no same-session company catalyst located,NASDAQ
+SPCE,"Virgin Galactic Holdings, Inc.",B,1.195,-10.1504,0.7519,5035752,9174938.89,0.5489,6017723.9,181259985.50751883,1.33,no_move,100.0,,,no,no same-session company catalyst located,NYSE
+ORIC,"Oric Pharmaceuticals, Inc.",B,8.8,-2.8698,-0.7726,681556,1402271.33,0.486,5997692.93,911480129.0960263,9.06,no_move,0.0,,,no,no same-session company catalyst located,NASDAQ
+ODTX,"Odyssey Therapeutics, Inc.",B,20.46,-8.9453,-5.6075,290040,326120.11,0.8894,5934218.13,967606369.2149533,22.47,held,0.0,AT_GATE,,no,no same-session company catalyst located,NASDAQ
+ALOY,REalloys Inc.,B,3.905,-8.9744,-4.4289,1503348,1770727.08,0.849,5870573.9,272048350.6282051,4.29,held,0.0,AT_GATE,,no,no same-session company catalyst located,NASDAQ
+LWLG,"Lightwave Logic, Inc.",B,2.99,-7.1429,-4.6584,1954483,3638118.28,0.5372,5843904.19,460537050.72670805,3.22,held,0.0,,,no,no same-session company catalyst located,NASDAQ
+ELMT,The Elmet Group Co.,B,17.52,-7.1542,0.1192,331907,512226.64,0.648,5815010.79,537179729.335453,18.87,no_move,100.0,,,no,no same-session company catalyst located,NASDAQ
+TTI,"Tetra Technologies, Inc.",B,6.085,-3.7184,-1.7405,944476,1594061.95,0.5925,5747136.5,903196437.3504746,6.32,no_move,0.0,,,no,no same-session company catalyst located,NYSE
+SENS,"Senseonics Holdings, Inc.",B,9.5,7.3446,-1.5819,603868,734401.86,0.8223,5736746.0,516580194.91525424,8.85,no_move,100.0,AT_GATE,,no,no same-session company catalyst located,NASDAQ
+SLDP,"Solid Power, Inc.",B,1.6,-8.046,-4.023,3580652,4667102.57,0.7672,5729043.29,363263495.5804598,1.74,held,0.0,,,no,no same-session company catalyst located,NASDAQ
+JBI,"Janus International Group, Inc.",B,3.685,-6.4721,-0.5076,1550469,2681651.48,0.5782,5713478.18,485298856.6675127,3.94,no_move,0.0,,,no,no same-session company catalyst located,NYSE
+OABI,"OmniAb, Inc.",B,4.92,-5.0193,-1.0618,1157739,1302490.46,0.8889,5696075.97,717632680.7490349,5.18,no_move,0.0,AT_GATE,,no,no same-session company catalyst located,NASDAQ
+ENVX,Enovix Corporation,B,1.06,-10.1695,-2.5424,5347822,7435073.73,0.7193,5668691.01,227060795.40677968,1.18,held,0.0,,,no,no same-session company catalyst located,NASDAQ
+DIN,"Dine Brands Global, Inc. Common Stock",B,36.91,-3.5537,0.4965,153241,356289.39,0.4301,5656125.29,455408644.74105036,38.27,no_move,100.0,,,no,no same-session company catalyst located,NYSE
+CTS,CTS Corporation,B,58.09,-4.7236,-1.7878,97154,158815.46,0.6117,5643675.87,1656281242.1938658,60.97,no_move,0.0,,,no,no same-session company catalyst located,NYSE
+ODD,ODDITY Tech Ltd.,B,13.62,4.6887,-0.8455,413764,663183.03,0.6239,5635465.63,627293928.6087625,13.01,no_move,100.0,,,no,no same-session company catalyst located,NASDAQ
+KODK,Eastman Kodak Company,B,7.65,-4.9689,-0.6211,733353,788190.14,0.9304,5610150.52,757332005.7540371,8.05,no_move,0.0,AT_GATE,,no,no same-session company catalyst located,NYSE
+PHAT,"Phathom Pharmaceuticals, Inc.",B,5.22,-8.4211,-2.4561,1068299,1174497.21,0.9096,5576520.56,424748213.0833333,5.7,held,0.0,AT_GATE,,no,no same-session company catalyst located,NASDAQ
+CRNC,Cerence Inc.,B,8.04,3.4749,-0.1287,685404,905717.34,0.7568,5510648.13,373864293.17374516,7.77,no_move,100.0,,,no,no same-session company catalyst located,NASDAQ
+NB,NioCorp Developments Ltd.,B,2.29,-8.4,-3.2,2353681,2701167.01,0.8714,5389929.4,332493206.96799994,2.5,held,0.0,AT_GATE,,no,no same-session company catalyst located,NASDAQ
+VPG,"Vishay Precision Group, Inc.",B,48.2,-6.1526,-5.9774,111779,408281.69,0.2738,5387747.89,642777336.6842874,51.36,held,0.0,,,no,no same-session company catalyst located,NYSE
+TLRY,"Tilray Brands, Inc.",B,1.94,-7.177,-1.4354,2770247,5089009.12,0.5444,5374279.34,288185654.8564593,2.09,no_move,0.0,,,no,no same-session company catalyst located,NASDAQ
+ALT,"Altimmune, Inc.",B,1.555,-9.0643,-3.5088,3450682,4745691.55,0.7271,5365810.33,302586597.0233918,1.71,held,0.0,,,no,no same-session company catalyst located,NASDAQ
+FMCKJ,Freddie Mac,B,5.89,-6.5079,0.7936,901731,,,5311195.47,2320712623,6.3,no_move,100.0,,,no,no same-session company catalyst located,OTC
+KRNT,Kornit Digital Ltd.,B,14.51,-3.9709,-1.0589,365168,442297.01,0.8256,5298587.76,626022381.3454666,15.11,no_move,0.0,AT_GATE,,no,no same-session company catalyst located,NASDAQ
+WBI,WaterBridge Infrastructure LLC,B,27.395,-3.0952,-0.0707,193094,519415.67,0.3718,5289810.22,3366207791.6059427,28.27,no_move,0.0,,,no,no same-session company catalyst located,NYSE
+RZLT,"Rezolute, Inc.",B,4.34,-1.5873,-2.9478,1214940,1751638.44,0.6936,5272839.79,415450664.45691615,4.41,held,46.2,,,no,no same-session company catalyst located,NASDAQ
+MTW,"Manitowoc Company, Inc. (The)",B,23.845,-2.7925,-1.9976,221090,294527.25,0.7507,5271890.9,855374274.6901753,24.53,no_move,0.0,,,no,no same-session company catalyst located,NYSE
+LTGO,"Latigo Biotherapeutics, Inc.",B,14.33,-5.4749,-0.4617,367309,369410.5,0.9943,5263537.94,964655487.7935356,15.16,no_move,0.0,AT_GATE,,no,no same-session company catalyst located,NASDAQ
+LXEO,"Lexeo Therapeutics, Inc.",B,3.78,-6.4356,-2.8465,1383140,1958530.75,0.7062,5228269.16,313354865.990099,4.04,held,0.0,,,no,no same-session company catalyst located,NASDAQ
+CTMX,"CytomX Therapeutics, Inc.",B,2.27,-6.1984,0.2066,2276072,3377179.54,0.674,5166683.4,493781178.99173564,2.42,no_move,100.0,,,no,no same-session company catalyst located,NASDAQ
+VCX,"Fundrise Innovation Fund, LLC",B,14.34,-6.3969,-5.2872,359683,901090.09,0.3992,5157854.27,434270065.2,15.32,held,0.0,,,no,no same-session company catalyst located,NYSE
+KDK,"Kodiak AI, Inc.",B,1.29,-11.0345,-4.1379,3903981,6953561.61,0.5614,5036135.34,264288274.50344828,1.45,held,0.0,,,no,no same-session company catalyst located,NASDAQ
+AGEN,Agenus Inc.,B,7.12,-6.1924,-1.581,702473,788679.42,0.8907,5001607.68,321702716.1699605,7.59,no_move,0.0,AT_GATE,,no,no same-session company catalyst located,NASDAQ
+SI,"Shoulder Innovations, Inc.",B,24.825,-6.4972,-0.678,198702,286641.15,0.6932,4932777.3,517729434.0951035,26.55,no_move,0.0,,,no,no same-session company catalyst located,NYSE
+JKS,Jinko Holdings Limited,B,6.6,-5.1724,-2.0115,731395,936180.19,0.7813,4827206.93,349801869,6.96,held,0.0,,,no,no same-session company catalyst located,NYSE
+JACK,Jack In The Box Inc.,B,13.37,-6.8293,1.5331,356746,522620.61,0.6826,4769693.98,258249696.74738678,14.35,no_move,100.0,,,no,no same-session company catalyst located,NASDAQ
+DGXX,Digi Power X Inc.,B,2.11,-8.658,-2.1645,2227127,2591950.92,0.8592,4699237.74,217496565,2.31,held,0.0,AT_GATE,,no,no same-session company catalyst located,NASDAQ
+AVO,"Mission Produce, Inc.",B,11.05,-3.8294,-0.1741,422488,488537.66,0.8648,4668492.48,974107068.4786768,11.49,no_move,0.0,AT_GATE,,no,no same-session company catalyst located,NASDAQ
+ACRS,"Aclaris Therapeutics, Inc.",B,3.81,-3.0534,-1.0178,1211665,1945338.23,0.6229,4616443.58,594002519.379135,3.93,no_move,0.0,,,no,no same-session company catalyst located,NASDAQ
+NWPX,"NWPX Infrastructure, Inc.",B,86.38,-4.1394,-1.0432,53377,87013.38,0.6134,4610705.11,831887730.2283876,90.11,no_move,0.0,,,no,no same-session company catalyst located,NASDAQ
+AMRC,"Ameresco, Inc.",B,21.55,-7.0319,-3.7101,213206,408374.87,0.5221,4594589.14,1145612349.909836,23.18,held,0.0,,,no,no same-session company catalyst located,NYSE
+BETR,Better Home & Finance Holding Company,B,11.64,8.6835,-1.3072,387788,428161.33,0.9057,4513852.45,216541502.43417364,10.71,no_move,100.0,AT_GATE,,no,no same-session company catalyst located,NASDAQ
+FNMA,Fannie Mae,B,3.6,-5.7592,-0.5236,1238630,,,4459067.88,4180696330.502618,3.82,no_move,0.0,,,no,no same-session company catalyst located,OTC
+NX,Quanex Building Products Corporation,B,17.71,-4.0108,-0.813,249774,350009.04,0.7136,4423497.31,815706503.7506777,18.45,no_move,0.0,,,no,no same-session company catalyst located,NYSE
+QUIT,"Achieve Life Sciences, Inc.",B,6.01,-4.1467,0.319,731836,1111525.56,0.6584,4398334.53,659106379.8612441,6.27,no_move,100.0,,,no,no same-session company catalyst located,NASDAQ
+NGNE,Neurogene Inc.,B,23.22,-4.1288,-1.2386,188345,306952.66,0.6136,4373370.77,477983879.1944675,24.22,no_move,0.0,,,no,no same-session company catalyst located,NASDAQ
+SPIR,"Spire Global, Inc.",B,7.165,-10.213,-1.7544,590052,673087.69,0.8766,4227722.56,292514289.6052632,7.98,no_move,0.0,AT_GATE,,no,no same-session company catalyst located,NYSE
+OVID,Ovid Therapeutics Inc.,B,2.58,-5.4945,-0.3663,1628850,1866931.53,0.8725,4202432.88,485040994.2967033,2.73,no_move,0.0,AT_GATE,,no,no same-session company catalyst located,NASDAQ
+MH,"McGraw Hill, Inc.",B,13.11,1.2355,3.0116,318496,557949.59,0.5708,4175482.45,2513051192.214286,12.95,faded,59.0,,,no,no same-session company catalyst located,NYSE
+IMXI,"International Money Express, Inc.",B,5.265,-3.9234,-3.3759,789741,1018725.8,0.7752,4157986.26,158501726.38777372,5.48,held,0.0,,,no,no same-session company catalyst located,NASDAQ
+ARCT,Arcturus Therapeutics Holdings Inc.,B,9.1,-2.8815,-2.4546,450877,572226.72,0.7879,4102980.87,259979069.3681964,9.37,held,0.0,,,no,no same-session company catalyst located,NASDAQ
+NVEC,NVE Corporation,B,74.89,-7.9636,-1.5362,54535,77553.8,0.7032,4084126.12,364129432.0745976,81.37,no_move,0.0,,,no,no same-session company catalyst located,NASDAQ
+AIOT,"PowerFleet, Inc.",B,2.16,-7.2961,-0.8584,1890100,3748521.35,0.5042,4082616.16,296904720.1716739,2.33,no_move,0.0,,,no,no same-session company catalyst located,NASDAQ
+SSYS,"Stratasys, Ltd.",B,4.96,-5.7034,-1.1407,812757,1098622.75,0.7398,4031274.75,436449848.20912546,5.26,no_move,0.0,,,no,no same-session company catalyst located,NASDAQ
+CTOS,"Custom Truck One Source, Inc.",B,10.04,-4.381,-2.0952,394329,661534.12,0.5961,3959063.14,2274005131.4933333,10.5,held,0.0,,,no,no same-session company catalyst located,NYSE
+GLSI,"Greenwich LifeSciences, Inc.",B,19.7,-4.3225,-0.4371,193098,254033.35,0.7601,3804030.75,287913058.7605634,20.59,no_move,0.0,,,no,no same-session company catalyst located,NASDAQ
+ALTG,Alta Equipment Group Inc.,B,6.8,-8.1081,-0.6757,557176,677545.54,0.8223,3788796.91,225892644.71351352,7.4,no_move,0.0,AT_GATE,,no,no same-session company catalyst located,NYSE
+VLRS,"Controladora Vuela Compania de Aviacion, S.A.B. de C.V.",B,7.7,-3.2663,-0.2513,491392,607359.68,0.8091,3783718.31,915141894.92595,7.96,no_move,0.0,AT_GATE,,no,no same-session company catalyst located,NYSE
+OFRM,"Once Upon a Farm, PBC",B,11.99,-4.69,0.159,315286,639311.47,0.4932,3780279.07,510413268.01271856,12.58,no_move,100.0,,,no,no same-session company catalyst located,NYSE
+MOV,Movado Group Inc.,B,27.14,-4.4366,-2.0423,137731,229018.29,0.6014,3738019.26,433126669.4183099,28.4,held,0.0,,,no,no same-session company catalyst located,NYSE
+ALIT,"Alight, Inc.",B,10.11,4.0123,0.7202,364160,434212.91,0.8387,3681657.47,271623587.95267487,9.72,no_move,0.0,AT_GATE,,no,no same-session company catalyst located,NYSE
+ASPN,"Aspen Aerogels, Inc.",B,5.105,-3.4972,-1.8904,721100,1100090.56,0.6555,3681215.51,424370687.5510398,5.29,no_move,0.0,,,no,no same-session company catalyst located,NYSE
+LMB,"Limbach Holdings, Inc.",B,54.84,-5.0883,-1.8692,67076,129066.64,0.5197,3678447.85,643519062.5358255,57.78,no_move,0.0,,,no,no same-session company catalyst located,NASDAQ
+LOMA,Loma Negra Compania Industrial Argentina Sociedad Anonima,B,9.545,0.1574,5.0367,383661,402601.51,0.953,3662044.27,1197030278.118829,9.53,faded,96.9,AT_GATE,,no,no same-session company catalyst located,NYSE
+LYTS,LSI Industries Inc.,B,14.66,-3.4891,-0.5925,248769,347916.0,0.715,3646953.5,545272099.1356155,15.19,no_move,0.0,,,no,no same-session company catalyst located,NASDAQ
+CLPT,ClearPoint Neuro Inc.,B,7.19,-3.0997,0.0,504919,602914.43,0.8375,3630367.64,228867474.9056604,7.42,no_move,,AT_GATE,,no,no same-session company catalyst located,NASDAQ
+OSS,"One Stop Systems, Inc.",B,4.75,-5.1896,-4.1916,756137,1020146.09,0.7412,3591650.75,118802682.72854292,5.01,held,0.0,,,no,no same-session company catalyst located,NASDAQ
+AVZO,"Avenzo Therapeutics, Inc.",B,7.55,9.4203,12.6087,468022,,,3533566.19,788548237.723913,6.9,held,25.3,,,no,no same-session company catalyst located,NASDAQ
+KE,"Kimball Electronics, Inc.",B,18.06,-3.2154,-1.9828,193496,216460.19,0.8939,3494537.66,431931963.21382636,18.66,no_move,0.0,AT_GATE,,no,no same-session company catalyst located,NASDAQ
+OIS,"Oil States International, Inc.",B,7.535,-3.3974,-1.1538,462461,658569.41,0.7022,3484643.56,449458325.2903846,7.8,no_move,0.0,,,no,no same-session company catalyst located,NYSE
+CMCO,Columbus McKinnon Corporation,B,19.73,-5.4171,-2.2531,175908,358739.98,0.4903,3470664.76,570431957.3748801,20.86,held,0.0,,,no,no same-session company catalyst located,NASDAQ
+RCKT,"Rocket Pharmaceuticals, Inc.",B,2.44,-5.4264,-1.1628,1420268,1946417.07,0.7297,3465454.0,270217865.96899223,2.58,no_move,0.0,,,no,no same-session company catalyst located,NASDAQ
+ACDC,ProFrac Holding Corp.,B,3.38,-7.3973,-1.6438,1013923,1679236.37,0.6038,3427059.86,616485600.0986301,3.65,no_move,0.0,,,no,no same-session company catalyst located,NASDAQ
+TROX,Tronox Holdings plc,B,2.17,-4.8246,-3.0702,1575238,3907934.05,0.4031,3418266.58,347357610.8881579,2.28,held,0.0,,,no,no same-session company catalyst located,NYSE
+RMNI,"Rimini Street, Inc.",B,5.36,-4.6263,-0.8897,632938,856396.46,0.7391,3392547.76,496387065.7072954,5.62,no_move,0.0,,,no,no same-session company catalyst located,NASDAQ
+SGP,"SpyGlass Pharma, Inc.",B,34.69,-1.728,-1.4448,97728,158308.22,0.6173,3390184.19,1139864224.76898,35.3,no_move,0.0,,,no,no same-session company catalyst located,NASDAQ
+MRAM,"Everspin Technologies, Inc.",B,11.17,-6.2919,-4.7819,302777,696739.8,0.4346,3382019.11,272697557.4702182,11.92,held,0.0,,,no,no same-session company catalyst located,NASDAQ
+CLFD,"Clearfield, Inc.",B,27.18,-8.7613,-2.4841,124393,148787.6,0.836,3381001.78,370957238.012756,29.79,held,0.0,AT_GATE,,no,no same-session company catalyst located,NASDAQ
+OPTX,"Syntec Optics Holdings, Inc.",B,8.13,-5.6845,-1.3921,415690,707516.92,0.5875,3379559.75,329086619.97911835,8.62,no_move,0.0,,,no,no same-session company catalyst located,NASDAQ
+STDN,"Standard Nuclear, Inc.",B,7.18,-8.7675,-2.1601,466536,472669.84,0.987,3349728.4,1041313456.8000001,7.87,held,0.0,AT_GATE,,no,no same-session company catalyst located,NYSE
+TECX,"Tectonic Therapeutic, Inc.",B,22.75,-2.9851,-0.6823,146562,223207.09,0.6566,3334285.5,452022514.8929638,23.45,no_move,0.0,,,no,no same-session company catalyst located,NASDAQ
+ERII,"Energy Recovery, Inc.",B,7.06,-3.9456,-0.8163,470926,821767.51,0.5731,3324737.53,358134309.7693877,7.35,no_move,0.0,,,no,no same-session company catalyst located,NASDAQ
+BBTX,"Bambusa Therapeutics, Inc.",B,18.76,-4.7232,0.9649,175738,216647.59,0.8112,3296844.92,939006609.2818688,19.69,no_move,100.0,AT_GATE,,no,no same-session company catalyst located,NASDAQ
+SPTX,"Seaport Therapeutics, Inc.",B,21.14,-2.7151,-0.7363,151717,270766.52,0.5603,3207297.29,1119323817.3396227,21.73,no_move,0.0,,,no,no same-session company catalyst located,NASDAQ
+STK,Columbia Seligman Premium Technology Growth Fund Inc,B,48.71,-3.6781,-1.1271,64628,111804.66,0.578,3148029.82,893329164,50.57,no_move,0.0,,,no,no same-session company catalyst located,NYSE
+PESI,"Perma-Fix Environmental Services, Inc.",B,12.31,-6.7424,0.0,253625,274294.38,0.9246,3122123.86,262077020.96363634,13.2,no_move,,AT_GATE,,no,no same-session company catalyst located,NASDAQ
+SIDU,"Sidus Space, Inc.",B,1.05,-9.4828,-2.5862,2949262,6852298.87,0.4304,3096724.96,105456535.50206898,1.16,held,0.0,,,no,no same-session company catalyst located,NASDAQ
+BLDP,"Ballard Power Systems, Inc.",B,1.11,-5.9322,-2.5424,2779831,4304957.8,0.6457,3085612.45,386809576.6071429,1.18,held,0.0,,,no,no same-session company catalyst located,NASDAQ
+STRT,STRATTEC SECURITY CORPORATION,B,57.95,-7.5168,-1.4842,53225,55423.23,0.9603,3084388.79,234923686.1139483,62.66,no_move,0.0,AT_GATE,,no,no same-session company catalyst located,NASDAQ
+ABEO,Abeona Therapeutics Inc.,B,2.55,-8.9286,-1.4286,1206623,1507857.9,0.8002,3076888.59,147724576.78392857,2.8,no_move,0.0,AT_GATE,,no,no same-session company catalyst located,NASDAQ
+INR,"Infinity Natural Resources, Inc.",B,11.86,-4.8154,-0.8026,258020,319756.33,0.8069,3060117.11,755993299.4028891,12.46,no_move,0.0,AT_GATE,,no,no same-session company catalyst located,NYSE
+TSSI,"TSS, Inc.",B,4.59,-4.5738,-2.7027,666435,958774.56,0.6951,3058936.75,128260900.65592515,4.81,held,0.0,,,no,no same-session company catalyst located,NASDAQ
+STRZ,Starz Entertainment Corp.,B,24.33,-3.4141,-0.9131,124640,176124.59,0.7077,3032491.19,420763845.33227473,25.19,no_move,0.0,,,no,no same-session company catalyst located,NASDAQ
+ASIX,AdvanSix Inc.,B,13.16,-3.8714,0.2922,229360,290767.85,0.7888,3018377.57,356243526.4937911,13.69,no_move,100.0,,,no,no same-session company catalyst located,NYSE
+IPX,IperionX Limited,B,11.75,-8.4178,-3.2736,252623,389729.13,0.6482,2968320.25,493426629.1445401,12.83,held,0.0,,,no,no same-session company catalyst located,NASDAQ
+LILA,Liberty Latin America Ltd.,B,10.21,4.1837,0.2041,287260,393298.97,0.7304,2932924.61,1893500006.8622448,9.8,no_move,0.0,,,no,no same-session company catalyst located,NASDAQ
+PRTA,Prothena Corporation plc,B,8.3,-4.2676,-1.3841,352827,417737.73,0.8446,2928464.17,426716811.16262984,8.67,no_move,0.0,AT_GATE,,no,no same-session company catalyst located,NASDAQ
+IPI,"Intrepid Potash, Inc",B,30.83,-3.2936,0.0627,94762,133090.69,0.712,2921512.45,412160200.04642415,31.88,no_move,100.0,,,no,no same-session company catalyst located,NYSE
+KYTX,"Kyverna Therapeutics, Inc.",B,4.5,-4.2553,-1.0638,641309,901823.18,0.7111,2885890.5,284498851.59574467,4.7,no_move,0.0,,,no,no same-session company catalyst located,NASDAQ
+TRXB,"TRex Bio, Inc.",B,18.2,7.0588,0.0,158208,160618.51,0.985,2879385.72,516180572.5482353,17.0,no_move,,AT_GATE,,no,no same-session company catalyst located,NASDAQ
+DUOT,"Duos Technologies Group, Inc.",B,2.64,-3.2967,-0.7326,1089106,1824776.24,0.5968,2875239.95,90679769.33333333,2.73,no_move,0.0,,,no,no same-session company catalyst located,NASDAQ
+OTLY,Oatly Group AB,B,13.26,-7.9167,-0.9722,216794,1677259.01,0.1293,2874688.49,459541083,14.4,no_move,0.0,,,no,no same-session company catalyst located,NASDAQ
+OGG,Osisko Gold Group Inc.,B,2.215,0.6818,3.1818,1289809,1862342.18,0.6926,2856926.82,615778972.2,2.2,faded,78.6,,,no,no same-session company catalyst located,NYSE
+IMOS,ChipMOS TECHNOLOGIES INC.,B,41.67,-5.6813,-4.9344,68184,82101.99,0.8305,2841227.16,1601112732.395621,44.18,held,0.0,AT_GATE,,no,no same-session company catalyst located,NASDAQ
+ORN,"Orion Group Holdings, Inc.",B,6.58,-3.9416,-2.1898,429395,474973.29,0.904,2825419.07,264691702.76934305,6.85,held,0.0,AT_GATE,,no,no same-session company catalyst located,NYSE
+PMTS,CPI Card Group Inc.,B,27.49,-0.5787,0.0,102732,104794.42,0.9803,2824102.66,320236989.00253165,27.65,no_move,,AT_GATE,,no,no same-session company catalyst located,NASDAQ
+CDZI,"Cadiz, Inc.",B,3.2,-3.6145,-1.8072,868823,895345.54,0.9704,2780233.64,284053522.96234936,3.32,no_move,0.0,AT_GATE,,no,no same-session company catalyst located,NASDAQ
+EDIT,"Editas Medicine, Inc.",B,1.85,-3.1414,-1.5707,1502074,2294574.17,0.6546,2778836.94,280126645.77486914,1.91,no_move,0.0,,,no,no same-session company catalyst located,NASDAQ
+MATV,"Mativ Holdings, Inc.",B,10.54,-4.0073,-0.4554,262320,516629.82,0.5078,2764852.79,583379389.9417121,10.98,no_move,0.0,,,no,no same-session company catalyst located,NYSE
+BIOA,"BioAge Labs, Inc.",B,5.17,-5.6569,-0.9124,533879,1027778.78,0.5194,2760154.47,233928804.01094887,5.48,no_move,0.0,,,no,no same-session company catalyst located,NASDAQ
+TRDA,"Entrada Therapeutics, Inc.",B,5.93,-9.4657,-0.6107,463299,481323.05,0.9626,2747362.99,232553009.6244275,6.55,no_move,0.0,AT_GATE,,no,no same-session company catalyst located,NASDAQ
+RVI,Robinhood Ventures Fund I,B,17.86,-2.5109,-1.2555,153616,264059.81,0.5817,2743581.85,499168978.8,18.32,no_move,0.0,,,no,no same-session company catalyst located,NYSE
+MTRI,"Mentari Therapeutics, Inc.",B,18.125,2.459,1.5828,150700,226888.68,0.6642,2731437.5,991100017.2979083,17.69,no_move,0.0,,,no,no same-session company catalyst located,NASDAQ
+FTK,"Flotek Industries, Inc.",B,25.6,-5.709,-2.9466,105913,284834.55,0.3718,2711372.84,931347899.5362802,27.15,held,0.0,,,no,no same-session company catalyst located,NYSE
+CABA,"Cabaletta Bio, Inc.",B,1.03,-8.0357,-2.6786,2625555,3246987.26,0.8086,2704321.57,222192011.08035713,1.12,held,0.0,AT_GATE,,no,no same-session company catalyst located,NASDAQ
+XMAX,"XMAX, Inc.",B,6.52,4.1534,-1.1182,412608,714337.89,0.5776,2690204.15,419096556.5910544,6.26,no_move,100.0,,,no,no same-session company catalyst located,NASDAQ
+DFDV,DeFi Development Corp.,B,2.02,-5.1643,-0.4695,1313299,1371960.87,0.9572,2652863.95,79906693.16197184,2.13,no_move,0.0,AT_GATE,,no,no same-session company catalyst located,NASDAQ
+NRC,NRC Health,B,26.17,-3.7868,0.3676,99708,162909.32,0.612,2609358.37,558444752.5402573,27.2,no_move,100.0,,,no,no same-session company catalyst located,NASDAQ
+MTRX,Matrix Service Company,B,7.51,-6.592,-0.7463,347302,359769.61,0.9653,2608238.1,210684527.88868162,8.04,no_move,0.0,AT_GATE,,no,no same-session company catalyst located,NASDAQ
+ATS,ATS Corporation,B,17.145,-5.7967,-0.4945,152023,202759.45,0.7498,2606434.4,1647305885.3359072,18.2,no_move,0.0,,,no,no same-session company catalyst located,NYSE
+BKKT,"Bakkt, Inc.",B,1.895,-2.8205,-1.0256,1355096,1677164.73,0.808,2567906.89,83710054.18461539,1.95,no_move,0.0,AT_GATE,,no,no same-session company catalyst located,NYSE
+CURR,Currenc Group Inc.,B,2.7,11.1111,5.3498,940327,1097811.98,0.8565,2538882.94,282950353.77777773,2.43,held,0.0,AT_GATE,,no,no same-session company catalyst located,NASDAQ
+IFNNY,Infineon Technologies AG,B,49.4,-2.3136,-3.599,50694,,,2504283.68,66251767780.310005,50.57,held,35.7,,,no,no same-session company catalyst located,OTC
+LYEL,"Lyell Immunopharma, Inc.",B,15.285,-9.8762,-0.5896,163498,235738.2,0.6936,2499066.91,379355226.6456368,16.96,no_move,0.0,,,no,no same-session company catalyst located,NASDAQ
+CFFI,C&F Financial Corporation,B,101.55,-2.9993,-0.043,24293,33267.36,0.7302,2466954.22,328422358.2739517,104.69,no_move,0.0,,,no,no same-session company catalyst located,NASDAQ
+ANL,Adlai Nortye Group Ltd.,B,10.46,-8.326,-1.227,234077,260944.61,0.897,2448445.43,734780459,11.41,no_move,0.0,AT_GATE,,no,no same-session company catalyst located,NASDAQ
+WBTN,WEBTOON Entertainment Inc.,B,8.55,-4.2553,-1.3438,283943,310438.06,0.9147,2427712.7,1167740573.1019037,8.93,no_move,0.0,AT_GATE,,no,no same-session company catalyst located,NASDAQ
+STIM,"Neuronetics, Inc.",B,1.46,-10.9756,-1.2195,1660142,1952136.69,0.8504,2423807.38,113871972.89939027,1.64,no_move,0.0,AT_GATE,,no,no same-session company catalyst located,NASDAQ
+FMCC,Freddie Mac,B,3.42,-4.2017,-0.5602,700940,,,2397214.85,2223203689.2605042,3.57,no_move,0.0,,,no,no same-session company catalyst located,OTC
+AIO,Virtus Artificial Intelligence & Technology Opportunities Fu,B,22.3425,-4.56,-0.6835,107071,108903.29,0.9832,2392233.89,806216990,23.41,no_move,0.0,AT_GATE,,no,no same-session company catalyst located,NYSE
+TNXP,Tonix Pharmaceuticals Holding Corp.,B,2.9,-5.8442,0.3247,822342,977461.38,0.8413,2384791.88,56351391.42857143,3.08,no_move,100.0,AT_GATE,,no,no same-session company catalyst located,NASDAQ
+PLBY,"Playboy, Inc.",B,1.31,6.5041,4.878,1819809,2289401.77,0.7949,2383949.69,153644576.92682928,1.23,held,0.0,,,no,no same-session company catalyst located,NASDAQ
+HYLN,Hyliion Holdings Corp.,B,2.2,-5.5794,-4.2918,1081363,2096634.21,0.5158,2378998.65,385580837.0944206,2.33,held,0.0,,,no,no same-session company catalyst located,AMEX
+SRV,Cushing MLP & Infrastructure Total Return Fund,B,34.2036,-3.0785,-0.4534,69005,77026.13,0.8959,2360219.54,220011270.20000002,35.29,no_move,0.0,AT_GATE,,no,no same-session company catalyst located,NYSE
+NPCE,"Neuropace, Inc.",B,8.65,-5.3611,-1.3129,271559,272073.53,0.9981,2348985.25,297489306.1942013,9.14,no_move,0.0,AT_GATE,,no,no same-session company catalyst located,NASDAQ
+LAB,Standard BioTools Inc.,B,20.23,-4.1686,-3.1265,115770,187182.87,0.6185,2342027.05,223288010.29654196,21.11,held,0.0,,,no,no same-session company catalyst located,NASDAQ
+ENTA,"Enanta Pharmaceuticals, Inc.",B,10.03,-2.5267,0.6803,232819,405403.84,0.5743,2335174.51,291004976.27016526,10.29,no_move,100.0,,,no,no same-session company catalyst located,NASDAQ
+USDE,StablecoinX Inc.,B,3.77,5.0139,-3.0641,618693,915204.31,0.676,2332472.6,102228498.0334262,3.59,reverse,100.0,,,no,no same-session company catalyst located,NASDAQ
+PRLD,Prelude Therapeutics Incorporated,B,4.11,-10.0656,-1.0941,565037,603774.52,0.9358,2322302.15,330691856.34573305,4.57,no_move,0.0,AT_GATE,,no,no same-session company catalyst located,NASDAQ
+RELL,"Richardson Electronics, Ltd.",B,16.22,-2.8743,-2.8144,142681,172947.5,0.825,2314285.72,236829850.25748506,16.7,held,0.0,AT_GATE,,no,no same-session company catalyst located,NASDAQ
+IMRX,Immuneering Corporation,B,3.82,-6.3725,-2.6716,599125,646543.82,0.9267,2288657.46,247719056.25000003,4.08,held,0.0,AT_GATE,,no,no same-session company catalyst located,NASDAQ
+ANGI,Angi Inc.,B,5.28,3.125,-0.7812,431875,571947.57,0.7551,2280300.09,218603705.31671876,5.12,no_move,100.0,,,no,no same-session company catalyst located,NASDAQ
+QSPC,"Quantum Space, Inc.",B,3.81,-12.8146,0.4577,597485,,,2276417.82,99681994.590389,4.37,no_move,100.0,,,no,no same-session company catalyst located,NYSE
+AEYE,"AudioEye, Inc.",B,13.02,-6.2635,-5.2412,174830,218366.98,0.8006,2276286.68,167436420.64794815,13.89,held,0.0,AT_GATE,,no,no same-session company catalyst located,NASDAQ
+CTEV,Claritev Corporation,B,23.09,-1.7029,5.662,97620,175611.69,0.5559,2254045.81,396988752.586207,23.49,reverse,100.0,,,no,no same-session company catalyst located,NYSE
+YARW,"Yarrow Bioscience, Inc.",B,16.8,3.8319,-1.0507,133743,134793.61,0.9922,2246882.3,263107493.63906056,16.18,no_move,100.0,AT_GATE,,no,no same-session company catalyst located,NASDAQ
+TARA,"Protara Therapeutics, Inc.",B,3.12,-2.8037,-0.9346,717932,1767203.91,0.4063,2239947.76,190868089.3457944,3.21,no_move,0.0,,,no,no same-session company catalyst located,NASDAQ
+LTBR,Lightbridge Corporation,B,3.13,-7.3964,-1.4793,715090,740668.22,0.9655,2238231.78,120750945.64201184,3.38,no_move,0.0,AT_GATE,,no,no same-session company catalyst located,NASDAQ
+LVWR,"LiveWire Group, Inc.",B,1.725,-6.25,5.4348,1277107,9525743.99,0.1341,2203009.61,357419758.5652174,1.84,reverse,100.0,,,no,no same-session company catalyst located,NYSE
+ADV,Advantage Solutions Inc.,B,28.03,-4.3345,0.6826,78161,96377.94,0.811,2190852.88,358684175.26860064,29.3,no_move,100.0,AT_GATE,,no,no same-session company catalyst located,NASDAQ
+EOLS,"Evolus, Inc. Common Stock",B,6.81,-3.1294,0.0,318614,518338.16,0.6147,2169761.32,445447741.4921764,7.03,no_move,,,,no,no same-session company catalyst located,NASDAQ
+MPTI,"M-tron Industries, Inc.",B,63.18,-4.8064,-3.2545,33917,55059.52,0.616,2142876.07,270566778.49743855,66.37,held,0.0,,,no,no same-session company catalyst located,AMEX
+TDUP,ThredUp Inc.,B,1.155,-12.5,-2.2727,1844453,1931616.58,0.9549,2130343.16,157080537.13037878,1.32,held,0.0,AT_GATE,,no,no same-session company catalyst located,NASDAQ
+SUPV,Grupo Supervielle S.A.,B,4.84,-2.8112,-0.2008,440116,963595.8,0.4567,2130161.51,482071645.41943204,4.98,no_move,0.0,,,no,no same-session company catalyst located,NYSE
+NGS,"Natural Gas Services Group, Inc.",B,29.375,-3.0208,-0.6933,71617,134264.73,0.5334,2103749.38,377293710.33476394,30.29,no_move,0.0,,,no,no same-session company catalyst located,NYSE
+AIV,Apartment Investment and Management Company,B,1.295,-4.7794,-0.7353,1615546,2216423.09,0.7289,2092132.0,190361958.2205882,1.36,no_move,0.0,,,no,no same-session company catalyst located,NYSE
+CHMG,Chemung Financial Corp,B,74.47,-2.9833,0.5081,27902,43234.8,0.6454,2077861.97,357660389.940594,76.76,no_move,100.0,,,no,no same-session company catalyst located,NASDAQ
+TELWY,Tokyo Electron Ltd.,B,25.53,-3.6604,-3.0189,80447,,,2053811.97,123532921102.85234,26.5,held,0.0,,,no,no same-session company catalyst located,OTC
+TWI,"Titan International, Inc. (DE)",B,4.415,-8.0208,0.4167,464896,646419.56,0.7192,2052515.82,286853170.8000001,4.8,no_move,100.0,,,no,no same-session company catalyst located,NYSE
+DPRO,Draganfly Inc.,B,2.47,-12.7208,-2.6502,827967,1006406.0,0.8227,2045078.51,96999672.56723192,2.83,held,0.0,AT_GATE,,no,no same-session company catalyst located,NASDAQ
+CGNT,Cognyte Software Ltd.,B,7.8,-3.5847,0.2472,257806,278354.55,0.9262,2010886.85,576731318.0284301,8.09,no_move,100.0,AT_GATE,,no,no same-session company catalyst located,NASDAQ
+MOD,"Modexus Solutions, Inc.",C,188.94,32.5058,42.3662,8991147,1810818.2,4.9652,1698787336.13,10147647081.029495,142.59,held,23.3,,structural,yes,"Bloomberg reported that Samsung Electronics is in advanced talks to acquire cooling-systems maker Modexus Solutions for about $15bn in cash - roughly twice its market cap and the biggest overseas takeover by a South Korean company - with an announcement possible this week; a fresh deal with a wide gap to terms is a watch, not a chase (Bloomberg, 2026-12-04 21:07 ET)",NYSE
