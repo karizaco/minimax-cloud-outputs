@@ -29,45 +29,45 @@ Reviewed the **2026-12-04** pre-market brief — no daily brief on 2026-12-06, 2
 
 | Name | Setup (yesterday) | Yesterday's close | Today's move | Thesis held? |
 |---|---|---|---|---|
-| EVRL |  | 1.24 | 170.153 | SURVIVED (the 0.46 invalidation held but the 2.23 pre-market-high break was never reached - the setup never activated) |
-| POLA |  | 0.37 | 85 | SURVIVED (the 0.2 invalidation held but the 0.45 pre-market-high break was never reached - the setup never activated) |
-| EHGO |  | 3.45 | 76.923 | SURVIVED (the 1.95 invalidation held but the 5.29 pre-market-high break was never reached - the setup never activated) |
-| CURV |  | 1.62 | -29.565 | BROKE (the 1.53 invalidation was traded through on 2026-12-04) |
-| OFAL |  | 2.21 | 15.707 | SURVIVED (the 1.91 invalidation held but the 3.9 pre-market-high break was never reached - the setup never activated) |
-| CHPT |  | 9.4 | 11.374 | WORKED (the 8.44 invalidation held, the 10.69 pre-market-high break was reached on 2026-12-04, and the session moved with the setup) |
-| ALVO |  | 4.21 | 19.263 | WORKED (the 3.53 invalidation held, the 4.15 pre-market-high break was reached on 2026-12-04, and the session moved with the setup) |
-| RACC |  | 10.31 | -35.562 | BROKE (the 16 invalidation was traded through on 2026-12-04) |
-| JFIN |  | 1.255 | 6.356 | SURVIVED (the 1.18 invalidation held but the 1.38 pre-market-high break was never reached - the setup never activated) |
-| ZUMZ |  | 12.88 | -3.012 | PARTIAL (the 11.1 invalidation held but the session moved against the setup) |
-| PD |  | 15.54 | 5.786 | WORKED (the 14.69 invalidation held, the 16.82 pre-market-high break was reached on 2026-12-04, and the session moved with the setup) |
-| GPRO |  | 0.56 | 9.804 | SURVIVED (the 0.51 invalidation held but the 0.62 pre-market-high break was never reached - the setup never activated) |
-| S |  | 31.89 | 19.977 | WORKED (the 26.58 invalidation held, the 30.39 pre-market-high break was reached on 2026-12-04, and the session moved with the setup) |
-| SWBI |  | 16.49 | 0.365 | BROKE (the 16.43 invalidation was traded through on 2026-12-04) |
-| QNC |  | 1.58 | -16.402 | BROKE (the 1.61 invalidation was traded through on 2026-12-04) |
-| PATH |  | 10.44 | -8.501 | PARTIAL (the 10 invalidation held but the session moved against the setup) |
-| TTD |  | 14.97 | 1.286 | SURVIVED (the 14.78 invalidation held but the 16.45 pre-market-high break was never reached - the setup never activated) |
-| BETR |  | 10.71 | -12.927 | PARTIAL (the 10.59 invalidation held but the session moved against the setup) |
-| GWRE |  | 139.09 | -7.948 | PARTIAL (the 131.5 invalidation held but the session moved against the setup) |
-| DOCU |  | 88.28 | 15.068 | WORKED (the 76.72 invalidation held, the 84.01 pre-market-high break was reached on 2026-12-04, and the session moved with the setup) |
-| AUID |  | 0.394 | -7.075 | BROKE (the 0.34 invalidation was traded through on 2026-12-04) |
-| ARM |  | 161.39 | -10.154 | BROKE (the 163.26 invalidation was traded through on 2026-12-04) |
-| CRWV |  | 47.94 | -12.23 | BROKE (the 49.93 invalidation was traded through on 2026-12-04) |
-| ARQQ |  | 23.92 | -8.177 | BROKE (the 23.58 invalidation was traded through on 2026-12-04) |
-| CBRS |  | 105.36 | -17.707 | BROKE (the 117.01 invalidation was traded through on 2026-12-04) |
-| MXL |  | 46.4 | -9.499 | BROKE (the 46.95 invalidation was traded through on 2026-12-04) |
-| COHR |  | 244.3 | -9.532 | BROKE (the 249 invalidation was traded through on 2026-12-04) |
-| ALAB |  | 201.43 | -7.389 | BROKE (the 201.2 invalidation was traded through on 2026-12-04) |
-| TSEM |  | 133.15 | -8.248 | BROKE (the 135.77 invalidation was traded through on 2026-12-04) |
-| CRDO |  | 102.25 | -9.952 | BROKE (the 105 invalidation was traded through on 2026-12-04) |
-| FORM |  | 79.83 | -7.849 | BROKE (the 80 invalidation was traded through on 2026-12-04) |
-| ORCL |  | 97.52 | -9.444 | BROKE (the 100.1 invalidation was traded through on 2026-12-04) |
-| TER |  | 235.6 | -7.579 | BROKE (the 236 invalidation was traded through on 2026-12-04) |
-| SMTC |  | 105.37 | -7.057 | BROKE (the 101.94 invalidation was traded through on 2026-12-04) |
-| UCTT |  | 36.95 | -8.562 | BROKE (the 37.5 invalidation was traded through on 2026-12-04) |
-| NVDA |  | 138.81 | -7.81 | BROKE (the 143.17 invalidation was traded through on 2026-12-04) |
-| VSXY |  | 75.92 | 9.616 | WORKED (the 69.26 invalidation held, the 72.99 pre-market-high break was reached on 2026-12-04, and the session moved with the setup) |
-| AEHR |  | 51.43 | -10.056 | BROKE (the 52 invalidation was traded through on 2026-12-04) |
-| PL |  | 11.31 | -7.219 | BROKE (the 11.6 invalidation was traded through on 2026-12-04) |
+| EVRL | C6 - The low-float shells keep printing without a sourced catalyst | 1.24 | +170.15% | SURVIVED (the 0.46 invalidation held but the 2.23 pre-market-high break was never reached - the setup never activated) |
+| POLA | C6 - The low-float shells keep printing without a sourced catalyst | 0.37 | +85.00% | SURVIVED (the 0.2 invalidation held but the 0.45 pre-market-high break was never reached - the setup never activated) |
+| EHGO | C6 - The low-float shells keep printing without a sourced catalyst | 3.45 | +76.92% | SURVIVED (the 1.95 invalidation held but the 5.29 pre-market-high break was never reached - the setup never activated) |
+| CURV | C3 - Consumer and apparel de-rate after Victoria's Secret's collapse | 1.62 | -29.57% | BROKE (the 1.53 invalidation was traded through on 2026-12-04) |
+| OFAL | C6 - The low-float shells keep printing without a sourced catalyst | 2.21 | +15.71% | SURVIVED (the 1.91 invalidation held but the 3.9 pre-market-high break was never reached - the setup never activated) |
+| CHPT | C2 - Earnings dispersion: a beat with a raise is paid, a guide-down is not | 9.40 | +11.37% | WORKED (the 8.44 invalidation held, the 10.69 pre-market-high break was reached on 2026-12-04, and the session moved with the setup) |
+| ALVO | C4 - Alvotech's Eylea biosimilar approval is a completed milestone | 4.21 | +19.26% | WORKED (the 3.53 invalidation held, the 4.15 pre-market-high break was reached on 2026-12-04, and the session moved with the setup) |
+| RACC | C6 - The low-float shells keep printing without a sourced catalyst | 10.31 | -35.56% | BROKE (the 16 invalidation was traded through on 2026-12-04) |
+| JFIN | C6 - The low-float shells keep printing without a sourced catalyst | 1.25 | +6.36% | SURVIVED (the 1.18 invalidation held but the 1.38 pre-market-high break was never reached - the setup never activated) |
+| ZUMZ | C3 - Consumer and apparel de-rate after Victoria's Secret's collapse | 12.88 | -3.01% | PARTIAL (the 11.1 invalidation held but the session moved against the setup) |
+| PD | C2 - Earnings dispersion: a beat with a raise is paid, a guide-down is not | 15.54 | +5.79% | WORKED (the 14.69 invalidation held, the 16.82 pre-market-high break was reached on 2026-12-04, and the session moved with the setup) |
+| GPRO | C6 - The low-float shells keep printing without a sourced catalyst | 0.56 | +9.80% | SURVIVED (the 0.51 invalidation held but the 0.62 pre-market-high break was never reached - the setup never activated) |
+| S | C2 - Earnings dispersion: a beat with a raise is paid, a guide-down is not | 31.89 | +19.98% | WORKED (the 26.58 invalidation held, the 30.39 pre-market-high break was reached on 2026-12-04, and the session moved with the setup) |
+| SWBI | C2 - Earnings dispersion: a beat with a raise is paid, a guide-down is not | 16.49 | +0.36% | BROKE (the 16.43 invalidation was traded through on 2026-12-04) |
+| QNC | C5 - The post-quantum trade unwinds the spike it made yesterday | 1.58 | -16.40% | BROKE (the 1.61 invalidation was traded through on 2026-12-04) |
+| PATH | C2 - Earnings dispersion: a beat with a raise is paid, a guide-down is not | 10.44 | -8.50% | PARTIAL (the 10 invalidation held but the session moved against the setup) |
+| TTD | C2 - Earnings dispersion: a beat with a raise is paid, a guide-down is not | 14.97 | +1.29% | SURVIVED (the 14.78 invalidation held but the 16.45 pre-market-high break was never reached - the setup never activated) |
+| BETR | C3 - Consumer and apparel de-rate after Victoria's Secret's collapse | 10.71 | -12.93% | PARTIAL (the 10.59 invalidation held but the session moved against the setup) |
+| GWRE | C2 - Earnings dispersion: a beat with a raise is paid, a guide-down is not | 139.09 | -7.95% | PARTIAL (the 131.5 invalidation held but the session moved against the setup) |
+| DOCU | C2 - Earnings dispersion: a beat with a raise is paid, a guide-down is not | 88.28 | +15.07% | WORKED (the 76.72 invalidation held, the 84.01 pre-market-high break was reached on 2026-12-04, and the session moved with the setup) |
+| AUID | C5 - The post-quantum trade unwinds the spike it made yesterday | 0.39 | -7.08% | BROKE (the 0.34 invalidation was traded through on 2026-12-04) |
+| ARM | C1 - The AI complex is marked down on the OpenAI revenue scare | 161.39 | -10.15% | BROKE (the 163.26 invalidation was traded through on 2026-12-04) |
+| CRWV | C1 - The AI complex is marked down on the OpenAI revenue scare | 47.94 | -12.23% | BROKE (the 49.93 invalidation was traded through on 2026-12-04) |
+| ARQQ | C5 - The post-quantum trade unwinds the spike it made yesterday | 23.92 | -8.18% | BROKE (the 23.58 invalidation was traded through on 2026-12-04) |
+| CBRS | C1 - The AI complex is marked down on the OpenAI revenue scare | 105.36 | -17.71% | BROKE (the 117.01 invalidation was traded through on 2026-12-04) |
+| MXL | C1 - The AI complex is marked down on the OpenAI revenue scare | 46.40 | -9.50% | BROKE (the 46.95 invalidation was traded through on 2026-12-04) |
+| COHR | C1 - The AI complex is marked down on the OpenAI revenue scare | 244.30 | -9.53% | BROKE (the 249 invalidation was traded through on 2026-12-04) |
+| ALAB | C1 - The AI complex is marked down on the OpenAI revenue scare | 201.43 | -7.39% | BROKE (the 201.2 invalidation was traded through on 2026-12-04) |
+| TSEM | C1 - The AI complex is marked down on the OpenAI revenue scare | 133.15 | -8.25% | BROKE (the 135.77 invalidation was traded through on 2026-12-04) |
+| CRDO | C1 - The AI complex is marked down on the OpenAI revenue scare | 102.25 | -9.95% | BROKE (the 105 invalidation was traded through on 2026-12-04) |
+| FORM | C1 - The AI complex is marked down on the OpenAI revenue scare | 79.83 | -7.85% | BROKE (the 80 invalidation was traded through on 2026-12-04) |
+| ORCL | C1 - The AI complex is marked down on the OpenAI revenue scare | 97.52 | -9.44% | BROKE (the 100.1 invalidation was traded through on 2026-12-04) |
+| TER | C1 - The AI complex is marked down on the OpenAI revenue scare | 235.60 | -7.58% | BROKE (the 236 invalidation was traded through on 2026-12-04) |
+| SMTC | C1 - The AI complex is marked down on the OpenAI revenue scare | 105.37 | -7.06% | BROKE (the 101.94 invalidation was traded through on 2026-12-04) |
+| UCTT | C1 - The AI complex is marked down on the OpenAI revenue scare | 36.95 | -8.56% | BROKE (the 37.5 invalidation was traded through on 2026-12-04) |
+| NVDA | C1 - The AI complex is marked down on the OpenAI revenue scare | 138.81 | -7.81% | BROKE (the 143.17 invalidation was traded through on 2026-12-04) |
+| VSXY | C3 - Consumer and apparel de-rate after Victoria's Secret's collapse | 75.92 | +9.62% | WORKED (the 69.26 invalidation held, the 72.99 pre-market-high break was reached on 2026-12-04, and the session moved with the setup) |
+| AEHR | C1 - The AI complex is marked down on the OpenAI revenue scare | 51.43 | -10.06% | BROKE (the 52 invalidation was traded through on 2026-12-04) |
+| PL | C1 - The AI complex is marked down on the OpenAI revenue scare | 11.31 | -7.22% | BROKE (the 11.6 invalidation was traded through on 2026-12-04) |
 
 The reviewed brief was the **2026-12-04** pre-market brief; there is no daily brief on 2026-12-05 or 2026-12-06, and 2026-12-07 is a Monday, so this is the last session that has a scorecard.
 
