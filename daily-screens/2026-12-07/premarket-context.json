@@ -1,0 +1,67 @@
+{
+  "catalysts": {
+    "EPRX": {
+      "confirmed": true,
+      "source": "Eupraxia press release (GlobeNewswire), 12/07 06:30 ET; wire reaction (StockTitan 07:01 ET, AlphAI, Yahoo)",
+      "note": "Phase 2b RESOLVE interim analysis of EP-104GI in eosinophilic esophagitis MET the co-primary endpoint (120 mg EoEHSS grade p=0.025, stage p=0.041; DSQ response 65% vs 39% placebo) — and the stock sold the news anyway: pre-market prints deepened through the morning (StockTitan 07:01 ET, AlphAI ~42% down) and the scanner snapshot carries the widest gap on the board. The interim covered only part of the blinded cohort at the 24-week analysis with nominal p-values, no 160 mg 52-week data, and EREFS worsening in a quarter of the 120 mg arm; a $125M Jefferies ATM programme was also disclosed."
+    },
+    "MOD": {
+      "confirmed": true,
+      "source": "Bloomberg report carried by Investing.com/Yahoo Finance, 12/04 23:52 ET and 12/07 04:51 ET",
+      "note": "Samsung Electronics is in advanced talks to acquire data-centre cooling maker Modexus Solutions in a deal valuing it at roughly $15bn including debt, about twice the pre-report market capitalisation; a deal could be announced as early as next week, but the report says talks could also collapse. A single M&A-rumour gap, not a setup."
+    },
+    "BHF": {
+      "confirmed": true,
+      "source": "Brighthouse Financial 8-K, 12/07; Unusual Whales filing summary 06:13 ET",
+      "note": "Brighthouse terminated its merger agreement with an affiliate of Aquarian Capital after the December 6 outside date passed with the deal not closed."
+    },
+    "TSLA": {
+      "confirmed": true,
+      "source": "Tesla statement reported by Reuters, 12/07; StockAnalysis/Yahoo follow-ups",
+      "note": "Tesla and SpaceX ended merger talks after failing to agree on terms including valuation, ending Musk's plan to unify the two businesses."
+    },
+    "IONQ": {
+      "confirmed": true,
+      "source": "IonQ press release, 12/07 06:40 ET",
+      "note": "IonQ won a £12.9m (about $16.7m) UK government ProQure Phase 1 contract to design and build the 256-qubit OCTET system for deployment at the National Quantum Computing Centre in Oxford over 24 months."
+    },
+    "LAES": {
+      "confirmed": true,
+      "source": "SEALSQ releases and Dow Jones/TipRanks coverage, 12/03-12/04; 12/07 announcement coverage",
+      "note": "Post-quantum security theme: SEALSQ confirmed its post-quantum chip security posture after reviewing Anthropic's AI-hacking research, and the QuintessenceLabs acquisition (about $100-105m upfront) was updated on 12/04; on 12/07 it joined a multi-company renewable-energy payments collaboration built on secure semiconductors and post-quantum security. It is the same AI-hacking-security story that lifted the quantum-security complex."
+    }
+  },
+  "notes": [
+    "The tape and the ladder are two different books: the Focus list is a momentum screen built on the 12/04 sweep and it structurally cannot contain names whose move has not happened yet — so the market ladder is the artifact's primary table and the reply leads with it.",
+    "The AI/semiconductor complex is the board's structural driver on the downside: NVDA is down pre-market after a delayed 10-Q and an admission that senior management left without effective internal controls, and the chip names follow (Reuters, 12/07). SMH and the other sector proxies are read off the same TradingView snapshot as the names, so the driver classes are comparable.",
+    "EPRX is a headline-vs-tape trap: the issuer release is positive and the stock is deeply lower, and the pre-market print moved through the morning, so the exact percentage is vintage-sensitive — the ladder row carries the scanner snapshot while the wire prints at 07:01 ET and mid-morning are shallower.",
+    "The quantum/post-quantum names (LAES, IONQ) moved together on the AI-hacking-security story rather than on their own company news alone; IONQ's UK government contract is a confirmed catalyst, LAES's is the ongoing post-quantum security push.",
+    "A ladder row's catalyst is a candidate until the issuer release or the wire confirms it; where no same-session catalyst was confirmed on a name, the artifact says so rather than inventing one."
+  ],
+  "source_health": [
+    {
+      "source": "web_search (issuer releases + wire)",
+      "query": "EPRX RESOLVE 2b interim; MOD/Samsung takeover talks; BHF Aquarian termination 8-K; TSLA-SpaceX talks ended; IONQ UK ProQure contract; SEALSQ post-quantum",
+      "status": "ok",
+      "role": "the catalysts"
+    },
+    {
+      "source": "Nasdaq extended-trading tape (api.nasdaq.com)",
+      "query": "per-symbol pre-market tape, 2-4 pulls per symbol",
+      "status": "ok",
+      "role": "the gaps (last executed print)"
+    },
+    {
+      "source": "TradingView america scanner",
+      "query": "market ladder (type=stock, cap>200M, pm volume>20k, |gap|>=4%) + index/sector proxies",
+      "status": "ok",
+      "role": "the market ladder and the driver classes"
+    },
+    {
+      "source": "prior sweep focus.csv (cron #09, session 2026-12-04)",
+      "query": "focus universe + today_close column",
+      "status": "ok",
+      "role": "the universe and the denominator"
+    }
+  ]
+}
