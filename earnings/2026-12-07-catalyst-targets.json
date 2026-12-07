@@ -1,0 +1,93 @@
+{
+  "us": [],
+  "eu": [
+    {
+      "name": "TKMS",
+      "chg": -4.81
+    },
+    {
+      "name": "ABVX",
+      "chg": -4.16
+    },
+    {
+      "name": "ATS",
+      "chg": -4.19
+    },
+    {
+      "name": "IFX",
+      "chg": -3.58
+    },
+    {
+      "name": "KESKOB",
+      "chg": 3.4
+    },
+    {
+      "name": "ENEA",
+      "chg": 10.66
+    },
+    {
+      "name": "AZT",
+      "chg": 9.5
+    },
+    {
+      "name": "ORSTED",
+      "chg": -3.29
+    },
+    {
+      "name": "VWS",
+      "chg": -16.89
+    },
+    {
+      "name": "VONN",
+      "chg": -5.22
+    },
+    {
+      "name": "HNSA",
+      "chg": -20.78
+    }
+  ],
+  "au": [
+    {
+      "name": "INA",
+      "chg": -17.46
+    },
+    {
+      "name": "DRO",
+      "chg": -11.34
+    }
+  ],
+  "apac": [
+    {
+      "name": "FBU",
+      "market": "newzealand",
+      "chg": -4.51
+    },
+    {
+      "name": "WPH",
+      "market": "thailand",
+      "chg": 9.45
+    },
+    {
+      "name": "4147",
+      "market": "ksa",
+      "chg": -6.47
+    }
+  ],
+  "budget": {
+    "US": 0,
+    "EU": 11,
+    "AU": 2,
+    "APAC": 3
+  },
+  "budget_total": 16,
+  "budget_cap": 16,
+  "budget_rule": "the US slice covers the rows whose earnings event can still explain today's move (fresh = the report is dated on the scan date), the EU/AU/APAC floors are never squeezed, and the leftover goes to the region with the most unexplained rows",
+  "earnings_calendar_rows": 122,
+  "asx_announcement_rows": 2,
+  "asx_fresh": [
+    "MCY",
+    "MTS"
+  ],
+  "earnings_field_stale_rows": 0,
+  "catalyst_file": "/workspace/catalog/catalysts/2026-12-07.md"
+}
