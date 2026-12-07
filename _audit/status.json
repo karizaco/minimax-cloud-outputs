@@ -1,9 +1,9 @@
 {
- "audit_date_et": "2026-12-05",
- "audit_run_et": "2026-12-06T07:03:09-05:00",
- "origin_main_sha": "c6b7dee",
- "due": 2,
- "delivered": 1,
+ "audit_date_et": "2026-12-06",
+ "audit_run_et": "2026-12-07T07:09:22-0500",
+ "origin_main_sha": "f93fddb",
+ "due": 4,
+ "delivered": 3,
  "missing": 1,
  "skipped_by_design_count": 0,
  "stale_routines": 1,
@@ -18,16 +18,16 @@
    "path": "macro-calendar/2026-12-02-midweek.md",
    "label": "MISSING",
    "cause": "quota_2056",
-   "gap_age_hours": 89.1,
+   "gap_age_hours": 113.2,
    "streak": 1
   }
  ],
  "routines": {
   "01-weekly-mcp-health-check": {
    "routine": "01-weekly-mcp-health-check",
-   "state": "not_due",
+   "state": "delivered",
    "streak": 0,
-   "delivery_latency_min": null
+   "delivery_latency_min": 8.1
   },
   "19-earnings-reminder-daily": {
    "routine": "19-earnings-reminder-daily",
@@ -133,15 +133,15 @@
   },
   "14-macro-calendar-week-ahead": {
    "routine": "14-macro-calendar-week-ahead",
-   "state": "not_due",
+   "state": "delivered",
    "streak": 0,
-   "delivery_latency_min": null
+   "delivery_latency_min": 3.1
   },
   "06-pattern-study-backlog": {
    "routine": "06-pattern-study-backlog",
-   "state": "delivered",
+   "state": "not_due",
    "streak": 0,
-   "delivery_latency_min": 5.0
+   "delivery_latency_min": null
   },
   "17-us-stocks-in-play": {
    "routine": "17-us-stocks-in-play",
@@ -181,9 +181,9 @@
   },
   "22-weekly-market-recap-preview": {
    "routine": "22-weekly-market-recap-preview",
-   "state": "not_due",
+   "state": "delivered",
    "streak": 0,
-   "delivery_latency_min": null
+   "delivery_latency_min": 13.6
   },
   "09-daily-sweep-18:30": {
    "routine": "09-daily-sweep-18:30",
