@@ -1,0 +1,111 @@
+{
+  "catalysts": {
+    "COGT": {
+      "confirmed": true,
+      "source": "FDA safety action reported on the wire (StockTitan/Benzinga/Yahoo Finance), 12/08 pre-open",
+      "note": "FDA raised safety concerns on bezuclastinib (liver-injury risk) and likely delayed the decision; Stifel sees a ~$500M hit to peak drug sales potential",
+      "driver_class": "IDIOSYNCRATIC"
+    },
+    "USNA": {
+      "confirmed": true,
+      "source": "company statement via Seeking Alpha / MarketScreener, 12/08 07:26 ET",
+      "note": "expects ~$180M pre-tax proceeds from its minority Built Brands stake as Hershey's pending acquisition of Built Brands closes",
+      "driver_class": "IDIOSYNCRATIC"
+    },
+    "JLHL": {
+      "confirmed": true,
+      "source": "Nasdaq volatility trading-pause record / quote (Barron's, Longbridge), 12/08 06:57 ET",
+      "note": "trading resumed after an extended pause; the prior session closed +122.85% ($4.23 to $9.42). No issuer release confirmed - the move is a resumption, not a story"
+    },
+    "BKV": {
+      "confirmed": true,
+      "source": "Benzinga / Seeking Alpha, 12/08 06:33 ET",
+      "note": "withdrew its proposed $475M stock offering; the $2B acquisition is not contingent on it"
+    },
+    "MEI": {
+      "confirmed": true,
+      "source": "issuer press release, 12/07 (Q2 FY2027 results conference call announced); earnings due 12/09 after the close",
+      "note": "no earnings event due today - the print is thin (22,472 shares, 3.5% of its own 30-day average) and the gap is not attributable to a confirmed event"
+    },
+    "DBI": {
+      "confirmed": true,
+      "source": "issuer release, 12/08 06:45 ET",
+      "note": "Q3 FY2026: adjusted EPS beat by $0.02, revenue short of estimates; brand-portfolio sales +12%, gross margin +700bps"
+    },
+    "ASO": {
+      "confirmed": true,
+      "source": "issuer release, 12/08 08:00 ET",
+      "note": "Q3 FY2026: net sales +4.4%, comps +0.5%, GAAP EPS $1.18 - and it RAISED FY2026 adjusted EPS guidance to $6.55-$6.95 (from $6.50-$6.90) plus a new $1B buyback, yet the stock fell hard",
+      "guidance_prior": 6.7,
+      "guidance_new": 6.75,
+      "driver_class": "IDIOSYNCRATIC"
+    },
+    "OLLI": {
+      "confirmed": true,
+      "source": "issuer 8-K EX-99.1, 12/08 07:00 ET",
+      "note": "Q3 FY2026: net sales +10.8% to $680.2M, comps +1.1%, adjusted EPS $0.80, all ahead of its own expectations - and it updated the FY2026 outlook upward; the stock fell anyway"
+    },
+    "SAIL": {
+      "confirmed": true,
+      "source": "issuer 8-K, 12/08 07:00 ET",
+      "note": "Q3 FY2027: revenue $328.6M (+17%), ARR $1.30B (+25%), SaaS ARR +37%, EPS -$0.09 miss; Q4 FY27 revenue guided to $350.5-354.5M and FY27 to $1.268-1.272B, broadly in line"
+    },
+    "TOL": {
+      "confirmed": true,
+      "source": "issuer release, 12/07 16:53 ET (after the close)",
+      "note": "FQ4 FY2026: profit -15%, Q4 orders -16.6%; FY2027 deliveries guided to 8,500-9,500 homes against 10,484 delivered in FY2026",
+      "guidance_prior": 10484,
+      "guidance_new": 9000,
+      "driver_class": "IDIOSYNCRATIC"
+    }
+  },
+  "notes": [
+    "The universe is the Focus list of the 2026-12-07 18:30 ET sweep (12 names) and the denominator is that session's `today_close`; the resolver confirmed every reference close against session-exact Nasdaq history plus TradingView, so no gap is measured against a price nobody else saw.",
+    "The Focus book printed NOTHING: the widest gap on any source is 1.40% against a 4.00% trigger - a 2.85x margin - so the flag decision is immune to whichever cached vintage a source returns. Zero names flagged, and the widest move in the book is a fraction of the bar.",
+    "The day's real movers sit OUTSIDE the Focus list, which is structural: a momentum screen built on the previous session cannot contain a name whose move has not happened yet. Five of the ladder's largest gaps are the earnings cluster that reported between 12/07 16:30 and 12/08 08:00 ET.",
+    "The tape lag is published on every row: median 17 minutes behind the wall clock, max 50 minutes (PD 07:45:37, PBLS 42 min). The burst of pulls protects against a rotating cache, not an old one, so the lag is the number that makes staleness visible.",
+    "No name in the Focus book carries a confirmed catalyst in this run, and no focus name is within 3 points of the bar, so the ladder is the only book worth reading today."
+  ],
+  "source_health": [
+    {
+      "source": "premarket_universe.py (resolver, premarket-universe-v2)",
+      "status": "ok",
+      "role": "the universe and the denominator"
+    },
+    {
+      "source": "premarket_pull.py (premarket-pull-v3)",
+      "status": "ok",
+      "role": "the tape, the market ladder, the driver classes"
+    },
+    {
+      "source": "Nasdaq extended-trading tape (the source of record for the published gap)",
+      "status": "ok",
+      "role": "the executed prints"
+    },
+    {
+      "source": "TradingView america scanner (liver_data, movers, ladder, 30d ADV)",
+      "status": "ok",
+      "role": "the ladder, %ADV, the earnings calendar"
+    },
+    {
+      "source": "Cboe delayed-quote CDN",
+      "status": "ok",
+      "role": "the independent price cross-check"
+    },
+    {
+      "source": "Nasdaq session-exact history (the denominator confirmation)",
+      "status": "ok",
+      "role": "the reference close"
+    },
+    {
+      "source": "web_search (issuer releases and the wire)",
+      "status": "ok",
+      "role": "the catalysts"
+    },
+    {
+      "source": "Nasdaq /info secondaryData",
+      "status": "not used",
+      "role": "deliberately NOT the source of record - it drifts and flips (6.4)"
+    }
+  ]
+}
