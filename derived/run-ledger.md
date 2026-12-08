@@ -1,6 +1,6 @@
 # Run ledger — which routine published what, and when
 
-**Source:** derived read of the published artifacts, against the schedule in the migration repo's ROSTER.md (read 2026-11-09); no source file is modified · **Built:** 2026-12-08 · **Covers:** 722 artifact-date rows across 23 routines and 34 trading sessions · read-only
+**Source:** derived read of the published artifacts, against the schedule in the migration repo's ROSTER.md (read 2026-11-09); no source file is modified · **Built:** 2026-12-08 · **Covers:** 723 artifact-date rows across 23 routines and 34 trading sessions · read-only
 
 > **Read this before the table.**
 >
@@ -24,10 +24,10 @@
 | published, on schedule | 568 |
 | published, off schedule | 34 |
 | published, before the calendar this repo records | 57 |
-| published, after the calendar this repo records | 11 |
+| published, after the calendar this repo records | 12 |
 | expected but not present in this repo | 25 |
 | expected, before the routine had started publishing here | 27 |
-| **total** | **722** |
+| **total** | **723** |
 
 ## By routine
 
@@ -821,6 +821,7 @@ counted apart from the scheduled runs so the two are not confused.
 | 2026-12-07 | 26-agentic-pre-market-brief | published | `daily-briefs/2026-12-07-pre-market.md` | — |
 | 2026-12-07 | 26b-agentic-pre-market-brief-refresh-0920 | published | `daily-briefs/2026-12-07-pre-market-refresh.md` | — |
 | 2026-12-08 | 02-asia-pre-market-reactions | published_after_calendar | `asia-pre-market/2026-12-08.md` | — |
+| 2026-12-08 | 04-reversal-bullish-3:55 | published_after_calendar | `daily-screens/2026-12-08/reversal-bullish-3_55.md` | — |
 | 2026-12-08 | 07-stock-screener-focus-rvol-09:45 | published_after_calendar | `daily-screens/2026-12-08/focus-rvol-snapshot.md` | — |
 | 2026-12-08 | 08-stock-screener-pre-market-gapper | published_after_calendar | `daily-screens/2026-12-08/pre-market-gapper.md` | — |
 | 2026-12-08 | 10-stock-screener-breadth-snapshot | published_after_calendar | `daily-screens/2026-12-08/breadth-snapshot.md` | — |
