@@ -1,0 +1,106 @@
+{
+  "us": [
+    {
+      "name": "THO",
+      "tag": "PRE_GAP",
+      "last_earnings": "2026-12-08",
+      "event_freshness": 0,
+      "premarket_pct": -9.340059994545962
+    },
+    {
+      "name": "DBI",
+      "tag": "PRE_GAP",
+      "last_earnings": "2026-12-08",
+      "event_freshness": 0,
+      "premarket_pct": 7.804878048780495
+    },
+    {
+      "name": "OLLI",
+      "tag": "PRE_GAP",
+      "last_earnings": "2026-12-08",
+      "event_freshness": 0,
+      "premarket_pct": -7.273316762131205
+    },
+    {
+      "name": "TOL",
+      "tag": "PRE_GAP",
+      "last_earnings": "2026-12-07",
+      "event_freshness": 1,
+      "premarket_pct": -6.619192477876096
+    }
+  ],
+  "eu": [
+    {
+      "name": "RUSTA",
+      "chg": 9.48
+    },
+    {
+      "name": "TKA",
+      "chg": -7.34
+    },
+    {
+      "name": "CHG",
+      "chg": -5.11
+    },
+    {
+      "name": "BO",
+      "chg": 3.2
+    },
+    {
+      "name": "GAW",
+      "chg": -5.43
+    },
+    {
+      "name": "AMBU_B",
+      "chg": -4.6
+    },
+    {
+      "name": "ATS",
+      "chg": 2.96
+    }
+  ],
+  "au": [
+    {
+      "name": "MP1",
+      "chg": -14.13
+    },
+    {
+      "name": "WTC",
+      "chg": -10.39
+    }
+  ],
+  "apac": [
+    {
+      "name": "NZX",
+      "market": "newzealand",
+      "chg": 4.52
+    },
+    {
+      "name": "III",
+      "market": "thailand",
+      "chg": 6.39
+    },
+    {
+      "name": "SUM",
+      "market": "newzealand",
+      "chg": 4.16
+    }
+  ],
+  "budget": {
+    "US": 4,
+    "EU": 7,
+    "AU": 2,
+    "APAC": 3
+  },
+  "budget_total": 16,
+  "budget_cap": 16,
+  "budget_rule": "the US slice covers the rows whose earnings event can still explain today's move (fresh = the report is dated on the scan date), the EU/AU/APAC floors are never squeezed, and the leftover goes to the region with the most unexplained rows",
+  "earnings_calendar_rows": 143,
+  "asx_announcement_rows": 2,
+  "asx_fresh": [
+    "MCY",
+    "MTS"
+  ],
+  "earnings_field_stale_rows": 1,
+  "catalyst_file": "/workspace/catalog/catalysts/2026-12-08.md"
+}
