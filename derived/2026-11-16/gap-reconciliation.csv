@@ -1,0 +1,166 @@
+ticker,pre_mkt_pct,open_gap_pct,settled_change_pct,settled_close,outcome,tag,prior_close,prior_change_pct,move_vs_avg,catalyst_status,us_tradeable,venue,matched,catalyst
+LXEO,37.28,23.69,12.54,3.23,faded,PRE_GAP,2.87,-1.37,9.2x,not_looked_up,US-listed,NASDAQ,exact,no catalyst lookup (outside the per-run budget)
+TU,26.96,,,,no_close,PRE_GAP,8.53,0.12,14.4x,not_looked_up,US-listed,NYSE,,no catalyst lookup (outside the per-run budget)
+SMMT,-13.0,-10.39,-16.47,11.82,extended,PRE_GAP,14.15,-6.14,2.4x,not_looked_up,US-listed,NASDAQ,exact,no catalyst lookup (outside the per-run budget)
+DRTS,11.14,,,,no_close,PRE_GAP,13.38,0.15,3.8x,not_looked_up,US-listed,NASDAQ,,no catalyst lookup (outside the per-run budget)
+BNC,-11.11,-9.662,-14.49,3.54,extended,PRE_GAP,4.14,-3.72,2.1x,not_looked_up,US-listed,NASDAQ,exact,no catalyst lookup (outside the per-run budget)
+POET,-9.75,,,,no_close,PRE_GAP,5.13,-1.54,1.7x,sourced,US-listed,NASDAQ,,"Q3 2026 results due pre-market 2026-11-16 07:00 ET (issuer release 2026-10-16); release figures not confirmed at scan time 08:30 ET; consensus revenue CAD 0.97M, net loss CAD 16.8M"
+PURR,-9.54,-6.897,-4.483,8.31,faded,PRE_GAP,8.7,-1.19,1.7x,not_looked_up,US-listed,NASDAQ,exact,no catalyst lookup (outside the per-run budget)
+ASST,-9.41,-8.848,-11.94,18.81,extended,PRE_GAP,21.36,-4.0,1.7x,not_looked_up,US-listed,NASDAQ,exact,no catalyst lookup (outside the per-run budget)
+FWDI,-9.31,-8.907,-13.66,4.265,extended,PRE_GAP,4.94,-2.76,2.0x,not_looked_up,US-listed,NASDAQ,exact,no catalyst lookup (outside the per-run budget)
+BRUN,-8.68,-7.052,-13.92,4.76,extended,PRE_GAP,5.53,-6.59,0.9x,sourced,US-listed,NASDAQ,exact,"Q3 2026 results, report date 2026-11-12 (Nasdaq earnings calendar; no headline lookup), consensus EPS ($0.17)"
+MSTR,-8.39,-7.079,-7.706,103.0,held,PRE_GAP,111.62,-2.44,2.3x,not_looked_up,US-listed,NASDAQ,exact,no catalyst lookup (outside the per-run budget)
+GLXY,-8.21,-6.954,-8.623,13.14,extended,PRE_GAP,14.38,-5.27,1.0x,not_looked_up,US-listed,NASDAQ,exact,no catalyst lookup (outside the per-run budget)
+CRCL,-8.17,-7.298,-7.298,57.67,held,PRE_GAP,62.2,-2.54,2.3x,not_looked_up,US-listed,NYSE,exact,no catalyst lookup (outside the per-run budget)
+ACRS,-7.92,,-8.036,3.605,held,PRE_GAP,3.92,-2.0,2.4x,not_looked_up,US-listed,NASDAQ,exact,no catalyst lookup (outside the per-run budget)
+BMNR,-7.74,-6.549,-7.232,16.29,held,PRE_GAP,17.58,-4.72,1.7x,sourced,US-listed,NYSE,exact,"Q3 2026 results, report date 2026-11-10 (Nasdaq earnings calendar; no headline lookup), consensus EPS $0.01"
+VICR,-7.51,-7.668,-7.92,146.5,extended,PRE_GAP,159.05,-3.42,1.1x,not_looked_up,US-listed,NASDAQ,exact,no catalyst lookup (outside the per-run budget)
+SBET,-7.49,-6.774,-5.526,5.3,held,PRE_GAP,5.61,-2.77,1.7x,not_looked_up,US-listed,NASDAQ,exact,no catalyst lookup (outside the per-run budget)
+COIN,-7.48,-6.505,-6.113,119.8,held,PRE_GAP,127.645,-2.31,2.1x,not_looked_up,US-listed,NASDAQ,exact,no catalyst lookup (outside the per-run budget)
+AXTI,-7.31,-7.72,-8.078,38.46,extended,PRE_GAP,41.84,-3.9,0.9x,not_looked_up,US-listed,NASDAQ,exact,no catalyst lookup (outside the per-run budget)
+MXL,-7.23,-7.924,-6.83,51.97,held,PRE_GAP,55.78,-5.39,0.9x,not_looked_up,US-listed,NASDAQ,exact,no catalyst lookup (outside the per-run budget)
+SITM,-7.09,-6.637,-5.242,421.2,held,PRE_GAP,444.54,-5.53,1.2x,not_looked_up,US-listed,NASDAQ,exact,no catalyst lookup (outside the per-run budget)
+MARA,-7.01,-6.295,-5.007,6.64,held,PRE_GAP,6.99,-2.92,1.3x,sourced,US-listed,NASDAQ,exact,"Q3 2026 results, report date 2026-11-09 (Nasdaq earnings calendar; no headline lookup), consensus EPS ($0.58)"
+WOLF,-6.97,-6.967,-8.739,22.66,extended,PRE_GAP,24.83,-6.34,1.1x,not_looked_up,US-listed,NYSE,exact,no catalyst lookup (outside the per-run budget)
+ABTC,-6.9,-6.903,-7.101,4.71,held,PRE_GAP,5.07,0.4,1.2x,not_looked_up,US-listed,NASDAQ,exact,no catalyst lookup (outside the per-run budget)
+PENG,-6.88,-7.073,-6.63,44.22,held,PRE_GAP,47.36,-5.47,0.9x,not_looked_up,US-listed,NASDAQ,exact,no catalyst lookup (outside the per-run budget)
+OPTX,-6.78,-16.38,-15.54,5.98,extended,PRE_GAP,7.08,4.12,0.8x,sourced,US-listed,NASDAQ,exact,"Q3 2026 results (reported 2026-11-13): record revenue $8.5M +23% y/y, gross profit +127%, net income swung to +$0.2M from -$1.4M, adj. EBITDA 10% of revenue"
+NBIS,-6.76,,,,no_close,PRE_GAP,115.88,-9.92,0.9x,sourced,US-listed,NASDAQ,,"Q3 2026 results, report date 2026-11-12 (Nasdaq earnings calendar; no headline lookup), consensus EPS ($0.61)"
+BTDR,-6.7,,,,no_close,PRE_GAP,5.6,-8.65,0.8x,sourced,US-listed,NASDAQ,,"Q3 2026 results, report date 2026-11-10 (Nasdaq earnings calendar; no headline lookup), consensus EPS ($0.33)"
+AAOI,-6.67,-6.294,-9.481,45.16,extended,PRE_GAP,49.89,-5.6,0.9x,not_looked_up,US-listed,NASDAQ,exact,no catalyst lookup (outside the per-run budget)
+COHU,-6.65,-7.089,-7.983,40.11,extended,PRE_GAP,43.59,-3.13,1.1x,not_looked_up,US-listed,NASDAQ,exact,no catalyst lookup (outside the per-run budget)
+CIFR,-6.63,-6.122,-4.665,6.54,held,PRE_GAP,6.86,-4.06,0.8x,not_looked_up,US-listed,NASDAQ,exact,no catalyst lookup (outside the per-run budget)
+UCTT,-6.58,-7.594,-7.508,42.87,extended,PRE_GAP,46.35,-3.64,1.0x,not_looked_up,US-listed,NASDAQ,exact,no catalyst lookup (outside the per-run budget)
+WULF,-6.5,-5.547,-5.864,11.88,held,PRE_GAP,12.62,-3.22,1.0x,not_looked_up,US-listed,NASDAQ,exact,no catalyst lookup (outside the per-run budget)
+LITE,-6.47,-7.14,-8.481,546.0,extended,PRE_GAP,596.62,-4.49,1.0x,not_looked_up,US-listed,NASDAQ,exact,no catalyst lookup (outside the per-run budget)
+COHR,-6.41,-7.699,-6.783,203.4,extended,PRE_GAP,218.15,-6.0,1.0x,not_looked_up,US-listed,NYSE,exact,no catalyst lookup (outside the per-run budget)
+MTSI,-6.4,-4.955,-5.041,220.4,held,PRE_GAP,232.06,-5.57,1.1x,not_looked_up,US-listed,NASDAQ,exact,no catalyst lookup (outside the per-run budget)
+MAZE,6.32,1.253,-1.253,33.9,reversed,PRE_GAP,34.33,-4.88,2.2x,sourced,US-listed,NASDAQ,exact,"Q3 2026 results, report date 2026-11-09 (Nasdaq earnings calendar; no headline lookup), consensus EPS ($0.78)"
+FORM,-6.26,-7.403,-7.3,81.14,extended,PRE_GAP,87.53,-5.19,0.9x,not_looked_up,US-listed,NASDAQ,exact,no catalyst lookup (outside the per-run budget)
+HUT,-6.26,-6.184,-7.539,53.23,extended,PRE_GAP,57.57,-7.11,0.8x,not_looked_up,US-listed,NASDAQ,exact,no catalyst lookup (outside the per-run budget)
+XXI,-6.26,-6.559,-7.366,4.59,extended,PRE_GAP,4.95,-1.0,2.1x,sourced,US-listed,NYSE,exact,"Q3 2026 results (reported 2026-11-13): net income $1.087B on a $1.093B Bitcoin fair-value gain; 43,514 BTC held, $102.8M cash, $486.5M convertible principal"
+NUAI,-6.25,-4.375,-2.813,3.11,faded,PRE_GAP,3.2,17.65,0.5x,sourced,US-listed,NASDAQ,exact,"Q3 2026 results, report date 2026-11-12 (Nasdaq earnings calendar; no headline lookup), consensus EPS ($0.13)"
+AEHR,-6.23,-7.389,-10.53,50.98,extended,PRE_GAP,56.98,-6.65,0.8x,not_looked_up,US-listed,NASDAQ,exact,no catalyst lookup (outside the per-run budget)
+ICHR,-6.22,-6.831,-5.795,33.65,held,PRE_GAP,35.72,-3.64,1.1x,not_looked_up,US-listed,NASDAQ,exact,no catalyst lookup (outside the per-run budget)
+RIOT,-6.22,-5.023,-2.626,17.06,faded,PRE_GAP,17.52,-1.74,1.1x,not_looked_up,US-listed,NASDAQ,exact,no catalyst lookup (outside the per-run budget)
+ONTO,-6.19,-6.634,-3.292,196.8,held,PRE_GAP,203.62,-2.89,1.1x,sourced,US-listed,NYSE,exact,"Q3 2026 results, report date 2026-11-09 (Nasdaq earnings calendar; no headline lookup), consensus EPS $2.27"
+ACMR,-6.15,-7.299,-8.238,44.0,extended,PRE_GAP,47.95,-3.87,1.2x,not_looked_up,US-listed,NASDAQ,exact,no catalyst lookup (outside the per-run budget)
+SNDK,-6.07,-6.497,-8.576,809.1,extended,PRE_GAP,885.01,-5.59,1.0x,not_looked_up,US-listed,NASDAQ,exact,no catalyst lookup (outside the per-run budget)
+IREN,-6.05,,,,no_close,PRE_GAP,18.17,-6.72,0.8x,not_looked_up,US-listed,NASDAQ,,no catalyst lookup (outside the per-run budget)
+CLSK,-6.02,-5.714,-5.263,6.3,held,PRE_GAP,6.65,-2.78,0.9x,not_looked_up,US-listed,NASDAQ,exact,no catalyst lookup (outside the per-run budget)
+CRWV,-6.0,-6.832,-6.117,49.88,held,PRE_GAP,53.13,-6.13,0.9x,sourced,US-listed,NASDAQ,exact,"Q3 2026 results, report date 2026-11-10 (Nasdaq earnings calendar; no headline lookup), consensus EPS ($1.45)"
+USAR,-6.0,-6.189,-12.62,7.13,extended,PRE_GAP,8.16,1.12,1.1x,sourced,US-listed,NASDAQ,exact,"Q3 2026 results, report date 2026-11-09 (Nasdaq earnings calendar; no headline lookup), consensus EPS ($0.19)"
+HOOD,-5.94,-4.996,-7.449,72.06,extended,PRE_GAP,77.86,-4.29,1.8x,not_looked_up,US-listed,NASDAQ,exact,no catalyst lookup (outside the per-run budget)
+MRVL,-5.94,-5.676,-7.27,145.4,extended,PRE_GAP,156.76,-4.68,1.0x,not_looked_up,US-listed,NASDAQ,exact,no catalyst lookup (outside the per-run budget)
+APLD,-5.93,-6.074,-8.704,14.58,extended,PRE_GAP,15.97,-5.78,0.9x,not_looked_up,US-listed,NASDAQ,exact,no catalyst lookup (outside the per-run budget)
+KLIC,-5.89,,,,no_close,PRE_GAP,69.07,-4.63,1.4x,not_looked_up,US-listed,NASDAQ,,no catalyst lookup (outside the per-run budget)
+ALAB,-5.86,-6.222,-8.792,202.3,extended,PRE_GAP,221.83,-2.62,1.0x,not_looked_up,US-listed,NASDAQ,exact,no catalyst lookup (outside the per-run budget)
+STX,-5.83,-5.735,-5.546,499.0,held,PRE_GAP,528.29,-3.09,1.2x,not_looked_up,US-listed,NASDAQ,exact,no catalyst lookup (outside the per-run budget)
+CRDO,-5.82,-6.768,-8.213,120.7,extended,PRE_GAP,131.51,-5.94,0.8x,not_looked_up,US-listed,NASDAQ,exact,no catalyst lookup (outside the per-run budget)
+SMTC,-5.75,-7.853,-8.115,105.3,extended,PRE_GAP,114.59,-4.06,0.8x,not_looked_up,US-listed,NASDAQ,exact,no catalyst lookup (outside the per-run budget)
+BXDC,5.69,3.234,0.3593,16.76,faded,PRE_GAP,16.69,0.85,4.5x,sourced,US-listed,NYSE,exact,"Q3 2026 results due before the 9:00 a.m. ET call on 2026-11-16 (issuer announcement 2026-10-22); not confirmed at scan time; consensus EPS $0.13, revenue $15.9M"
+AUGO,-5.68,-4.052,-7.665,69.27,extended,PRE_GAP,75.02,-3.75,1.2x,not_looked_up,US-listed,NASDAQ,exact,no catalyst lookup (outside the per-run budget)
+CORZ,-5.65,-5.372,-6.474,13.58,extended,PRE_GAP,14.52,0.97,1.0x,not_looked_up,US-listed,NASDAQ,exact,no catalyst lookup (outside the per-run budget)
+SGML,-5.63,,,,no_close,PRE_GAP,5.15,2.79,1.0x,sourced,US-listed,NASDAQ,,Q3 2026 results (reported 2026-11-13): net sales $13.5M -52.6% y/y and net loss $25.9M after operations were stopped ~65% of the quarter; $125M convertible bond to cut short-term debt 85%
+MU,-5.56,-5.551,-7.619,719.0,extended,PRE_GAP,778.31,-2.52,1.1x,not_looked_up,US-listed,NASDAQ,exact,no catalyst lookup (outside the per-run budget)
+WYFI,-5.51,-6.787,-9.12,8.57,extended,PRE_GAP,9.43,-8.76,0.6x,sourced,US-listed,NASDAQ,exact,"Q3 2026 results, report date 2026-11-10 (Nasdaq earnings calendar; no headline lookup), consensus EPS ($0.36)"
+FPS,-5.47,-6.151,-6.965,20.57,extended,PRE_GAP,22.12,-0.14,0.6x,sourced,US-listed,NYSE,exact,"Q3 2026 results, report date 2026-11-12 (Nasdaq earnings calendar; no headline lookup), consensus EPS $0.18"
+FN,-5.42,,,,no_close,PRE_GAP,327.98,-7.31,0.8x,not_looked_up,US-listed,NYSE,,no catalyst lookup (outside the per-run budget)
+VIAV,-5.4,-5.957,-6.478,28.73,extended,PRE_GAP,30.72,-5.59,0.9x,not_looked_up,US-listed,NASDAQ,exact,no catalyst lookup (outside the per-run budget)
+BE,-5.38,-8.021,-7.656,177.3,extended,PRE_GAP,191.99,-4.92,0.8x,not_looked_up,US-listed,NYSE,exact,no catalyst lookup (outside the per-run budget)
+NVTS,-5.36,-6.346,-11.96,7.88,extended,PRE_GAP,8.95,-6.38,0.9x,not_looked_up,US-listed,NASDAQ,exact,no catalyst lookup (outside the per-run budget)
+WDC,-5.3,-5.073,-5.005,280.9,held,PRE_GAP,295.65,-5.0,1.0x,not_looked_up,US-listed,NASDAQ,exact,no catalyst lookup (outside the per-run budget)
+AMKR,-5.29,-5.456,-5.705,34.05,extended,PRE_GAP,36.11,-2.72,1.0x,not_looked_up,US-listed,NASDAQ,exact,no catalyst lookup (outside the per-run budget)
+BW,-5.28,-5.495,-4.725,4.335,held,PRE_GAP,4.56,-6.17,0.8x,sourced,US-listed,NYSE,exact,"Q3 2026 results, report date 2026-11-09 (Nasdaq earnings calendar; no headline lookup), consensus EPS $0.03"
+SANM,-5.25,-4.738,-2.843,153.8,held,PRE_GAP,158.31,-3.75,1.1x,sourced,US-listed,NASDAQ,exact,"Q3 2026 results, report date 2026-11-09 (Nasdaq earnings calendar; no headline lookup), consensus EPS $2.89"
+CRMD,5.23,8.369,3.433,4.82,held,PRE_GAP,4.66,-3.72,1.1x,sourced,US-listed,NASDAQ,exact,"Q3 2026 results, report date 2026-11-12 (Nasdaq earnings calendar; no headline lookup), consensus EPS ($0.09)"
+VRT,-5.23,-4.948,-6.63,188.7,extended,PRE_GAP,202.07,-3.61,0.9x,not_looked_up,US-listed,NYSE,exact,no catalyst lookup (outside the per-run budget)
+AMD,-5.21,-5.729,-5.579,504.3,extended,PRE_GAP,534.06,-8.75,0.9x,not_looked_up,US-listed,NASDAQ,exact,no catalyst lookup (outside the per-run budget)
+LGN,-5.18,-5.543,-2.343,34.18,faded,PRE_GAP,35.0,-3.5,0.7x,sourced,US-listed,NASDAQ,exact,"Q3 2026 results, report date 2026-11-12 (Nasdaq earnings calendar; no headline lookup), consensus EPS $0.50"
+INTC,-5.15,-4.995,-7.073,55.44,extended,PRE_GAP,59.66,-2.52,0.9x,not_looked_up,US-listed,NASDAQ,exact,no catalyst lookup (outside the per-run budget)
+VSH,-5.15,-5.823,-4.621,25.39,held,PRE_GAP,26.62,-4.21,0.9x,not_looked_up,US-listed,NYSE,exact,no catalyst lookup (outside the per-run budget)
+FLNC,-5.13,-5.983,-8.333,4.29,extended,PRE_GAP,4.68,-1.16,1.0x,not_looked_up,US-listed,NASDAQ,exact,no catalyst lookup (outside the per-run budget)
+FIGR,-5.11,-3.41,0.5551,25.36,reversed,PRE_GAP,25.22,-1.75,1.2x,sourced,US-listed,NASDAQ,exact,"Q3 2026 results, report date 2026-11-12 (Nasdaq earnings calendar; no headline lookup), consensus EPS $0.31"
+PDFS,-5.08,-6.787,-4.949,35.15,held,PRE_GAP,36.98,-9.01,0.8x,not_looked_up,US-listed,NASDAQ,exact,no catalyst lookup (outside the per-run budget)
+CLS,-5.05,,,,no_close,PRE_GAP,240.34,-5.39,0.8x,not_looked_up,US-listed,NYSE,,no catalyst lookup (outside the per-run budget)
+HPE,-5.05,-5.59,-3.561,46.58,held,PRE_GAP,48.29,-3.73,1.3x,not_looked_up,US-listed,NYSE,exact,no catalyst lookup (outside the per-run budget)
+ONDS,-5.04,,-8.721,4.71,extended,PRE_GAP,5.16,-3.01,0.8x,sourced,US-listed,NASDAQ,exact,"Q3 2026 results, report date 2026-11-12 (Nasdaq earnings calendar; no headline lookup), consensus EPS ($0.13)"
+ENTG,-5.01,-4.681,-5.02,140.0,held,PRE_GAP,147.41,-3.79,1.0x,not_looked_up,US-listed,NASDAQ,exact,no catalyst lookup (outside the per-run budget)
+TER,-4.84,-5.128,-7.091,231.9,extended,PRE_GAP,249.55,-5.38,1.0x,not_looked_up,US-listed,NASDAQ,exact,no catalyst lookup (outside the per-run budget)
+AMAT,-4.83,-5.911,-5.452,350.3,extended,PRE_GAP,370.5,-2.74,1.1x,sourced,US-listed,NASDAQ,exact,"Q4 2026 results, report date 2026-11-12 (Nasdaq earnings calendar; no headline lookup), consensus EPS $4.06"
+CIEN,-4.83,-5.56,-8.197,257.6,extended,PRE_GAP,280.54,-4.57,0.8x,not_looked_up,US-listed,NYSE,exact,no catalyst lookup (outside the per-run budget)
+LRCX,-4.82,-5.135,-6.684,210.8,extended,PRE_GAP,225.92,-3.36,1.0x,not_looked_up,US-listed,NASDAQ,exact,no catalyst lookup (outside the per-run budget)
+BELFA,-4.75,-4.635,-8.14,162.5,extended,PRE_GAP,176.88,-3.98,1.2x,not_looked_up,US-listed,NASDAQ,exact,no catalyst lookup (outside the per-run budget)
+SECZ,-4.7,-4.27,-9.035,7.35,extended,PRE_GAP,8.08,-3.69,0.8x,sourced,US-listed,NYSE,exact,"Q3 2026 results, report date 2026-11-09 (Nasdaq earnings calendar; no headline lookup)"
+RMBS,-4.66,-5.399,-5.217,77.94,extended,PRE_GAP,82.23,-3.22,1.1x,not_looked_up,US-listed,NASDAQ,exact,no catalyst lookup (outside the per-run budget)
+BELFB,-4.65,-3.769,-7.672,208.2,extended,PRE_GAP,225.49,-3.43,1.2x,not_looked_up,US-listed,NASDAQ,exact,no catalyst lookup (outside the per-run budget)
+DIOD,-4.64,-5.261,-4.47,83.35,held,PRE_GAP,87.25,-4.75,0.9x,not_looked_up,US-listed,NASDAQ,exact,no catalyst lookup (outside the per-run budget)
+AEIS,-4.63,-4.233,-4.552,209.7,held,PRE_GAP,219.68,-3.98,0.9x,not_looked_up,US-listed,NASDAQ,exact,no catalyst lookup (outside the per-run budget)
+ALM,-4.62,,,,no_close,PRE_GAP,8.22,7.73,1.2x,sourced,US-listed,NASDAQ,,"Q3 2026 results, report date 2026-11-12 (Nasdaq earnings calendar; no headline lookup), consensus EPS $0.07"
+CAMT,-4.53,,,,no_close,PRE_GAP,101.73,-3.5,1.0x,not_looked_up,US-listed,NASDAQ,,no catalyst lookup (outside the per-run budget)
+DELL,-4.51,-4.27,-6.884,320.6,extended,PRE_GAP,344.53,-7.18,0.8x,not_looked_up,US-listed,NYSE,exact,no catalyst lookup (outside the per-run budget)
+ALGM,-4.5,-4.912,-6.704,28.11,extended,PRE_GAP,30.13,-4.98,0.9x,not_looked_up,US-listed,NASDAQ,exact,no catalyst lookup (outside the per-run budget)
+GLW,-4.45,-4.82,-6.924,106.2,extended,PRE_GAP,114.08,-4.54,1.1x,not_looked_up,US-listed,NYSE,exact,no catalyst lookup (outside the per-run budget)
+EPC,4.44,0.2935,4.182,28.4,held,PRE_GAP,27.28,-5.08,1.7x,sourced,US-listed,NYSE,exact,"Q3 2026 results, report date 2026-11-12 (Nasdaq earnings calendar; no headline lookup), consensus EPS $0.78"
+TEM,-4.37,-3.561,-9.553,64.76,extended,PRE_GAP,71.6,-5.65,0.9x,not_looked_up,US-listed,NASDAQ,exact,no catalyst lookup (outside the per-run budget)
+PWR,-4.32,-0.6811,-2.674,585.9,held,PRE_GAP,602.01,-0.68,1.0x,not_looked_up,US-listed,NYSE,exact,no catalyst lookup (outside the per-run budget)
+FLYW,-4.31,-0.1797,-0.4492,22.16,faded,PRE_GAP,22.26,3.68,1.8x,not_looked_up,US-listed,NASDAQ,exact,no catalyst lookup (outside the per-run budget)
+CBRS,-4.25,-5.244,-7.084,101.0,extended,PRE_GAP,108.72,11.22,0.7x,sourced,US-listed,NASDAQ,exact,"Q3 2026 results, report date 2026-11-12 (Nasdaq earnings calendar; no headline lookup), consensus EPS ($0.13)"
+LASR,-4.24,-5.309,-8.315,37.82,extended,PRE_GAP,41.25,-4.2,0.8x,not_looked_up,US-listed,NASDAQ,exact,no catalyst lookup (outside the per-run budget)
+STRL,-4.24,-4.993,-5.917,275.1,extended,PRE_GAP,292.39,-3.05,0.7x,not_looked_up,US-listed,NASDAQ,exact,no catalyst lookup (outside the per-run budget)
+AMSC,-4.23,-5.346,-5.553,22.79,extended,PRE_GAP,24.13,-3.63,1.2x,not_looked_up,US-listed,NASDAQ,exact,no catalyst lookup (outside the per-run budget)
+KKR,-4.13,-1.377,-2.57,95.52,held,PRE_GAP,98.05,0.87,1.9x,sourced,US-listed,NYSE,exact,"Q3 2026 results, report date 2026-11-09 (Nasdaq earnings calendar; no headline lookup), consensus EPS $1.41"
+ACAD,-4.01,0.48,-0.4267,18.67,faded,PRE_GAP,18.75,3.36,1.3x,not_looked_up,US-listed,NASDAQ,exact,no catalyst lookup (outside the per-run budget)
+FLEX,-4.0,,,,no_close,PRE_GAP,74.98,-4.02,0.7x,not_looked_up,US-listed,NASDAQ,,no catalyst lookup (outside the per-run budget)
+VECO,-3.99,-4.736,-4.762,37.2,extended,PRE_GAP,39.06,-3.15,1.0x,not_looked_up,US-listed,NASDAQ,exact,no catalyst lookup (outside the per-run budget)
+OUST,-3.97,-5.645,-6.72,31.23,extended,PRE_GAP,33.48,-8.52,0.7x,not_looked_up,US-listed,NASDAQ,exact,no catalyst lookup (outside the per-run budget)
+ANET,-3.9,-4.306,-5.218,187.1,extended,PRE_GAP,197.29,-4.52,0.9x,not_looked_up,US-listed,NYSE,exact,no catalyst lookup (outside the per-run budget)
+ASTS,-3.9,-3.037,-12.33,28.58,extended,PRE_GAP,32.6,-5.51,0.7x,sourced,US-listed,NASDAQ,exact,"Q3 2026 results, report date 2026-11-09 (Nasdaq earnings calendar; no headline lookup), consensus EPS ($0.41)"
+LSCC,-3.85,-6.05,-3.737,108.2,held,PRE_GAP,112.35,-5.47,0.8x,not_looked_up,US-listed,NASDAQ,exact,no catalyst lookup (outside the per-run budget)
+GEV,-3.74,-2.379,-4.908,763.3,extended,PRE_GAP,803.13,-1.88,1.0x,not_looked_up,US-listed,NYSE,exact,no catalyst lookup (outside the per-run budget)
+INIO,-3.71,,,,no_close,PRE_GAP,14.57,-3.89,0.6x,not_looked_up,US-listed,NASDAQ,,no catalyst lookup (outside the per-run budget)
+Q,-3.68,-4.903,-2.79,115.0,held,PRE_GAP,118.36,-3.53,1.1x,not_looked_up,US-listed,NYSE,exact,no catalyst lookup (outside the per-run budget)
+TSEM,-3.54,,,,no_close,PRE_GAP,146.89,-6.95,0.6x,not_looked_up,US-listed,NASDAQ,,no catalyst lookup (outside the per-run budget)
+AVGO,-3.49,-4.121,-3.919,333.4,extended,PRE_GAP,347.01,-4.76,1.0x,not_looked_up,US-listed,NASDAQ,exact,no catalyst lookup (outside the per-run budget)
+RDW,-3.49,-3.555,-8.856,7.05,extended,PRE_GAP,7.73,-3.74,0.6x,not_looked_up,US-listed,NYSE,exact,no catalyst lookup (outside the per-run budget)
+CRSR,-3.48,,-4.499,11.25,extended,PRE_GAP,11.78,-4.07,1.1x,not_looked_up,US-listed,NASDAQ,exact,no catalyst lookup (outside the per-run budget)
+MP,-3.48,-3.201,-6.815,36.1,extended,PRE_GAP,38.76,3.5,1.1x,not_looked_up,US-listed,NYSE,exact,no catalyst lookup (outside the per-run budget)
+ORCL,-3.45,-2.073,-5.024,119.1,extended,PRE_GAP,125.35,-1.38,0.9x,not_looked_up,US-listed,NYSE,exact,no catalyst lookup (outside the per-run budget)
+VSAT,-3.43,-3.81,-5.641,63.9,extended,PRE_GAP,67.72,-4.94,0.6x,not_looked_up,US-listed,NASDAQ,exact,no catalyst lookup (outside the per-run budget)
+CDLR,-3.31,,,,no_close,PRE_GAP,6.65,-4.04,0.4x,not_looked_up,US-listed,NYSE,,no catalyst lookup (outside the per-run budget)
+DOCN,-3.27,-6.583,-8.6,78.86,extended,PRE_GAP,86.32,-4.16,0.6x,not_looked_up,US-listed,NYSE,exact,no catalyst lookup (outside the per-run budget)
+MPWR,-3.27,-5.104,-5.536,1314.0,extended,PRE_GAP,1390.54,-3.93,0.7x,not_looked_up,US-listed,NASDAQ,exact,no catalyst lookup (outside the per-run budget)
+ETN,-3.25,-3.371,-4.561,336.9,extended,PRE_GAP,352.97,-1.69,0.9x,not_looked_up,US-listed,NYSE,exact,no catalyst lookup (outside the per-run budget)
+RGTI,-3.22,-4.262,-5.821,9.06,extended,PRE_GAP,9.62,-6.87,0.6x,sourced,US-listed,NASDAQ,exact,"Q3 2026 results, report date 2026-11-10 (Nasdaq earnings calendar; no headline lookup), consensus EPS ($0.08)"
+ALNT,-3.19,-4.287,-1.468,76.54,faded,PRE_GAP,77.68,-7.96,0.7x,not_looked_up,US-listed,NASDAQ,exact,no catalyst lookup (outside the per-run budget)
+IONQ,-3.15,,-8.247,26.48,extended,PRE_GAP,28.88,-6.42,0.6x,not_looked_up,US-listed,NYSE,exact,no catalyst lookup (outside the per-run budget)
+APH,-3.14,-3.041,-3.59,75.46,extended,PRE_GAP,78.23,-1.75,1.0x,not_looked_up,US-listed,NYSE,exact,no catalyst lookup (outside the per-run budget)
+FSLY,-3.13,-3.129,-4.573,15.86,extended,PRE_GAP,16.62,-3.32,0.6x,not_looked_up,US-listed,NASDAQ,exact,no catalyst lookup (outside the per-run budget)
+QNT,-3.08,-4.011,-10.31,31.75,extended,PRE_GAP,35.4,-5.5,0.5x,not_looked_up,US-listed,NASDAQ,exact,no catalyst lookup (outside the per-run budget)
+PI,-2.98,-2.908,-3.027,163.4,held,PRE_GAP,168.54,-3.87,1.0x,not_looked_up,US-listed,NASDAQ,exact,no catalyst lookup (outside the per-run budget)
+RKLB,-2.94,-2.974,-6.761,57.37,extended,PRE_GAP,61.53,-3.96,0.5x,sourced,US-listed,NASDAQ,exact,"Q3 2026 results, report date 2026-11-09 (Nasdaq earnings calendar; no headline lookup), consensus EPS ($0.06)"
+AMPX,-2.9,-4.984,-10.16,7.12,extended,PRE_GAP,7.93,-5.03,0.5x,sourced,US-listed,NYSE,exact,"Q3 2026 results, report date 2026-11-10 (Nasdaq earnings calendar; no headline lookup), consensus EPS ($0.01)"
+NVDA,-2.87,-2.394,-4.174,156.1,extended,PRE_GAP,162.85,-2.01,1.0x,not_looked_up,US-listed,NASDAQ,exact,no catalyst lookup (outside the per-run budget)
+QUBT,-2.85,-3.201,-5.576,5.25,extended,PRE_GAP,5.56,-4.47,0.6x,sourced,US-listed,NASDAQ,exact,"Q3 2026 results, report date 2026-11-09 (Nasdaq earnings calendar; no headline lookup), consensus EPS ($0.08)"
+VERA,-2.81,-0.4626,-4.021,26.97,extended,PRE_GAP,28.1,-3.24,0.9x,not_looked_up,US-listed,NASDAQ,exact,no catalyst lookup (outside the per-run budget)
+FCX,-2.8,-3.814,-6.834,55.21,extended,PRE_GAP,59.24,-2.0,1.1x,not_looked_up,US-listed,NYSE,exact,no catalyst lookup (outside the per-run budget)
+ACCV,-2.79,-2.864,-12.93,11.25,extended,PRE_GAP,12.92,5.81,0.4x,sourced,US-listed,NASDAQ,exact,"Q3 2026 results, report date 2026-11-12 (Nasdaq earnings calendar; no headline lookup), consensus EPS $0.09"
+POWI,-2.78,-4.504,-4.165,42.34,extended,PRE_GAP,44.18,-4.08,0.7x,not_looked_up,US-listed,NASDAQ,exact,no catalyst lookup (outside the per-run budget)
+AADX,-2.74,,-18.79,6.805,extended,PRE_GAP,8.38,-3.34,0.5x,sourced,US-listed,NYSE,exact,"Q3 2026 results, report date 2026-11-11 (Nasdaq earnings calendar; no headline lookup), consensus EPS $0.09"
+NET,-2.72,-2.452,-3.988,293.7,extended,PRE_GAP,305.81,-3.98,0.6x,not_looked_up,US-listed,NYSE,exact,no catalyst lookup (outside the per-run budget)
+BFLY,-2.63,,-6.003,5.715,extended,PRE_GAP,6.08,-8.85,0.5x,not_looked_up,US-listed,NYSE,exact,no catalyst lookup (outside the per-run budget)
+IBKR,-2.56,-1.968,-4.108,78.43,extended,PRE_GAP,81.79,0.57,0.9x,not_looked_up,US-listed,NASDAQ,exact,no catalyst lookup (outside the per-run budget)
+NMAX,-2.51,,-7.829,8.83,extended,PRE_GAP,9.58,31.41,0.6x,sourced,US-listed,NYSE,exact,"Q3 2026 results, report date 2026-11-12 (Nasdaq earnings calendar; no headline lookup), consensus EPS ($0.02)"
+ABSI,-2.49,,-11.54,7.475,extended,PRE_GAP,8.45,-7.5,0.3x,sourced,US-listed,NASDAQ,exact,"Q3 2026 results, report date 2026-11-12 (Nasdaq earnings calendar; no headline lookup), consensus EPS ($0.14)"
+CAT,-2.45,-2.033,-4.965,570.4,extended,PRE_GAP,600.2,-0.84,0.8x,not_looked_up,US-listed,NYSE,exact,no catalyst lookup (outside the per-run budget)
+JOBY,-2.36,-3.448,-7.192,4.71,extended,PRE_GAP,5.08,-4.87,0.7x,not_looked_up,US-listed,NYSE,exact,no catalyst lookup (outside the per-run budget)
+CECO,-2.3,,,,no_close,PRE_GAP,54.25,-3.12,0.4x,not_looked_up,US-listed,AMEX,,no catalyst lookup (outside the per-run budget)
+IOND,-2.22,0.2674,3.693,62.05,reversed,PRE_GAP,59.84,-7.4,0.4x,not_looked_up,US-listed,NASDAQ,exact,no catalyst lookup (outside the per-run budget)
+CB,2.2,,,,no_close,PRE_GAP,375.74,1.07,2.1x,not_looked_up,US-listed,NYSE,,no catalyst lookup (outside the per-run budget)
+HYMC,-2.2,-3.145,-3.774,15.3,extended,PRE_GAP,15.9,-6.47,0.4x,not_looked_up,US-listed,NASDAQ,exact,no catalyst lookup (outside the per-run budget)
+SNOW,-2.18,-2.062,-3.574,280.6,extended,PRE_GAP,291.0,-2.58,0.8x,not_looked_up,US-listed,NYSE,exact,no catalyst lookup (outside the per-run budget)
+ADI,-2.16,-2.688,-3.719,383.2,extended,PRE_GAP,397.97,-2.77,0.7x,not_looked_up,US-listed,NASDAQ,exact,no catalyst lookup (outside the per-run budget)
+BULL,-2.12,-2.703,-5.405,4.9,extended,PRE_GAP,5.18,4.44,0.8x,not_looked_up,US-listed,NASDAQ,exact,no catalyst lookup (outside the per-run budget)
+MOD,-2.11,-2.504,-3.756,130.7,extended,PRE_GAP,135.66,27.86,0.3x,not_looked_up,US-listed,NYSE,exact,no catalyst lookup (outside the per-run budget)
+DAVE,-2.09,-1.552,-1.408,273.1,held,PRE_GAP,277.04,3.62,0.5x,not_looked_up,US-listed,NASDAQ,exact,no catalyst lookup (outside the per-run budget)
+CLF,-2.06,-2.054,-4.423,12.1,extended,PRE_GAP,12.65,-3.21,0.5x,not_looked_up,US-listed,NYSE,exact,no catalyst lookup (outside the per-run budget)
