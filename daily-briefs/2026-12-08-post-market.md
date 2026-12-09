@@ -3,7 +3,7 @@ date: 2026-12-08
 cron: 23-agentic-post-market-brief
 contract: postmkt-artifact-v2
 fire_time_et: 22:30
-snapshot_et: 22:30-23:05 ET
+snapshot_et: 22:30-22:42 ET
 session: 471996581306588
 scheduled_at_ms: 1796787001732
 status: ok
