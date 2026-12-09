@@ -36,24 +36,24 @@ The exclusion counts are the per-reason counts in _excluded.json, not estimates,
 
 | Region | Index | Close | Change | Session date | Source |
 |---|---|---|---|---|---|
-| au | S&P/ASX 200 | 9,135.80 | -6.30 / -0.07% | 2026-12-08 | the market-recap bridge (Yahoo) and Yahoo's own 8 December daily bar agreeing, with ABC's live close report at 9,136 ('down 0.1%') - TradingEconomics' CFD page printed 9,144, the third-party value |
-| jp | Nikkei 225 | 60,012.33 | +388.97 / +0.65% | 2026-12-08 | the market-recap bridge (Yahoo) with CNBC agreeing exactly, plus Kabutan's close report (60,012.11) and the Armenpress market table (60,012.33) |
-| jp | TOPIX | 3,893.24 | +0.36 / +0.01% | 2026-12-08 | Kabutan's session pages and the Armenpress market table - a press-only level: no Yahoo symbol carries the TOPIX |
-| tw | TAIEX | 38,976.81 | +90.53 / +0.23% | 2026-12-08 | TWSE's own close via Focus Taiwan-CNA and the UURL session report (turnover NT$608.7bn, 1,433 advancers). The bridge's own change field is stale - it compares against 40,963.50, the 4 December close - so the change here is computed on the published 7 December close of 38,886.28 |
-| ca | S&P/TSX Composite | 35,425.11 | +126.99 / +0.36% | 2026-12-08 | the market-recap bridge (Yahoo) with the Globe and Mail's markets page agreeing exactly (35,425.11, +126.99) and Yahoo's own daily bar; Bloomberg showed 35,456.37 at 15:06 ET |
-| eu-de | DAX | 25,758.99 | -40.37 / -0.16% | 2026-12-08 | the market-recap bridge (Yahoo) with Yahoo's own daily bar and The Edge's European close table agreeing (Xetra close) |
-| eu-fr | CAC 40 | 8,310.46 | -36.29 / -0.43% | 2026-12-08 | the market-recap bridge (Yahoo) with CNBC agreeing exactly and Il Sole 24 Ore Radiocor's close report (8,310.46) |
-| eu-it | FTSE MIB | 49,765.30 | +2.30 / +0.00% | 2026-12-08 | the market-recap bridge (Yahoo) with Yahoo's own daily bar and Il Sole 24 Ore Radiocor's close report agreeing exactly |
-| eu-es | IBEX 35 | 19,399.80 | -98.60 / -0.51% | 2026-12-08 | the market-recap bridge (Yahoo) with Yahoo's own daily bar and The Edge's close report at 19,399.80 in Madrid's closing auction. Radiocor printed 19,415.66 (-0.42%) - the third-party reading |
-| eu-nl | AEX | 1,122.37 | -0.56 / -0.05% | 2026-12-08 | the market-recap bridge (Yahoo) with Yahoo's own daily bar and The Edge's close table agreeing exactly |
-| eu-be | BEL 20 | 6,272.46 | +10.49 / +0.17% | 2026-12-08 | the market-recap bridge (Yahoo) with Yahoo's own daily bar and TradingEconomics' Belgium page agreeing exactly |
-| eu-at | ATX | 6,297.30 | -6.84 / -0.11% | 2026-12-08 | the market-recap bridge (Yahoo) with TradingEconomics' Austria page agreeing exactly |
-| eu-pt | PSI 20 | 9,650.92 | -37.51 / -0.39% | 2026-12-08 | the market-recap bridge (Yahoo) with TradingEconomics' Portugal page agreeing exactly |
-| eu-ie | ISEQ All Share | 14,514.03 | -45.02 / -0.31% | 2026-12-08 | the market-recap bridge (Yahoo) with TradingEconomics' Ireland page agreeing exactly |
-| eu-fi | OMX Helsinki 25 | 6,171.21 | -36.10 / -0.58% | 2026-12-08 | the market-recap bridge (Yahoo) with TradingEconomics' Finland page and Yahoo's own daily bar agreeing exactly |
-| eu-dk | OMX Copenhagen 20 | 1,660.85 | -2.23 / -0.13% | 2026-12-08 | the market-recap bridge (Yahoo) with TradingEconomics' Denmark page agreeing exactly |
-| eu-gr | ATHEX General | 2,561.06 | -16.86 / -0.65% | 2026-12-08 | euro2day's close report - the closing auction printed a new low of 2,560.88 and the index ended at 2,561.06, -0.65% - with TradingEconomics' Greece page agreeing; Yahoo carries no ATHEX index symbol, so the level is press-only |
-| * | STOXX Europe 600 | 653.23 | -1.76 / -0.27% | 2026-12-08 | the market-recap bridge (Yahoo) with Yahoo's own daily bar and The Edge's European close table agreeing exactly |
+| jp | Nikkei 225 | 60,012.33 | +0.65% | 2026-12-08 | the market-recap bridge (Yahoo) with CNBC agreeing exactly, plus Kabutan's close report (60,012.11) and the Armenpress market table (60,012.33) |
+| ca | S&P/TSX Composite | 35,425.11 | +0.36% | 2026-12-08 | the market-recap bridge (Yahoo) with the Globe and Mail's markets page agreeing exactly (35,425.11, +126.99) and Yahoo's own daily bar; Bloomberg showed 35,456.37 at 15:06 ET |
+| tw | TAIEX | 38,976.81 | +0.23% | 2026-12-08 | TWSE's own close via Focus Taiwan-CNA and the UURL session report (turnover NT$608.7bn, 1,433 advancers). The bridge's own change field is stale - it compares against 40,963.50, the 4 December close - so the change here is computed on the published 7 December close of 38,886.28 |
+| eu-be | BEL 20 | 6,272.46 | +0.17% | 2026-12-08 | the market-recap bridge (Yahoo) with Yahoo's own daily bar and TradingEconomics' Belgium page agreeing exactly |
+| jp | TOPIX | 3,893.24 | +0.01% | 2026-12-08 | Kabutan's session pages and the Armenpress market table - a press-only level: no Yahoo symbol carries the TOPIX |
+| eu-it | FTSE MIB | 49,765.30 | +0.00% | 2026-12-08 | the market-recap bridge (Yahoo) with Yahoo's own daily bar and Il Sole 24 Ore Radiocor's close report agreeing exactly |
+| eu-nl | AEX | 1,122.37 | -0.05% | 2026-12-08 | the market-recap bridge (Yahoo) with Yahoo's own daily bar and The Edge's close table agreeing exactly |
+| au | S&P/ASX 200 | 9,135.80 | -0.07% | 2026-12-08 | the market-recap bridge (Yahoo) and Yahoo's own 8 December daily bar agreeing, with ABC's live close report at 9,136 ('down 0.1%') - TradingEconomics' CFD page printed 9,144, the third-party value |
+| eu-at | ATX | 6,297.30 | -0.11% | 2026-12-08 | the market-recap bridge (Yahoo) with TradingEconomics' Austria page agreeing exactly |
+| eu-dk | OMX Copenhagen 20 | 1,660.85 | -0.13% | 2026-12-08 | the market-recap bridge (Yahoo) with TradingEconomics' Denmark page agreeing exactly |
+| eu-de | DAX | 25,758.99 | -0.16% | 2026-12-08 | the market-recap bridge (Yahoo) with Yahoo's own daily bar and The Edge's European close table agreeing (Xetra close) |
+| * | STOXX Europe 600 | 653.23 | -0.27% | 2026-12-08 | the market-recap bridge (Yahoo) with Yahoo's own daily bar and The Edge's European close table agreeing exactly |
+| eu-ie | ISEQ All Share | 14,514.03 | -0.31% | 2026-12-08 | the market-recap bridge (Yahoo) with TradingEconomics' Ireland page agreeing exactly |
+| eu-pt | PSI 20 | 9,650.92 | -0.39% | 2026-12-08 | the market-recap bridge (Yahoo) with TradingEconomics' Portugal page agreeing exactly |
+| eu-fr | CAC 40 | 8,310.46 | -0.43% | 2026-12-08 | the market-recap bridge (Yahoo) with CNBC agreeing exactly and Il Sole 24 Ore Radiocor's close report (8,310.46) |
+| eu-es | IBEX 35 | 19,399.80 | -0.51% | 2026-12-08 | the market-recap bridge (Yahoo) with Yahoo's own daily bar and The Edge's close report at 19,399.80 in Madrid's closing auction. Radiocor printed 19,415.66 (-0.42%) - the third-party reading |
+| eu-fi | OMX Helsinki 25 | 6,171.21 | -0.58% | 2026-12-08 | the market-recap bridge (Yahoo) with TradingEconomics' Finland page and Yahoo's own daily bar agreeing exactly |
+| eu-gr | ATHEX General | 2,561.06 | -0.65% | 2026-12-08 | euro2day's close report - the closing auction printed a new low of 2,560.88 and the index ended at 2,561.06, -0.65% - with TradingEconomics' Greece page agreeing; Yahoo carries no ATHEX index symbol, so the level is press-only |
 
 ### Regional breadth
 
