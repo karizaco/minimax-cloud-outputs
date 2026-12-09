@@ -1,0 +1,118 @@
+{
+  "us": [
+    {
+      "name": "PLAB",
+      "tag": "PRE_GAP",
+      "last_earnings": "2026-12-09",
+      "event_freshness": 0,
+      "premarket_pct": -14.517391304347834
+    },
+    {
+      "name": "CHWY",
+      "tag": "PRE_GAP",
+      "last_earnings": "2026-12-09",
+      "event_freshness": 0,
+      "premarket_pct": 10.695187165775398
+    },
+    {
+      "name": "MAMA",
+      "tag": "PRE_GAP",
+      "last_earnings": "2026-12-08",
+      "event_freshness": 1,
+      "premarket_pct": -18.417508417508422
+    },
+    {
+      "name": "WOOF",
+      "tag": "PRE_GAP",
+      "last_earnings": "2026-12-08",
+      "event_freshness": 1,
+      "premarket_pct": -17.721518987341778
+    },
+    {
+      "name": "AVAV",
+      "tag": "PRE_GAP",
+      "last_earnings": "2026-12-08",
+      "event_freshness": 1,
+      "premarket_pct": 14.201070336391435
+    },
+    {
+      "name": "GLOO",
+      "tag": "PRE_GAP",
+      "last_earnings": "2026-12-08",
+      "event_freshness": 1,
+      "premarket_pct": 12.731707317073177
+    },
+    {
+      "name": "NAVN",
+      "tag": "PRE_GAP",
+      "last_earnings": "2026-12-08",
+      "event_freshness": 1,
+      "premarket_pct": 12.521739130434787
+    },
+    {
+      "name": "LULU",
+      "tag": "PRE_GAP",
+      "last_earnings": "2026-12-08",
+      "event_freshness": 1,
+      "premarket_pct": -7.407407407407411
+    }
+  ],
+  "eu": [
+    {
+      "name": "TUI1",
+      "chg": 11.31
+    },
+    {
+      "name": "MEDCL",
+      "chg": -2.86
+    },
+    {
+      "name": "ABVX",
+      "chg": -4.5
+    }
+  ],
+  "au": [
+    {
+      "name": "MP1",
+      "chg": 12.74
+    },
+    {
+      "name": "NST",
+      "chg": -9.16
+    }
+  ],
+  "apac": [
+    {
+      "name": "NIITMTS",
+      "market": "india",
+      "chg": 20.0
+    },
+    {
+      "name": "P52",
+      "market": "singapore",
+      "chg": -3.13
+    },
+    {
+      "name": "CNU",
+      "market": "newzealand",
+      "chg": 4.11
+    }
+  ],
+  "budget": {
+    "US": 8,
+    "EU": 3,
+    "AU": 2,
+    "APAC": 3
+  },
+  "budget_total": 16,
+  "budget_cap": 16,
+  "budget_rule": "the US slice covers the rows whose earnings event can still explain today's move (fresh = the report is dated on the scan date), the EU/AU/APAC floors are never squeezed, and the leftover goes to the region with the most unexplained rows",
+  "earnings_calendar_rows": 154,
+  "asx_announcement_rows": 2,
+  "asx_fresh": [
+    "CHI",
+    "CKF"
+  ],
+  "earnings_field_stale_rows": 0,
+  "catalyst_file": "/workspace/catalog/catalysts/2026-12-09.md"
+}
