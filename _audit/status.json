@@ -1,221 +1,203 @@
 {
- "audit_date_et": "2026-12-07",
- "audit_run_et": "2026-12-08T07:18:02-0500",
- "origin_main_sha": "e821b59",
- "due": 23,
- "delivered": 22,
- "missing": 1,
- "skipped_by_design_count": 0,
- "stale_routines": 1,
- "never_delivered": [],
- "not_yet_fired": [],
- "written_off": [],
- "skipped_by_design": [],
- "roster_gap": [],
- "gaps": [
-  {
-   "routine": "13-macro-calendar-midweek",
-   "path": "macro-calendar/2026-12-02-midweek.md",
-   "label": "MISSING",
-   "cause": "quota_2056",
-   "gap_age_hours": 137.3,
-   "streak": 1,
-   "detail": "the 2026-12-02 14:00 ET fire died on the Token Plan 5-hour window (run 469743208153327, CRON_TURN_FAILED, \"Token Plan usage limit reached: Upgrade your Token Plan or purchase Credits for more usage. (2056)\"; session 469750581678211 ended status 2 with the platform fallback title) - the artifact is still absent with no reconstruction marker on the 6th consecutive audit reporting it, and the fire produced no model call, so a re-run is needed"
+  "audit_date_et": "2026-12-08",
+  "audit_run_et": "2026-12-09T07:03:25-0500",
+  "origin_main_sha": "612579f",
+  "due": 23,
+  "delivered": 22,
+  "missing": 1,
+  "skipped_by_design_count": 0,
+  "stale_routines": 1,
+  "never_delivered": [],
+  "not_yet_fired": [],
+  "written_off": [],
+  "skipped_by_design": [],
+  "roster_gap": [],
+  "gaps": [
+    {
+      "routine": "13-macro-calendar-midweek",
+      "path": "macro-calendar/2026-12-02-midweek.md",
+      "label": "MISSING",
+      "cause": "quota_2056",
+      "gap_age_hours": 161.1,
+      "streak": 1,
+      "detail": "the 2026-12-02 14:00 ET fire died on the Token Plan 5-hour window (run 469743208153327, CRON_TURN_FAILED, Token Plan usage limit reached: Upgrade your Token Plan or purchase Credits for more usage. (2056); session 469750581678211 ended status 2 with the platform fallback title) - the artifact is still absent with no reconstruction marker on the 7th consecutive audit reporting it, and the fire produced no model call, so a re-run is needed; the routine is now 13 days without a midweek artifact (last delivery 2026-11-25) and its next fire is today 2026-12-09 14:00 ET"
+    }
+  ],
+  "routines": {
+    "01-weekly-mcp-health-check": {
+      "routine": "01-weekly-mcp-health-check",
+      "state": "not_due",
+      "streak": 0,
+      "delivery_latency_min": null
+    },
+    "19-earnings-reminder-daily": {
+      "routine": "19-earnings-reminder-daily",
+      "state": "delivered",
+      "streak": 0,
+      "delivery_latency_min": 26.6
+    },
+    "02-asia-pre-market-reactions": {
+      "routine": "02-asia-pre-market-reactions",
+      "state": "delivered",
+      "streak": 0,
+      "delivery_latency_min": 8.1
+    },
+    "91-schedule-drift-guard": {
+      "routine": "91-schedule-drift-guard",
+      "state": "not_due",
+      "streak": 0,
+      "delivery_latency_min": null
+    },
+    "90-delivery-auditor": {
+      "routine": "90-delivery-auditor",
+      "state": "not_due",
+      "streak": 0,
+      "delivery_latency_min": null
+    },
+    "15-earnings-reaction-scanner": {
+      "routine": "15-earnings-reaction-scanner",
+      "state": "delivered",
+      "streak": 0,
+      "delivery_latency_min": 11.4
+    },
+    "26-agentic-pre-market-brief": {
+      "routine": "26-agentic-pre-market-brief",
+      "state": "delivered",
+      "streak": 0,
+      "delivery_latency_min": 12.3
+    },
+    "08-pre-market-gapper": {
+      "routine": "08-pre-market-gapper",
+      "state": "delivered",
+      "streak": 0,
+      "delivery_latency_min": 6.8
+    },
+    "92a-preopen-catalyst-capture": {
+      "routine": "92a-preopen-catalyst-capture",
+      "state": "delivered",
+      "streak": 0,
+      "delivery_latency_min": 6.2
+    },
+    "25-ntrt-gap-brief-daily": {
+      "routine": "25-ntrt-gap-brief-daily",
+      "state": "delivered",
+      "streak": 0,
+      "delivery_latency_min": 54.3
+    },
+    "26b-agentic-pre-market-brief-refresh": {
+      "routine": "26b-agentic-pre-market-brief-refresh",
+      "state": "delivered",
+      "streak": 0,
+      "delivery_latency_min": 8.5
+    },
+    "07-focus-rvol-09:45": {
+      "routine": "07-focus-rvol-09:45",
+      "state": "delivered",
+      "streak": 0,
+      "delivery_latency_min": 8.8
+    },
+    "92b-preopen-catalyst-capture": {
+      "routine": "92b-preopen-catalyst-capture",
+      "state": "delivered",
+      "streak": 0,
+      "delivery_latency_min": 7.1
+    },
+    "17-us-stocks-in-play-open": {
+      "routine": "17-us-stocks-in-play-open",
+      "state": "delivered",
+      "streak": 0,
+      "delivery_latency_min": 19.4
+    },
+    "12-cross-asset-correlation": {
+      "routine": "12-cross-asset-correlation",
+      "state": "delivered",
+      "streak": 0,
+      "delivery_latency_min": 1.9
+    },
+    "15b-earnings-reaction-settlement": {
+      "routine": "15b-earnings-reaction-settlement",
+      "state": "delivered",
+      "streak": 0,
+      "delivery_latency_min": 4.5
+    },
+    "10-breadth-snapshot": {
+      "routine": "10-breadth-snapshot",
+      "state": "delivered",
+      "streak": 0,
+      "delivery_latency_min": 4.0
+    },
+    "13-macro-calendar-midweek": {
+      "routine": "13-macro-calendar-midweek",
+      "state": "missing",
+      "streak": 1,
+      "delivery_latency_min": null
+    },
+    "14-macro-calendar-week-ahead": {
+      "routine": "14-macro-calendar-week-ahead",
+      "state": "not_due",
+      "streak": 0,
+      "delivery_latency_min": null
+    },
+    "06-pattern-study-backlog": {
+      "routine": "06-pattern-study-backlog",
+      "state": "not_due",
+      "streak": 0,
+      "delivery_latency_min": null
+    },
+    "17-us-stocks-in-play": {
+      "routine": "17-us-stocks-in-play",
+      "state": "delivered",
+      "streak": 0,
+      "delivery_latency_min": 22.0
+    },
+    "04-reversal-bullish-3:55": {
+      "routine": "04-reversal-bullish-3:55",
+      "state": "delivered",
+      "streak": 0,
+      "delivery_latency_min": 2.5
+    },
+    "20-eod-watchlist-csv": {
+      "routine": "20-eod-watchlist-csv",
+      "state": "delivered",
+      "streak": 0,
+      "delivery_latency_min": 96.3
+    },
+    "05-eod-international-daily": {
+      "routine": "05-eod-international-daily",
+      "state": "delivered",
+      "streak": 0,
+      "delivery_latency_min": 10.4
+    },
+    "16-unusual-options-flow": {
+      "routine": "16-unusual-options-flow",
+      "state": "delivered",
+      "streak": 0,
+      "delivery_latency_min": 2.7
+    },
+    "17b-us-stocks-in-play-settlement": {
+      "routine": "17b-us-stocks-in-play-settlement",
+      "state": "delivered",
+      "streak": 0,
+      "delivery_latency_min": 10.2
+    },
+    "22-weekly-market-recap-preview": {
+      "routine": "22-weekly-market-recap-preview",
+      "state": "not_due",
+      "streak": 0,
+      "delivery_latency_min": null
+    },
+    "09-daily-sweep-18:30": {
+      "routine": "09-daily-sweep-18:30",
+      "state": "delivered",
+      "streak": 0,
+      "delivery_latency_min": 8.4
+    },
+    "23-agentic-post-market-brief": {
+      "routine": "23-agentic-post-market-brief",
+      "state": "delivered",
+      "streak": 0,
+      "delivery_latency_min": 12.6
+    }
   },
-  {
-   "routine": "19-earnings-reminder-daily",
-   "path": "earnings/2026-12-07-reminders.md",
-   "label": "stalled",
-   "cause": "slow_run",
-   "gap_age_hours": 25.3,
-   "streak": 0,
-   "detail": "the artifact landed 107.5 min after the 06:00 ET fire (allowance 45 min); session 471400783781199 ended healthy (status 0, finish_reason stop) and the turn completed normally, but its own source-health table records 5 degraded sources (MarketBeat, Investing.com and stockanalysis.com all answer 403 Cloudflare from this egress), so the run was slow rather than blocked; 1st over-allowance day in 3 (11-27 was 86.0 min)"
-  },
-  {
-   "routine": "20-eod-watchlist-csv",
-   "path": "us-eod/2026-12-07.csv",
-   "label": "stalled",
-   "cause": "slow_run",
-   "gap_age_hours": 15.3,
-   "streak": 0,
-   "detail": "the artifact landed 134.8 min after the 16:00 ET fire (allowance 110 min); session 471540494618999 ended healthy (status 0, 34 artifact checks passed) and the turn completed normally, so the routine is slow rather than blocked; 2nd over-allowance day in 3 (12-04 was 112.3 min) - chronically slow, recommended allowance 140 min in latency.per_routine_allowed_minutes, or optimise the routine"
-  }
- ],
- "routines": {
-  "01-weekly-mcp-health-check": {
-   "routine": "01-weekly-mcp-health-check",
-   "state": "not_due",
-   "streak": 0,
-   "delivery_latency_min": null
-  },
-  "19-earnings-reminder-daily": {
-   "routine": "19-earnings-reminder-daily",
-   "state": "delivered_late",
-   "streak": 0,
-   "delivery_latency_min": 107.5
-  },
-  "02-asia-pre-market-reactions": {
-   "routine": "02-asia-pre-market-reactions",
-   "state": "delivered",
-   "streak": 0,
-   "delivery_latency_min": 8.0
-  },
-  "91-schedule-drift-guard": {
-   "routine": "91-schedule-drift-guard",
-   "state": "not_due",
-   "streak": 0,
-   "delivery_latency_min": null
-  },
-  "90-delivery-auditor": {
-   "routine": "90-delivery-auditor",
-   "state": "not_due",
-   "streak": 0,
-   "delivery_latency_min": null
-  },
-  "15-earnings-reaction-scanner": {
-   "routine": "15-earnings-reaction-scanner",
-   "state": "delivered",
-   "streak": 0,
-   "delivery_latency_min": 12.6
-  },
-  "26-agentic-pre-market-brief": {
-   "routine": "26-agentic-pre-market-brief",
-   "state": "delivered",
-   "streak": 0,
-   "delivery_latency_min": 13.5
-  },
-  "08-pre-market-gapper": {
-   "routine": "08-pre-market-gapper",
-   "state": "delivered",
-   "streak": 0,
-   "delivery_latency_min": 5.1
-  },
-  "92a-preopen-catalyst-capture": {
-   "routine": "92a-preopen-catalyst-capture",
-   "state": "delivered",
-   "streak": 0,
-   "delivery_latency_min": 3.8
-  },
-  "25-ntrt-gap-brief-daily": {
-   "routine": "25-ntrt-gap-brief-daily",
-   "state": "delivered",
-   "streak": 0,
-   "delivery_latency_min": 10.8
-  },
-  "26b-agentic-pre-market-brief-refresh": {
-   "routine": "26b-agentic-pre-market-brief-refresh",
-   "state": "delivered",
-   "streak": 0,
-   "delivery_latency_min": 6.6
-  },
-  "07-focus-rvol-09:45": {
-   "routine": "07-focus-rvol-09:45",
-   "state": "delivered",
-   "streak": 0,
-   "delivery_latency_min": 6.0
-  },
-  "92b-preopen-catalyst-capture": {
-   "routine": "92b-preopen-catalyst-capture",
-   "state": "delivered",
-   "streak": 0,
-   "delivery_latency_min": 6.2
-  },
-  "17-us-stocks-in-play-open": {
-   "routine": "17-us-stocks-in-play-open",
-   "state": "delivered",
-   "streak": 0,
-   "delivery_latency_min": 15.9
-  },
-  "12-cross-asset-correlation": {
-   "routine": "12-cross-asset-correlation",
-   "state": "delivered",
-   "streak": 0,
-   "delivery_latency_min": 2.5
-  },
-  "15b-earnings-reaction-settlement": {
-   "routine": "15b-earnings-reaction-settlement",
-   "state": "delivered",
-   "streak": 0,
-   "delivery_latency_min": 8.6
-  },
-  "10-breadth-snapshot": {
-   "routine": "10-breadth-snapshot",
-   "state": "delivered",
-   "streak": 0,
-   "delivery_latency_min": 5.2
-  },
-  "13-macro-calendar-midweek": {
-   "routine": "13-macro-calendar-midweek",
-   "state": "missing",
-   "streak": 1,
-   "delivery_latency_min": null
-  },
-  "14-macro-calendar-week-ahead": {
-   "routine": "14-macro-calendar-week-ahead",
-   "state": "not_due",
-   "streak": 0,
-   "delivery_latency_min": null
-  },
-  "06-pattern-study-backlog": {
-   "routine": "06-pattern-study-backlog",
-   "state": "not_due",
-   "streak": 0,
-   "delivery_latency_min": null
-  },
-  "17-us-stocks-in-play": {
-   "routine": "17-us-stocks-in-play",
-   "state": "delivered",
-   "streak": 0,
-   "delivery_latency_min": 19.0
-  },
-  "04-reversal-bullish-3:55": {
-   "routine": "04-reversal-bullish-3:55",
-   "state": "delivered",
-   "streak": 0,
-   "delivery_latency_min": 4.8
-  },
-  "20-eod-watchlist-csv": {
-   "routine": "20-eod-watchlist-csv",
-   "state": "delivered_late",
-   "streak": 0,
-   "delivery_latency_min": 134.8
-  },
-  "05-eod-international-daily": {
-   "routine": "05-eod-international-daily",
-   "state": "delivered",
-   "streak": 0,
-   "delivery_latency_min": 7.0
-  },
-  "16-unusual-options-flow": {
-   "routine": "16-unusual-options-flow",
-   "state": "delivered",
-   "streak": 0,
-   "delivery_latency_min": 2.8
-  },
-  "17b-us-stocks-in-play-settlement": {
-   "routine": "17b-us-stocks-in-play-settlement",
-   "state": "delivered",
-   "streak": 0,
-   "delivery_latency_min": 10.4
-  },
-  "22-weekly-market-recap-preview": {
-   "routine": "22-weekly-market-recap-preview",
-   "state": "not_due",
-   "streak": 0,
-   "delivery_latency_min": null
-  },
-  "09-daily-sweep-18:30": {
-   "routine": "09-daily-sweep-18:30",
-   "state": "delivered",
-   "streak": 0,
-   "delivery_latency_min": 4.3
-  },
-  "23-agentic-post-market-brief": {
-   "routine": "23-agentic-post-market-brief",
-   "state": "delivered",
-   "streak": 0,
-   "delivery_latency_min": 26.9
-  }
- },
- "audit_status": "gaps_found"
+  "audit_status": "gaps_found"
 }
