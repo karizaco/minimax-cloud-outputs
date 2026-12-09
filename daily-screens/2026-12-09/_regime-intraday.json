@@ -1,0 +1,32 @@
+{
+  "_schema": 2,
+  "_note": "cron #10 intraday breadth snapshot \u2014 flat regime schema, see SKILL.md \u00a73.5",
+  "size_cut_pct": 0,
+  "uncertainty": false,
+  "late_cycle": false,
+  "breadth_pct_spx": 52.13,
+  "index_below_20sma": true,
+  "vix": 21.4,
+  "vix3m": 22.44,
+  "atr_extensions": {
+    "IWM": {
+      "extension_pct": -1.89
+    },
+    "QQQ": {
+      "extension_pct": -6.45
+    },
+    "QQQE": {
+      "extension_pct": -2.78
+    },
+    "RSP": {
+      "extension_pct": 0.85
+    },
+    "SPY": {
+      "extension_pct": -3.68
+    }
+  },
+  "_vix_source": "Yahoo chart API (^VIX / ^VIX3M) - FALLBACK: the Cboe delayed-quote CDN answered HTTP 403 (Cloudflare) from this egress; both symbols read from the SAME 5m bar, pinned to the fire day and clock. The pair was pulled once and frozen here so the artifact carries one reading everywhere.",
+  "_vix_quote_time_et": "2026-12-09 13:55:46 ET",
+  "_vix_session_mode": "regular hours - the live print at the fire clock, pinned to the last COMPLETED 5m bar before 14:00:01 ET (the pull ran ~14 min after the dispatch, so later completed bars now exist in the feed; the published pair is the fire-clock print)",
+  "_data_date": "2026-12-08"
+}
