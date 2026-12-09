@@ -1,0 +1,96 @@
+{
+  "catalysts": {
+    "MBX": {
+      "confirmed": true,
+      "source": "MBX Biosciences press release (SEC 8-K Ex-99.1), 12/09/2026, pre-open",
+      "note": "Phase 1 topline for MBX 4291 (once-monthly obesity peptide): mean weight loss up to 10.6% at 12 weeks on the 180 mg dose vs 0.3% for pooled placebo, no serious AEs and no discontinuations; investor call at 08:00 ET"
+    },
+    "MOD": {
+      "confirmed": true,
+      "source": "Modexus Solutions / Samsung Electronics definitive agreement announced 12/08 after the close; Reuters/StockSetups 12/09/2026",
+      "note": "Samsung Electronics to acquire Modexus for $267.35 per share in cash (~$14.5B equity value); needs shareholder, regulatory and CFIUS clearance, expected to close mid-calendar 2027; the stock jumped ~33% on 12/07 on reports of talks, so this is confirmed follow-through, and a law firm has announced a fairness investigation"
+    },
+    "DNTH": {
+      "confirmed": true,
+      "source": "Reuters, 12/09/2026",
+      "note": "claseprubart (DNTH103) significantly improved muscle strength and reduced the risk of disease worsening in patients with a rare nerve disorder in a mid-stage study"
+    },
+    "CHWY": {
+      "confirmed": true,
+      "source": "Chewy Q3 FY2026 results, 12/09/2026 pre-open",
+      "note": "adj EPS $0.39 vs $0.19 consensus; net sales $3.38B (+8.3% YoY) vs $3.34B est; adj EBITDA $229.8M (6.8% margin, +100bp YoY); buyback raised to $1.25B; FY2026 sales guidance raised to $13.56-$13.59B from $13.46-$13.57B (midpoints $13.515B to $13.575B, +0.44%), while the Q4 guide of $3.50-$3.53B sits below the $3.554B street estimate",
+      "guidance_prior": 13515,
+      "guidance_new": 13575
+    },
+    "PLAB": {
+      "confirmed": true,
+      "source": "Photronics fiscal Q4 2026 results, 12/09/2026 pre-bell",
+      "note": "beat and guided lower: Q4 EPS $0.55 vs $0.48 est and revenue $220.3M vs $217.0M est, but the Q1 FY2027 non-GAAP EPS guide of $0.26-$0.39 (midpoint ~$0.33) is far below the $0.53 consensus, and Q4 GAAP net income fell to $19.4M from $61.8M a year ago"
+    },
+    "WOOF": {
+      "confirmed": true,
+      "source": "Petco Q3 FY2026 results, 12/08/2026 after the close",
+      "note": "miss and guidance cut: adj EPS $0.00 vs $0.04 est, net sales $1.46B vs $1.47B est; FY2026 sales guided down 0.5%-0.3% YoY (from prior guidance) and Q4 net sales down 2.0%-1.0% YoY"
+    },
+    "LAES": {
+      "confirmed": false,
+      "source": "Longbridge/Tip Ranks 12/08/2026; no new company release found for 12/09",
+      "note": "no new catalyst confirmed in this run - the move continues the prior session's unwind (SEALSQ fell ~21% on 12/08 after a five-session doubling, on quantum-complex selling pressure and a bearish Fugazi Research report on valuation, dilution and commercial progress)"
+    },
+    "SENS": {
+      "confirmed": false,
+      "source": "GuruFocus 12/08/2026; no issuer release confirmed for 12/09",
+      "note": "no catalyst confirmed in this run - Senseonics closed 12/08 +27.2% with no company news (GuruFocus), and the pre-market quote is fading that move: the live quote is below the bar while the executed tape print is not"
+    },
+    "WGS": {
+      "confirmed": false,
+      "source": "no issuer release confirmed for 12/09",
+      "note": "no catalyst confirmed in this run - GeneDx crossed the bar intraday pre-market and faded back to a fraction of a percent by the snapshot, on no company news"
+    }
+  },
+  "notes": [
+    "Universe: the 2026-12-08 sweep's Focus list, 12 names, all priced. The Focus book is a momentum screen built on the prior session, so it structurally cannot hold the day's real movers - the market ladder is the artifact's primary table and the reply leads with it.",
+    "The tape was 15-43 minutes behind the wall clock at the snapshot (median ~18 min): a stable Nasdaq cache returns the same vintage however many times it is asked, so the burst of pulls protects against a rotating cache but not an old one - `tape_lag_min` is published on every row.",
+    "One crypto story, not seven setups: MSTR, COIN, CRCL, GLXY, ABTC, HIVE and PURR gapped together on a single crypto bid. The engine classified them IDIOSYNCRATIC because the index and sector proxies were flat, so the group is called out here instead.",
+    "The broad tape was soft pre-open: the index proxy was slightly red with the Fed decision (a widely expected 25bp hike) and AI export-control headlines in focus, which is why the equity names that gapped up did so on their own news rather than on the market.",
+    "No Focus-list name carried a same-session confirmed catalyst; the confirmed catalysts sit on the ladder - MBX, MOD, DNTH, CHWY, PLAB and WOOF."
+  ],
+  "source_health": [
+    {
+      "source": "Nasdaq extended-trading tape",
+      "query": "api.nasdaq.com/api/quote/<SYM>/extended-trading",
+      "status": "ok (12/12 priced)",
+      "role": "the executed pre-market print, the volume behind it, the tape lag"
+    },
+    {
+      "source": "Nasdaq /info",
+      "query": "api.nasdaq.com/api/quote/<SYM>/info",
+      "status": "ok",
+      "role": "the live quote and bid/ask, published separately from the tape"
+    },
+    {
+      "source": "TradingView america scanner",
+      "query": "scanner.tradingview.com/america/scan",
+      "status": "ok",
+      "role": "reference close cross-check, the market ladder, the index/sector proxies and the 30-day average volume"
+    },
+    {
+      "source": "Nasdaq per-symbol history",
+      "query": "api.nasdaq.com/api/quote/<SYM>/historical",
+      "status": "ok",
+      "role": "session-exact confirmation of the denominator close and the expected prior session"
+    },
+    {
+      "source": "web_search (issuer releases and the wire)",
+      "query": "issuer IR pages, SEC 8-K/EX-99.1, Reuters, Investing.com",
+      "status": "ok",
+      "role": "the confirmed catalysts and the guidance midpoints behind the Gap:raise descriptor"
+    },
+    {
+      "source": "MCP availability probe",
+      "query": "probe_mcp.py",
+      "status": "catalog_ok total=138 finance_tools=0",
+      "role": "no finance MCP registered in this runtime; the bridge and the public HTTP sources carried the run"
+    }
+  ]
+}
