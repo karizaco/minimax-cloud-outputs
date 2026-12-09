@@ -267,7 +267,7 @@ def guidance_ratio_cell(name, region, move):
 
 # Bump this on every behavioural change. The self-heal guard below compares it
 # against the copy in the shared repo.
-SCRIPT_VERSION = "2026-12-03.1"
+SCRIPT_VERSION = "2026-12-09.1"
 # CAPABILITY MARKER. The fetch ladder must demand it: a stale CDN blob can
 # carry an older SCRIPT_VERSION and still parse, so SCRIPT_VERSION alone is
 # not a sufficient test for "this copy has the v2 contract".
@@ -3837,18 +3837,35 @@ with open(out, "w") as fh:
     fh.write("\n".join(L))
 
 targets = {"us": [{"name": c["name"], "tag": c["tag"],
+                    # `company` is the SEARCH KEY for the catalyst harvest: a bare ticker
+                    # returns the wrong company (measured 2026-12-09 - "CHG" returned
+                    # bookstore news, "BO" returned Borr Drilling). The screener already
+                    # carries the company name, so it is published instead of guessed.
+                    "company": c.get("desc"),
+                    "market": "us",
                     "last_earnings": cal_last_date(c["name"]) or epoch_date(c.get("er")),
                     "event_freshness": event_freshness(c),
                     "premarket_pct": c.get("pm")}
                    for c in targets_us],
-           "eu": [{"name": n, "chg": next((round(g(r0['d'], 'change'), 2) for r0 in eu_final
-                                          if g(r0['d'], 'name') == n), None)}
+           "eu": [{"name": n,
+                   "company": next((g(r0['d'], 'description') for r0 in eu_final
+                                    if g(r0['d'], 'name') == n), None),
+                   "market": next((r0.get('market') for r0 in eu_final
+                                   if g(r0['d'], 'name') == n), None),
+                   "chg": next((round(g(r0['d'], 'change'), 2) for r0 in eu_final
+                                if g(r0['d'], 'name') == n), None)}
                   for n in targets_eu],
-           "au": [{"name": n, "chg": next((round(g(r0['d'], 'change'), 2) for r0 in au
-                                          if g(r0['d'], 'name') == n), None)}
+           "au": [{"name": n,
+                   "company": next((g(r0['d'], 'description') for r0 in au
+                                    if g(r0['d'], 'name') == n), None),
+                   "market": "australia",
+                   "chg": next((round(g(r0['d'], 'change'), 2) for r0 in au
+                                if g(r0['d'], 'name') == n), None)}
                   for n in targets_au],
            "apac": [{"name": n, "market": next((r0['market'] for r0 in apac
                                                 if g(r0['d'], 'name') == n), None),
+                     "company": next((g(r0['d'], 'description') for r0 in apac
+                                      if g(r0['d'], 'name') == n), None),
                      "chg": next((round(g(r0['d'], 'change'), 2) for r0 in apac
                                   if g(r0['d'], 'name') == n), None)}
                     for n in targets_apac],
