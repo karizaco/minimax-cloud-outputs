@@ -669,6 +669,62 @@ class GapToRaise(ScannerCase):
         self.assertGreater(ratio, 5.0)
 
 
+
+class ShiftedTables(ScannerCase):
+    """A shifted earnings table is refused before either write.
+
+    The 2026-12-03 guidance cell duplicated a header and moved every later
+    column. A short row is the same failure seen from the data side. A clean
+    table, including a foreign venue under its own heading, must still pass.
+    """
+
+    def test_a_clean_table_passes(self):
+        text = "\n".join([
+            "## US - Headline table",
+            "| Ticker | Venue | Close |",
+            "|---|---|---|",
+            "| COGT | NASDAQ | 38.47 |",
+            "",
+            "## EU/UK - Headline table",
+            "| Ticker | Venue | Close |",
+            "|---|---|---|",
+            "| DMP | XETR | 10.00 |",
+        ])
+        self.assertEqual(self.ns["refuse_shifted_tables"](text), text)
+
+    def test_a_duplicated_header_is_refused(self):
+        text = "\n".join([
+            "## US - Headline table",
+            "| Ticker | Venue | Venue |",
+            "|---|---|---|",
+            "| COGT | NASDAQ | NASDAQ |",
+        ])
+        with self.assertRaises(SystemExit) as caught:
+            self.ns["refuse_shifted_tables"](text)
+        self.assertIn("duplicated", str(caught.exception).lower())
+
+    def test_a_short_row_is_refused(self):
+        text = "\n".join([
+            "## US - Headline table",
+            "| Ticker | Venue | Close |",
+            "|---|---|---|",
+            "| COGT | NASDAQ |",
+        ])
+        with self.assertRaises(SystemExit) as caught:
+            self.ns["refuse_shifted_tables"](text)
+        self.assertIn("row has", str(caught.exception))
+
+    def test_a_foreign_venue_in_the_us_headline_is_refused(self):
+        text = "\n".join([
+            "## US - Headline table",
+            "| Ticker | Venue | Close |",
+            "|---|---|---|",
+            "| DMP | ASX | 10.00 |",
+        ])
+        with self.assertRaises(SystemExit) as caught:
+            self.ns["refuse_shifted_tables"](text)
+        self.assertIn("foreign venue", str(caught.exception))
+
 if __name__ == "__main__":
     unittest.main(verbosity=2 if "-v" in sys.argv else 1,
                   argv=[a for a in sys.argv if a != "-v"])

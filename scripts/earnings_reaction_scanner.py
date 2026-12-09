@@ -2188,6 +2188,57 @@ CAL = {}               # the bulk earnings calendar: SYMBOL -> last report
 PREV_SESSION = None    # the US session before RUN_DATE
 
 
+
+def refuse_shifted_tables(text):
+    """Refuse a table whose header is duplicated or whose row width disagrees.
+
+    A duplicated header is how the 2026-12-03 guidance cell shifted every later
+    column. A US headline row whose venue is a foreign exchange is a mixed table.
+    """
+    problems = []
+    lines = text.splitlines()
+    foreign = {
+        "ASX", "LSE", "XETR", "XLON", "XPAR", "XAMS", "XBRU", "XMAD", "XSWX",
+        "XSTO", "XHEL", "XOSL", "XCSE", "XICE", "XWBO", "XATH", "XDUB", "XLIS",
+        "ETR", "FRA", "EPA", "AMS", "BRU", "MIL", "MAD", "STO", "HEL", "OSL",
+    }
+    section = ""
+    i = 0
+    while i < len(lines):
+        line = lines[i]
+        if line.startswith("## "):
+            section = line
+        if line.startswith("|") and i + 1 < len(lines) and lines[i + 1].startswith("|---"):
+            header = [c.strip() for c in line.strip().strip("|").split("|")]
+            sep = [c.strip() for c in lines[i + 1].strip().strip("|").split("|")]
+            if len(header) != len(sep):
+                problems.append("%s: header has %d cells, separator has %d" % (section, len(header), len(sep)))
+            seen = set()
+            for cell in header:
+                key = cell.lower()
+                if key in seen:
+                    problems.append("%s: duplicated column %s" % (section, cell))
+                seen.add(key)
+            venue_i = next((n for n, cell in enumerate(header) if cell.lower() == "venue"), None)
+            j = i + 2
+            while j < len(lines) and lines[j].startswith("|"):
+                row = [c.strip() for c in lines[j].strip().strip("|").split("|")]
+                if len(row) != len(header):
+                    problems.append("%s: row has %d cells, header has %d" % (section, len(row), len(header)))
+                if (venue_i is not None and "US" in section and "Headline" in section
+                        and venue_i < len(row)):
+                    venue = row[venue_i].upper()
+                    if venue in foreign:
+                        problems.append("%s: foreign venue %s in the US table" % (section, venue))
+                j += 1
+            i = j
+            continue
+        i += 1
+    if problems:
+        raise SystemExit("REFUSING shifted or mixed table:\n" + "\n".join(problems))
+    return text
+
+
 # ==== PURE-HELPERS-END ============================================================
 # The self-heal runs HERE - after every definition, before the first network
 # pass. It must stay below the END marker: inside the block, the test loader
@@ -3389,6 +3440,7 @@ if SETTLE_MODE:
       f"degraded_sources={len(DEGRADED)}`")
     B("")
     _out = os.path.join(OUT_DIR, OUT_NAME)
+    refuse_shifted_tables("\n".join(L2))
     with open(_out, "w") as fh:
         fh.write("\n".join(L2))
     print(f"WROTE {_out} ({os.path.getsize(_out)} bytes)")
@@ -3780,6 +3832,7 @@ A(f"`earnings-reaction target=earnings-reactions:{RUN_DATE} candidates={len(us)}
 A("")
 
 out = os.path.join(OUT_DIR, OUT_NAME)
+refuse_shifted_tables("\n".join(L))
 with open(out, "w") as fh:
     fh.write("\n".join(L))
 
