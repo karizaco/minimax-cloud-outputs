@@ -114,8 +114,12 @@ members (Autodesk, Devon Energy, Keysight, Ferguson, and the rest).
 |---|---|---|---|---|---|
 | TUI1.DE (TUIFF) | TUI AG | 9 Dec, 01:00 ET (EQS-News release 09.12.2026 / 07:00 CET; issuer newsroom release the same day) | FY2026 (year ended 30 September 2026): revenue EUR23,434m (-3% year on year, EUR23.5bn as rounded by the issuer); underlying EBIT EUR1,280m at constant currency (EUR1,279m at actual rates) vs EUR1,413m in FY2025, at the upper end of the EUR1.2bn-EUR1.3bn adjusted guidance; dividend proposal EUR0.18 (prior year EUR0.10, +80%); FY27 guidance: revenue slightly up, underlying EBIT EUR1.3bn-EUR1.5bn | EPS beat (FY26 EPS EUR1.62 vs EUR1.51 consensus, Yahoo earningsHistory for the quarter ended 30 September 2026); underlying EBIT slightly above analysts' expectations (Reuters, via MarketScreener); no FY2026 revenue consensus was reachable from this egress | ADR (OTC) |
 
-TUI AG's primary listing is XETRA (**TUI1.DE**, EUR); the US line is the OTC sponsored ADS
-**TUIFF** (USD), which Yahoo resolves on OTC Markets. The print sits under *Already reported*
+TUI AG's primary listing is XETRA (**TUI1.DE**, EUR); the US line is the OTC ADS **TUIFF**
+(USD), which Yahoo resolves on OTC Markets. Note the ratio: the JPMorgan-sponsored ADS
+program (Form F-6EF, 2025) registers each ADS as **one-half of one ordinary share**, while the
+Citi depositary notice for the same issuer carried a 1:2 ordinary-to-DR ratio - so the US line
+quotes at roughly half the XETRA ordinary price (EUR7.49 x 1.087 = about $8.14 per ordinary
+vs $7.40 for the ADS on the 8 December close), not at parity. The print sits under *Already reported*
 rather than in a roster row: the coverage floor bounds the roster and the band table, while
 the overnight record carries prints that landed before the fire. The FY2026 EPS comparison is
 like-for-like against the consensus for the quarter ended 30 September 2026; the revenue
@@ -161,13 +165,19 @@ consensus could not be sourced, so only the issuer's own revenue figure is publi
   (GSHD, $1.7bn)**, **Photronics (PLAB, $1.5bn)** and the rest of the day's calendar are all
   below the $40B band floor and are not index members, so they are out of scope by cap.
 - **Non-US prints on and around the fire date, with their reasons.** TUI AG is published
-  above (issuer-confirmed, 07:00 CET). **ProCook Group (PROC.L)** confirmed interim results
+  above (issuer-confirmed, 07:00 CET) and **ProCook Group (PROC.L)** confirmed interim results
   for the 28 weeks ended 11 October 2026 at 07:00 GMT = **02:00 ET** - a micro-cap with no US
-  line, so it is named here rather than published. **TUI's Frankfurt line, thyssenkrupp AG
-  (TKA.DE)**, **Carl Zeiss Meditec (AFX.DE)**, **MedinCell (MEDCL.PA)**, **Pierre et Vacances
-  (VAC.PA)**, **Berkeley Group (BKG.L)**, **Custodian Property Income REIT (CREI.L)**, **SDCL
-  Efficiency Income (SEIT.L)**, **D2L (DTOL)** and **Transcontinental (TCL.A/TCL.B)** all
-  carry dates in the window but are below the $50B floor with no US line of substance.
+  line, so it is named here rather than published. **thyssenkrupp AG (TKA.DE, US line TKAMY)**
+  carries a 9 December stamp in the TradingView sweep, but the issuer's own reporting page and
+  press release date its **FY2025/2026 annual report and the 10:00 CET annual press conference
+  to 8 December** - a Rule B exclusion, because the issuer's own date wins over the aggregator
+  stamp, so thyssenkrupp is not a 9 December print at all (it was already published in the
+  8 December reminder). **Carl Zeiss Meditec (AFX.DE)** is stamped 10 December 01:00 ET, a day
+  after this fire. **MedinCell (MEDCL.PA, 11:30 ET)**, **Pierre et Vacances (VAC.PA, 07:00
+  ET)**, **Berkeley Group (BKG.L, 07:00 ET)**, **Custodian Property Income REIT (CREI.L, 07:00
+  ET)**, **SDCL Efficiency Income (SEIT.L, 07:00 ET)**, **D2L (DTOL, 16:00 ET)** and
+  **Transcontinental (TCL.A/TCL.B, 16:00 ET)** do fall on 9 December, but every one of them
+  is below the $50B floor with no US line of substance.
 - **The Japan sweep returns four names with 9 December stamps** (ASAKUMA, TENPOS, pluszero and
   Howtelevision, all micro-caps with no US line) - a Japanese release lands at 01:00-02:00 ET
   on the same ET day, i.e. before this fire, but all four are named here rather than
