@@ -1,6 +1,6 @@
 # Setup card — published 2026-10-29
 
-**Source:** derived join over `daily-screens/<date>/{stalk,tier-a}.csv`, `earnings/<date>-reactions.md` and `us-eod/<date>.csv` (no routine artifact is modified) · **Built:** 2026-12-08 · **Covers:** 50 stalk name(s), 4 Tier-A name(s); entry session 2026-10-30 · read-only
+**Source:** derived join over `daily-screens/<date>/{stalk,tier-a}.csv`, `earnings/<date>-reactions.md` and `us-eod/<date>.csv` (no routine artifact is modified) · **Built:** 2026-12-09 · **Covers:** 50 stalk name(s), 4 Tier-A name(s); entry session 2026-10-30 · read-only
 
 > **Read this before the table.**
 >

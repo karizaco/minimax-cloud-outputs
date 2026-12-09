@@ -1,6 +1,6 @@
 # Settle drift — how far the 08:00 ET EU/UK move travelled by the close
 
-**Source:** derived read of `earnings/<date>-reactions-settled.md` (the 12:15 ET settlement pass) and the morning `earnings/<date>-reactions.md`; no source file is modified · **Built:** 2026-12-08 · **Covers:** 19 settle session(s), 2026-11-11 → 2026-12-08; 338 compared row(s) · read-only
+**Source:** derived read of `earnings/<date>-reactions-settled.md` (the 12:15 ET settlement pass) and the morning `earnings/<date>-reactions.md`; no source file is modified · **Built:** 2026-12-09 · **Covers:** 19 settle session(s), 2026-11-11 → 2026-12-08; 338 compared row(s) · read-only
 
 > **Read this before the tables.**
 >

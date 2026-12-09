@@ -1,6 +1,6 @@
 # Sector flow — the 2026-10-29 board by sector
 
-**Source:** derived aggregation over `daily-screens/2026-10-29/master.csv` and `us-stocks-in-play/2026-10-29.md` (neither source is modified) · **Built:** 2026-12-08 · **Covers:** 456 board rows across 11 sector(s), gics vocabulary · read-only
+**Source:** derived aggregation over `daily-screens/2026-10-29/master.csv` and `us-stocks-in-play/2026-10-29.md` (neither source is modified) · **Built:** 2026-12-09 · **Covers:** 456 board rows across 11 sector(s), gics vocabulary · read-only
 
 > **Read this before the table.**
 > 

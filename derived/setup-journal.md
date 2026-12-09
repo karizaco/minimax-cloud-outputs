@@ -1,6 +1,6 @@
 # Setup journal — next session versus the published close
 
-**Source:** derived join of `daily-screens/<date>/{stalk,tier-a}.csv` to the next `us-eod/<date>.csv` (no routine artifact is modified) · **Built:** 2026-12-08 · **Covers:** 523 published setup-row(s) across 2026-10-22 → 2026-12-07; 518 scored, 5 waiting on a session that has not settled · read-only
+**Source:** derived join of `daily-screens/<date>/{stalk,tier-a}.csv` to the next `us-eod/<date>.csv` (no routine artifact is modified) · **Built:** 2026-12-09 · **Covers:** 529 published setup-row(s) across 2026-10-22 → 2026-12-08; 523 scored, 6 waiting on a session that has not settled · read-only
 
 > **Read this before the table.**
 >
@@ -29,8 +29,8 @@
 
 | Stylists | Scored | Next close up | Next close down | Median next change |
 |---|---|---|---|---|
+| peoplewish|qullamaggie|stockbee | 60 | 28 | 27 | +0.04 |
 | peoplewish | 58 | 15 | 35 | -1.19 |
-| peoplewish|qullamaggie|stockbee | 57 | 26 | 27 | -0.02 |
 | (no stylist column on that date) | 56 | 15 | 33 | -0.66 |
 | jeff_sun | 52 | 20 | 26 | -0.23 |
 | stockbee | 37 | 18 | 16 | +0.18 |
@@ -40,16 +40,17 @@
 | hernandez|peoplewish|qullamaggie | 18 | 8 | 9 | -0.29 |
 | jeff_sun|peoplewish|stockbee | 18 | 11 | 7 | +0.62 |
 | hernandez|peoplewish|qullamaggie|stockbee | 15 | 11 | 2 | +2.55 |
+| jeff_sun|peoplewish|qullamaggie|stockbee | 10 | 3 | 7 | -2.52 |
 | jeff_sun|qullamaggie|stockbee | 10 | 6 | 4 | +2.62 |
 | jeff_sun|peoplewish | 9 | 4 | 4 | -0.25 |
 | jeff_sun|peoplewish|qullamaggie | 9 | 1 | 7 | -1.75 |
-| jeff_sun|peoplewish|qullamaggie|stockbee | 9 | 2 | 7 | -2.64 |
 | peoplewish|stockbee | 9 | 6 | 3 | +3.65 |
 | hernandez|jeff_sun | 8 | 4 | 4 | -0.10 |
 | hernandez|jeff_sun|stockbee | 8 | 4 | 3 | +0.60 |
 | hernandez|stockbee | 8 | 2 | 5 | -2.35 |
 | hernandez|jeff_sun|peoplewish|qullamaggie|stockbee | 4 | 2 | 1 | +2.60 |
 | hernandez|jeff_sun|qullamaggie|stockbee | 3 | 3 | 0 | +4.34 |
+| hernandez|peoplewish|stockbee | 2 | 1 | 1 | -2.62 |
 | hernandez|qullamaggie|stockbee | 2 | 1 | 1 | -1.92 |
 
 Combinations that appear once are omitted from this table and kept in the
@@ -578,10 +579,15 @@ neither.
 | 2026-12-04 | 2026-12-07 | RGTI | tier-a | peoplewish|qullamaggie|stockbee | +0.84 | +1.87 | held |
 | 2026-12-04 | 2026-12-07 | SAIL | tier-a | peoplewish|qullamaggie|stockbee | +3.88 | -10.21 | reversed |
 | 2026-12-04 | 2026-12-07 | ZS | tier-a | peoplewish|qullamaggie|stockbee | +0.47 | -7.78 | reversed |
+| 2026-12-07 | 2026-12-08 | AKAM | tier-a | peoplewish|qullamaggie|stockbee | +2.05 | +5.87 | held |
+| 2026-12-07 | 2026-12-08 | ETON | tier-a | peoplewish|qullamaggie|stockbee | -1.11 | +0.20 | faded |
+| 2026-12-07 | 2026-12-08 | PBLS | tier-a | hernandez|peoplewish|stockbee | -1.15 | -5.94 | held |
+| 2026-12-07 | 2026-12-08 | RBLX | tier-a | jeff_sun|peoplewish|qullamaggie|stockbee | +0.77 | +6.04 | held |
+| 2026-12-07 | 2026-12-08 | S | tier-a | peoplewish|qullamaggie|stockbee | +0.28 | +4.56 | held |
 
 ## Not yet scored
 
-5 name-row(s) were published on 2026-12-07 and have no later settled session
+6 name-row(s) were published on 2026-12-08 and have no later settled session
 in `us-eod/`. They are waiting, not failed.
 
 ## Rules

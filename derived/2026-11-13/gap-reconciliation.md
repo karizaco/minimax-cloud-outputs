@@ -1,6 +1,6 @@
 # Gap reconciliation — 2026-11-13 pre-market vs the settled close
 
-**Source:** derived join over `earnings/2026-11-13-reactions.md` and `us-eod/2026-11-13.csv` (neither source is modified) · **Built:** 2026-12-08 · **Covers:** 25 PRE_GAP name(s) tagged at the 2026-11-13 pre-market fire · read-only
+**Source:** derived join over `earnings/2026-11-13-reactions.md` and `us-eod/2026-11-13.csv` (neither source is modified) · **Built:** 2026-12-09 · **Covers:** 25 PRE_GAP name(s) tagged at the 2026-11-13 pre-market fire · read-only
 
 > **Read this before the table.**
 > 

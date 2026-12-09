@@ -34,7 +34,8 @@
    "2026-12-02",
    "2026-12-03",
    "2026-12-04",
-   "2026-12-07"
+   "2026-12-07",
+   "2026-12-08"
   ],
   "skipped": [
    {
@@ -134,15 +135,15 @@
     "reason": "no tier-a.csv"
    },
    {
-    "date": "2026-12-08",
+    "date": "2026-12-09",
     "reason": "no tier-a.csv"
    }
   ],
-  "latest": "2026-12-07",
-  "previous": "2026-12-04",
+  "latest": "2026-12-08",
+  "previous": "2026-12-07",
   "per_board_file_count": {
-   "tier-a": 31,
-   "focus": 31
+   "tier-a": 32,
+   "focus": 32
   }
  },
  "names": {
@@ -365,7 +366,7 @@
     "dates": [
      "2026-12-07"
     ],
-    "streak_current": 1,
+    "streak_current": 0,
     "streak_longest": 1,
     "streak_at_exit": 1
    },
@@ -376,7 +377,7 @@
     "dates": [
      "2026-12-07"
     ],
-    "streak_current": 1,
+    "streak_current": 0,
     "streak_longest": 1,
     "streak_at_exit": 1
    }
@@ -446,7 +447,7 @@
     "dates": [
      "2026-12-07"
     ],
-    "streak_current": 1,
+    "streak_current": 0,
     "streak_longest": 1,
     "streak_at_exit": 1
    }
@@ -474,7 +475,7 @@
     "dates": [
      "2026-12-07"
     ],
-    "streak_current": 1,
+    "streak_current": 0,
     "streak_longest": 1,
     "streak_at_exit": 1
    }
@@ -787,7 +788,7 @@
     "dates": [
      "2026-12-07"
     ],
-    "streak_current": 1,
+    "streak_current": 0,
     "streak_longest": 1,
     "streak_at_exit": 1
    }
@@ -1137,6 +1138,31 @@
     "streak_at_exit": 1
    }
   },
+  "CELH": {
+   "ticker": "CELH",
+   "tier-a": {
+    "days": 1,
+    "first": "2026-12-08",
+    "last": "2026-12-08",
+    "dates": [
+     "2026-12-08"
+    ],
+    "streak_current": 1,
+    "streak_longest": 1,
+    "streak_at_exit": 1
+   },
+   "focus": {
+    "days": 1,
+    "first": "2026-12-08",
+    "last": "2026-12-08",
+    "dates": [
+     "2026-12-08"
+    ],
+    "streak_current": 1,
+    "streak_longest": 1,
+    "streak_at_exit": 1
+   }
+  },
   "CGON": {
    "ticker": "CGON",
    "tier-a": {
@@ -1192,25 +1218,27 @@
   "CHTR": {
    "ticker": "CHTR",
    "tier-a": {
-    "days": 1,
+    "days": 2,
     "first": "2026-11-27",
-    "last": "2026-11-27",
+    "last": "2026-12-08",
     "dates": [
-     "2026-11-27"
+     "2026-11-27",
+     "2026-12-08"
     ],
-    "streak_current": 0,
+    "streak_current": 1,
     "streak_longest": 1,
     "streak_at_exit": 1
    },
    "focus": {
-    "days": 2,
+    "days": 3,
     "first": "2026-11-11",
-    "last": "2026-11-27",
+    "last": "2026-12-08",
     "dates": [
      "2026-11-11",
-     "2026-11-27"
+     "2026-11-27",
+     "2026-12-08"
     ],
-    "streak_current": 0,
+    "streak_current": 1,
     "streak_longest": 1,
     "streak_at_exit": 1
    }
@@ -1370,6 +1398,20 @@
      "2026-10-30"
     ],
     "streak_current": 0,
+    "streak_longest": 1,
+    "streak_at_exit": 1
+   }
+  },
+  "CRTO": {
+   "ticker": "CRTO",
+   "focus": {
+    "days": 1,
+    "first": "2026-12-08",
+    "last": "2026-12-08",
+    "dates": [
+     "2026-12-08"
+    ],
+    "streak_current": 1,
     "streak_longest": 1,
     "streak_at_exit": 1
    }
@@ -1551,7 +1593,7 @@
     "dates": [
      "2026-12-07"
     ],
-    "streak_current": 1,
+    "streak_current": 0,
     "streak_longest": 1,
     "streak_at_exit": 1
    }
@@ -1579,7 +1621,7 @@
     "dates": [
      "2026-12-07"
     ],
-    "streak_current": 1,
+    "streak_current": 0,
     "streak_longest": 1,
     "streak_at_exit": 1
    }
@@ -1750,7 +1792,7 @@
     "dates": [
      "2026-12-07"
     ],
-    "streak_current": 1,
+    "streak_current": 0,
     "streak_longest": 1,
     "streak_at_exit": 1
    },
@@ -1761,7 +1803,7 @@
     "dates": [
      "2026-12-07"
     ],
-    "streak_current": 1,
+    "streak_current": 0,
     "streak_longest": 1,
     "streak_at_exit": 1
    }
@@ -2868,28 +2910,30 @@
   "LAES": {
    "ticker": "LAES",
    "tier-a": {
-    "days": 2,
+    "days": 3,
     "first": "2026-12-03",
-    "last": "2026-12-04",
+    "last": "2026-12-08",
     "dates": [
      "2026-12-03",
-     "2026-12-04"
+     "2026-12-04",
+     "2026-12-08"
     ],
-    "streak_current": 0,
+    "streak_current": 1,
     "streak_longest": 2,
-    "streak_at_exit": 2
+    "streak_at_exit": 1
    },
    "focus": {
-    "days": 2,
+    "days": 3,
     "first": "2026-12-03",
-    "last": "2026-12-04",
+    "last": "2026-12-08",
     "dates": [
      "2026-12-03",
-     "2026-12-04"
+     "2026-12-04",
+     "2026-12-08"
     ],
-    "streak_current": 0,
+    "streak_current": 1,
     "streak_longest": 2,
-    "streak_at_exit": 2
+    "streak_at_exit": 1
    }
   },
   "LGN": {
@@ -3228,24 +3272,26 @@
   "MOD": {
    "ticker": "MOD",
    "tier-a": {
-    "days": 1,
+    "days": 2,
     "first": "2026-11-16",
-    "last": "2026-11-16",
+    "last": "2026-12-08",
     "dates": [
-     "2026-11-16"
+     "2026-11-16",
+     "2026-12-08"
     ],
-    "streak_current": 0,
+    "streak_current": 1,
     "streak_longest": 1,
     "streak_at_exit": 1
    },
    "focus": {
-    "days": 1,
+    "days": 2,
     "first": "2026-11-16",
-    "last": "2026-11-16",
+    "last": "2026-12-08",
     "dates": [
-     "2026-11-16"
+     "2026-11-16",
+     "2026-12-08"
     ],
-    "streak_current": 0,
+    "streak_current": 1,
     "streak_longest": 1,
     "streak_at_exit": 1
    }
@@ -3476,7 +3522,7 @@
     "dates": [
      "2026-12-07"
     ],
-    "streak_current": 1,
+    "streak_current": 0,
     "streak_longest": 1,
     "streak_at_exit": 1
    }
@@ -3530,27 +3576,29 @@
   "NUAI": {
    "ticker": "NUAI",
    "tier-a": {
-    "days": 1,
+    "days": 2,
     "first": "2026-11-19",
-    "last": "2026-11-19",
+    "last": "2026-12-08",
     "dates": [
-     "2026-11-19"
+     "2026-11-19",
+     "2026-12-08"
     ],
-    "streak_current": 0,
+    "streak_current": 1,
     "streak_longest": 1,
     "streak_at_exit": 1
    },
    "focus": {
-    "days": 2,
+    "days": 3,
     "first": "2026-11-19",
-    "last": "2026-11-20",
+    "last": "2026-12-08",
     "dates": [
      "2026-11-19",
-     "2026-11-20"
+     "2026-11-20",
+     "2026-12-08"
     ],
-    "streak_current": 0,
+    "streak_current": 1,
     "streak_longest": 2,
-    "streak_at_exit": 2
+    "streak_at_exit": 1
    }
   },
   "NVDA": {
@@ -3673,6 +3721,20 @@
     "streak_at_exit": 1
    }
   },
+  "OOMA": {
+   "ticker": "OOMA",
+   "focus": {
+    "days": 1,
+    "first": "2026-12-08",
+    "last": "2026-12-08",
+    "dates": [
+     "2026-12-08"
+    ],
+    "streak_current": 1,
+    "streak_longest": 1,
+    "streak_at_exit": 1
+   }
+  },
   "ORKA": {
    "ticker": "ORKA",
    "tier-a": {
@@ -3786,7 +3848,7 @@
     "dates": [
      "2026-12-07"
     ],
-    "streak_current": 1,
+    "streak_current": 0,
     "streak_longest": 1,
     "streak_at_exit": 1
    },
@@ -3798,7 +3860,7 @@
      "2026-12-03",
      "2026-12-07"
     ],
-    "streak_current": 1,
+    "streak_current": 0,
     "streak_longest": 1,
     "streak_at_exit": 1
    }
@@ -3812,7 +3874,7 @@
     "dates": [
      "2026-12-07"
     ],
-    "streak_current": 1,
+    "streak_current": 0,
     "streak_longest": 1,
     "streak_at_exit": 1
    }
@@ -4111,26 +4173,28 @@
   "RBLX": {
    "ticker": "RBLX",
    "tier-a": {
-    "days": 1,
+    "days": 2,
     "first": "2026-12-07",
-    "last": "2026-12-07",
+    "last": "2026-12-08",
     "dates": [
-     "2026-12-07"
+     "2026-12-07",
+     "2026-12-08"
     ],
-    "streak_current": 1,
-    "streak_longest": 1,
-    "streak_at_exit": 1
+    "streak_current": 2,
+    "streak_longest": 2,
+    "streak_at_exit": 2
    },
    "focus": {
-    "days": 1,
+    "days": 2,
     "first": "2026-12-07",
-    "last": "2026-12-07",
+    "last": "2026-12-08",
     "dates": [
-     "2026-12-07"
+     "2026-12-07",
+     "2026-12-08"
     ],
-    "streak_current": 1,
-    "streak_longest": 1,
-    "streak_at_exit": 1
+    "streak_current": 2,
+    "streak_longest": 2,
+    "streak_at_exit": 2
    }
   },
   "RBRK": {
@@ -4387,7 +4451,7 @@
     "dates": [
      "2026-12-07"
     ],
-    "streak_current": 1,
+    "streak_current": 0,
     "streak_longest": 1,
     "streak_at_exit": 1
    },
@@ -4399,7 +4463,7 @@
      "2026-11-19",
      "2026-12-07"
     ],
-    "streak_current": 1,
+    "streak_current": 0,
     "streak_longest": 1,
     "streak_at_exit": 1
    }
@@ -4461,13 +4525,14 @@
   "SENS": {
    "ticker": "SENS",
    "focus": {
-    "days": 1,
+    "days": 2,
     "first": "2026-11-16",
-    "last": "2026-11-16",
+    "last": "2026-12-08",
     "dates": [
-     "2026-11-16"
+     "2026-11-16",
+     "2026-12-08"
     ],
-    "streak_current": 0,
+    "streak_current": 1,
     "streak_longest": 1,
     "streak_at_exit": 1
    }
@@ -4487,14 +4552,15 @@
     "streak_at_exit": 1
    },
    "focus": {
-    "days": 2,
+    "days": 3,
     "first": "2026-11-06",
-    "last": "2026-11-17",
+    "last": "2026-12-08",
     "dates": [
      "2026-11-06",
-     "2026-11-17"
+     "2026-11-17",
+     "2026-12-08"
     ],
-    "streak_current": 0,
+    "streak_current": 1,
     "streak_longest": 1,
     "streak_at_exit": 1
    }
@@ -4705,6 +4771,20 @@
      "2026-11-24"
     ],
     "streak_current": 0,
+    "streak_longest": 1,
+    "streak_at_exit": 1
+   }
+  },
+  "SMWB": {
+   "ticker": "SMWB",
+   "focus": {
+    "days": 1,
+    "first": "2026-12-08",
+    "last": "2026-12-08",
+    "dates": [
+     "2026-12-08"
+    ],
+    "streak_current": 1,
     "streak_longest": 1,
     "streak_at_exit": 1
    }
@@ -5211,6 +5291,20 @@
     "streak_at_exit": 1
    }
   },
+  "WGS": {
+   "ticker": "WGS",
+   "focus": {
+    "days": 1,
+    "first": "2026-12-08",
+    "last": "2026-12-08",
+    "dates": [
+     "2026-12-08"
+    ],
+    "streak_current": 1,
+    "streak_longest": 1,
+    "streak_at_exit": 1
+   }
+  },
   "WING": {
    "ticker": "WING",
    "tier-a": {
@@ -5433,251 +5527,206 @@
  },
  "arrivals": [
   {
-   "ticker": "AKAM",
+   "ticker": "CELH",
    "board": "tier-a",
-   "date": "2026-12-07"
+   "date": "2026-12-08"
   },
   {
-   "ticker": "ETON",
+   "ticker": "CHTR",
    "board": "tier-a",
-   "date": "2026-12-07"
+   "date": "2026-12-08"
   },
   {
-   "ticker": "PBLS",
+   "ticker": "LAES",
    "board": "tier-a",
-   "date": "2026-12-07"
+   "date": "2026-12-08"
   },
   {
-   "ticker": "RBLX",
+   "ticker": "MOD",
    "board": "tier-a",
-   "date": "2026-12-07"
+   "date": "2026-12-08"
   },
   {
-   "ticker": "S",
+   "ticker": "NUAI",
    "board": "tier-a",
-   "date": "2026-12-07"
+   "date": "2026-12-08"
   },
   {
-   "ticker": "AKAM",
+   "ticker": "CELH",
    "board": "focus",
-   "date": "2026-12-07"
+   "date": "2026-12-08"
   },
   {
-   "ticker": "ALVO",
+   "ticker": "CHTR",
    "board": "focus",
-   "date": "2026-12-07"
+   "date": "2026-12-08"
   },
   {
-   "ticker": "AMC",
+   "ticker": "CRTO",
    "board": "focus",
-   "date": "2026-12-07"
+   "date": "2026-12-08"
   },
   {
-   "ticker": "BAH",
+   "ticker": "LAES",
    "board": "focus",
-   "date": "2026-12-07"
+   "date": "2026-12-08"
   },
   {
-   "ticker": "DFTX",
+   "ticker": "MOD",
    "board": "focus",
-   "date": "2026-12-07"
+   "date": "2026-12-08"
   },
   {
-   "ticker": "DOCU",
+   "ticker": "NUAI",
    "board": "focus",
-   "date": "2026-12-07"
+   "date": "2026-12-08"
   },
   {
-   "ticker": "ETON",
+   "ticker": "OOMA",
    "board": "focus",
-   "date": "2026-12-07"
+   "date": "2026-12-08"
   },
   {
-   "ticker": "NP",
+   "ticker": "SENS",
    "board": "focus",
-   "date": "2026-12-07"
+   "date": "2026-12-08"
   },
   {
-   "ticker": "PBLS",
+   "ticker": "SEZL",
    "board": "focus",
-   "date": "2026-12-07"
+   "date": "2026-12-08"
   },
   {
-   "ticker": "PD",
+   "ticker": "SMWB",
    "board": "focus",
-   "date": "2026-12-07"
+   "date": "2026-12-08"
   },
   {
-   "ticker": "RBLX",
+   "ticker": "WGS",
    "board": "focus",
-   "date": "2026-12-07"
-  },
-  {
-   "ticker": "S",
-   "board": "focus",
-   "date": "2026-12-07"
+   "date": "2026-12-08"
   }
  ],
  "departures": [
   {
-   "ticker": "IONQ",
+   "ticker": "AKAM",
    "board": "tier-a",
-   "date": "2026-12-07",
-   "last_seen": "2026-12-04",
+   "date": "2026-12-08",
+   "last_seen": "2026-12-07",
    "streak_at_exit": 1,
    "days": 1
   },
   {
-   "ticker": "LAES",
+   "ticker": "ETON",
    "board": "tier-a",
-   "date": "2026-12-07",
-   "last_seen": "2026-12-04",
-   "streak_at_exit": 2,
-   "days": 2
+   "date": "2026-12-08",
+   "last_seen": "2026-12-07",
+   "streak_at_exit": 1,
+   "days": 1
   },
   {
-   "ticker": "LSCC",
+   "ticker": "PBLS",
    "board": "tier-a",
-   "date": "2026-12-07",
-   "last_seen": "2026-12-04",
+   "date": "2026-12-08",
+   "last_seen": "2026-12-07",
    "streak_at_exit": 1,
-   "days": 2
+   "days": 1
   },
   {
-   "ticker": "NTSK",
+   "ticker": "S",
    "board": "tier-a",
-   "date": "2026-12-07",
-   "last_seen": "2026-12-04",
-   "streak_at_exit": 1,
-   "days": 4
-  },
-  {
-   "ticker": "QNT",
-   "board": "tier-a",
-   "date": "2026-12-07",
-   "last_seen": "2026-12-04",
-   "streak_at_exit": 2,
-   "days": 3
-  },
-  {
-   "ticker": "RGTI",
-   "board": "tier-a",
-   "date": "2026-12-07",
-   "last_seen": "2026-12-04",
+   "date": "2026-12-08",
+   "last_seen": "2026-12-07",
    "streak_at_exit": 1,
    "days": 1
   },
   {
-   "ticker": "SAIL",
-   "board": "tier-a",
-   "date": "2026-12-07",
-   "last_seen": "2026-12-04",
+   "ticker": "AKAM",
+   "board": "focus",
+   "date": "2026-12-08",
+   "last_seen": "2026-12-07",
    "streak_at_exit": 1,
    "days": 1
   },
   {
-   "ticker": "ZS",
-   "board": "tier-a",
-   "date": "2026-12-07",
-   "last_seen": "2026-12-04",
+   "ticker": "ALVO",
+   "board": "focus",
+   "date": "2026-12-08",
+   "last_seen": "2026-12-07",
    "streak_at_exit": 1,
    "days": 1
   },
   {
-   "ticker": "ARQQ",
+   "ticker": "AMC",
    "board": "focus",
-   "date": "2026-12-07",
-   "last_seen": "2026-12-04",
+   "date": "2026-12-08",
+   "last_seen": "2026-12-07",
    "streak_at_exit": 1,
    "days": 1
   },
   {
-   "ticker": "BIIB",
+   "ticker": "BAH",
    "board": "focus",
-   "date": "2026-12-07",
-   "last_seen": "2026-12-04",
+   "date": "2026-12-08",
+   "last_seen": "2026-12-07",
    "streak_at_exit": 1,
    "days": 1
   },
   {
-   "ticker": "IONQ",
+   "ticker": "DFTX",
    "board": "focus",
-   "date": "2026-12-07",
-   "last_seen": "2026-12-04",
+   "date": "2026-12-08",
+   "last_seen": "2026-12-07",
    "streak_at_exit": 1,
    "days": 1
   },
   {
-   "ticker": "LAES",
+   "ticker": "DOCU",
    "board": "focus",
-   "date": "2026-12-07",
-   "last_seen": "2026-12-04",
-   "streak_at_exit": 2,
-   "days": 2
-  },
-  {
-   "ticker": "LSCC",
-   "board": "focus",
-   "date": "2026-12-07",
-   "last_seen": "2026-12-04",
+   "date": "2026-12-08",
+   "last_seen": "2026-12-07",
    "streak_at_exit": 1,
    "days": 1
   },
   {
-   "ticker": "NTSK",
+   "ticker": "ETON",
    "board": "focus",
-   "date": "2026-12-07",
-   "last_seen": "2026-12-04",
-   "streak_at_exit": 1,
-   "days": 5
-  },
-  {
-   "ticker": "QLYS",
-   "board": "focus",
-   "date": "2026-12-07",
-   "last_seen": "2026-12-04",
-   "streak_at_exit": 1,
-   "days": 5
-  },
-  {
-   "ticker": "QNT",
-   "board": "focus",
-   "date": "2026-12-07",
-   "last_seen": "2026-12-04",
-   "streak_at_exit": 2,
-   "days": 3
-  },
-  {
-   "ticker": "RBRK",
-   "board": "focus",
-   "date": "2026-12-07",
-   "last_seen": "2026-12-04",
+   "date": "2026-12-08",
+   "last_seen": "2026-12-07",
    "streak_at_exit": 1,
    "days": 1
   },
   {
-   "ticker": "RGTI",
+   "ticker": "NP",
    "board": "focus",
-   "date": "2026-12-07",
-   "last_seen": "2026-12-04",
+   "date": "2026-12-08",
+   "last_seen": "2026-12-07",
    "streak_at_exit": 1,
    "days": 1
   },
   {
-   "ticker": "SAIL",
+   "ticker": "PBLS",
    "board": "focus",
-   "date": "2026-12-07",
-   "last_seen": "2026-12-04",
+   "date": "2026-12-08",
+   "last_seen": "2026-12-07",
    "streak_at_exit": 1,
    "days": 2
   },
   {
-   "ticker": "ZS",
+   "ticker": "PD",
    "board": "focus",
-   "date": "2026-12-07",
-   "last_seen": "2026-12-04",
+   "date": "2026-12-08",
+   "last_seen": "2026-12-07",
    "streak_at_exit": 1,
    "days": 1
+  },
+  {
+   "ticker": "S",
+   "board": "focus",
+   "date": "2026-12-08",
+   "last_seen": "2026-12-07",
+   "streak_at_exit": 1,
+   "days": 2
   }
  ],
  "notes": [
