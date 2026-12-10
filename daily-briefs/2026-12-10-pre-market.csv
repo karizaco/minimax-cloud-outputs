@@ -1,0 +1,739 @@
+ticker,name,premarket_last,premarket_high,premarket_low,prior_close,gap_pct,prior_session_change_pct,premarket_volume,avg_volume_30d,pct_of_adv,market_cap,sector,exchange,liquid_screen,quality_screen,has_news,key_level,invalidation,setup_theme,setup_published,guidance_delta_pct
+ZCMD,Zhongchao Inc.,0.0421,0.0667,0.0417,0.0412,2.18,-20.46,152627827,22270958,685.32,182794,Commercial Services,NASDAQ,pass,fail,no,prior close 0.0412,back to/below prior close 0.0412,,no,n/a
+WFF,WF Holding Limited,0.0723,0.0955,0.0700,0.0750,-3.60,-60.53,33458455,15608889,214.36,383809,Process Industries,NASDAQ,pass,fail,no,prior close 0.0750,below PM low 0.0700,,no,n/a
+INV,"Innventure, Inc.",0.0866,0.1181,0.0834,0.0905,-4.31,-5.83,22266975,69352192,32.11,9475367,Finance,NASDAQ,pass,fail,no,prior close 0.0905,below PM low 0.0834,,no,n/a
+MIRA,"MIRA Pharmaceuticals, Inc.",0.1471,0.1824,0.1444,0.1550,-5.10,5.51,12463192,9468754,131.62,6513424,Health Technology,NASDAQ,pass,fail,no,prior close 0.1550,below PM low 0.1444,,no,n/a
+RETO,"ReTo Eco-Solutions, Inc.",0.1559,0.1963,0.1550,0.1582,-1.45,-16.74,11705388,8996611,130.11,148211,Non-Energy Minerals,NASDAQ,pass,fail,no,prior close 0.1582,below PM low 0.1550,,no,n/a
+AMOD,"Alpha Modus Holdings, Inc.",0.0598,0.0655,0.0555,0.0564,6.03,-28.61,8151798,19197731,42.46,3604847,Technology Services,NASDAQ,pass,fail,no,prior close 0.0564,back to/below prior close 0.0564,,no,n/a
+RUBI,Rubico Inc.,0.0695,0.0835,0.0667,0.0790,-12.03,-7.06,7917766,2724574,290.61,42714,Transportation,NASDAQ,pass,fail,no,prior close 0.0790,below PM low 0.0667,,no,n/a
+BGL,Blue Gold Limited,0.0495,0.0605,0.0478,0.0530,-6.60,-11.67,7460448,19130226,39.00,2412981,Non-Energy Minerals,NASDAQ,pass,fail,no,prior close 0.0530,below PM low 0.0478,,no,n/a
+SDA,SunCar Technology Group Inc.,0.2719,0.3478,0.2411,0.2610,4.18,-7.12,6051685,21005091,28.81,26101983,Consumer Services,NASDAQ,pass,fail,no,prior close 0.2610,back to/below prior close 0.2610,,no,n/a
+SXTC,"China SXT Pharmaceuticals, Inc.",0.0949,0.1258,0.0933,0.1067,-11.06,-17.16,5352683,3738667,143.17,1409,Health Technology,NASDAQ,pass,fail,no,prior close 0.1067,below PM low 0.0933,,no,n/a
+RDHL,Redhill Biopharma Ltd.,0.4037,0.4670,0.3700,0.3728,8.29,-1.38,3783854,1743331,217.05,3313329,Health Technology,NASDAQ,pass,fail,no,prior close 0.3728,back to/below prior close 0.3728,,no,n/a
+NVDA,NVIDIA Corporation,132.94,134.70,132.15,132.82,0.09,2.28,3421429,315648482,1.08,3200962176514,Electronic Technology,NASDAQ,pass,pass,yes,prior close 132.82,back to/below prior close 132.82,"Cluster 2 - AI hardware: Broadcom beats, Nvidia files the delayed 10-Q",yes,n/a
+AUID,authID Inc.,0.3798,0.4082,0.3389,0.4359,-12.87,9.33,2824464,45796757,6.17,7288397,Electronic Technology,NASDAQ,pass,fail,no,prior close 0.4359,below PM low 0.3389,,no,n/a
+APUS,"Apimeds Pharmaceuticals US, Inc.",3.07,4.02,2.98,3.15,-2.54,0.00,2362210,2575278,91.73,5820022,Health Technology,AMEX,pass,fail,no,prior close 3.15,below PM low 2.98,,no,n/a
+SNDK,Sandisk Corporation,91.30,92.91,89.71,93.42,-2.27,4.26,2317023,117502742,1.97,106341368338,Electronic Technology,NASDAQ,pass,pass,no,prior close 93.42,below PM low 89.71,"Cluster 2 - AI hardware: Broadcom beats, Nvidia files the delayed 10-Q",yes,n/a
+JTAI,Jet.AI Inc.,0.4541,0.6005,0.4320,0.5001,-9.20,1.67,1573729,1458895,107.87,1791215,Transportation,NASDAQ,pass,fail,no,prior close 0.5001,below PM low 0.4320,,no,n/a
+IVA,Inventiva S.A. - American Depository Shares,0.4691,0.5187,0.4603,0.5163,-9.14,-82.62,1385379,7913303,17.51,118344046,Health Technology,NASDAQ,pass,pass,no,prior close 0.5163,below PM low 0.4603,,no,n/a
+STLA,Stellantis N.V.,3.22,3.27,3.16,3.27,-1.53,0.93,1364530,47020464,2.90,9498030378,Consumer Durables,NYSE,pass,pass,no,prior close 3.27,below PM low 3.16,,no,n/a
+YMAT,"J-Star Holding Co., Ltd.",3.10,4.72,2.96,3.36,-7.74,-19.23,1236973,434525,284.67,1467006,Producer Manufacturing,NASDAQ,pass,fail,no,prior close 3.36,below PM low 2.96,,no,n/a
+VRAX,Virax Biolabs Group Limited,0.4370,0.5500,0.4167,0.4441,-1.59,10.98,1219065,816442,149.31,597242,Finance,NASDAQ,pass,fail,no,prior close 0.4441,below PM low 0.4167,,no,n/a
+WNW,Meiwu Technology Company Limited,1.83,2.39,1.52,1.75,4.57,-28.57,1195361,52510,2276.44,45841947,Retail Trade,NASDAQ,pass,fail,no,prior close 1.75,back to/below prior close 1.75,,no,n/a
+GPUS,"Hyperscale Data, Inc.",0.1349,0.1400,0.1330,0.1370,-1.53,-1.44,983524,20546326,4.79,35696087,Producer Manufacturing,AMEX,pass,fail,no,prior close 0.1370,below PM low 0.1330,,no,n/a
+CDT,CDT Equity Inc.,0.0851,0.0947,0.0817,0.0935,-8.98,-26.67,953304,4013952,23.75,177663,Health Technology,NASDAQ,pass,fail,no,prior close 0.0935,below PM low 0.0817,,no,n/a
+DRMA,"Dermata Therapeutics, Inc.",0.1700,0.1900,0.1512,0.1700,0.00,-24.11,925693,595463,155.46,838135,Consumer Non-Durables,NASDAQ,pass,fail,no,prior close 0.1700,back to/below prior close 0.1700,,no,n/a
+ANT,"Anthropic, PBC Class A",121.27,121.33,118.70,118.47,2.36,1.43,894897,0,n/a,1583546127691,Technology Services,NASDAQ,pass,pass,no,prior close 118.47,back to/below prior close 118.47,,no,n/a
+IREN,IREN Limited,13.95,14.12,13.69,14.29,-2.38,7.04,884103,81022392,1.09,6064066699,Technology Services,NASDAQ,pass,pass,no,prior close 14.29,below PM low 13.69,,no,n/a
+SPCX,Space Exploration Technologies Corp,138.97,139.35,137.65,137.98,0.72,2.11,868977,97856349,0.89,1873915084620,Communications,NASDAQ,pass,pass,no,prior close 137.98,back to/below prior close 137.98,,no,n/a
+INTC,Intel Corporation,56.25,56.80,55.44,57.55,-2.26,3.97,860086,138700542,0.62,305878245945,Electronic Technology,NASDAQ,pass,pass,no,prior close 57.55,below PM low 55.44,,no,n/a
+EDVA,"Endovia Health Sciences, Inc.",0.1495,0.1728,0.1400,0.1600,-6.56,-5.16,860004,698487,123.12,1782081,Health Services,AMEX,pass,fail,no,prior close 0.1600,below PM low 0.1400,,no,n/a
+BIRK,Birkenstock Holding plc,28.58,34.00,25.26,32.50,-12.07,1.12,759913,1717259,44.25,5781354052,Consumer Non-Durables,NYSE,pass,pass,yes,prior close 32.50,below PM low 25.26,Cluster 4 - Consumer and apparel: guidance cuts across the discretionary complex,yes,n/a
+BURU,"Nuburu, Inc.",0.1070,0.1130,0.1053,0.1088,-1.65,-8.57,614002,59487416,1.03,4085531,Electronic Technology,AMEX,pass,fail,no,prior close 0.1088,below PM low 0.1053,,no,n/a
+AVGO,Broadcom Inc.,324.80,324.96,317.61,316.37,2.66,1.39,606628,29881097,2.03,1510233262716,Electronic Technology,NASDAQ,pass,pass,yes,prior close 316.37,back to/below prior close 316.37,"Cluster 2 - AI hardware: Broadcom beats, Nvidia files the delayed 10-Q",yes,8.70
+JEM,707 Cayman Holdings Limited,0.5741,0.6204,0.5682,0.6102,-5.92,16.74,601525,7305487,8.23,424297,Distribution Services,NASDAQ,pass,fail,no,prior close 0.6102,below PM low 0.5682,,no,n/a
+MU,"Micron Technology, Inc.",728.49,734.90,714.50,739.08,-1.43,11.11,584072,36282741,1.61,946712963677,Electronic Technology,NASDAQ,pass,pass,no,prior close 739.08,below PM low 714.50,"Cluster 2 - AI hardware: Broadcom beats, Nvidia files the delayed 10-Q",yes,n/a
+MSTR,Strategy Inc,67.90,68.32,65.58,70.10,-3.14,8.85,580488,27826909,2.09,29607039674,Finance,NASDAQ,pass,pass,no,prior close 70.10,below PM low 65.58,Cluster 5 - The bitcoin complex gives the week back,yes,n/a
+ZH,Zhihu Inc.,3.22,3.47,2.93,2.90,11.03,1.75,579468,300210,193.02,221271661,Technology Services,NYSE,pass,pass,no,prior close 2.90,back to/below prior close 2.90,Cluster 6 - Small-cap hardware and unsourced squeezes,yes,n/a
+NOK,Nokia Corporation Sponsored,7.88,8.04,7.87,7.99,-1.37,1.91,564683,64076948,0.88,45196368346,Electronic Technology,NYSE,pass,pass,no,prior close 7.99,below PM low 7.87,,no,n/a
+JDZG,JIADE LIMITED,0.0744,0.0791,0.0720,0.0848,-12.26,-15.20,545608,18056842,3.02,926992,Commercial Services,NASDAQ,pass,fail,no,prior close 0.0848,below PM low 0.0720,,no,n/a
+PLUG,"Plug Power, Inc.",1.08,1.09,1.07,1.09,-0.84,-3.54,513526,67940665,0.76,1524770336,Electronic Technology,NASDAQ,pass,pass,no,prior close 1.09,below PM low 1.07,,no,n/a
+SOAR,"SOAR AI, Inc.",0.1930,0.1973,0.1905,0.1910,1.05,-8.92,496543,6789583,7.31,10969134,Technology Services,AMEX,pass,fail,no,prior close 0.1910,back to/below prior close 0.1910,,no,n/a
+SMDS,DS Smith plc,10.40,10.59,10.20,9.75,6.67,5.41,482082,0,n/a,7306199874,Process Industries,NYSE,pass,pass,yes,prior close 9.75,back to/below prior close 9.75,,no,n/a
+CRWV,"CoreWeave, Inc.",45.80,46.50,45.23,46.94,-2.44,4.61,472378,65465537,0.72,26104540030,Technology Services,NASDAQ,pass,pass,no,prior close 46.94,below PM low 45.23,,no,n/a
+RIVN,"Rivian Automotive, Inc.",11.01,11.06,10.91,10.81,1.89,-8.70,464299,32550625,1.43,15823668848,Consumer Durables,NASDAQ,pass,pass,no,prior close 10.81,back to/below prior close 10.81,,no,n/a
+MARA,"MARA Holdings, Inc.",5.37,5.37,5.19,5.52,-2.72,16.58,390848,40613865,0.96,2138483334,Technology Services,NASDAQ,pass,pass,no,prior close 5.52,below PM low 5.19,Cluster 5 - The bitcoin complex gives the week back,yes,n/a
+SOFI,"SoFi Technologies, Inc.",13.40,13.59,13.09,13.33,0.53,1.91,390608,53581322,0.73,17300213154,Finance,NASDAQ,pass,pass,no,prior close 13.33,back to/below prior close 13.33,,no,n/a
+JYD,Jayud Global Logistics Limited,0.2117,0.2399,0.1900,0.2173,-2.58,-18.61,389746,1045120,37.29,1838119,Transportation,NASDAQ,pass,fail,no,prior close 0.2173,below PM low 0.1900,,no,n/a
+LAC,Lithium Americas Corp.,1.19,1.22,1.17,1.20,-0.83,3.45,370854,10764847,3.45,452801709,Non-Energy Minerals,NYSE,pass,pass,no,prior close 1.20,below PM low 1.17,,no,n/a
+OMSW,Ohmyswift Limited,1.72,1.86,1.67,1.79,-3.91,16.23,364151,15970538,2.28,3452415,Finance,NASDAQ,pass,fail,no,prior close 1.79,below PM low 1.67,,no,n/a
+SKHY,SK hynix Inc.,130.73,131.71,129.35,133.79,-2.29,4.73,348151,23418596,1.49,95140289378,Electronic Technology,NASDAQ,pass,pass,no,prior close 133.79,below PM low 129.35,,no,n/a
+BMNR,"BitMine Immersion Technologies, Inc.",12.24,12.27,11.93,12.50,-2.08,7.30,346039,36192409,0.96,7830637359,Finance,NYSE,pass,pass,no,prior close 12.50,below PM low 11.93,Cluster 5 - The bitcoin complex gives the week back,yes,n/a
+TSLA,"Tesla, Inc.",351.89,353.49,349.25,349.02,0.82,-4.30,341009,36382527,0.94,1379591573502,Consumer Durables,NASDAQ,pass,pass,no,prior close 349.02,back to/below prior close 349.02,,no,n/a
+ASST,"Strive, Inc.",10.08,10.09,9.82,10.52,-4.18,7.57,334655,9229575,3.63,1355918934,Finance,NASDAQ,pass,pass,no,prior close 10.52,below PM low 9.82,Cluster 5 - The bitcoin complex gives the week back,yes,n/a
+NIO,NIO Inc.,2.35,2.37,2.34,2.31,1.66,-0.43,333246,49459350,0.67,5505391901,Consumer Durables,NYSE,pass,pass,no,prior close 2.31,back to/below prior close 2.31,,no,n/a
+ZBAO,Zhibao Technology Inc.,0.1424,0.1510,0.1424,0.1605,-11.28,18.89,329542,18040740,1.83,1592341,Finance,NASDAQ,pass,fail,no,prior close 0.1605,below PM low 0.1424,,no,n/a
+STAK,STAK Inc.,1.17,1.32,1.16,1.17,0.00,-18.18,317346,5568343,5.70,22476108,Industrial Services,NASDAQ,pass,fail,no,prior close 1.17,back to/below prior close 1.17,,no,n/a
+AGNC,AGNC Investment Corp.,7.81,7.84,7.73,7.78,0.39,1.97,311467,27118555,1.15,9910208334,Finance,NASDAQ,pass,pass,no,prior close 7.78,back to/below prior close 7.78,,no,n/a
+RKTO,Rocket One Inc.,0.3101,0.3380,0.3002,0.3244,-4.41,16.44,299632,2594049,11.55,8076775,Health Technology,NASDAQ,pass,fail,no,prior close 0.3244,below PM low 0.3002,,no,n/a
+ADBE,Adobe Inc.,195.75,197.99,194.30,208.10,-5.93,-5.66,284684,4234436,6.72,80992524916,Technology Services,NASDAQ,pass,pass,yes,prior close 208.10,below PM low 194.30,Cluster 1 - Software and optical: two guidance cuts in one tape,yes,n/a
+IONQ,"IonQ, Inc.",31.93,32.02,31.29,32.17,-0.75,3.61,279300,28329037,0.99,14890909778,Electronic Technology,NYSE,pass,pass,no,prior close 32.17,below PM low 31.29,,no,n/a
+DCX,Digital Currency X Technology Inc.,0.1837,0.1976,0.1776,0.2031,-9.55,16.99,278821,4214460,6.62,868137,Consumer Durables,NASDAQ,pass,fail,no,prior close 0.2031,below PM low 0.1776,,no,n/a
+QTEX,QTREX Quantum Ltd.,0.8568,0.8576,0.8200,0.8606,-0.44,8.17,277046,4158694,6.66,57724788,Health Technology,NASDAQ,pass,fail,no,prior close 0.8606,below PM low 0.8200,,no,n/a
+NBIS,Nebius Group N.V.,97.65,99.30,96.79,100.11,-2.46,8.19,266574,30456265,0.88,29322459850,Technology Services,NASDAQ,pass,pass,no,prior close 100.11,below PM low 96.79,,no,n/a
+CIEN,Ciena Corporation,244.14,265.10,241.20,264.25,-7.61,0.19,265093,3083327,8.60,37472904770,Electronic Technology,NYSE,pass,pass,yes,prior close 264.25,below PM low 241.20,Cluster 1 - Software and optical: two guidance cuts in one tape,yes,n/a
+SMR,NuScale Power Corporation,3.01,3.06,2.99,3.07,-1.95,-4.66,248065,31634791,0.78,1319793661,Producer Manufacturing,NYSE,pass,pass,no,prior close 3.07,below PM low 2.99,,no,n/a
+ONDS,Ondas Inc,4.07,4.08,3.99,4.12,-1.21,4.30,245161,42517332,0.58,2436742800,Electronic Technology,NASDAQ,pass,pass,no,prior close 4.12,below PM low 3.99,,no,n/a
+LYG,Lloyds Banking Group Plc,4.87,4.91,4.87,4.95,-1.62,0.81,243457,25248901,0.96,70416138863,Finance,NYSE,pass,pass,no,prior close 4.95,below PM low 4.87,,no,n/a
+AMD,"Advanced Micro Devices, Inc.",428.74,434.88,424.00,437.85,-2.08,4.51,239764,39807187,0.60,718112225678,Electronic Technology,NASDAQ,pass,pass,no,prior close 437.85,below PM low 424.00,,no,n/a
+XPEV,XPeng Inc.,8.42,8.45,8.38,7.97,5.65,0.00,226395,8667222,2.61,7659084349,Consumer Durables,NYSE,pass,pass,no,prior close 7.97,back to/below prior close 7.97,,no,n/a
+SBSW,D/B/A Sibanye-Stillwater Limited,8.64,8.64,8.49,9.01,-4.11,5.26,215474,6202950,3.47,6945773614,Non-Energy Minerals,NYSE,pass,pass,no,prior close 9.01,below PM low 8.49,,no,n/a
+QNME,"Quanome Technologies, Inc.",0.1061,0.1085,0.1046,0.1077,-1.49,-3.32,214665,7176245,2.99,3766205,Transportation,NASDAQ,pass,fail,no,prior close 0.1077,below PM low 0.1046,,no,n/a
+SRTM,Stratum Holdings Corp.,0.0982,0.1047,0.0980,0.1071,-8.31,-23.72,212096,8842959,2.40,1054069,Finance,NASDAQ,pass,fail,no,prior close 0.1071,below PM low 0.0980,,no,n/a
+NIVF,NewGenIvf Group Limited,0.3137,0.3484,0.3031,0.3297,-4.85,-5.80,211385,1721790,12.28,176391,Health Services,NASDAQ,pass,fail,no,prior close 0.3297,below PM low 0.3031,,no,n/a
+AZI,Autozi Internet Technology (Global) Ltd.,0.2077,0.2107,0.2069,0.2083,-0.29,-2.11,200084,3995735,5.01,13820718,Retail Trade,NASDAQ,pass,fail,no,prior close 0.2083,below PM low 0.2069,,no,n/a
+MBIO,"Mustang Bio, Inc.",0.2422,0.2667,0.2400,0.2691,-10.00,16.49,198102,2336889,8.48,2040875,Health Technology,NASDAQ,pass,fail,no,prior close 0.2691,below PM low 0.2400,,no,n/a
+GDHG,Golden Heaven Group Holdings Ltd.,2.24,2.52,2.16,2.05,9.27,-19.61,198051,736386,26.89,1908957,Industrial Services,NASDAQ,pass,fail,no,prior close 2.05,back to/below prior close 2.05,,no,n/a
+BTQ,BTQ Technologies Corp.,2.28,2.37,2.20,2.17,5.07,2.36,193978,4494768,4.32,329367653,Technology Services,NASDAQ,pass,pass,no,prior close 2.17,back to/below prior close 2.17,,no,n/a
+AAOI,"Applied Optoelectronics, Inc.",36.23,37.08,35.94,37.02,-2.13,5.10,192190,13499604,1.42,3360332714,Electronic Technology,NASDAQ,pass,pass,no,prior close 37.02,below PM low 35.94,,no,n/a
+OPEN,Opendoor Technologies Inc,1.17,1.19,1.15,1.17,0.00,9.35,189667,42540726,0.45,1088379535,Finance,NASDAQ,pass,pass,no,prior close 1.17,back to/below prior close 1.17,,no,n/a
+AMZN,"Amazon.com, Inc.",255.37,255.91,253.75,257.55,-0.84,-0.72,188867,49703510,0.38,2784923481431,Retail Trade,NASDAQ,pass,pass,no,prior close 257.55,below PM low 253.75,,no,n/a
+CRVO,CervoMed Inc.,2.23,2.40,2.14,2.11,5.69,3.94,185746,859375,21.61,31921218,Commercial Services,NASDAQ,pass,fail,no,prior close 2.11,back to/below prior close 2.11,,no,n/a
+ORCL,Oracle Corporation,99.14,99.61,97.82,99.35,-0.21,2.23,182940,39346875,0.46,308971897793,Technology Services,NYSE,pass,pass,no,prior close 99.35,below PM low 97.82,,no,n/a
+DTSS,Datasea Intelligent Technology Ltd.,1.03,1.08,0.9500,1.14,-9.65,105.37,179949,2726606,6.60,16444364,Technology Services,NASDAQ,pass,fail,no,prior close 1.14,below PM low 0.9500,,no,n/a
+RGTI,"Rigetti Computing, Inc.",11.19,11.19,10.94,11.30,-0.96,3.29,178855,21409838,0.84,3873448191,Electronic Technology,NASDAQ,pass,pass,no,prior close 11.30,below PM low 10.94,,no,n/a
+PL,Planet Labs PBC,11.82,12.10,11.76,11.82,0.00,9.44,171250,7381701,2.32,4300683048,Technology Services,NYSE,pass,pass,no,prior close 11.82,back to/below prior close 11.82,,no,n/a
+RIG,Transocean Ltd (Switzerland),5.02,5.02,4.89,4.92,1.99,4.02,168889,57893724,0.29,10700616991,Industrial Services,NYSE,pass,pass,no,prior close 4.92,back to/below prior close 4.92,,no,n/a
+CYPH,Cypherpunk Technologies Inc.,1.42,1.42,1.38,1.40,1.43,0.72,166144,14212357,1.17,208658230,Finance,NASDAQ,pass,pass,no,prior close 1.40,back to/below prior close 1.40,,no,n/a
+CIFR,Cipher Digital Inc.,7.38,7.50,7.21,7.55,-2.25,14.74,166119,53084570,0.31,3445556685,Technology Services,NASDAQ,pass,pass,no,prior close 7.55,below PM low 7.21,,no,n/a
+CRCL,"Circle Internet Group, Inc.",48.01,48.24,46.78,48.78,-1.58,5.08,164866,10821761,1.52,12514660401,Technology Services,NYSE,pass,pass,no,prior close 48.78,below PM low 46.78,,no,n/a
+SNOA,"Sonoma Pharmaceuticals, Inc.",0.9970,1.00,0.8950,1.01,-1.29,7.42,162626,303696,53.55,5112208,Health Technology,NASDAQ,pass,fail,no,prior close 1.01,below PM low 0.8950,,no,n/a
+MYSE,"Myseum.AI, Inc.",1.23,1.34,1.15,1.20,2.22,-10.45,161869,2573039,6.29,6155382,Technology Services,NASDAQ,pass,fail,no,prior close 1.20,back to/below prior close 1.20,,no,n/a
+PRQR,ProQR Therapeutics N.V.,1.23,1.40,1.23,1.21,1.65,6.14,157682,839848,18.78,171008828,Health Technology,NASDAQ,pass,pass,no,prior close 1.21,back to/below prior close 1.21,,no,n/a
+MRVL,"Marvell Technology, Inc.",151.60,153.15,149.00,153.88,-1.48,4.83,154026,33390163,0.46,135137422167,Electronic Technology,NASDAQ,pass,pass,no,prior close 153.88,below PM low 149.00,,no,n/a
+DBGI,"Digital Brands Group, Inc.",0.1401,0.1490,0.1379,0.1484,-5.56,5.25,152897,12293853,1.24,1758838,Consumer Non-Durables,NASDAQ,pass,fail,no,prior close 0.1484,below PM low 0.1379,,no,n/a
+CIRC,"Circle8 Group, Inc.",0.3257,0.3319,0.2875,0.2964,9.89,-17.80,151356,27000639,0.56,34859205,Commercial Services,NASDAQ,pass,fail,no,prior close 0.2964,back to/below prior close 0.2964,,no,n/a
+SARO,"StandardAero, Inc.",28.80,28.85,28.64,29.62,-2.77,0.78,150868,4278212,3.53,9722215686,Transportation,NYSE,pass,pass,no,prior close 29.62,below PM low 28.64,,no,n/a
+HOOD,"Robinhood Markets, Inc.",72.96,73.19,71.43,74.35,-1.87,7.16,150176,20679882,0.73,66951522012,Finance,NASDAQ,pass,pass,no,prior close 74.35,below PM low 71.43,,no,n/a
+MEDS,"DataMeds AI, Inc.",1.27,1.40,1.25,1.28,-0.76,-0.78,147643,8668392,1.70,7318888,Distribution Services,NASDAQ,pass,fail,no,prior close 1.28,below PM low 1.25,,no,n/a
+SMCI,"Super Micro Computer, Inc.",23.52,23.88,23.27,23.87,-1.47,6.85,146655,43769336,0.34,15735757540,Electronic Technology,NASDAQ,pass,pass,no,prior close 23.87,below PM low 23.27,,no,n/a
+XHG,XChange TEC.INC,7.43,7.94,7.01,7.92,-6.19,146.73,142664,1469927,9.71,408259579,Finance,NASDAQ,pass,pass,no,prior close 7.92,below PM low 7.01,Cluster 1 - Software and optical: two guidance cuts in one tape,yes,n/a
+TSM,Taiwan Semiconductor Manufacturing Company Ltd.,338.30,338.96,335.81,341.43,-0.92,1.12,140617,17202282,0.82,1663317340277,Electronic Technology,NYSE,pass,pass,yes,prior close 341.43,below PM low 335.81,"Cluster 2 - AI hardware: Broadcom beats, Nvidia files the delayed 10-Q",yes,n/a
+TE,T1 Energy Inc.,1.18,1.19,1.17,1.18,0.00,-0.84,140175,25233032,0.56,354709792,Producer Manufacturing,NYSE,pass,pass,no,prior close 1.18,back to/below prior close 1.18,,no,n/a
+GOOGL,Alphabet Inc.,281.03,282.50,280.15,282.54,-0.53,-0.71,139566,42989975,0.32,3431654806976,Technology Services,NASDAQ,pass,pass,no,prior close 282.54,below PM low 280.15,,no,n/a
+BE,Bloom Energy Corporation,191.60,194.59,188.50,193.59,-1.03,2.57,138937,17857144,0.78,57236175065,Electronic Technology,NYSE,pass,pass,no,prior close 193.59,below PM low 188.50,,no,n/a
+APLD,Applied Digital Corporation,12.85,13.02,12.67,13.05,-1.55,1.01,136560,28923376,0.47,3946151915,Technology Services,NASDAQ,pass,pass,no,prior close 13.05,below PM low 12.67,,no,n/a
+PFE,"Pfizer, Inc.",28.39,28.52,28.37,28.37,0.07,-1.25,134958,34484470,0.39,161704849022,Health Technology,NYSE,pass,pass,no,prior close 28.37,back to/below prior close 28.37,,no,n/a
+QSI,Quantum-Si Incorporated,1.06,1.10,1.06,1.06,0.47,1.92,134025,5840142,2.29,232926933,Technology Services,NASDAQ,pass,pass,no,prior close 1.06,back to/below prior close 1.06,,no,n/a
+SDEV,Stablecoin Development Corporation,0.6755,0.7045,0.6743,0.7199,-6.17,19.17,133587,2834814,4.71,53130397,Finance,AMEX,pass,fail,no,prior close 0.7199,below PM low 0.6743,,no,n/a
+BDMD,Baird Medical Investment Holdings Ltd,0.1055,0.1189,0.1003,0.1076,-1.95,-11.15,132991,36643367,0.36,3443455,Health Technology,NASDAQ,pass,fail,no,prior close 0.1076,below PM low 0.1003,,no,n/a
+ZYN,PTL LTD,0.2502,0.2621,0.2402,0.2740,-8.69,1.11,128706,8283896,1.55,1721027,Transportation,NASDAQ,pass,fail,no,prior close 0.2740,below PM low 0.2402,,no,n/a
+TROO,"TROOPS, Inc.",2.12,2.12,2.05,1.99,6.53,24.37,128072,803786,15.93,243098727,Finance,NASDAQ,pass,pass,no,prior close 1.99,back to/below prior close 1.99,,no,n/a
+GOOG,Alphabet Inc.,276.99,278.50,276.20,278.59,-0.57,-0.52,123876,27919253,0.44,3431654806976,Technology Services,NASDAQ,pass,pass,no,prior close 278.59,below PM low 276.20,,no,n/a
+NVTS,Navitas Semiconductor Corporation,7.25,7.33,7.13,7.33,-1.09,3.39,123357,13433136,0.92,1975490232,Electronic Technology,NASDAQ,pass,pass,no,prior close 7.33,below PM low 7.13,,no,n/a
+JOBY,"Joby Aviation, Inc.",3.65,3.65,3.61,3.69,-1.07,-0.81,123355,22841196,0.54,3751410045,Electronic Technology,NYSE,pass,pass,no,prior close 3.69,below PM low 3.61,,no,n/a
+AI,"C3.ai, Inc.",5.51,5.66,5.49,5.65,-2.48,-3.42,122804,6101222,2.01,888631231,Technology Services,NYSE,pass,pass,no,prior close 5.65,below PM low 5.49,,no,n/a
+BTBT,"Bit Digital, Inc.",0.5499,0.5589,0.5210,0.5554,-0.99,9.42,119729,28581626,0.42,200541524,Commercial Services,NASDAQ,pass,pass,no,prior close 0.5554,below PM low 0.5210,,no,n/a
+RZLV,Rezolve AI PLC,1.12,1.15,1.11,1.15,-2.61,9.52,118043,9287992,1.27,479399221,Technology Services,NASDAQ,pass,pass,no,prior close 1.15,below PM low 1.11,,no,n/a
+GXAI,Gaxos.ai Inc.,0.3470,0.3470,0.3150,0.3340,3.89,-0.18,117186,860345,13.62,4593264,Technology Services,NASDAQ,pass,fail,no,prior close 0.3340,back to/below prior close 0.3340,,no,n/a
+WULF,TeraWulf Inc.,10.92,11.04,10.80,11.19,-2.41,6.02,111932,50941751,0.22,5612026566,Technology Services,NASDAQ,pass,pass,no,prior close 11.19,below PM low 10.80,,no,n/a
+USAR,"USA Rare Earth, Inc.",7.00,7.05,6.87,7.07,-0.99,10.90,109324,18303627,0.60,2653512084,Producer Manufacturing,NASDAQ,pass,pass,no,prior close 7.07,below PM low 6.87,,no,n/a
+AAPL,Apple Inc.,349.63,349.75,347.60,352.27,-0.75,-0.50,108941,46284453,0.24,5119251466888,Electronic Technology,NASDAQ,pass,pass,no,prior close 352.27,below PM low 347.60,,no,n/a
+RELX,RELX PLC PLC,42.78,43.25,42.69,43.24,-1.06,0.44,108889,2016752,5.40,75308962474,Commercial Services,NYSE,pass,pass,no,prior close 43.24,below PM low 42.69,,no,n/a
+LX,LexinFintech Holdings Ltd.,0.7482,0.7500,0.7100,0.7150,4.64,8.38,108548,1087874,9.98,120308398,Finance,NASDAQ,pass,pass,no,prior close 0.7150,back to/below prior close 0.7150,,no,n/a
+BP,BP p.l.c.,44.79,44.79,44.49,44.87,-0.18,0.56,107823,7205174,1.50,115938089267,Energy Minerals,NYSE,pass,pass,no,prior close 44.87,below PM low 44.49,,no,n/a
+UEC,Uranium Energy Corp.,6.01,6.24,5.80,6.00,0.25,-0.50,106596,11099712,0.96,2973507935,Non-Energy Minerals,AMEX,pass,pass,no,prior close 6.00,back to/below prior close 6.00,,no,n/a
+AXTI,AXT Inc,34.12,34.80,33.62,34.62,-1.44,3.78,104648,11285758,0.93,2275307723,Electronic Technology,NASDAQ,pass,pass,no,prior close 34.62,below PM low 33.62,,no,n/a
+GRAB,Grab Holdings Limited,2.77,2.79,2.77,2.79,-0.72,0.00,103000,84399384,0.12,11263229846,Transportation,NASDAQ,pass,pass,no,prior close 2.79,below PM low 2.77,,no,n/a
+META,"Meta Platforms, Inc.",659.81,660.41,643.60,651.17,1.33,-1.43,102603,17594910,0.58,1664547443426,Technology Services,NASDAQ,pass,pass,no,prior close 651.17,back to/below prior close 651.17,,no,n/a
+SES,SES AI Corporation,0.3900,0.3940,0.3900,0.3830,1.83,-1.08,102173,18990776,0.54,136666334,Producer Manufacturing,NYSE,pass,pass,no,prior close 0.3830,back to/below prior close 0.3830,,no,n/a
+IMCC,IM Cannabis Corp.,0.4180,0.4535,0.4129,0.4699,-11.04,9.18,100917,3828206,2.64,288857,Process Industries,NASDAQ,pass,fail,no,prior close 0.4699,below PM low 0.4129,,no,n/a
+NFLX,"Netflix, Inc.",59.69,59.75,59.39,59.94,-0.42,0.81,99909,38398284,0.26,246133185103,Technology Services,NASDAQ,pass,pass,no,prior close 59.94,below PM low 59.39,,no,n/a
+PURR,Hyperliquid Strategies Inc,7.84,7.85,7.65,7.87,-0.38,10.53,97301,15743685,0.62,2180058658,Finance,NASDAQ,pass,pass,no,prior close 7.87,below PM low 7.65,,no,n/a
+BNC,BNB Standard Corporation,2.65,2.71,2.63,2.70,-1.85,5.06,96638,766445,12.61,131687408,Producer Manufacturing,NASDAQ,fail,pass,no,prior close 2.70,below PM low 2.63,,no,n/a
+OWL,Blue Owl Capital Inc.,8.96,9.15,8.86,9.10,-1.54,-1.30,95795,20061113,0.48,14257017524,Finance,NYSE,pass,pass,no,prior close 9.10,below PM low 8.86,,no,n/a
+COIN,"Coinbase Global, Inc.",105.12,105.50,102.50,107.39,-2.11,8.84,95069,10361410,0.92,28433005960,Finance,NASDAQ,pass,pass,no,prior close 107.39,below PM low 102.50,Cluster 5 - The bitcoin complex gives the week back,yes,n/a
+AMSS,AMASS Brands Inc.,0.1698,0.1711,0.1603,0.1851,-8.27,-1.54,95047,480997,19.76,2249362,Distribution Services,NASDAQ,fail,fail,no,prior close 0.1851,below PM low 0.1603,,no,n/a
+IMUX,"Immunic, Inc.",0.9504,0.9767,0.9425,0.9700,-2.02,-10.19,94173,1638045,5.75,15404398,Health Technology,NASDAQ,fail,fail,no,prior close 0.9700,below PM low 0.9425,,no,n/a
+SOC,Sable Offshore Corp.,0.5638,0.5683,0.5351,0.5200,8.42,-10.36,91748,27899891,0.33,108149745,Energy Minerals,NYSE,fail,pass,no,prior close 0.5200,back to/below prior close 0.5200,,no,n/a
+DAIC,"CID HoldCo, Inc.",0.4000,0.4031,0.3800,0.3901,2.54,-27.38,88705,1344405,6.60,2101397,Miscellaneous,NASDAQ,fail,fail,no,prior close 0.3901,back to/below prior close 0.3901,,no,n/a
+VALE,VALE S.A.,10.10,10.25,10.09,10.26,-1.56,0.49,88410,32252240,0.27,40683210281,Non-Energy Minerals,NYSE,pass,pass,no,prior close 10.26,below PM low 10.09,,no,n/a
+JD,"JD.com, Inc.",26.81,27.00,26.73,26.54,1.03,1.53,87911,9600494,0.92,31912751115,Retail Trade,NASDAQ,pass,pass,no,prior close 26.54,back to/below prior close 26.54,,no,n/a
+GSUN,Golden Sun Technology Group Limited,0.1554,0.1613,0.1500,0.1720,-9.65,9.35,87885,1392119,6.31,1724966,Commercial Services,NASDAQ,fail,fail,no,prior close 0.1720,below PM low 0.1500,,no,n/a
+NU,Nu Holdings Ltd.,12.87,13.00,12.86,13.03,-1.23,8.49,87592,70421500,0.12,63046100529,Finance,NYSE,pass,pass,no,prior close 13.03,below PM low 12.86,,no,n/a
+PINS,"Pinterest, Inc.",19.69,19.87,19.40,20.16,-2.31,-0.15,87496,14905467,0.59,11561918062,Technology Services,NYSE,pass,pass,no,prior close 20.16,below PM low 19.40,,no,n/a
+AMC,"AMC Entertainment Holdings, Inc.",3.54,3.56,3.52,3.57,-0.84,8.51,86885,22868330,0.38,3186598413,Consumer Services,NYSE,pass,pass,no,prior close 3.57,below PM low 3.52,,no,n/a
+NVO,Novo Nordisk A/S,41.91,42.10,41.61,41.51,0.96,1.89,85858,12215511,0.70,183789589297,Health Technology,NYSE,pass,pass,no,prior close 41.51,back to/below prior close 41.51,,no,n/a
+CAST,"FreeCast, Inc.",0.8599,0.9200,0.8445,0.8271,3.97,1.77,85773,259645,33.03,42037250,Technology Services,NASDAQ,fail,fail,no,prior close 0.8271,back to/below prior close 0.8271,,no,n/a
+BTDR,Bitdeer Technologies Group,3.55,3.57,3.47,3.71,-4.31,22.04,85321,16359619,0.52,1024682767,Technology Services,NASDAQ,pass,pass,no,prior close 3.71,below PM low 3.47,,no,n/a
+SID,Companhia Siderurgica Nacional S.A.,0.5256,0.5690,0.5244,0.5399,-2.65,0.11,85108,7242811,1.18,730482632,Non-Energy Minerals,NYSE,pass,pass,no,prior close 0.5399,below PM low 0.5244,,no,n/a
+GERN,Geron Corporation,1.02,1.09,1.01,1.02,0.00,2.97,85033,17014703,0.50,657123656,Health Technology,NASDAQ,pass,pass,no,prior close 1.02,back to/below prior close 1.02,,no,n/a
+PLTR,Palantir Technologies Inc.,187.50,187.50,184.33,188.41,-0.48,2.16,84380,23542968,0.36,453973399312,Technology Services,NASDAQ,pass,pass,no,prior close 188.41,below PM low 184.33,,no,n/a
+COTY,Coty Inc.,4.09,4.30,4.00,4.34,-5.76,-1.36,84240,6603108,1.28,3825029096,Consumer Non-Durables,NYSE,pass,pass,no,prior close 4.34,below PM low 4.00,,no,n/a
+EONR,EON Resources Inc.,0.2666,0.2780,0.2500,0.2667,-0.04,-7.49,83438,1164159,7.17,14885501,Energy Minerals,AMEX,fail,fail,no,prior close 0.2667,below PM low 0.2500,,no,n/a
+QBTS,D-Wave Quantum Inc.,9.83,9.88,9.67,9.97,-1.40,2.57,83384,20040405,0.42,3789228190,Electronic Technology,NASDAQ,pass,pass,no,prior close 9.97,below PM low 9.67,,no,n/a
+ACHR,Archer Aviation Inc.,3.15,3.16,3.13,3.21,-1.87,2.23,82506,25886102,0.32,3010543324,Electronic Technology,NYSE,pass,pass,no,prior close 3.21,below PM low 3.13,,no,n/a
+HL,Hecla Mining Company,13.00,13.01,12.75,13.28,-2.11,2.08,81139,35750846,0.23,8921202135,Non-Energy Minerals,NYSE,pass,pass,no,prior close 13.28,below PM low 12.75,,no,n/a
+GPRO,"GoPro, Inc.",0.4990,0.4999,0.4902,0.4991,-0.02,-1.01,80290,8537756,0.94,111536878,Consumer Durables,NASDAQ,fail,pass,no,prior close 0.4991,below PM low 0.4902,,no,n/a
+SLS,"SELLAS Life Sciences Group, Inc.",17.42,17.61,17.36,17.62,-1.14,5.51,78995,14657248,0.54,3591998595,Health Technology,NASDAQ,pass,pass,no,prior close 17.62,below PM low 17.36,,no,n/a
+HAIN,"The Hain Celestial Group, Inc.",0.0700,0.0790,0.0700,0.0712,-1.69,-2.73,78094,2963140,2.64,6520751,Consumer Non-Durables,NASDAQ,fail,fail,no,prior close 0.0712,below PM low 0.0700,,no,n/a
+NCPL,Netcapital Inc.,0.6870,0.7400,0.6765,0.6568,4.60,-5.51,77689,5744677,1.35,5308787,Commercial Services,NASDAQ,fail,fail,no,prior close 0.6568,back to/below prior close 0.6568,,no,n/a
+JBLU,JetBlue Airways Corporation,3.27,3.29,3.24,3.30,-0.91,-0.30,77524,23327882,0.33,1245261045,Transportation,NASDAQ,pass,pass,no,prior close 3.30,below PM low 3.24,,no,n/a
+BNAI,Brand Engagement Network Inc.,17.40,17.90,16.70,16.96,2.59,37.44,76902,3915927,1.96,129826790,Technology Services,NASDAQ,fail,pass,no,prior close 16.96,back to/below prior close 16.96,,no,n/a
+RKLB,Rocket Lab Corporation,57.50,58.00,57.00,58.06,-0.96,1.61,76683,17075836,0.45,36695136357,Electronic Technology,NASDAQ,pass,pass,no,prior close 58.06,below PM low 57.00,,no,n/a
+FIG,FIGMA INC,16.50,16.75,16.42,17.06,-3.28,-3.18,76043,11785668,0.65,9137917428,Technology Services,NYSE,pass,pass,no,prior close 17.06,below PM low 16.42,Cluster 1 - Software and optical: two guidance cuts in one tape,yes,n/a
+BIDU,"Baidu, Inc.",63.39,64.28,63.18,64.10,-1.11,2.28,75953,2791168,2.72,20948368977,Technology Services,NASDAQ,pass,pass,no,prior close 64.10,below PM low 63.18,,no,n/a
+MSFT,Microsoft Corporation,456.36,456.99,452.65,457.89,-0.34,-3.98,75815,29224356,0.26,3400380233265,Technology Services,NASDAQ,pass,pass,no,prior close 457.89,below PM low 452.65,,no,n/a
+WKSP,"Worksport, Ltd.",0.3400,0.3500,0.3101,0.3226,5.39,3.10,75316,1020351,7.38,6538350,Producer Manufacturing,NASDAQ,fail,fail,no,prior close 0.3226,back to/below prior close 0.3226,,no,n/a
+CORZ,"Core Scientific, Inc.",11.50,11.72,11.40,11.84,-2.87,6.38,75104,17037812,0.44,3815276367,Technology Services,NASDAQ,pass,pass,no,prior close 11.84,below PM low 11.40,,no,n/a
+ORBS,Eightco Holdings Inc.,0.5070,0.5070,0.5000,0.5118,-0.94,5.98,74367,9494354,0.78,195963136,Finance,NASDAQ,fail,pass,no,prior close 0.5118,below PM low 0.5000,,no,n/a
+HMY,Harmony Gold Mining Company Limited,15.06,15.08,14.87,15.46,-2.59,4.88,73906,3694733,2.00,9626070259,Non-Energy Minerals,NYSE,pass,pass,no,prior close 15.46,below PM low 14.87,,no,n/a
+HIMS,"Hims & Hers Health, Inc.",14.05,14.05,13.90,14.20,-1.06,-0.28,72845,14242884,0.51,3328656220,Health Services,NYSE,pass,pass,no,prior close 14.20,below PM low 13.90,,no,n/a
+QXL,Quantum X Labs Inc.,2.87,2.99,2.81,2.90,-1.03,-6.45,72798,5106987,1.43,64165174,Electronic Technology,NASDAQ,fail,fail,no,prior close 2.90,below PM low 2.81,,no,n/a
+F,Ford Motor Company,11.53,11.60,11.50,11.52,0.08,-2.29,72683,51939432,0.14,46001868056,Consumer Durables,NYSE,pass,pass,no,prior close 11.52,back to/below prior close 11.52,,no,n/a
+PATH,"UiPath, Inc.",9.70,9.77,9.68,9.79,-0.92,-5.41,72301,29506401,0.25,5182837478,Technology Services,NYSE,pass,pass,no,prior close 9.79,below PM low 9.68,,no,n/a
+ASTS,"AST SpaceMobile, Inc.",26.60,26.88,26.30,26.92,-1.19,-0.96,71894,18111298,0.40,10501752206,Communications,NASDAQ,pass,pass,no,prior close 26.92,below PM low 26.30,,no,n/a
+XRX,Xerox Holdings Corporation,0.8181,0.8230,0.7800,0.8090,1.12,13.96,71606,11333102,0.63,107765885,Electronic Technology,NASDAQ,fail,pass,no,prior close 0.8090,back to/below prior close 0.8090,,no,n/a
+BLNK,Blink Energy Co.,0.2100,0.2351,0.2041,0.2081,0.91,-5.96,71552,2531278,2.83,30216362,Producer Manufacturing,NASDAQ,fail,fail,no,prior close 0.2081,back to/below prior close 0.2081,,no,n/a
+KEEL,Keel Infrastructure Corp.,1.40,1.41,1.36,1.43,-2.10,7.52,71249,28193636,0.25,883573873,Technology Services,NASDAQ,pass,pass,no,prior close 1.43,below PM low 1.36,,no,n/a
+DX,"Dynex Capital, Inc.",9.81,9.88,9.81,9.86,-0.48,2.39,69711,6180629,1.13,2559923173,Finance,NYSE,pass,pass,no,prior close 9.86,below PM low 9.81,,no,n/a
+SATL,Satellogic Inc.,2.46,2.50,2.39,2.43,1.23,6.58,69435,4985137,1.39,374445450,Electronic Technology,NASDAQ,pass,pass,no,prior close 2.43,back to/below prior close 2.43,,no,n/a
+PSO,"Pearson, Plc",16.72,16.77,16.70,16.92,-1.18,-0.82,69035,749556,9.21,10166790067,Consumer Services,NYSE,pass,pass,no,prior close 16.92,below PM low 16.70,,no,n/a
+ADTN,"ADTRAN Holdings, Inc.",6.19,6.22,6.06,6.08,1.81,7.99,68725,2685463,2.56,495494620,Electronic Technology,NASDAQ,pass,pass,no,prior close 6.08,back to/below prior close 6.08,,no,n/a
+NTH,"Nth Cycle Holdings, Inc.",3.28,4.09,3.26,3.50,-6.25,2.94,67996,0,n/a,,Finance,NYSE,fail,fail,no,prior close 3.50,below PM low 3.26,,no,n/a
+TAOP,Taoping Inc.,0.1968,0.2030,0.1705,0.2030,-3.05,1.30,66432,1073317,6.19,1949450,Technology Services,NASDAQ,fail,fail,no,prior close 0.2030,below PM low 0.1705,,no,n/a
+UAMY,United States Antimony Corporation,2.26,2.28,2.25,2.30,-1.74,8.49,66306,5771194,1.15,343457699,Non-Energy Minerals,NYSE,pass,pass,no,prior close 2.30,below PM low 2.25,,no,n/a
+CRDO,Credo Technology Group Holding Ltd,93.50,94.89,92.00,94.24,-0.79,3.73,65045,9041394,0.72,17820026351,Electronic Technology,NASDAQ,pass,pass,no,prior close 94.24,below PM low 92.00,,no,n/a
+SAN,"Banco Santander, S.A. Sponsored",11.48,11.56,11.48,11.66,-1.54,0.43,63790,7636457,0.84,168589702841,Finance,NYSE,pass,pass,no,prior close 11.66,below PM low 11.48,,no,n/a
+DFNS,T3 Defense Inc.,1.09,1.14,1.07,1.12,-2.68,3.70,63743,2258216,2.82,6333974,Commercial Services,NASDAQ,fail,fail,no,prior close 1.12,below PM low 1.07,,no,n/a
+DJT,Trump Media & Technology Group Corp.,3.25,3.26,3.20,3.27,-0.76,-2.10,63595,8255790,0.77,910460383,Commercial Services,NASDAQ,pass,pass,no,prior close 3.27,below PM low 3.20,,no,n/a
+VIDA,VIDA Global Inc.,0.4909,0.6000,0.4909,0.5056,-2.91,-6.37,63113,84027,75.11,7733195,Technology Services,AMEX,fail,fail,no,prior close 0.5056,below PM low 0.4909,,no,n/a
+LOOP,"Loop Industries, Inc.",0.1484,0.1490,0.1432,0.1457,1.85,-1.22,63010,18451267,0.34,7111992,Process Industries,NASDAQ,fail,fail,no,prior close 0.1457,back to/below prior close 0.1457,,no,n/a
+CAN,Canaan Inc.,1.25,1.25,1.18,1.26,-0.82,5.00,62128,559391,11.11,36038518,Electronic Technology,NASDAQ,fail,fail,no,prior close 1.26,below PM low 1.18,,no,n/a
+SLNH,"Soluna Holdings, Inc.",0.3381,0.3450,0.3200,0.3400,-0.56,12.14,59313,9162118,0.65,88001397,Electronic Technology,NASDAQ,fail,fail,no,prior close 0.3400,below PM low 0.3200,,no,n/a
+WETO,Wetour Robotics Limited,0.7060,0.7539,0.6800,0.7640,-7.59,6.32,58982,17371729,0.34,11382071,Transportation,NASDAQ,fail,fail,no,prior close 0.7640,below PM low 0.6800,,no,n/a
+HUHU,HUHUTECH International Group Inc.,0.1670,0.1746,0.1629,0.1789,-6.65,7.06,58851,9562678,0.62,4791988,Technology Services,NASDAQ,fail,fail,no,prior close 0.1789,below PM low 0.1629,,no,n/a
+COHR,Coherent Corp.,238.00,243.90,235.00,240.76,-1.15,4.45,58625,9773678,0.60,47419770521,Electronic Technology,NYSE,pass,pass,no,prior close 240.76,below PM low 235.00,,no,n/a
+AGLT,"Agility Robotics, Inc.",9.87,10.00,9.77,9.72,1.56,9.83,58293,3529612,1.65,2353113643,Producer Manufacturing,NASDAQ,pass,pass,no,prior close 9.72,back to/below prior close 9.72,,no,n/a
+CETX,Cemtrex Inc.,0.3340,0.3357,0.3181,0.3735,-10.58,-0.13,57869,1683152,3.44,1459413,Electronic Technology,NASDAQ,fail,fail,no,prior close 0.3735,below PM low 0.3181,,no,n/a
+SOUN,"SoundHound AI, Inc.",2.83,2.83,2.80,2.85,-0.70,1.06,57730,18572997,0.31,1391921170,Technology Services,NASDAQ,pass,pass,no,prior close 2.85,below PM low 2.80,,no,n/a
+MVST,"Microvast Holdings, Inc.",0.2750,0.2899,0.2700,0.2799,-1.75,-1.82,57443,7929483,0.72,107793093,Producer Manufacturing,NASDAQ,fail,pass,no,prior close 0.2799,below PM low 0.2700,,no,n/a
+TTD,"The Trade Desk, Inc.",15.48,15.57,15.41,15.55,-0.45,1.30,56986,21624377,0.26,7353410267,Technology Services,NASDAQ,pass,pass,no,prior close 15.55,below PM low 15.41,,no,n/a
+ITUB,Itau Unibanco Banco Holding SA,6.72,6.84,6.72,6.82,-1.47,0.29,56739,28228978,0.20,79244869224,Finance,NYSE,pass,pass,no,prior close 6.82,below PM low 6.72,,no,n/a
+XNDU,Xanadu Quantum Technologies Limited,2.40,2.43,2.36,2.42,-0.83,3.86,56211,6190614,0.91,763120116,Electronic Technology,NASDAQ,pass,pass,no,prior close 2.42,below PM low 2.36,,no,n/a
+UWMC,UWM Holdings Corporation,1.07,1.13,1.03,1.05,1.90,-0.94,55601,10390317,0.54,1687439702,Finance,NYSE,pass,pass,no,prior close 1.05,back to/below prior close 1.05,,no,n/a
+CABA,"Cabaletta Bio, Inc.",1.02,1.02,1.01,1.01,0.99,4.89,55300,4141395,1.34,217877600,Health Technology,NASDAQ,pass,pass,no,prior close 1.01,back to/below prior close 1.01,,no,n/a
+TWG,Top Wealth Group Holding Limited,1.98,2.14,1.94,2.08,-4.81,-27.53,55227,4957991,1.11,2345185,Distribution Services,NASDAQ,fail,fail,no,prior close 2.08,below PM low 1.94,,no,n/a
+BBAI,"BigBear.ai, Inc.",1.77,1.79,1.76,1.80,-1.64,1.69,55131,21021396,0.26,866503705,Technology Services,NYSE,pass,pass,no,prior close 1.80,below PM low 1.76,,no,n/a
+HAFN,Hafnia Limited,9.82,9.83,9.68,9.75,0.72,1.46,55122,2305546,2.39,5150383511,Transportation,NYSE,pass,pass,no,prior close 9.75,back to/below prior close 9.75,,no,n/a
+RNTZ,Rantizo,3.09,4.35,2.85,3.17,-2.52,-15.58,55047,22291,246.95,197631231,Electronic Technology,NASDAQ,fail,pass,no,prior close 3.17,below PM low 2.85,,no,n/a
+EOSE,"Eos Energy Enterprises, Inc.",1.52,1.54,1.51,1.54,-1.28,1.32,53876,21775200,0.25,564200567,Producer Manufacturing,NASDAQ,pass,pass,no,prior close 1.54,below PM low 1.51,,no,n/a
+ZNB,Zeta Network Group,0.2300,0.2367,0.2281,0.2300,0.00,-11.67,52823,10836709,0.49,1118482,Technology Services,NASDAQ,fail,fail,no,prior close 0.2300,back to/below prior close 0.2300,,no,n/a
+LCID,"Lucid Group, Inc.",2.53,2.55,2.51,2.57,-1.56,10.78,52811,13185042,0.40,1018369768,Consumer Durables,NASDAQ,pass,pass,no,prior close 2.57,below PM low 2.51,,no,n/a
+XE,"X-Energy, Inc.",7.81,7.84,7.70,7.88,-0.86,5.14,51927,6625282,0.78,3200903880,Producer Manufacturing,NASDAQ,pass,pass,no,prior close 7.88,below PM low 7.70,,no,n/a
+CRE,Cre8 Enterprise Limited,3.25,3.30,2.60,2.84,14.51,-14.46,51503,1191324,4.32,5719643,Commercial Services,NASDAQ,fail,fail,no,prior close 2.84,back to/below prior close 2.84,,no,n/a
+SERV,Serve Robotics Inc.,2.14,2.15,2.12,2.17,-1.15,-6.88,51469,4177367,1.23,190270480,Producer Manufacturing,NASDAQ,fail,pass,no,prior close 2.17,below PM low 2.12,,no,n/a
+RIOT,"Riot Platforms, Inc.",18.47,18.49,18.13,18.88,-2.17,10.09,51007,26412830,0.19,7083472849,Technology Services,NASDAQ,pass,pass,no,prior close 18.88,below PM low 18.13,Cluster 5 - The bitcoin complex gives the week back,yes,n/a
+U,Unity Software Inc.,54.93,54.98,53.42,54.15,1.44,3.52,49911,12439936,0.40,24033325044,Technology Services,NYSE,pass,pass,no,prior close 54.15,back to/below prior close 54.15,,no,n/a
+BULL,Webull Corporation,3.93,3.96,3.92,3.98,-1.26,8.15,49238,11852559,0.42,2151872600,Finance,NASDAQ,pass,pass,no,prior close 3.98,below PM low 3.92,,no,n/a
+GYGY,"Game Your Game, Inc.",0.2211,0.2350,0.2211,0.2307,-4.16,-14.56,49233,1708087,2.88,3320234,Technology Services,NASDAQ,fail,fail,no,prior close 0.2307,below PM low 0.2211,,no,n/a
+BILI,Bilibili Inc.,12.24,12.33,12.22,12.46,-1.77,0.81,48950,4099672,1.19,4969733870,Technology Services,NASDAQ,pass,pass,no,prior close 12.46,below PM low 12.22,,no,n/a
+NUAI,"New Era Energy & Digital, Inc.",5.20,5.27,5.17,5.34,-2.62,-5.24,48759,12581268,0.39,750641009,Industrial Services,NASDAQ,pass,pass,no,prior close 5.34,below PM low 5.17,,no,n/a
+QS,QuantumScape Corporation,2.88,2.90,2.85,2.92,-1.54,2.46,47641,15837226,0.30,1816584188,Producer Manufacturing,NASDAQ,pass,pass,no,prior close 2.92,below PM low 2.85,,no,n/a
+OTLK,"Outlook Therapeutics, Inc.",0.4173,0.4399,0.4173,0.4156,0.41,-1.14,47271,4075562,1.16,101176798,Health Technology,NASDAQ,fail,pass,no,prior close 0.4156,back to/below prior close 0.4156,,no,n/a
+BYND,"Beyond Meat, Inc.",8.52,8.63,8.47,8.76,-2.74,23.38,47122,1784515,2.64,164300229,Consumer Non-Durables,NASDAQ,fail,pass,no,prior close 8.76,below PM low 8.47,,no,n/a
+HSBC,"HSBC Holdings, plc.",81.38,81.72,81.32,81.80,-0.51,0.18,46611,1757740,2.65,279784150716,Finance,NYSE,pass,pass,no,prior close 81.80,below PM low 81.32,,no,n/a
+NTSK,"Netskope, Inc.",34.81,34.81,33.84,34.33,1.40,-7.74,46347,8293981,0.56,14301146227,Technology Services,NASDAQ,pass,pass,no,prior close 34.33,back to/below prior close 34.33,,no,n/a
+XXII,"22nd Century Group, Inc",0.2214,0.2296,0.2167,0.2375,-6.78,3.98,46271,3089676,1.50,762424,Health Technology,NASDAQ,fail,fail,no,prior close 0.2375,below PM low 0.2167,,no,n/a
+CLSK,"CleanSpark, Inc.",5.17,5.23,5.08,5.33,-3.00,12.80,46145,21425087,0.22,1388516868,Technology Services,NASDAQ,pass,pass,no,prior close 5.33,below PM low 5.08,Cluster 5 - The bitcoin complex gives the week back,yes,n/a
+SDOT,Sadot Group Inc.,1.54,1.67,1.53,1.63,-5.52,-4.68,46085,603525,7.64,2788875,Consumer Services,NASDAQ,fail,fail,no,prior close 1.63,below PM low 1.53,,no,n/a
+BLIN,"Bridgeline Digital, Inc.",0.6759,0.7200,0.6200,0.6294,7.39,18.71,45693,69061,66.16,7930364,Technology Services,NASDAQ,fail,fail,no,prior close 0.6294,back to/below prior close 0.6294,,no,n/a
+DELL,Dell Technologies Inc.,353.88,355.92,345.55,354.01,-0.04,3.51,45336,9423736,0.48,221594519837,Electronic Technology,NYSE,pass,pass,no,prior close 354.01,below PM low 345.55,,no,n/a
+CRML,Critical Metals Corp.,2.54,2.57,2.52,2.58,-1.68,8.61,44955,8323948,0.54,502057724,Non-Energy Minerals,NASDAQ,pass,pass,no,prior close 2.58,below PM low 2.52,,no,n/a
+EVRL,Everli Global Holdings,1.12,1.15,1.10,1.16,-3.44,3.57,44189,8259810,0.53,27480872,Retail Trade,NASDAQ,fail,fail,no,prior close 1.16,below PM low 1.10,,no,n/a
+DECK,Deckers Outdoor Corporation,76.84,78.52,76.70,78.42,-2.01,3.52,43891,3960180,1.11,10467499824,Consumer Non-Durables,NYSE,pass,pass,no,prior close 78.42,below PM low 76.70,,no,n/a
+LUNR,"Intuitive Machines, Inc.",10.16,10.25,10.05,10.25,-0.88,2.60,43811,9602937,0.46,2382424633,Electronic Technology,NASDAQ,pass,pass,no,prior close 10.25,below PM low 10.05,,no,n/a
+RXRX,"Recursion Pharmaceuticals, Inc.",3.07,3.09,3.05,3.12,-1.55,0.00,43618,23329993,0.19,1944907675,Health Technology,NASDAQ,pass,pass,no,prior close 3.12,below PM low 3.05,,no,n/a
+BZAI,"Blaize Holdings, Inc.",0.1296,0.1299,0.1146,0.1300,-0.31,6.56,43390,1784442,2.43,18851745,Electronic Technology,NASDAQ,fail,fail,no,prior close 0.1300,below PM low 0.1146,,no,n/a
+TGT,Target Corporation,164.79,172.25,164.75,171.77,-4.06,-1.10,43116,4445381,0.97,77767516997,Retail Trade,NYSE,pass,pass,yes,prior close 171.77,below PM low 164.75,,no,n/a
+SURG,"SurgePays, Inc.",0.1000,0.1020,0.0951,0.0986,1.42,-6.01,42139,5477135,0.77,6220619,Technology Services,NASDAQ,fail,fail,no,prior close 0.0986,back to/below prior close 0.0986,,no,n/a
+RMSG,Real Messenger Corporation,0.1799,0.1914,0.1617,0.1812,-0.72,-4.63,41681,5843655,0.71,2929763,Technology Services,NASDAQ,fail,fail,no,prior close 0.1812,below PM low 0.1617,,no,n/a
+RIO,Rio Tinto Plc,81.09,81.16,80.58,81.40,-0.38,1.69,41367,2929185,1.41,132339987725,Non-Energy Minerals,NYSE,pass,pass,no,prior close 81.40,below PM low 80.58,,no,n/a
+SRFM,Surf Air Mobility Inc.,0.3360,0.3379,0.3122,0.3224,4.22,-2.63,41366,3528403,1.17,43590412,Transportation,NYSE,fail,fail,no,prior close 0.3224,back to/below prior close 0.3224,,no,n/a
+SLDP,"Solid Power, Inc.",1.58,1.58,1.56,1.57,0.62,-3.09,41108,4182662,0.98,359825680,Producer Manufacturing,NASDAQ,pass,pass,no,prior close 1.57,back to/below prior close 1.57,,no,n/a
+AG,First Majestic Silver Corp.,12.74,12.75,12.47,13.01,-2.08,2.60,40923,14071012,0.29,6414606834,Non-Energy Minerals,NYSE,pass,pass,no,prior close 13.01,below PM low 12.47,,no,n/a
+GFI,Gold Fields Limited,39.75,39.79,39.15,40.14,-0.97,4.48,40898,3752447,1.09,34457797903,Non-Energy Minerals,NYSE,pass,pass,no,prior close 40.14,below PM low 39.15,,no,n/a
+POET,POET Technologies Inc.,3.97,4.03,3.94,4.05,-1.98,6.58,40145,8756809,0.46,705574600,Producer Manufacturing,NASDAQ,pass,pass,no,prior close 4.05,below PM low 3.94,,no,n/a
+IVVD,"Invivyd, Inc.",0.5500,0.5500,0.5300,0.5218,5.40,-7.27,40068,8438069,0.47,154260845,Health Technology,NASDAQ,fail,pass,no,prior close 0.5218,back to/below prior close 0.5218,,no,n/a
+AA,Alcoa Corporation,36.86,36.91,36.28,36.49,1.01,2.27,39781,4478745,0.89,9632261332,Non-Energy Minerals,NYSE,pass,pass,no,prior close 36.49,back to/below prior close 36.49,,no,n/a
+VWAV,"VisionWave Holdings, Inc.",1.20,1.24,1.16,1.17,3.00,-11.07,38379,336464,11.41,1289655,Technology Services,NASDAQ,fail,fail,no,prior close 1.17,back to/below prior close 1.17,,no,n/a
+BAOS,Baosheng Media Group Holdings Limited,0.1401,0.1500,0.1400,0.1487,-5.78,-1.98,38324,3620370,1.06,4962092,Commercial Services,NASDAQ,fail,fail,no,prior close 0.1487,below PM low 0.1400,,no,n/a
+UAVS,"AgEagle Aerial Systems, Inc.",0.3042,0.3372,0.2875,0.2866,6.14,-12.22,38217,1226420,3.12,18357040,Electronic Technology,AMEX,fail,fail,no,prior close 0.2866,back to/below prior close 0.2866,,no,n/a
+POLA,"Polar Power, Inc.",0.3307,0.3395,0.3306,0.3535,-6.45,-0.23,37197,21283038,0.17,2914131,Electronic Technology,NASDAQ,fail,fail,no,prior close 0.3535,below PM low 0.3306,,no,n/a
+QUBT,Quantum Computing Inc.,5.79,5.81,5.74,5.87,-1.36,6.92,36796,8872531,0.41,1332089421,Technology Services,NASDAQ,pass,pass,no,prior close 5.87,below PM low 5.74,,no,n/a
+NAK,"Northern Dynasty Minerals, Ltd.",0.3208,0.3400,0.3100,0.3184,0.75,2.54,36620,6698712,0.55,179082042,Non-Energy Minerals,AMEX,fail,pass,no,prior close 0.3184,back to/below prior close 0.3184,,no,n/a
+SNAP,Snap Inc.,5.25,5.28,5.22,5.33,-1.50,0.38,36538,42996049,0.08,9202653488,Technology Services,NYSE,pass,pass,no,prior close 5.33,below PM low 5.22,,no,n/a
+NOW,"ServiceNow, Inc.",83.68,83.71,83.23,83.98,-0.35,-2.54,36288,20049176,0.18,87171243484,Technology Services,NYSE,pass,pass,no,prior close 83.98,below PM low 83.23,,no,n/a
+AAL,"American Airlines Group, Inc.",12.00,12.06,11.94,12.10,-0.83,4.85,35540,62013035,0.06,8017682992,Transportation,NASDAQ,pass,pass,no,prior close 12.10,below PM low 11.94,,no,n/a
+SNGX,"Soligenix, Inc.",0.2100,0.2417,0.1794,0.2225,-5.62,0.50,35527,205299,17.30,5199548,Health Technology,NASDAQ,fail,fail,no,prior close 0.2225,below PM low 0.1794,,no,n/a
+GMM,Global Mofy AI Limited,0.9800,1.01,0.9607,1.01,-2.97,17.70,35403,7255365,0.49,58328519,Technology Services,NASDAQ,fail,fail,no,prior close 1.01,below PM low 0.9607,,no,n/a
+BRAI,Braiin Limited,1.23,1.25,1.21,1.22,0.80,-4.69,35072,4323922,0.81,251427661,Technology Services,NASDAQ,pass,pass,no,prior close 1.22,back to/below prior close 1.22,,no,n/a
+UUUU,Energy Fuels Inc,5.60,5.64,5.51,5.67,-1.23,0.71,34829,9463328,0.37,1501574451,Non-Energy Minerals,AMEX,pass,pass,no,prior close 5.67,below PM low 5.51,,no,n/a
+BCS,Barclays PLC,21.44,21.59,21.42,21.83,-1.79,1.02,34804,5561562,0.63,72098773143,Finance,NYSE,pass,pass,no,prior close 21.83,below PM low 21.42,,no,n/a
+PBR,Petroleo Brasileiro S.A. Petrobras,16.23,16.46,16.20,16.42,-1.16,0.43,34737,22879180,0.15,99084487973,Energy Minerals,NYSE,pass,pass,no,prior close 16.42,below PM low 16.20,,no,n/a
+CDE,"Coeur Mining, Inc.",13.35,13.42,13.10,13.66,-2.27,2.94,34638,37851952,0.09,13959201701,Non-Energy Minerals,NYSE,pass,pass,no,prior close 13.66,below PM low 13.10,,no,n/a
+PLAG,Planet Green Holdings Corp.,0.4150,0.4455,0.4060,0.4131,0.46,0.81,34481,7098690,0.49,5985765,Consumer Non-Durables,AMEX,fail,fail,no,prior close 0.4131,back to/below prior close 0.4131,,no,n/a
+SLGB,Smart Logistics Global Limited,0.1520,0.1558,0.1520,0.1582,-3.92,-2.35,34476,17774251,0.19,7119000,Transportation,NASDAQ,fail,fail,no,prior close 0.1582,below PM low 0.1520,,no,n/a
+LRCX,Lam Research Corporation,188.04,189.99,185.75,191.72,-1.92,1.46,34358,13606373,0.25,239491069577,Producer Manufacturing,NASDAQ,pass,pass,no,prior close 191.72,below PM low 185.75,,no,n/a
+REI,"Ring Energy, Inc.",1.03,1.04,1.02,1.01,1.98,1.91,34092,3037056,1.12,263145005,Energy Minerals,AMEX,pass,pass,no,prior close 1.01,back to/below prior close 1.01,,no,n/a
+INFQ,"Infleqtion, Inc.",9.02,9.04,8.86,9.07,-0.55,2.37,33624,8044675,0.42,2052059612,Electronic Technology,NYSE,pass,pass,no,prior close 9.07,below PM low 8.86,,no,n/a
+NKE,"Nike, Inc.",34.80,34.99,34.79,35.25,-1.28,2.53,33491,24110153,0.14,52357138533,Consumer Non-Durables,NYSE,pass,pass,no,prior close 35.25,below PM low 34.79,,no,n/a
+IBRX,"ImmunityBio, Inc.",4.92,4.93,4.91,4.96,-0.81,-0.40,33455,12184713,0.27,5276577852,Health Technology,NASDAQ,pass,pass,no,prior close 4.96,below PM low 4.91,,no,n/a
+ALAB,"Astera Labs, Inc.",189.99,191.25,185.07,192.18,-1.14,6.06,33171,5609085,0.59,33589617696,Electronic Technology,NASDAQ,pass,pass,no,prior close 192.18,below PM low 185.07,,no,n/a
+CURR,Currenc Group Inc.,0.9000,0.9800,0.9000,0.9118,-1.29,-62.93,33054,735400,4.49,102378624,Finance,NASDAQ,fail,pass,no,prior close 0.9118,below PM low 0.9000,,no,n/a
+FLNC,"Fluence Energy, Inc.",5.38,5.42,5.31,5.47,-1.74,6.52,32980,9489856,0.35,1011388416,Producer Manufacturing,NASDAQ,pass,pass,no,prior close 5.47,below PM low 5.31,,no,n/a
+BTG,B2Gold Corp,5.01,5.05,4.99,5.14,-2.53,3.01,32854,28873001,0.11,6770513299,Non-Energy Minerals,AMEX,pass,pass,no,prior close 5.14,below PM low 4.99,,no,n/a
+SHEL,Shell PLC,99.32,99.32,98.78,99.71,-0.39,0.19,32844,4808038,0.68,280377305734,Energy Minerals,NYSE,pass,pass,no,prior close 99.71,below PM low 98.78,,no,n/a
+QCOM,QUALCOMM Incorporated,158.25,158.74,156.60,160.97,-1.69,2.72,32520,13933193,0.23,172237901306,Electronic Technology,NASDAQ,pass,pass,no,prior close 160.97,below PM low 156.60,,no,n/a
+S,"SentinelOne, Inc.",32.34,32.73,31.65,32.11,0.72,-4.66,32280,12896398,0.25,11139492431,Technology Services,NYSE,pass,pass,no,prior close 32.11,back to/below prior close 32.11,,no,n/a
+RR,Richtech Robotics Inc.,0.6190,0.6200,0.6100,0.6200,-0.16,2.48,31730,5889263,0.54,139563207,Consumer Durables,NASDAQ,fail,pass,no,prior close 0.6200,below PM low 0.6100,,no,n/a
+FRMI,Fermi Inc.,2.24,2.26,2.22,2.28,-1.75,5.07,31538,28260894,0.11,1475053802,Finance,NASDAQ,pass,pass,no,prior close 2.28,below PM low 2.22,,no,n/a
+ERIC,Ericsson,10.28,10.33,10.27,10.48,-1.91,-0.57,31536,9425993,0.33,34649677747,Electronic Technology,NASDAQ,pass,pass,no,prior close 10.48,below PM low 10.27,,no,n/a
+SB,"Safe Bulkers, Inc",8.35,8.41,8.30,8.29,0.72,-1.78,31495,1071675,2.94,943722750,Transportation,NYSE,pass,pass,no,prior close 8.29,back to/below prior close 8.29,,no,n/a
+IAG,Iamgold Corporation,18.45,18.45,18.00,18.73,-1.49,2.74,31466,5514521,0.57,10614291017,Non-Energy Minerals,NYSE,pass,pass,no,prior close 18.73,below PM low 18.00,,no,n/a
+GIPR,Generation Income Properties Inc.,0.2177,0.2232,0.2130,0.2260,-3.67,0.22,31443,6485696,0.48,1644078,Finance,NASDAQ,fail,fail,no,prior close 0.2260,below PM low 0.2130,,no,n/a
+RDW,Redwire Corporation,6.82,6.89,6.76,6.89,-1.02,2.99,31285,12267579,0.26,1724011044,Electronic Technology,NYSE,pass,pass,no,prior close 6.89,below PM low 6.76,,no,n/a
+AMAT,"Applied Materials, Inc.",318.67,321.35,315.24,325.98,-2.24,3.03,30935,8366724,0.37,258696893118,Producer Manufacturing,NASDAQ,pass,pass,no,prior close 325.98,below PM low 315.24,,no,n/a
+CISO,"CISO Global, Inc.",0.1311,0.1400,0.1305,0.1350,-2.89,3.05,30646,2316241,1.32,6153129,Technology Services,NASDAQ,fail,fail,no,prior close 0.1350,below PM low 0.1305,,no,n/a
+CBRS,Cerebras Systems Inc.,103.96,105.67,102.81,106.02,-1.94,10.22,30620,13198826,0.23,24309097667,Technology Services,NASDAQ,pass,pass,no,prior close 106.02,below PM low 102.81,,no,n/a
+ABTS,Abits Group Inc,1.05,1.09,1.01,1.10,-4.55,-7.56,30490,751522,4.06,177721,Technology Services,NASDAQ,fail,fail,no,prior close 1.10,below PM low 1.01,,no,n/a
+ARM,Arm Holdings plc,158.76,159.70,155.88,161.14,-1.48,5.03,30416,6197410,0.49,172419799347,Electronic Technology,NASDAQ,pass,pass,no,prior close 161.14,below PM low 155.88,,no,n/a
+AMRZ,Amrize Ltd,43.72,43.72,43.50,44.18,-1.04,3.35,30291,4241661,0.71,24163173093,Non-Energy Minerals,NYSE,pass,pass,no,prior close 44.18,below PM low 43.50,,no,n/a
+BHC,Bausch Health Companies Inc.,9.40,9.52,8.99,9.17,2.51,3.73,30080,4829410,0.62,3432025825,Health Technology,NYSE,pass,pass,no,prior close 9.17,back to/below prior close 9.17,,no,n/a
+FCX,"Freeport-McMoRan, Inc.",53.85,54.15,53.00,53.89,-0.07,2.05,29629,15452736,0.19,77328702059,Non-Energy Minerals,NYSE,pass,pass,no,prior close 53.89,below PM low 53.00,,no,n/a
+MI,NFT Limited,0.3501,0.3584,0.3455,0.3680,-4.86,-1.87,29575,15978193,0.19,31461240,Technology Services,AMEX,fail,fail,no,prior close 0.3680,below PM low 0.3455,,no,n/a
+TMDE,TMD Energy Limited,0.4500,0.4853,0.4470,0.4516,-0.35,-0.18,29358,52139,56.31,10641953,Distribution Services,AMEX,fail,fail,no,prior close 0.4516,below PM low 0.4470,,no,n/a
+PDSB,PDS Biotechnology Corporation,0.6499,0.6788,0.6300,0.6454,0.70,9.35,29293,4291493,0.68,74128412,Health Technology,NASDAQ,fail,fail,no,prior close 0.6454,back to/below prior close 0.6454,,no,n/a
+INO,"Inovio Pharmaceuticals, Inc.",1.48,1.50,1.46,1.48,0.00,-3.27,29114,21203267,0.14,277214193,Health Technology,NASDAQ,pass,pass,no,prior close 1.48,back to/below prior close 1.48,,no,n/a
+BATL,Battalion Oil Corporation,0.5200,0.5200,0.5103,0.5290,-1.70,2.52,29110,1886984,1.54,31478944,Energy Minerals,AMEX,fail,fail,no,prior close 0.5290,below PM low 0.5103,,no,n/a
+SHAZ,"SharonAI Holdings, Inc.",23.60,23.80,23.18,23.95,-1.46,9.01,29035,3127747,0.93,921555999,Technology Services,NASDAQ,pass,pass,no,prior close 23.95,below PM low 23.18,,no,n/a
+GRSD,Grandstand Limited,0.3060,0.3104,0.2949,0.2995,2.17,3.28,28931,534763,5.41,10511608,Commercial Services,NASDAQ,fail,fail,no,prior close 0.2995,back to/below prior close 0.2995,,no,n/a
+IE,Ivanhoe Electric Inc.,5.61,5.70,5.59,5.71,-1.75,0.71,28791,2507315,1.15,911468340,Non-Energy Minerals,AMEX,pass,pass,no,prior close 5.71,below PM low 5.59,,no,n/a
+FIS,"Fidelity National Information Services, Inc.",24.77,24.82,24.64,24.70,0.28,-1.95,28740,10550577,0.27,12732116207,Technology Services,NYSE,pass,pass,no,prior close 24.70,back to/below prior close 24.70,,no,n/a
+AURE,Aurelion Inc.,0.4500,0.4888,0.4300,0.4558,-1.27,6.00,28676,534078,5.37,15902043,Technology Services,NASDAQ,fail,fail,no,prior close 0.4558,below PM low 0.4300,,no,n/a
+GCTS,"GCT Semiconductor Holding, Inc.",1.35,1.35,1.31,1.36,-0.74,3.82,28611,1669860,1.71,125407904,Electronic Technology,NYSE,fail,pass,no,prior close 1.36,below PM low 1.31,,no,n/a
+FFR,FF EAI Robotics Ecosystem Inc.,0.5200,0.5991,0.5142,0.5131,1.34,-8.34,28262,1613743,1.75,14199683,Technology Services,NASDAQ,fail,fail,no,prior close 0.5131,back to/below prior close 0.5131,,no,n/a
+NUR,Nuran Wireless Inc.,0.2100,0.2305,0.2100,0.2026,3.65,-15.58,28227,3104774,0.91,3455928,Distribution Services,NASDAQ,fail,fail,no,prior close 0.2026,back to/below prior close 0.2026,,no,n/a
+BABA,Alibaba Group Holding Limited,86.91,87.30,86.70,87.55,-0.73,0.69,28064,11821592,0.24,218214624498,Retail Trade,NYSE,pass,pass,no,prior close 87.55,below PM low 86.70,,no,n/a
+EQNR,Equinor ASA,39.97,39.97,39.59,39.71,0.65,-0.10,28054,4377068,0.64,95157184630,Energy Minerals,NYSE,pass,pass,no,prior close 39.71,back to/below prior close 39.71,,no,n/a
+CHWY,"Chewy, Inc.",26.48,26.57,26.19,26.38,0.38,28.25,27948,8658256,0.32,10602840501,Retail Trade,NYSE,pass,pass,no,prior close 26.38,back to/below prior close 26.38,,no,n/a
+DGXX,Digi Power X Inc.,2.11,2.20,2.02,2.12,-0.47,8.72,27940,2777929,1.01,214961640,Technology Services,NASDAQ,pass,pass,no,prior close 2.12,below PM low 2.02,,no,n/a
+AIM,AIM ImmunoTech Inc.,0.1375,0.1440,0.1356,0.1403,-2.00,-1.20,27766,608256,4.56,5600755,Health Technology,AMEX,fail,fail,no,prior close 0.1403,below PM low 0.1356,,no,n/a
+RKT,"Rocket Companies, Inc.",15.37,15.40,14.85,15.43,-0.39,1.11,27691,48103092,0.06,43788746240,Finance,NYSE,pass,pass,no,prior close 15.43,below PM low 14.85,,no,n/a
+VELO,"Velo3D, Inc.",3.02,3.10,3.00,3.10,-2.61,16.76,27548,1706185,1.61,100008688,Producer Manufacturing,NASDAQ,fail,pass,no,prior close 3.10,below PM low 3.00,,no,n/a
+B,Barrick Mining Corporation,36.13,36.17,35.75,36.82,-1.87,2.22,27396,11562515,0.24,59966257228,Non-Energy Minerals,NYSE,pass,pass,no,prior close 36.82,below PM low 35.75,,no,n/a
+ELAB,PMGC Holdings Inc.,1.12,1.26,1.12,1.09,2.75,-2.68,27393,554678,4.94,1274139,Health Technology,NASDAQ,fail,fail,no,prior close 1.09,back to/below prior close 1.09,,no,n/a
+SIDU,"Sidus Space, Inc.",0.9819,1.01,0.9749,0.9876,-0.58,3.95,27348,5091198,0.54,99970129,Electronic Technology,NASDAQ,fail,fail,no,prior close 0.9876,below PM low 0.9749,,no,n/a
+CRWD,"CrowdStrike Holdings, Inc.",248.33,248.95,242.50,246.37,0.80,-4.22,27137,12074959,0.22,253908068868,Technology Services,NASDAQ,pass,pass,no,prior close 246.37,back to/below prior close 246.37,,no,n/a
+ALAR,Alarum Technologies Ltd.,0.6500,0.6959,0.6398,0.6750,-3.70,-7.55,27006,35958,75.10,4879569,Technology Services,NASDAQ,fail,fail,no,prior close 0.6750,below PM low 0.6398,,no,n/a
+BRNX,BrenX Ltd.,0.5150,0.5536,0.4652,0.4987,3.27,-28.53,26858,551044,4.87,473286,Industrial Services,NASDAQ,fail,fail,no,prior close 0.4987,back to/below prior close 0.4987,,no,n/a
+GLW,Corning Incorporated,106.50,108.00,105.78,108.51,-1.85,1.55,26833,9444061,0.28,93470637702,Electronic Technology,NYSE,pass,pass,no,prior close 108.51,below PM low 105.78,,no,n/a
+MT,Arcelor Mittal NY Registry Shares NEW,62.35,62.76,62.12,63.48,-1.78,1.91,26713,1342363,1.99,46915894246,Non-Energy Minerals,NYSE,pass,pass,no,prior close 63.48,below PM low 62.12,,no,n/a
+INLF,INLIF LIMITED,1.70,1.74,1.66,1.73,-1.73,-4.95,26668,3481162,0.77,1279039,Producer Manufacturing,NASDAQ,fail,fail,no,prior close 1.73,below PM low 1.66,,no,n/a
+YCBD,"cbdMD, Inc.",0.3800,0.3800,0.3712,0.3580,6.15,-3.24,26661,153710,17.34,4011406,Health Technology,AMEX,fail,fail,no,prior close 0.3580,back to/below prior close 0.3580,,no,n/a
+PSEC,Prospect Capital Corporation,1.19,1.21,1.17,1.19,0.00,-0.83,26322,8517311,0.31,676948280,Miscellaneous,NASDAQ,pass,pass,no,prior close 1.19,back to/below prior close 1.19,,no,n/a
+QNC,Quantum eMotion Corp.,1.49,1.55,1.47,1.49,0.00,-0.67,26216,1481713,1.77,343270534,Electronic Technology,AMEX,pass,pass,no,prior close 1.49,back to/below prior close 1.49,,no,n/a
+DPU,Nexpu Ltd.,0.8932,0.9551,0.8539,0.9698,-7.90,1.60,26039,2318464,1.12,42124008,Commercial Services,NASDAQ,fail,fail,no,prior close 0.9698,below PM low 0.8539,,no,n/a
+T,AT&T Inc.,22.29,22.38,22.26,22.33,-0.18,-2.45,25976,46033385,0.06,150425455706,Communications,NYSE,pass,pass,no,prior close 22.33,below PM low 22.26,,no,n/a
+KOS,Kosmos Energy Ltd.,1.58,1.59,1.55,1.56,1.28,-4.88,25975,18192886,0.14,929060137,Energy Minerals,NYSE,pass,pass,no,prior close 1.56,back to/below prior close 1.56,,no,n/a
+OKLO,Oklo Inc.,19.35,19.56,19.19,19.70,-1.78,3.25,25773,9890152,0.26,3847205201,Producer Manufacturing,NYSE,pass,pass,no,prior close 19.70,below PM low 19.19,,no,n/a
+VKTX,"Viking Therapeutics, Inc.",34.76,35.16,34.10,34.95,-0.56,13.07,25542,4022991,0.63,4456900508,Health Technology,NASDAQ,pass,pass,no,prior close 34.95,below PM low 34.10,,no,n/a
+INTZ,Intrusion Inc.,0.1520,0.1635,0.1515,0.1535,-0.98,-5.36,25507,1148022,2.22,4236512,Technology Services,NASDAQ,fail,fail,no,prior close 0.1535,below PM low 0.1515,,no,n/a
+FCHL,Fitness Champs Holdings Limited,0.6960,0.7803,0.6949,0.7470,-6.83,-14.27,25338,960809,2.64,858639,Commercial Services,NASDAQ,fail,fail,no,prior close 0.7470,below PM low 0.6949,,no,n/a
+USAS,Americas Gold and Silver Corporation,2.09,2.10,2.06,2.15,-2.79,2.87,25258,6151306,0.41,728925375,Non-Energy Minerals,AMEX,pass,pass,no,prior close 2.15,below PM low 2.06,,no,n/a
+SYM,Symbotic Inc.,33.79,34.36,33.71,35.59,-5.06,-2.63,25198,2063138,1.22,21556985315,Producer Manufacturing,NASDAQ,pass,pass,no,prior close 35.59,below PM low 33.71,,no,n/a
+URG,Ur Energy Inc,0.3965,0.4040,0.3965,0.3955,0.25,-1.74,25062,13973647,0.18,157702139,Non-Energy Minerals,AMEX,fail,pass,no,prior close 0.3955,back to/below prior close 0.3955,,no,n/a
+PLBY,"Playboy, Inc.",1.42,1.44,1.32,1.36,4.49,13.33,24468,1713525,1.43,159508873,Retail Trade,NASDAQ,fail,pass,no,prior close 1.36,back to/below prior close 1.36,,no,n/a
+ALDX,"Aldeyra Therapeutics, Inc.",1.00,1.02,0.9329,1.02,-1.96,28.19,24381,987900,2.47,61563670,Health Technology,NASDAQ,fail,fail,no,prior close 1.02,below PM low 0.9329,,no,n/a
+EVTL,Vertical Aerospace Ltd.,0.3067,0.3191,0.2801,0.2871,6.83,0.35,24322,2286109,1.06,48416804,Electronic Technology,NYSE,fail,fail,no,prior close 0.2871,back to/below prior close 0.2871,,no,n/a
+VGAS,"Verde Clean Fuels, Inc.",1.50,1.50,1.40,1.47,2.05,-3.29,24269,4742463,0.51,65487945,Process Industries,NASDAQ,fail,fail,no,prior close 1.47,back to/below prior close 1.47,,no,n/a
+KO,Coca-Cola Company (The),95.87,96.28,95.82,96.08,-0.22,-1.00,24205,19948183,0.12,413326785064,Consumer Non-Durables,NYSE,pass,pass,no,prior close 96.08,below PM low 95.82,,no,n/a
+PMAX,Powell Max Limited,0.6380,0.6500,0.6001,0.6126,4.15,7.49,24118,952441,2.53,1201899,Communications,NASDAQ,fail,fail,no,prior close 0.6126,back to/below prior close 0.6126,,no,n/a
+PLAB,"Photronics, Inc.",19.50,19.65,19.23,19.50,0.00,-22.92,24075,1254452,1.92,1150444805,Electronic Technology,NASDAQ,pass,pass,no,prior close 19.50,back to/below prior close 19.50,,no,n/a
+AGPU,Axe Compute Inc.,5.01,5.10,4.93,5.01,0.00,-5.47,24005,240813,9.97,68388077,Health Technology,NASDAQ,fail,fail,no,prior close 5.01,back to/below prior close 5.01,,no,n/a
+PHG,Koninklijke Philips N.V. NY Registry Shares,28.81,28.84,28.70,29.41,-2.04,0.17,23846,1397732,1.71,28515695755,Health Services,NYSE,pass,pass,no,prior close 29.41,below PM low 28.70,,no,n/a
+SMX,SMX (Security Matters) Public Limited Company,3.47,3.65,3.44,3.75,-7.44,13.64,23703,3072011,0.77,3366439,Technology Services,NASDAQ,fail,fail,no,prior close 3.75,below PM low 3.44,,no,n/a
+BB,BlackBerry Limited,10.68,10.86,10.58,10.72,-0.37,-3.60,23344,13071598,0.18,6292985343,Technology Services,NYSE,pass,pass,no,prior close 10.72,below PM low 10.58,,no,n/a
+TKC,Turkcell Iletisim Hizmetleri AS,3.88,3.89,3.84,4.01,-3.17,1.01,23269,2130833,1.09,3192308041,Communications,NYSE,pass,pass,no,prior close 4.01,below PM low 3.84,,no,n/a
+BAC,Bank of America Corporation,46.35,46.45,46.11,46.44,-0.19,-0.21,23180,37860094,0.06,320445695758,Finance,NYSE,pass,pass,no,prior close 46.44,below PM low 46.11,,no,n/a
+WDC,Western Digital Corporation,309.50,313.00,304.16,315.12,-1.78,5.56,22915,7314302,0.31,117956747867,Electronic Technology,NASDAQ,pass,pass,no,prior close 315.12,below PM low 304.16,,no,n/a
+BIOA,"BioAge Labs, Inc.",5.59,5.59,5.40,5.35,4.45,5.94,22552,797912,2.83,245878010,Health Technology,NASDAQ,pass,pass,no,prior close 5.35,back to/below prior close 5.35,,no,n/a
+HPE,Hewlett Packard Enterprise Company,46.64,47.00,46.24,47.15,-1.08,-0.06,22141,18901751,0.12,62049402008,Electronic Technology,NYSE,pass,pass,no,prior close 47.15,below PM low 46.24,,no,n/a
+ATER,"Aterian, Inc.",1.71,1.73,1.70,1.76,-2.84,0.00,22114,256670,8.62,460913049,Retail Trade,NASDAQ,pass,pass,no,prior close 1.76,below PM low 1.70,,no,n/a
+CSCO,"Cisco Systems, Inc.",119.02,119.28,118.03,120.57,-1.29,3.04,21998,23834631,0.09,475340983357,Electronic Technology,NASDAQ,pass,pass,no,prior close 120.57,below PM low 118.03,,no,n/a
+QNT,Quantinuum Inc.,55.45,55.75,54.06,54.97,0.87,5.79,21948,3483831,0.63,14611908841,Electronic Technology,NASDAQ,pass,pass,no,prior close 54.97,back to/below prior close 54.97,,no,n/a
+NRXP,"NRX Pharmaceuticals, Inc.",1.90,1.95,1.81,1.80,5.56,-1.64,21902,1493403,1.47,79790362,Health Technology,NASDAQ,fail,fail,no,prior close 1.80,back to/below prior close 1.80,,no,n/a
+HTZ,"Hertz Global Holdings, Inc",0.9255,0.9401,0.9114,0.9254,0.01,-1.51,21757,18843017,0.12,330798849,Finance,NASDAQ,pass,pass,no,prior close 0.9254,back to/below prior close 0.9254,,no,n/a
+GOVX,"GeoVax Labs, Inc.",3.63,3.80,3.51,3.63,0.00,9.67,21621,1308484,1.65,1980103,Health Technology,NASDAQ,fail,fail,no,prior close 3.63,back to/below prior close 3.63,,no,n/a
+OPK,"Opko Health, Inc.",1.80,1.80,1.79,1.79,0.56,0.00,21615,3748756,0.58,1329086552,Health Services,NASDAQ,pass,pass,no,prior close 1.79,back to/below prior close 1.79,,no,n/a
+PANW,"Palo Alto Networks, Inc.",457.93,458.80,447.50,455.87,0.45,-3.23,21562,8553577,0.25,374269265991,Technology Services,NASDAQ,pass,pass,no,prior close 455.87,back to/below prior close 455.87,,no,n/a
+PSIG,PS International Group Ltd.,0.3000,0.3037,0.2879,0.3033,-1.09,0.07,21427,3303794,0.65,4665003,Transportation,NASDAQ,fail,fail,no,prior close 0.3033,below PM low 0.2879,,no,n/a
+BHP,BHP Group Limited,76.80,76.84,76.16,77.30,-0.65,1.40,21250,3492688,0.61,193927567241,Non-Energy Minerals,NYSE,pass,pass,no,prior close 77.30,below PM low 76.16,,no,n/a
+BTI,"British American Tobacco Industries, p.l.c.",59.25,59.53,59.22,59.91,-1.10,-0.32,21224,4237730,0.50,127379981137,Consumer Non-Durables,NYSE,pass,pass,no,prior close 59.91,below PM low 59.22,,no,n/a
+EPRX,Eupraxia Pharmaceuticals Inc.,2.88,2.93,2.82,2.93,-1.71,2.81,21165,2245454,0.94,197095961,Health Technology,NASDAQ,fail,pass,no,prior close 2.93,below PM low 2.82,,no,n/a
+WHLR,"Wheeler Real Estate Investment Trust, Inc.",0.4105,0.4310,0.3890,0.4262,-3.68,-4.25,21069,2656921,0.79,864342,Finance,NASDAQ,fail,fail,no,prior close 0.4262,below PM low 0.3890,,no,n/a
+POAS,Phaos Technology Holdings (Cayman) Limited,1.98,2.18,1.94,2.07,-4.35,-14.11,20712,6658518,0.31,4356936,Electronic Technology,AMEX,fail,fail,no,prior close 2.07,below PM low 1.94,,no,n/a
+SECZ,Securitize Corp.,5.94,6.07,5.91,5.88,1.02,-5.01,20489,2201738,0.93,961592839,Technology Services,NYSE,pass,pass,no,prior close 5.88,back to/below prior close 5.88,,no,n/a
+SBLK,Star Bulk Carriers Corp.,28.28,28.53,28.11,28.14,0.50,-2.09,20349,1491421,1.36,3266248580,Transportation,NASDAQ,pass,pass,no,prior close 28.14,back to/below prior close 28.14,,no,n/a
+RIME,"Algorhythm Holdings, Inc.",0.2798,0.2890,0.2788,0.2830,-1.13,-23.58,20333,1529884,1.33,1157441,Consumer Services,NASDAQ,fail,fail,no,prior close 0.2830,below PM low 0.2788,,no,n/a
+BRUN,Boost Run Inc.,3.55,3.64,3.50,3.65,-2.74,4.89,20246,3399815,0.60,307261165,Technology Services,NASDAQ,pass,pass,no,prior close 3.65,below PM low 3.50,,no,n/a
+AKAN,Akanda Corp.,1.70,1.80,1.70,1.78,-4.49,-13.17,20158,16495331,0.12,4686786,Process Industries,NASDAQ,fail,fail,no,prior close 1.78,below PM low 1.70,,no,n/a
+CHGG,"Chegg, Inc.",0.5049,0.5050,0.4900,0.4870,3.68,-2.37,20100,888855,2.26,54139572,Commercial Services,NYSE,fail,fail,no,prior close 0.4870,back to/below prior close 0.4870,,no,n/a
+IAUX,i-80 Gold Corp.,1.28,1.28,1.25,1.27,0.76,2.42,20003,10819426,0.18,1102649191,Non-Energy Minerals,AMEX,pass,pass,no,prior close 1.27,back to/below prior close 1.27,,no,n/a
+RBBN,Ribbon Communications Inc.,1.22,1.22,1.22,1.21,0.83,1.68,20000,1142738,1.75,216800080,Technology Services,NASDAQ,pass,pass,no,prior close 1.21,back to/below prior close 1.21,,no,n/a
+AMPX,"Amprius Technologies, Inc.",7.45,7.52,7.40,7.49,-0.53,6.85,19965,5901018,0.34,1098360648,Producer Manufacturing,NYSE,pass,pass,no,prior close 7.49,below PM low 7.40,,no,n/a
+PYPL,"PayPal Holdings, Inc.",56.55,56.63,56.24,56.81,-0.46,-0.53,19945,9954494,0.20,47189700595,Commercial Services,NASDAQ,pass,pass,no,prior close 56.81,below PM low 56.24,,no,n/a
+MRNA,"Moderna, Inc.",246.50,247.00,244.41,250.36,-1.54,-2.46,19741,9831650,0.20,101300906717,Health Technology,NASDAQ,pass,pass,no,prior close 250.36,below PM low 244.41,,no,n/a
+QCLS,"Q/C Technologies, Inc.",0.3136,0.3366,0.3136,0.3290,-4.68,6.20,19490,2662006,0.73,4395925,Health Technology,NASDAQ,fail,fail,no,prior close 0.3290,below PM low 0.3136,,no,n/a
+WQEY,WISeQey Corp,9.36,9.75,9.25,8.32,12.50,-1.65,19372,115068,16.84,34811928,Technology Services,NASDAQ,fail,fail,no,prior close 8.32,back to/below prior close 8.32,,no,n/a
+PBR.A,Petroleo Brasileiro S.A. Petrobras,14.36,14.54,14.32,14.53,-1.17,-0.41,19337,11250939,0.17,99084487973,Energy Minerals,NYSE,pass,pass,no,prior close 14.53,below PM low 14.32,,no,n/a
+BIII,Black Spade Acquisition III Co,10.30,10.30,10.30,10.31,-0.10,0.00,19180,160075,11.98,237130009,Finance,NYSE,pass,pass,no,prior close 10.31,below PM low 10.30,,no,n/a
+FSLY,"Fastly, Inc.",19.10,19.30,18.47,19.52,-2.15,-5.56,19141,5803394,0.33,3146624014,Technology Services,NASDAQ,pass,pass,no,prior close 19.52,below PM low 18.47,,no,n/a
+UBER,"Uber Technologies, Inc.",61.39,61.52,61.10,61.57,-0.29,-1.30,18752,19465640,0.10,125719663626,Transportation,NYSE,pass,pass,no,prior close 61.57,below PM low 61.10,,no,n/a
+VERI,"Veritone, Inc.",0.2702,0.3133,0.2663,0.2682,0.75,-5.13,18616,2488512,0.75,32620899,Commercial Services,NASDAQ,fail,fail,no,prior close 0.2682,back to/below prior close 0.2682,,no,n/a
+ALC,Alcon Inc.,73.32,73.97,73.20,74.95,-2.17,0.33,18584,2619873,0.71,37452515646,Health Technology,NYSE,pass,pass,no,prior close 74.95,below PM low 73.20,,no,n/a
+ARR,"ARMOUR Residential REIT, Inc.",11.72,11.74,11.67,11.73,-0.09,3.90,18494,4015883,0.46,1740912815,Finance,NYSE,pass,pass,no,prior close 11.73,below PM low 11.67,,no,n/a
+FTNT,"Fortinet, Inc.",177.66,178.20,173.74,175.81,1.05,-4.74,18444,6800598,0.27,129169324247,Technology Services,NASDAQ,pass,pass,no,prior close 175.81,back to/below prior close 175.81,,no,n/a
+YFOR,YYForce Inc.,0.9249,0.9300,0.9000,0.9087,1.78,0.80,18414,2646782,0.70,142435,Commercial Services,NASDAQ,fail,fail,no,prior close 0.9087,back to/below prior close 0.9087,,no,n/a
+MATW,Matthews International Corporation,18.25,19.50,16.84,16.87,8.18,2.49,18332,588553,3.11,526566253,Producer Manufacturing,NASDAQ,pass,pass,no,prior close 16.87,back to/below prior close 16.87,,no,n/a
+DXC,DXC Technology Company,15.21,15.21,15.18,15.22,-0.07,-0.33,18318,3086672,0.59,2366263679,Technology Services,NYSE,pass,pass,no,prior close 15.22,below PM low 15.18,,no,n/a
+ABR,Arbor Realty Trust,0.7727,0.7900,0.7727,0.7713,0.18,-3.32,18280,10983782,0.17,142055431,Finance,NYSE,fail,pass,no,prior close 0.7713,back to/below prior close 0.7713,,no,n/a
+BUD,Anheuser-Busch Inbev SA Sponsored,78.70,78.88,78.30,78.53,0.22,-0.52,18220,2365261,0.77,155678275085,Consumer Non-Durables,NYSE,pass,pass,no,prior close 78.53,back to/below prior close 78.53,,no,n/a
+VRNS,"Varonis Systems, Inc.",50.28,50.28,50.06,50.00,0.56,0.26,18079,4116841,0.44,5764928436,Technology Services,NASDAQ,pass,pass,no,prior close 50.00,back to/below prior close 50.00,,no,n/a
+MYND,"Mynd.ai, Inc.",2.00,2.03,1.95,2.03,-1.48,-6.88,17980,1662754,1.08,12760473,Technology Services,AMEX,fail,fail,no,prior close 2.03,below PM low 1.95,,no,n/a
+SMMT,Summit Therapeutics Inc.,25.52,25.55,25.27,25.70,-0.70,0.63,17971,10450377,0.17,20553933252,Health Technology,NASDAQ,pass,pass,no,prior close 25.70,below PM low 25.27,,no,n/a
+WYFI,"WhiteFiber, Inc.",8.51,8.72,8.44,8.80,-3.30,-4.86,17959,2068864,0.87,398532211,Technology Services,NASDAQ,pass,pass,no,prior close 8.80,below PM low 8.44,Cluster 1 - Software and optical: two guidance cuts in one tape,yes,n/a
+ING,"ING Group, N.V.",29.96,30.14,29.83,30.28,-1.06,0.50,17913,2985957,0.60,84562627775,Finance,NYSE,pass,pass,no,prior close 30.28,below PM low 29.83,,no,n/a
+IOVA,"Iovance Biotherapeutics, Inc.",6.81,6.88,6.72,6.80,0.15,1.80,17760,13058088,0.14,3146055118,Health Technology,NASDAQ,pass,pass,no,prior close 6.80,back to/below prior close 6.80,,no,n/a
+PAGS,PagSeguro Digital Ltd.,7.71,7.75,7.71,7.79,-1.03,0.39,17680,4165854,0.42,2140204225,Commercial Services,NYSE,pass,pass,no,prior close 7.79,below PM low 7.71,,no,n/a
+TMC,TMC the metals company Inc.,2.14,2.17,2.12,2.17,-1.38,-3.13,17661,5784046,0.31,957602663,Non-Energy Minerals,NASDAQ,pass,pass,no,prior close 2.17,below PM low 2.12,,no,n/a
+CAPR,"Capricor Therapeutics, Inc.",1.93,1.99,1.93,1.95,-0.88,-2.01,17648,7185270,0.25,113377123,Health Technology,NASDAQ,fail,pass,no,prior close 1.95,below PM low 1.93,,no,n/a
+NLST,"Netlist, Inc.",5.05,5.14,4.96,5.09,-0.74,-0.59,17645,2032331,0.87,1975131780,Electronic Technology,NASDAQ,pass,pass,no,prior close 5.09,below PM low 4.96,,no,n/a
+CNEY,CN Energy Group Inc.,0.7356,1.05,0.3090,0.3124,135.47,-18.69,102622235,71665,143196.35,3828771,Producer Manufacturing,NASDAQ,pass,fail,no,prior close 0.3124,back to/below prior close 0.3124,,no,n/a
+OLOX,Olenox Industries Inc.,0.2009,0.2047,0.1020,0.1022,96.58,-5.37,57049803,2832125,2014.38,785314,Producer Manufacturing,NASDAQ,pass,fail,no,prior close 0.1022,back to/below prior close 0.1022,,no,n/a
+TOPP,Toppoint Holdings Inc.,0.7845,0.9406,0.6993,0.4288,82.95,40.59,26278622,7353149,357.38,2118272,Transportation,AMEX,pass,fail,no,prior close 0.4288,back to/below prior close 0.4288,,no,n/a
+PDC,Perpetuals.com Ltd,0.7205,0.7747,0.4305,0.4269,68.77,5.07,63009715,930965,6768.21,3463925,Technology Services,NASDAQ,pass,fail,no,prior close 0.4269,back to/below prior close 0.4269,,no,n/a
+AGXI,"Ace Green Holdings, Inc.",53.62,95.00,35.00,32.50,64.98,-56.67,37704,9653,390.57,1059479915,Miscellaneous,NASDAQ,pass,pass,yes,prior close 32.50,back to/below prior close 32.50,Cluster 6 - Small-cap hardware and unsourced squeezes,yes,n/a
+VNDA,Vanda Pharmaceuticals Inc.,6.08,6.29,4.29,4.27,42.40,6.22,5441929,1432539,379.88,258205563,Health Technology,NASDAQ,pass,pass,yes,$7.00 per share (Bausch Health proposal),back to/below prior close 4.27,"Cluster 3 - Biotech: an unsolicited bid, a licence and a failed readout",yes,n/a
+LICN,Lichen International Limited,1.80,2.46,1.39,1.37,31.31,-18.45,8683724,3726691,233.01,875661,Commercial Services,NASDAQ,pass,fail,no,prior close 1.37,back to/below prior close 1.37,,no,n/a
+FEIM,"Frequency Electronics, Inc.",76.18,77.22,74.30,60.74,25.42,5.47,6938,220255,3.15,684739452,Electronic Technology,NASDAQ,fail,pass,yes,prior close 60.74,back to/below prior close 60.74,Cluster 6 - Small-cap hardware and unsourced squeezes,yes,n/a
+ACIU,AC Immune SA,2.48,2.49,2.10,2.05,20.95,1.99,539196,251736,214.19,208635808,Health Technology,NASDAQ,pass,pass,yes,prior close 2.05,back to/below prior close 2.05,"Cluster 3 - Biotech: an unsolicited bid, a licence and a failed readout",yes,n/a
+LAES,SEALSQ Corp,3.68,3.86,3.53,3.06,20.26,4.44,5078093,26728213,19.00,706645077,Electronic Technology,NASDAQ,pass,pass,yes,prior close 3.06,back to/below prior close 3.06,Cluster 6 - Small-cap hardware and unsourced squeezes,yes,n/a
+MOBX,"Mobix Labs, Inc.",2.10,2.45,1.73,1.75,20.00,87.09,19084411,5035105,379.03,3359471,Electronic Technology,NASDAQ,pass,fail,yes,prior close 1.75,back to/below prior close 1.75,Cluster 6 - Small-cap hardware and unsourced squeezes,yes,n/a
+ITOC,iTonic Holdings Ltd,1.67,1.89,1.20,1.41,18.44,-6.00,6024,39377,15.30,10315031,Health Technology,NASDAQ,fail,fail,no,prior close 1.41,back to/below prior close 1.41,,no,n/a
+VRA,"Vera Bradley, Inc.",6.15,6.44,5.40,5.29,16.19,10.67,126074,516570,24.41,151763032,Consumer Non-Durables,NASDAQ,pass,pass,yes,prior close 5.29,back to/below prior close 5.29,Cluster 4 - Consumer and apparel: guidance cuts across the discretionary complex,yes,n/a
+NMRA,"Neumora Therapeutics, Inc.",0.3500,0.4323,0.3074,0.3023,15.78,3.67,2226961,1784213,124.81,57042409,Health Technology,NASDAQ,pass,fail,yes,prior close 0.3023,back to/below prior close 0.3023,"Cluster 3 - Biotech: an unsolicited bid, a licence and a failed readout",yes,n/a
+SGLD,Scorpio Gold Corporation,2.64,2.64,2.64,2.31,14.29,-11.15,151,25290,0.60,43818238,Non-Energy Minerals,NASDAQ,fail,fail,no,prior close 2.31,back to/below prior close 2.31,,no,n/a
+JUNS,"Jupiter Neurosciences, Inc.",0.6500,0.6500,0.6380,0.5720,13.64,-17.95,280,41630,0.67,754193,Health Technology,NASDAQ,fail,fail,no,prior close 0.5720,back to/below prior close 0.5720,,no,n/a
+CYAB,"Cyabra, Inc.",1.79,1.79,1.49,1.58,13.29,16.18,9160,1273049,0.72,2198780,Technology Services,NASDAQ,fail,fail,no,prior close 1.58,back to/below prior close 1.58,,no,n/a
+KTTA,Pasithea Therapeutics Corp.,0.3360,0.3367,0.3360,0.3000,12.00,0.00,213,2015887,0.01,11025765,Health Technology,NASDAQ,fail,fail,no,prior close 0.3000,back to/below prior close 0.3000,,no,n/a
+VIVS,"VivoSim Labs, Inc.",3.92,3.92,3.31,3.50,11.93,0.29,3070,1831935,0.17,3549263,Health Technology,NASDAQ,fail,fail,no,prior close 3.50,back to/below prior close 3.50,,no,n/a
+FUSE,Fusemachines Inc.,0.2356,0.2356,0.1975,0.2107,11.82,-14.56,1856,116247,1.60,6857170,Technology Services,NASDAQ,fail,fail,no,prior close 0.2107,back to/below prior close 0.2107,,no,n/a
+WVVIP,"Willamette Valley Vineyards, Inc. - Series A Redeemable Preferred Stock",2.45,2.70,2.06,2.20,11.36,-4.34,4083,53233,7.67,9734979,Consumer Non-Durables,NASDAQ,fail,fail,no,prior close 2.20,back to/below prior close 2.20,,no,n/a
+XCUR,"Exicure, Inc.",1.20,1.21,1.08,1.08,11.11,-8.47,2153,216998,0.99,8257674,Health Technology,NASDAQ,fail,fail,no,prior close 1.08,back to/below prior close 1.08,,no,n/a
+SPAI,Safe Pro Group Inc.,2.40,2.40,2.25,2.17,10.61,-8.05,400,712678,0.06,45526485,Electronic Technology,NASDAQ,fail,fail,no,prior close 2.17,back to/below prior close 2.17,,no,n/a
+LXEH,"Lixiang Education Holding Co., Ltd.",1.10,1.10,1.05,1.00,10.00,-18.03,1112,18415,6.04,1916667,Commercial Services,NASDAQ,fail,fail,no,prior close 1.00,back to/below prior close 1.00,,no,n/a
+DWSN,Dawson Geophysical Company,2.24,2.25,2.10,2.04,9.80,-2.86,6383,57695,11.06,63482064,Industrial Services,NASDAQ,fail,fail,no,prior close 2.04,back to/below prior close 2.04,,no,n/a
+PPCB,"Propanc Biopharma, Inc.",1.98,1.98,1.82,1.81,9.32,3.40,600,16928,3.54,1898584,Health Technology,NASDAQ,fail,fail,no,prior close 1.81,back to/below prior close 1.81,,no,n/a
+JAGU,Jaguar Uranium Corp.,0.6300,0.6601,0.6290,0.5766,9.26,-6.27,11155,80585,13.84,11684093,Non-Energy Minerals,AMEX,fail,fail,no,prior close 0.5766,back to/below prior close 0.5766,,no,n/a
+DFSC,DEFSEC Technologies Inc.,4.08,4.08,4.02,3.73,9.24,-6.63,650,15481,4.20,1906508,Commercial Services,NASDAQ,fail,fail,no,prior close 3.73,back to/below prior close 3.73,,no,n/a
+VMAR,Vision Marine Technologies Inc.,4.36,4.46,4.32,4.00,9.09,-0.64,600,20040,2.99,2867836,Consumer Durables,NASDAQ,fail,fail,no,prior close 4.00,back to/below prior close 4.00,,no,n/a
+NXL,"Nexalin Technology, Inc.",1.33,1.55,1.31,1.22,9.02,-12.23,5762,16661,34.58,1508603,Health Technology,NASDAQ,fail,fail,no,prior close 1.22,back to/below prior close 1.22,,no,n/a
+BRLS,Borealis Foods Inc.,0.8700,0.8700,0.8700,0.8003,8.72,-16.16,200,4599,4.35,17176011,Technology Services,NASDAQ,fail,fail,no,prior close 0.8003,back to/below prior close 0.8003,,no,n/a
+FLYE,"Fly-E Group, Inc.",1.93,1.93,1.93,1.78,8.43,-3.52,250,970973,0.03,2905647,Consumer Durables,NASDAQ,fail,fail,no,prior close 1.78,back to/below prior close 1.78,,no,n/a
+GLUE,"Monte Rosa Therapeutics, Inc.",10.47,10.47,9.81,9.66,8.39,2.99,16343,1435028,1.14,825448137,Health Technology,NASDAQ,pass,pass,no,prior close 9.66,back to/below prior close 9.66,,no,n/a
+MDXH,MDxHealth SA,2.06,2.52,2.06,1.91,7.85,-5.45,300,49809,0.60,9168000,Health Technology,NASDAQ,fail,fail,no,prior close 1.91,back to/below prior close 1.91,,no,n/a
+CRDL,Cardiol Therapeutics Inc.,0.8545,0.9050,0.8545,0.7925,7.82,-5.64,400,433204,0.09,101193054,Health Technology,NASDAQ,fail,pass,no,prior close 0.7925,back to/below prior close 0.7925,,no,n/a
+NNVC,"NanoViricides, Inc.",1.12,1.12,1.08,1.04,7.60,-1.89,3096,168453,1.84,26577199,Health Technology,AMEX,fail,fail,no,prior close 1.04,back to/below prior close 1.04,,no,n/a
+AVXL,Anavex Life Sciences Corp.,0.7400,0.7400,0.6900,0.6879,7.57,-4.50,200,1475355,0.01,63766160,Health Technology,NASDAQ,fail,fail,no,prior close 0.6879,back to/below prior close 0.6879,,no,n/a
+GIXI,Gix Internet Ltd.,3.13,3.15,3.01,2.92,7.19,-7.59,2291,584939,0.39,7277664,Consumer Services,NASDAQ,fail,fail,no,prior close 2.92,back to/below prior close 2.92,,no,n/a
+SXTP,"60 Degrees Pharmaceuticals, Inc.",3.89,4.01,3.00,3.63,7.15,-1.09,2300,275969,0.83,2325527,Health Technology,NASDAQ,fail,fail,no,prior close 3.63,back to/below prior close 3.63,,no,n/a
+EBON,Ebang International Holdings Inc.,0.8000,0.8765,0.8000,0.7473,7.05,-33.28,1941,9669,20.07,4693505,Electronic Technology,NASDAQ,fail,fail,no,prior close 0.7473,back to/below prior close 0.7473,,no,n/a
+RZAI,Roze AI Inc.,0.7493,0.7576,0.7150,0.7000,7.04,9.22,13973,434341,3.22,38950373,Technology Services,NASDAQ,fail,fail,no,prior close 0.7000,back to/below prior close 0.7000,,no,n/a
+HMR,Heidmar Maritime Holdings Corp.,1.98,1.98,1.85,1.85,7.03,-2.12,2378,340432,0.70,109135195,Industrial Services,NASDAQ,fail,pass,no,prior close 1.85,back to/below prior close 1.85,,no,n/a
+BRLT,"Brilliant Earth Group, Inc.",1.19,1.22,1.15,1.11,6.92,0.00,4198,72247,5.81,113365671,Retail Trade,NASDAQ,fail,pass,no,prior close 1.11,back to/below prior close 1.11,,no,n/a
+NMTC,NeuroOne Medical Technologies Corporation,0.8447,0.8447,0.7911,0.7911,6.78,-6.12,301,58186,0.52,7203569,Health Technology,NASDAQ,fail,fail,no,prior close 0.7911,back to/below prior close 0.7911,,no,n/a
+GUTS,"Fractyl Health, Inc.",0.6400,0.6400,0.6290,0.6000,6.67,-9.52,1008,317261,0.32,7958955,Health Technology,NASDAQ,fail,fail,no,prior close 0.6000,back to/below prior close 0.6000,,no,n/a
+XRPN,Evernorth Holdings Inc.,7.37,7.37,6.87,6.92,6.56,-7.86,969,408788,0.24,404162570,Finance,NASDAQ,fail,pass,no,prior close 6.92,back to/below prior close 6.92,,no,n/a
+PW,Power REIT (MD),3.13,3.13,3.13,2.94,6.46,6.52,100,12877,0.78,1079333,Finance,AMEX,fail,fail,no,prior close 2.94,back to/below prior close 2.94,,no,n/a
+YDKG,Yueda Digital Holding,0.4630,0.4630,0.4437,0.4350,6.44,-9.41,370,90957,0.41,2410884,Technology Services,NASDAQ,fail,fail,no,prior close 0.4350,back to/below prior close 0.4350,,no,n/a
+VERA,"Vera Therapeutics, Inc.",31.97,31.97,30.51,30.09,6.25,-2.75,1049,1465853,0.07,2175470142,Health Technology,NASDAQ,fail,pass,no,prior close 30.09,back to/below prior close 30.09,,no,n/a
+HSCS,HeartSciences Inc.,1.70,1.70,1.70,1.60,6.25,3.23,100,75441,0.13,9214909,Health Technology,NASDAQ,fail,fail,no,prior close 1.60,back to/below prior close 1.60,,no,n/a
+HDRN,"Hadron Energy, Inc.",0.2300,0.2300,0.2102,0.2165,6.24,-0.55,2179,1432223,0.15,15365873,Producer Manufacturing,NASDAQ,fail,fail,no,prior close 0.2165,back to/below prior close 0.2165,,no,n/a
+SEGG,Sports Entertainment Gaming Global Corporation,0.5099,0.5099,0.4801,0.4801,6.21,-4.02,2335,2751995,0.08,2019169,Consumer Services,NASDAQ,fail,fail,no,prior close 0.4801,back to/below prior close 0.4801,,no,n/a
+SMTK,"SmartKem, Inc.",1.03,1.04,0.8500,0.9707,6.11,-6.66,8659,2016254,0.43,978363,Electronic Technology,NASDAQ,fail,fail,no,prior close 0.9707,back to/below prior close 0.9707,,no,n/a
+VHUB,"VenHub Global, Inc.",0.1720,0.1723,0.1720,0.1621,6.11,-9.44,300,414079,0.07,15872073,Retail Trade,NASDAQ,fail,fail,no,prior close 0.1621,back to/below prior close 0.1621,,no,n/a
+BLNE,"Beeline Holdings, Inc.",0.2790,0.2790,0.2520,0.2630,6.08,4.32,200,551508,0.04,9339251,Commercial Services,NASDAQ,fail,fail,no,prior close 0.2630,back to/below prior close 0.2630,,no,n/a
+SKYA,"SkyAI, Inc.",1.92,1.92,1.84,1.81,6.08,-12.56,330,1329686,0.02,6493268,Technology Services,NASDAQ,fail,fail,no,prior close 1.81,back to/below prior close 1.81,,no,n/a
+SILC,Silicom Ltd,45.69,45.69,44.11,43.09,6.03,1.03,2255,334431,0.67,247664561,Electronic Technology,NASDAQ,fail,pass,no,prior close 43.09,back to/below prior close 43.09,,no,n/a
+EDBL,Edible Garden AG Incorporated,2.16,2.20,2.05,2.04,5.88,-8.11,7424,51695,14.36,1028435,Process Industries,NASDAQ,fail,fail,no,prior close 2.04,back to/below prior close 2.04,,no,n/a
+ZTG,Zenta Group Company Limited,0.2900,0.3185,0.2660,0.2742,5.76,5.18,1599,114758,1.39,3237983,Technology Services,NASDAQ,fail,fail,no,prior close 0.2742,back to/below prior close 0.2742,,no,n/a
+FSP,Franklin Street Properties Corp.,0.3950,0.3950,0.3940,0.3740,5.61,5.59,1000,776288,0.13,38900381,Finance,AMEX,fail,fail,no,prior close 0.3740,back to/below prior close 0.3740,,no,n/a
+ONCY,Oncolytics Biotech Inc.,0.2493,0.2493,0.2470,0.2361,5.59,-1.62,1300,1311903,0.10,32142765,Health Technology,NASDAQ,fail,fail,no,prior close 0.2361,back to/below prior close 0.2361,,no,n/a
+IQST,iQSTEL Inc.,0.5500,0.5500,0.4900,0.5210,5.57,3.31,3800,136919,2.78,5827507,Communications,NASDAQ,fail,fail,no,prior close 0.5210,back to/below prior close 0.5210,,no,n/a
+AMCI,AMC Robotics Corporation,1.16,1.25,1.03,1.10,5.45,2.80,8681,195453,4.44,26278625,Technology Services,NASDAQ,fail,fail,no,prior close 1.10,back to/below prior close 1.10,,no,n/a
+EJH,E-Home Household Service Holdings Limited,0.8900,0.8900,0.8900,0.8448,5.35,-17.18,105,16192,0.65,63360180,Consumer Services,NASDAQ,fail,fail,no,prior close 0.8448,back to/below prior close 0.8448,,no,n/a
+SLBT,SL Science Holding Limited,0.4000,0.4797,0.3571,0.3801,5.24,-9.48,15018,91059,16.49,213144788,Health Technology,NASDAQ,pass,pass,no,prior close 0.3801,back to/below prior close 0.3801,,no,n/a
+ABUS,Arbutus Biopharma Corporation,4.44,4.44,4.44,4.22,5.21,-0.24,147,2320770,0.01,646895715,Health Technology,NASDAQ,fail,pass,no,prior close 4.22,back to/below prior close 4.22,,no,n/a
+HYPD,"Hyperion DeFi, Inc.",2.23,2.23,2.12,2.12,5.19,17.13,562,204724,0.27,32834839,Health Technology,NASDAQ,fail,fail,no,prior close 2.12,back to/below prior close 2.12,,no,n/a
+PRSO,Peraso Inc.,0.2482,0.2500,0.2350,0.2362,5.08,1.20,5042,391204,1.29,4940963,Electronic Technology,NASDAQ,fail,fail,no,prior close 0.2362,back to/below prior close 0.2362,,no,n/a
+SCAG,Scage Future,1.45,1.46,1.45,1.38,5.07,9.52,1981,770342,0.26,6680089,Consumer Durables,NASDAQ,fail,fail,no,prior close 1.38,back to/below prior close 1.38,,no,n/a
+SGRX,SANGRIX INC.,1.94,1.94,1.94,1.85,5.06,-10.63,123,755757,0.02,955348,Consumer Non-Durables,NASDAQ,fail,fail,no,prior close 1.85,back to/below prior close 1.85,,no,n/a
+LOBO,LOBO TECHNOLOGIES LTD.,1.57,1.57,1.54,1.50,5.02,-4.78,400,17255,2.32,2248770,Consumer Durables,NASDAQ,fail,fail,no,prior close 1.50,back to/below prior close 1.50,,no,n/a
+XGPU,"Reliance Global Group, Inc.",1.69,1.69,1.69,1.61,4.97,-6.40,133,53483,0.25,2842239,Finance,NASDAQ,fail,fail,no,prior close 1.61,back to/below prior close 1.61,,no,n/a
+FJET,"Starfighters Space, Inc.",0.7100,0.7100,0.6764,0.6764,4.97,-6.78,200,877709,0.02,37199309,Commercial Services,AMEX,fail,fail,no,prior close 0.6764,back to/below prior close 0.6764,,no,n/a
+BBOT,"BridgeBio Oncology Therapeutics, Inc.",1.48,1.49,1.42,1.41,4.96,0.00,4617,941794,0.49,113154283,Health Technology,NASDAQ,fail,pass,no,prior close 1.41,back to/below prior close 1.41,,no,n/a
+INHD,Inno Holdings Inc.,1.70,1.95,1.64,1.62,4.94,3.18,10012,1329943,0.75,5029421,Producer Manufacturing,NASDAQ,fail,fail,no,prior close 1.62,back to/below prior close 1.62,,no,n/a
+IGC,"IGC Pharma, Inc.",0.1637,0.1647,0.1637,0.1560,4.94,2.09,2054,574597,0.36,18203199,Health Technology,AMEX,fail,fail,no,prior close 0.1560,back to/below prior close 0.1560,,no,n/a
+INTS,"Intensity Therapeutics, Inc.",2.79,2.79,2.60,2.66,4.89,4.72,972,18739,5.19,8781126,Health Technology,NASDAQ,fail,fail,no,prior close 2.66,back to/below prior close 2.66,,no,n/a
+IXHL,Incannex Healthcare Inc.,2.90,2.90,2.88,2.77,4.88,1.65,300,132234,0.23,34689774,Health Technology,NASDAQ,fail,fail,no,prior close 2.77,back to/below prior close 2.77,,no,n/a
+GKOS,Glaukos Corporation,262.99,262.99,250.44,250.89,4.82,-5.42,1037,1538562,0.07,14851903358,Health Technology,NYSE,fail,pass,no,prior close 250.89,back to/below prior close 250.89,,no,n/a
+JF,J and Friends Holdings Limited,1.10,1.10,1.10,1.05,4.76,0.00,150,9580,1.57,19152419,Finance,NASDAQ,fail,fail,no,prior close 1.05,back to/below prior close 1.05,,no,n/a
+CNCK,Coincheck Group N.V.,1.10,1.10,1.10,1.05,4.76,-7.08,280,32517,0.86,201387863,Finance,NASDAQ,fail,pass,no,prior close 1.05,back to/below prior close 1.05,,no,n/a
+CBUS,"Cibus, Inc.",1.10,1.10,1.07,1.05,4.76,-2.78,1704,163422,1.04,80472004,Commercial Services,NASDAQ,fail,fail,no,prior close 1.05,back to/below prior close 1.05,,no,n/a
+FLUX,"Flux Power Holdings, Inc.",0.2230,0.2450,0.2100,0.2129,4.74,0.61,3504,152658,2.30,4676072,Producer Manufacturing,NASDAQ,fail,fail,no,prior close 0.2129,back to/below prior close 0.2129,,no,n/a
+BSEM,"BioStem Technologies, Inc.",0.6900,0.6900,0.6900,0.6590,4.70,-4.63,2000,287276,0.70,12638717,Health Technology,NASDAQ,fail,fail,no,prior close 0.6590,back to/below prior close 0.6590,,no,n/a
+CALC,"CalciMedica, Inc.",1.12,1.12,1.12,1.07,4.67,-10.83,500,86770,0.58,7377810,Health Technology,NASDAQ,fail,fail,no,prior close 1.07,back to/below prior close 1.07,,no,n/a
+IAM,"Iambic Therapeutics, Inc.",17.74,17.74,17.31,16.95,4.66,-1.85,550,442605,0.12,829429301,Health Technology,NASDAQ,fail,pass,no,prior close 16.95,back to/below prior close 16.95,,no,n/a
+EXFY,"Expensify, Inc.",1.59,1.59,1.59,1.52,4.61,5.92,521,767998,0.07,140438168,Technology Services,NASDAQ,fail,pass,no,prior close 1.52,back to/below prior close 1.52,,no,n/a
+ANNX,"Annexon, Inc.",2.56,2.57,2.45,2.45,4.59,3.81,13321,4359158,0.31,467371753,Health Technology,NASDAQ,pass,pass,no,prior close 2.45,back to/below prior close 2.45,,no,n/a
+FLWS,"1-800-FLOWERS.COM, Inc.",1.60,1.70,1.58,1.53,4.58,2.00,5867,336734,1.74,98237565,Retail Trade,NASDAQ,fail,fail,no,prior close 1.53,back to/below prior close 1.53,,no,n/a
+BEAT,"Heartbeam, Inc.",0.3082,0.3190,0.2948,0.2948,4.55,3.08,2157,1024607,0.21,18664614,Health Technology,NASDAQ,fail,fail,no,prior close 0.2948,back to/below prior close 0.2948,,no,n/a
+PN,PN Smart Energy Limited,2.08,2.10,2.05,1.99,4.52,-5.24,11934,35194,33.91,29360512,Utilities,NASDAQ,fail,fail,no,prior close 1.99,back to/below prior close 1.99,,no,n/a
+ARDT,"Ardent Health, Inc.",17.46,18.40,17.06,16.71,4.49,0.84,1921,1249030,0.15,2355046882,Health Services,NYSE,fail,pass,no,prior close 16.71,back to/below prior close 16.71,,no,n/a
+ZENA,"ZenaTech, Inc.",0.4172,0.4200,0.4010,0.3994,4.46,-11.26,12138,2444892,0.50,80416353,Technology Services,NASDAQ,fail,fail,no,prior close 0.3994,back to/below prior close 0.3994,,no,n/a
+AZIO,"Azio AI Holdings, Inc.",0.3750,0.3750,0.3750,0.3592,4.40,-3.49,100,1144052,0.01,6705681,Technology Services,NASDAQ,fail,fail,no,prior close 0.3592,back to/below prior close 0.3592,,no,n/a
+IMPP,Imperial Petroleum Inc.,4.32,4.50,4.19,4.14,4.35,1.97,16803,251990,6.67,188872807,Transportation,NASDAQ,fail,pass,no,prior close 4.14,back to/below prior close 4.14,,no,n/a
+ENVB,"Enveric Biosciences, Inc.",1.20,1.20,1.19,1.15,4.35,0.00,1035,32003,3.23,5147266,Health Technology,NASDAQ,fail,fail,no,prior close 1.15,back to/below prior close 1.15,,no,n/a
+CANG,Cango Inc.,1.20,1.20,1.20,1.15,4.35,5.50,130,1157432,0.01,46370262,Technology Services,NYSE,fail,fail,no,prior close 1.15,back to/below prior close 1.15,,no,n/a
+ANRO,"Alto Neuroscience, Inc.",30.79,30.79,29.61,29.52,4.30,3.58,587,666461,0.09,1184065591,Health Technology,NYSE,fail,pass,no,prior close 29.52,back to/below prior close 29.52,,no,n/a
+NNOX,NANO-X IMAGING LTD,0.2330,0.2378,0.2234,0.2234,4.30,3.62,552,4644405,0.01,17592082,Health Technology,NASDAQ,fail,fail,no,prior close 0.2234,back to/below prior close 0.2234,,no,n/a
+MVIS,"MicroVision, Inc.",1.04,1.04,1.03,0.9972,4.29,-0.28,400,1206991,0.03,40533132,Electronic Technology,NASDAQ,fail,fail,no,prior close 0.9972,back to/below prior close 0.9972,,no,n/a
+DYAI,"Dyadic International, Inc.",0.2310,0.2500,0.2200,0.2216,4.24,-5.30,4590,130056,3.53,8884209,Health Services,NASDAQ,fail,fail,no,prior close 0.2216,back to/below prior close 0.2216,,no,n/a
+CPHI,"China Pharma Holdings, Inc.",0.5368,0.5490,0.5011,0.5150,4.23,6.69,7540,110406,6.83,22156331,Health Technology,AMEX,fail,fail,no,prior close 0.5150,back to/below prior close 0.5150,,no,n/a
+STI,"Solidion Technology, Inc.",2.98,3.07,2.98,2.86,4.20,-2.39,2768,135638,2.04,26918013,Finance,NASDAQ,fail,fail,no,prior close 2.86,back to/below prior close 2.86,,no,n/a
+ASTI,"Ascent Solar Technologies, Inc",0.8600,0.8890,0.8600,0.8254,4.19,4.06,900,265497,0.34,8102482,Electronic Technology,NASDAQ,fail,fail,no,prior close 0.8254,back to/below prior close 0.8254,,no,n/a
+MASK,3 E Network Technology Group Ltd,1.61,1.61,1.61,1.55,3.87,0.65,620,163906,0.38,2044719,Technology Services,NASDAQ,fail,fail,no,prior close 1.55,back to/below prior close 1.55,,no,n/a
+IPDN,"Professional Diversity Network, Inc.",0.6450,0.6450,0.6427,0.6210,3.86,-10.65,650,230419,0.28,859652,Commercial Services,NASDAQ,fail,fail,no,prior close 0.6210,back to/below prior close 0.6210,,no,n/a
+PRT,PermRock Royalty Trust Trust,1.10,1.10,1.10,1.06,3.77,-1.85,1820,55862,3.26,12895676,Miscellaneous,NYSE,fail,fail,no,prior close 1.06,back to/below prior close 1.06,,no,n/a
+CLDX,"Celldex Therapeutics, Inc.",29.18,29.98,27.65,28.12,3.77,0.64,3206,928863,0.35,2208686916,Health Technology,NASDAQ,fail,pass,no,prior close 28.12,back to/below prior close 28.12,,no,n/a
+BNKK,"Bonk, Inc.",0.8819,0.9091,0.8245,0.8500,3.75,36.66,13584,91939,14.77,7295621,Health Technology,NASDAQ,fail,fail,no,prior close 0.8500,back to/below prior close 0.8500,,no,n/a
+SEED,Origin Agritech Limited,0.6980,0.6980,0.6899,0.6728,3.74,21.17,565,24930,2.27,9517185,Process Industries,NASDAQ,fail,fail,no,prior close 0.6728,back to/below prior close 0.6728,,no,n/a
+VIVO,VivoPower PLC,1.91,1.92,1.91,1.84,3.73,6.36,200,549701,0.04,62881262,Utilities,NASDAQ,fail,fail,no,prior close 1.84,back to/below prior close 1.84,,no,n/a
+ECX,ECARX Holdings Inc.,0.9340,0.9600,0.9099,0.9011,3.65,-2.63,15577,1400470,1.11,343373137,Technology Services,NASDAQ,pass,pass,no,prior close 0.9011,back to/below prior close 0.9011,,no,n/a
+ELBM,Electra Battery Materials Corporation,0.3674,0.3682,0.3599,0.3545,3.64,-1.94,1133,257849,0.44,37940297,Non-Energy Minerals,NASDAQ,fail,fail,no,prior close 0.3545,back to/below prior close 0.3545,,no,n/a
+OGEN,Oragenics Inc.,0.8400,0.8450,0.7953,0.8107,3.61,-7.17,7196,323078,2.23,562745,Health Technology,AMEX,fail,fail,no,prior close 0.8107,back to/below prior close 0.8107,,no,n/a
+COE,51Talk Online Education Group,11.80,11.80,11.80,11.39,3.60,17.79,1396,18388,7.59,68161479,Technology Services,AMEX,fail,fail,no,prior close 11.39,back to/below prior close 11.39,,no,n/a
+BTTC,Black Titan Corp,0.2400,0.2459,0.2188,0.2317,3.58,-7.95,2420,101652,2.38,3474796,Technology Services,NASDAQ,fail,fail,no,prior close 0.2317,back to/below prior close 0.2317,,no,n/a
+LNKS,Linkers Industries Limited,0.5800,0.5800,0.5600,0.5600,3.57,-5.72,5200,278901,1.86,991957,Electronic Technology,NASDAQ,fail,fail,no,prior close 0.5600,back to/below prior close 0.5600,,no,n/a
+LEE,"Lee Enterprises, Incorporated",7.65,7.65,7.65,7.39,3.52,4.23,100,43372,0.23,164738214,Consumer Services,NASDAQ,fail,pass,no,prior close 7.39,back to/below prior close 7.39,,no,n/a
+FLYX,"flyExclusive, Inc.",0.8488,0.8500,0.8467,0.8200,3.51,2.73,700,195085,0.36,85471807,Transportation,AMEX,fail,fail,no,prior close 0.8200,back to/below prior close 0.8200,,no,n/a
+TELA,"TELA Bio, Inc.",0.6820,0.6820,0.6820,0.6589,3.51,-13.20,235,112520,0.21,29774525,Health Technology,NASDAQ,fail,fail,no,prior close 0.6589,back to/below prior close 0.6589,,no,n/a
+OPNW,"OpenWorld, Inc.",3.85,3.85,3.85,3.72,3.49,-11.00,100,30073,0.33,5808854,Technology Services,NASDAQ,fail,fail,no,prior close 3.72,back to/below prior close 3.72,,no,n/a
+PZG,Paramount Gold Nevada Corp.,0.9000,0.9000,0.9000,0.8698,3.47,-0.42,4450,352644,1.26,75278310,Non-Energy Minerals,AMEX,fail,fail,no,prior close 0.8698,back to/below prior close 0.8698,,no,n/a
+VANI,"Vivani Medical, Inc.",1.51,1.51,1.46,1.46,3.42,0.00,3418,341483,1.00,131696911,Health Technology,NASDAQ,fail,pass,no,prior close 1.46,back to/below prior close 1.46,,no,n/a
+ENRD,Einride AB,0.9350,1.00,0.9350,0.9042,3.41,-45.53,17149,122621,13.99,132636475,Technology Services,NASDAQ,fail,pass,no,prior close 0.9042,back to/below prior close 0.9042,,no,n/a
+OPTX,"Syntec Optics Holdings, Inc.",7.39,7.39,7.28,7.15,3.39,-8.22,666,781059,0.09,288001150,Electronic Technology,NASDAQ,fail,pass,no,prior close 7.15,back to/below prior close 7.15,,no,n/a
+FMST,Foremost Clean Energy Ltd.,0.3370,0.3602,0.3370,0.3260,3.37,-1.21,1071,151216,0.71,5656798,Non-Energy Minerals,NASDAQ,fail,fail,no,prior close 0.3260,back to/below prior close 0.3260,,no,n/a
+PROK,ProKidney Corp.,1.23,1.25,1.11,1.19,3.36,9.17,10647,1554658,0.68,360604654,Health Technology,NASDAQ,pass,pass,yes,prior close 1.19,back to/below prior close 1.19,,no,n/a
+CJMB,Callan JMB Inc.,0.2998,0.2998,0.2902,0.2902,3.31,-2.49,3921,4617512,0.08,3094205,Transportation,NASDAQ,fail,fail,no,prior close 0.2902,back to/below prior close 0.2902,,no,n/a
+HURA,"TuHURA Biosciences, Inc.",1.17,1.17,1.13,1.13,3.30,-5.83,601,545698,0.11,74307008,Health Technology,NASDAQ,fail,fail,no,prior close 1.13,back to/below prior close 1.13,,no,n/a
+ATRC,"AtriCure, Inc.",61.46,61.46,61.46,59.51,3.28,-2.46,100,830593,0.01,3030384759,Health Technology,NASDAQ,fail,pass,no,prior close 59.51,back to/below prior close 59.51,,no,n/a
+AUUD,Auddia Inc.,2.09,2.09,2.09,2.02,3.25,-5.16,107,387746,0.03,1012123,Technology Services,NASDAQ,fail,fail,no,prior close 2.02,back to/below prior close 2.02,,no,n/a
+ALLO,"Allogene Therapeutics, Inc.",0.6686,0.6686,0.6400,0.6476,3.24,8.82,4149,10341767,0.04,224372232,Health Technology,NASDAQ,fail,pass,no,prior close 0.6476,back to/below prior close 0.6476,,no,n/a
+MOG.B,Moog Inc.,355.76,355.76,355.76,344.60,3.24,3.07,40,383,10.43,10797015469,Electronic Technology,NYSE,fail,pass,no,prior close 344.60,back to/below prior close 344.60,,no,n/a
+AIOS,AIOS Tech Inc.,6.06,6.08,6.00,5.87,3.24,5.01,400,13447,2.97,244090278,Producer Manufacturing,NASDAQ,fail,pass,no,prior close 5.87,back to/below prior close 5.87,,no,n/a
+GEVO,"Gevo, Inc.",1.60,1.60,1.57,1.55,3.23,-3.73,490,4340160,0.01,383433154,Process Industries,NASDAQ,fail,pass,no,prior close 1.55,back to/below prior close 1.55,,no,n/a
+STEX,Streamex Corp.,0.2076,0.2076,0.2076,0.2012,3.18,-3.55,736,963039,0.08,23701928,Finance,NASDAQ,fail,fail,no,prior close 0.2012,back to/below prior close 0.2012,,no,n/a
+MLGO,"MicroAlgo, Inc.",1.95,1.95,1.95,1.89,3.17,-5.97,423,43654,0.97,23506800,Technology Services,NASDAQ,fail,fail,no,prior close 1.89,back to/below prior close 1.89,,no,n/a
+GITS,"Global Interactive Technologies, Inc.",1.30,1.30,1.30,1.26,3.17,-2.33,2114,24232,8.72,6133005,Technology Services,NASDAQ,fail,fail,no,prior close 1.26,back to/below prior close 1.26,,no,n/a
+ASTC,Astrotech Corporation,3.28,3.30,3.23,3.18,3.14,6.35,1000,24409,4.10,6765422,Electronic Technology,NASDAQ,fail,fail,no,prior close 3.18,back to/below prior close 3.18,,no,n/a
+NRSN,NeuroSense Therapeutics Ltd.,0.8599,0.8600,0.8378,0.8341,3.09,-5.75,1400,2960896,0.05,3115192,Health Technology,NASDAQ,fail,fail,no,prior close 0.8341,back to/below prior close 0.8341,,no,n/a
+DNUT,"Krispy Kreme, Inc.",3.08,3.08,2.98,2.99,3.07,1.01,1262,4324991,0.03,518765001,Distribution Services,NASDAQ,fail,pass,no,prior close 2.99,back to/below prior close 2.99,,no,n/a
+STXS,"Stereotaxis, Inc.",0.9400,0.9400,0.9400,0.9120,3.07,8.13,200,967583,0.02,91980430,Health Technology,AMEX,fail,fail,no,prior close 0.9120,back to/below prior close 0.9120,,no,n/a
+RENX,RenX Enterprises Corp.,1.01,1.04,0.9512,0.9800,3.06,30.63,4900,85198,5.75,3431940,Finance,NASDAQ,fail,fail,no,prior close 0.9800,back to/below prior close 0.9800,,no,n/a
+LUNG,Pulmonx Corporation,3.04,3.04,3.04,2.95,3.05,-13.74,200,1185106,0.02,128474457,Health Technology,NASDAQ,fail,pass,no,prior close 2.95,back to/below prior close 2.95,,no,n/a
+ELRY,"Elroy Air, Inc.",4.06,4.47,3.77,3.94,3.05,-23.20,17080,245535,6.96,457374045,Finance,NASDAQ,pass,pass,yes,prior close 3.94,back to/below prior close 3.94,,no,n/a
+NIKI,"Niki BioSolutions, Inc.",1.35,1.35,1.30,1.31,3.05,-13.24,510,23418,2.18,3876094,Health Technology,NASDAQ,fail,fail,no,prior close 1.31,back to/below prior close 1.31,,no,n/a
+ENLV,Enlivex Ltd.,0.6800,0.6800,0.6600,0.6600,3.03,-22.37,2560,73759,3.47,821228,Health Technology,NASDAQ,fail,fail,no,prior close 0.6600,back to/below prior close 0.6600,,no,n/a
+CMTL,Comtech Telecommunications Corp.,1.03,1.03,1.03,1.00,3.00,0.32,200,207602,0.10,30947132,Electronic Technology,NASDAQ,fail,fail,no,prior close 1.00,back to/below prior close 1.00,,no,n/a
+FAMI,"Farmmi, Inc. Ordinary Shares",0.2633,0.3699,0.2500,2.25,-88.30,493.51,14623861,33662334,43.44,50506983,Process Industries,NASDAQ,pass,fail,yes,prior close 2.25,below PM low 0.2500,Cluster 6 - Small-cap hardware and unsourced squeezes,yes,n/a
+ACRV,"Acrivon Therapeutics, Inc.",0.5070,0.5400,0.5000,0.8832,-42.60,-0.78,124511,383183,32.49,37899595,Health Technology,NASDAQ,pass,fail,yes,prior close 0.8832,below PM low 0.5000,"Cluster 3 - Biotech: an unsolicited bid, a licence and a failed readout",yes,n/a
+LOVE,The Lovesac Company,7.65,10.97,7.47,11.72,-34.73,-2.41,121527,208660,58.24,169042634,Consumer Durables,NASDAQ,pass,pass,yes,prior close 11.72,below PM low 7.47,Cluster 4 - Consumer and apparel: guidance cuts across the discretionary complex,yes,n/a
+IMA,"ImageneBio, Inc.",2.67,3.05,2.67,3.97,-32.75,3.39,4591,21575,21.28,49451435,Health Technology,NASDAQ,fail,fail,no,prior close 3.97,below PM low 2.67,"Cluster 3 - Biotech: an unsolicited bid, a licence and a failed readout",yes,n/a
+CENN,Cenntro Inc.,0.0650,0.0940,0.0550,0.0946,-31.29,4.42,688304,24250571,2.84,6393583,Consumer Durables,NASDAQ,pass,fail,no,prior close 0.0946,below PM low 0.0550,,no,n/a
+MEI,"Methode Electronics, Inc.",7.03,7.38,6.86,10.17,-30.88,0.99,30186,646828,4.67,362510189,Electronic Technology,NYSE,pass,pass,no,prior close 10.17,below PM low 6.86,,no,-9.74
+BOXL,Boxlight Corporation,0.1591,0.2000,0.1440,0.2250,-29.29,12.50,769502,4045052,19.02,190025,Electronic Technology,NASDAQ,pass,fail,no,prior close 0.2250,below PM low 0.1440,,no,n/a
+CODX,"Co-Diagnostics, Inc.",0.9887,1.16,0.9600,1.36,-27.30,18.26,451830,2673503,16.90,709618,Health Technology,NASDAQ,pass,fail,no,prior close 1.36,below PM low 0.9600,,no,n/a
+NACB,"National Capital Bancorp, Inc.",44.96,44.96,44.96,60.00,-25.07,n/a,100,0,n/a,1669507139,Finance,NASDAQ,fail,pass,no,prior close 60.00,below PM low 44.96,,no,n/a
+NCNA,NuCana plc,0.9200,1.08,0.8700,1.22,-24.28,-7.95,27304,34753,78.57,6249296,Health Technology,NASDAQ,fail,fail,no,prior close 1.22,below PM low 0.8700,,no,n/a
+VYGR,"Voyager Therapeutics, Inc.",1.32,1.76,0.8533,1.72,-23.26,10.97,137318,864828,15.88,107034193,Health Technology,NASDAQ,pass,pass,yes,prior close 1.72,below PM low 0.8533,"Cluster 3 - Biotech: an unsolicited bid, a licence and a failed readout",yes,n/a
+YSXT,"YSX Tech. Co., Ltd",0.4200,0.5420,0.3199,0.5299,-20.74,-36.14,12657,14957,84.62,14774936,Finance,NASDAQ,fail,fail,no,prior close 0.5299,below PM low 0.3199,,no,n/a
+OXM,"Oxford Industries, Inc.",17.63,18.04,17.29,21.74,-18.91,-2.16,23962,618705,3.87,325627676,Consumer Non-Durables,NYSE,pass,pass,yes,prior close 21.74,below PM low 17.29,Cluster 4 - Consumer and apparel: guidance cuts across the discretionary complex,yes,-50.00
+NXAT,Nexus Advanced Technologies Inc.,0.2805,0.5500,0.2450,0.3440,-18.46,2.99,11124987,19004299,58.54,932327,Finance,NASDAQ,pass,fail,no,prior close 0.3440,below PM low 0.2450,,no,n/a
+FFAI,Faraday Future Intelligent Electric Inc.,0.1206,0.1419,0.1137,0.1452,-16.94,58.69,5677368,35686192,15.91,1854466,Consumer Durables,NASDAQ,pass,fail,no,prior close 0.1452,below PM low 0.1137,,no,n/a
+FEBO,Fenbo Holdings Limited,0.8500,0.8500,0.8500,1.02,-16.67,17.53,178,33495,0.53,11283750,Consumer Durables,NASDAQ,fail,fail,no,prior close 1.02,below PM low 0.8500,,no,n/a
+DAKT,"Daktronics, Inc.",14.02,14.70,14.02,16.74,-16.25,-2.16,896,524432,0.17,805070909,Producer Manufacturing,NASDAQ,fail,pass,no,prior close 16.74,below PM low 14.02,,no,n/a
+HUBC,Hub Cyber Security Ltd.,0.5704,0.5901,0.5301,0.6725,-15.18,22.03,364349,3920207,9.29,60384,Commercial Services,NASDAQ,pass,fail,no,prior close 0.6725,below PM low 0.5301,,no,n/a
+TSGB,Treasure Global Inc.,3.20,3.51,3.20,3.75,-14.67,1.08,200,100613,0.20,3438385,Commercial Services,NASDAQ,fail,fail,no,prior close 3.75,below PM low 3.20,,no,n/a
+CTRM,Castor Maritime Inc.,1.22,1.36,1.22,1.41,-13.48,7.63,353,41813,0.84,13623918,Transportation,NASDAQ,fail,fail,no,prior close 1.41,below PM low 1.22,,no,n/a
+NCEL,NewcelX Ltd.,2.32,2.32,2.32,2.66,-12.78,-4.31,300,22850,1.31,14321098,Health Technology,NASDAQ,fail,fail,no,prior close 2.66,below PM low 2.32,,no,n/a
+ERNA,Ernexa Therapeutics Inc.,1.51,1.62,1.51,1.71,-11.70,8.23,1561,24445,6.39,2894261,Health Technology,NASDAQ,fail,fail,no,prior close 1.71,below PM low 1.51,,no,n/a
+LANV,Lanvin Group Holdings Limited,0.7000,0.7000,0.7000,0.7893,-11.31,-1.28,1113,174938,0.64,99132860,Consumer Non-Durables,NYSE,fail,fail,no,prior close 0.7893,below PM low 0.7000,,no,n/a
+TWAV,"TaoWeave, Inc.",0.8918,0.8963,0.8918,1.00,-10.82,0.00,200,21158,0.95,3877219,Electronic Technology,NASDAQ,fail,fail,no,prior close 1.00,below PM low 0.8918,,no,n/a
+DUO,Fangdd Network Group Ltd.,0.4385,0.4773,0.4385,0.4899,-10.49,-0.02,4448,59721,7.45,18884867,Technology Services,NASDAQ,fail,fail,no,prior close 0.4899,below PM low 0.4385,,no,n/a
+RITR,Reitar Logtech Holdings Limited,4.49,4.86,4.49,5.01,-10.38,-21.96,584,13664,4.27,3237204,Finance,NASDAQ,fail,fail,no,prior close 5.01,below PM low 4.49,,no,n/a
+ATTT,Atlas Trinity Tech Limited,2.68,2.68,2.68,2.99,-10.37,25.63,132,10798,1.22,17565481,Consumer Durables,NASDAQ,fail,fail,no,prior close 2.99,below PM low 2.68,,no,n/a
+UCL,uCloudlink Group Inc.,0.2900,0.3300,0.2900,0.3230,-10.22,8.14,4676,1282261,0.36,12292497,Technology Services,NASDAQ,fail,fail,no,prior close 0.3230,below PM low 0.2900,,no,n/a
+DXF,Dunxin Financial Holdings Limited American Depositary Shares,0.2515,0.2516,0.2515,0.2800,-10.18,23.35,1300,239196,0.54,906068,Finance,AMEX,fail,fail,no,prior close 0.2800,below PM low 0.2515,,no,n/a
+SPWH,"Sportsman's Warehouse Holdings, Inc.",1.47,1.60,1.47,1.63,-9.82,4.82,2172,352267,0.62,63800587,Retail Trade,NASDAQ,fail,fail,no,prior close 1.63,below PM low 1.47,,no,n/a
+IZM,ICZOOM Group Inc.,0.9140,1.01,0.9140,1.01,-9.50,-4.72,4426,716700,0.62,2427658,Retail Trade,NASDAQ,fail,fail,no,prior close 1.01,below PM low 0.9140,,no,n/a
+WRAP,"Wrap Technologies, Inc.",1.05,1.11,1.05,1.16,-9.48,-4.13,1000,499530,0.20,77210356,Health Technology,NASDAQ,fail,fail,no,prior close 1.16,below PM low 1.05,,no,n/a
+CTOR,"Citius Oncology, Inc.",0.4551,0.5100,0.4551,0.5014,-9.23,-4.07,600,238582,0.25,46620774,Health Technology,NASDAQ,fail,fail,no,prior close 0.5014,below PM low 0.4551,,no,n/a
+TLWR,Talawar Tx Inc.,9.62,11.00,9.51,10.57,-8.99,-0.94,2025,29461,6.87,451172818,Finance,NASDAQ,fail,pass,no,prior close 10.57,below PM low 9.51,,no,n/a
+TRUG,"TruGolf Holdings, Inc.",0.7123,0.7514,0.7107,0.7793,-8.60,-12.44,5080,2329086,0.22,445758,Technology Services,NASDAQ,fail,fail,no,prior close 0.7793,below PM low 0.7107,,no,n/a
+HTLM,HomesToLife Ltd,1.01,1.01,0.9800,1.10,-8.18,13.87,1925,12679,15.18,106906251,Distribution Services,NASDAQ,fail,pass,no,prior close 1.10,below PM low 0.9800,,no,n/a
+AIAI,AIAI Holdings Corporation,0.4032,0.4351,0.4020,0.4390,-8.15,-5.10,5262,922047,0.57,31020952,Technology Services,NASDAQ,fail,fail,no,prior close 0.4390,below PM low 0.4020,,no,n/a
+NA,Nano Labs Ltd,1.14,1.25,1.14,1.24,-8.06,4.20,1395,24265,5.75,27288233,Electronic Technology,NASDAQ,fail,fail,no,prior close 1.24,below PM low 1.14,,no,n/a
+ALZN,"Alzamend Neuro, Inc.",0.8823,0.9661,0.8823,0.9591,-8.01,-0.89,854,49142,1.74,4628351,Health Technology,NASDAQ,fail,fail,no,prior close 0.9591,below PM low 0.8823,,no,n/a
+WCT,Wellchange Holdings Company Limited,2.90,3.15,2.90,3.15,-7.94,9.00,479,749805,0.06,8451921,Technology Services,NASDAQ,fail,fail,no,prior close 3.15,below PM low 2.90,,no,n/a
+SLXN,Silexion Therapeutics Corp,2.11,2.11,2.08,2.29,-7.86,11.71,332,95863,0.35,1487419,Health Technology,NASDAQ,fail,fail,no,prior close 2.29,below PM low 2.08,,no,n/a
+RKDA,"Arcadia Biosciences, Inc.",0.1722,0.1826,0.1722,0.1868,-7.82,2.98,3039,1176922,0.26,1132981,Process Industries,NASDAQ,fail,fail,no,prior close 0.1868,below PM low 0.1722,,no,n/a
+DSC,DSC Holdings Ltd.,1.77,2.30,1.75,1.92,-7.81,2.67,8463,22622,37.41,96139183,Technology Services,NASDAQ,fail,fail,no,prior close 1.92,below PM low 1.75,,no,n/a
+LXEO,"Lexeo Therapeutics, Inc.",3.20,3.47,3.20,3.47,-7.76,-1.42,3103,2767151,0.11,287276460,Health Technology,NASDAQ,fail,pass,no,prior close 3.47,below PM low 3.20,,no,n/a
+DSY,Big Tree Cloud Holdings Limited,2.88,2.88,2.88,3.12,-7.69,-3.70,230,5990,3.84,14825843,Miscellaneous,NASDAQ,fail,fail,no,prior close 3.12,below PM low 2.88,,no,n/a
+BRCC,BRC Inc.,6.75,7.90,6.75,7.29,-7.41,-1.88,350,169181,0.21,182985606,Consumer Non-Durables,NYSE,fail,pass,no,prior close 7.29,below PM low 6.75,,no,n/a
+BAER,"Bridger Aerospace Group Holdings, Inc.",0.2401,0.2507,0.2401,0.2590,-7.30,12.76,1500,1805646,0.08,15293976,Transportation,NASDAQ,fail,fail,no,prior close 0.2590,below PM low 0.2401,,no,n/a
+OBAI,"Our Bond, Inc.",0.3156,0.3342,0.3150,0.3393,-6.98,-0.12,17277,272038,6.35,648128,Technology Services,NASDAQ,fail,fail,no,prior close 0.3393,below PM low 0.3150,,no,n/a
+CLDI,"Calidi Biotherapeutics, Inc.",0.6077,0.6077,0.6077,0.6533,-6.98,3.53,300,50906,0.59,2253352,Health Technology,AMEX,fail,fail,no,prior close 0.6533,below PM low 0.6077,,no,n/a
+CWD,CaliberCos Inc.,0.2710,0.2910,0.2710,0.2910,-6.87,0.28,2490,111092,2.24,3210724,Finance,NASDAQ,fail,fail,no,prior close 0.2910,below PM low 0.2710,,no,n/a
+MPLT,"MapLight Therapeutics, Inc.",6.37,6.37,6.37,6.84,-6.87,16.13,103,384967,0.03,365805840,Health Technology,NASDAQ,fail,pass,no,prior close 6.84,below PM low 6.37,,no,n/a
+DOGZ,Dogness (International) Corporation,0.6200,0.6470,0.6200,0.6655,-6.84,-7.99,1745,5820527,0.03,11726547,Consumer Non-Durables,NASDAQ,fail,fail,no,prior close 0.6655,below PM low 0.6200,,no,n/a
+AHMA,Ambitions Enterprise Management Co. L.L.C,0.7238,0.7238,0.7238,0.7765,-6.79,15.90,863,152973,0.56,23081461,Commercial Services,NASDAQ,fail,fail,no,prior close 0.7765,below PM low 0.7238,,no,n/a
+ABOS,"Acumen Pharmaceuticals, Inc.",0.1819,0.1877,0.1804,0.1951,-6.77,4.56,4610,5679100,0.08,14111060,Health Technology,NASDAQ,fail,fail,no,prior close 0.1951,below PM low 0.1804,,no,n/a
+FEAM,"5E Advanced Materials, Inc.",2.08,2.08,2.08,2.23,-6.73,6.70,435,290416,0.15,110685766,Process Industries,NASDAQ,fail,pass,no,prior close 2.23,below PM low 2.08,,no,n/a
+DCOY,Decoy Therapeutics Inc.,0.5510,0.5510,0.5480,0.5900,-6.61,8.70,336,51388,0.65,1407316,Health Technology,NASDAQ,fail,fail,no,prior close 0.5900,below PM low 0.5480,,no,n/a
+SILO,"Silo Pharma, Inc.",2.12,2.12,2.12,2.27,-6.61,0.89,100,60537,0.17,4810173,Health Technology,NASDAQ,fail,fail,no,prior close 2.27,below PM low 2.12,,no,n/a
+LTBR,Lightbridge Corporation,3.11,3.34,3.11,3.33,-6.61,7.42,2633,764321,0.34,129085273,Process Industries,NASDAQ,fail,pass,no,prior close 3.33,below PM low 3.11,,no,n/a
+WORX,SCWorx Corp.,1.15,1.15,1.12,1.23,-6.50,7.89,768,291553,0.26,1706132,Technology Services,NASDAQ,fail,fail,no,prior close 1.23,below PM low 1.12,,no,n/a
+GRO,Brazil Potash Corp.,1.45,1.51,1.45,1.55,-6.45,0.65,5911,235688,2.51,96295669,Non-Energy Minerals,AMEX,fail,fail,no,prior close 1.55,below PM low 1.45,,no,n/a
+ROMA,Roma Green Finance Limited,4.27,5.59,3.88,4.56,-6.36,-1.72,11329,38724,29.26,271614451,Commercial Services,NASDAQ,pass,pass,no,prior close 4.56,below PM low 3.88,,no,n/a
+ALP,Alpha Compute Corp,2.36,2.60,2.36,2.52,-6.35,-3.08,300,21010,1.43,3905614,Technology Services,NASDAQ,fail,fail,no,prior close 2.52,below PM low 2.36,,no,n/a
+IMRN,Immuron Limited,1.02,1.08,1.02,1.09,-6.10,6.86,1070,18913,5.66,8523318,Health Technology,NASDAQ,fail,fail,no,prior close 1.09,below PM low 1.02,,no,n/a
+STEM,"Stem, Inc.",0.8601,0.8610,0.8480,0.9147,-5.97,8.89,5074,869927,0.58,8889804,Technology Services,NYSE,fail,fail,no,prior close 0.9147,below PM low 0.8480,,no,n/a
+GMEX,GMEX ROBOTICS CORPORATION,1.27,1.27,1.21,1.35,-5.93,-7.53,15305,527593,2.90,906659,Retail Trade,NASDAQ,fail,fail,no,prior close 1.35,below PM low 1.21,,no,n/a
+IMTE,Integrated Media Technology Limited,0.3350,0.3582,0.3350,0.3561,-5.93,5.04,1116,152758,0.73,1227275,Electronic Technology,NASDAQ,fail,fail,no,prior close 0.3561,below PM low 0.3350,,no,n/a
+GDC,GD Culture Group Limited,0.6801,0.7145,0.6600,0.7228,-5.91,10.67,11168,218678,5.11,3008655,Technology Services,NASDAQ,fail,fail,no,prior close 0.7228,below PM low 0.6600,,no,n/a
+CHGA,Change Agents Corporation,0.9702,1.10,0.9700,1.03,-5.81,-17.60,16071,3061665,0.52,1696807,Health Technology,NASDAQ,fail,fail,no,prior close 1.03,below PM low 0.9700,,no,n/a
+KSCP,"Knightscope, Inc.",0.4425,0.4770,0.4409,0.4697,-5.79,-4.20,8313,1033135,0.80,14985907,Producer Manufacturing,NASDAQ,fail,fail,no,prior close 0.4697,below PM low 0.4409,,no,n/a
+GUER,"Guerrilla RF, Inc.",8.48,8.48,8.48,9.00,-5.78,3.21,200,71446,0.28,163383912,Electronic Technology,NASDAQ,fail,pass,no,prior close 9.00,below PM low 8.48,,no,n/a
+CMPX,"Compass Therapeutics, Inc.",0.6903,0.7320,0.6903,0.7320,-5.70,11.21,4629,2287761,0.20,131824356,Health Technology,NASDAQ,fail,pass,no,prior close 0.7320,below PM low 0.6903,,no,n/a
+SYNX,Silynxcom Ltd.,0.7158,0.7818,0.7158,0.7590,-5.69,3.92,348,35934,0.97,5035510,Electronic Technology,AMEX,fail,fail,no,prior close 0.7590,below PM low 0.7158,,no,n/a
+FBLG,"FibroBiologics, Inc.",0.5002,0.5300,0.5002,0.5300,-5.62,-10.89,1705,57509,2.96,4764420,Health Technology,NASDAQ,fail,fail,no,prior close 0.5300,below PM low 0.5002,,no,n/a
+NUWE,"Nuwellis, Inc.",4.70,4.70,4.70,4.98,-5.62,-1.29,250,612178,0.04,2693742,Health Technology,NASDAQ,fail,fail,no,prior close 4.98,below PM low 4.70,,no,n/a
+AUGO,Aura Minerals Inc.,69.53,71.00,69.53,73.67,-5.62,4.93,369,819525,0.05,6177586140,Non-Energy Minerals,NASDAQ,fail,pass,no,prior close 73.67,below PM low 69.53,,no,n/a
+DGNX,Diginex Limited,1.01,1.12,1.00,1.07,-5.61,0.00,7370,229377,3.21,53756951,Technology Services,NASDAQ,fail,fail,no,prior close 1.07,below PM low 1.00,,no,n/a
+OXBR,Oxbridge Re Holdings Limited,0.5811,0.6155,0.5811,0.6155,-5.59,-11.31,2549,1337370,0.19,5033914,Finance,NASDAQ,fail,fail,no,prior close 0.6155,below PM low 0.5811,,no,n/a
+AXG,Solowin Holdings,0.6150,0.6160,0.5815,0.6509,-5.52,25.37,4445,372446,1.19,2090922,Finance,NASDAQ,fail,fail,no,prior close 0.6509,below PM low 0.5815,,no,n/a
+MEGL,Magic Empire Global Limited,0.1620,0.1620,0.1505,0.1713,-5.43,1.96,761,1159249,0.07,11604311,Finance,NASDAQ,fail,fail,no,prior close 0.1713,below PM low 0.1505,,no,n/a
+AUNA,Auna SA,3.50,3.55,3.50,3.70,-5.41,-0.54,3042,213394,1.43,273847976,Health Services,NYSE,fail,pass,no,prior close 3.70,below PM low 3.50,,no,n/a
+MNDR,Mobile-health Network Solutions,0.8001,0.8400,0.7503,0.8457,-5.39,0.68,2372,3344146,0.07,1010221,Health Services,NASDAQ,fail,fail,no,prior close 0.8457,below PM low 0.7503,,no,n/a
+WTF,Waton Financial Limited,0.8900,0.8900,0.8900,0.9403,-5.35,-2.06,193,34534,0.56,45357695,Finance,NASDAQ,fail,fail,no,prior close 0.9403,below PM low 0.8900,,no,n/a
+BBLG,Bone Biologics Corp,0.2532,0.2532,0.2532,0.2675,-5.35,-0.93,100,604364,0.02,906572,Health Technology,NASDAQ,fail,fail,no,prior close 0.2675,below PM low 0.2532,,no,n/a
+XTIA,"XTI Aerospace, Inc.",0.6530,0.7000,0.6530,0.6895,-5.29,6.50,4258,881690,0.48,31029130,Technology Services,NASDAQ,fail,fail,no,prior close 0.6895,below PM low 0.6530,,no,n/a
+RADX,Radiopharm Theranostics Limited,0.6490,0.7269,0.6490,0.6851,-5.27,14.18,492,219762,0.22,9327689,Health Services,NASDAQ,fail,fail,no,prior close 0.6851,below PM low 0.6490,,no,n/a
+CABO,"Cable One, Inc.",1.65,1.66,1.65,1.74,-5.17,1.16,7739,601865,1.29,9883965,Consumer Services,NYSE,fail,fail,no,prior close 1.74,below PM low 1.65,,no,n/a
+RXST,"RxSight, Inc.",6.93,7.12,6.93,7.30,-5.07,3.69,221,957099,0.02,306083329,Electronic Technology,NASDAQ,fail,pass,no,prior close 7.30,below PM low 6.93,,no,n/a
+PTIV,Pineapple Financial Inc.,0.2156,0.2157,0.2156,0.2271,-5.06,0.93,446,244830,0.18,5739089,Finance,AMEX,fail,fail,no,prior close 0.2271,below PM low 0.2156,,no,n/a
+SVRE,SaverOne 2014 Ltd.,0.8655,0.8655,0.8655,0.9115,-5.05,-1.82,100,7198691,0.00,724952,Technology Services,NASDAQ,fail,fail,no,prior close 0.9115,below PM low 0.8655,,no,n/a
+FRSX,Foresight Autonomous Holdings Ltd.,3.60,3.65,3.60,3.79,-5.01,1.07,520,225724,0.23,1479354,Producer Manufacturing,NASDAQ,fail,fail,no,prior close 3.79,below PM low 3.60,,no,n/a
+TPST,"Tempest Therapeutics, Inc.",0.2918,0.3069,0.2917,0.3069,-4.92,2.13,16372,13684524,0.12,6136574,Health Technology,NASDAQ,fail,fail,no,prior close 0.3069,below PM low 0.2917,,no,n/a
+CSAI,"Cloudastructure, Inc.",0.3609,0.4000,0.3609,0.3795,-4.90,-0.16,2871,837040,0.34,459092,Technology Services,NASDAQ,fail,fail,no,prior close 0.3795,below PM low 0.3609,,no,n/a
+ICCM,IceCure Medical Ltd.,0.9605,1.10,0.9605,1.01,-4.90,-11.40,4809,881818,0.55,5618897,Health Technology,NASDAQ,fail,fail,no,prior close 1.01,below PM low 0.9605,,no,n/a
+BIAF,"bioAffinity Technologies, Inc.",1.59,1.78,1.56,1.67,-4.89,-13.02,14182,2374150,0.60,3039410,Health Technology,NASDAQ,fail,fail,no,prior close 1.67,below PM low 1.56,,no,n/a
+SQFT,"Presidio Property Trust, Inc.",0.4319,0.4404,0.4319,0.4540,-4.87,0.24,1574,11593,13.58,1024397,Finance,NASDAQ,fail,fail,no,prior close 0.4540,below PM low 0.4319,,no,n/a
+NHTC,Natural Health Trends Corp.,0.5150,0.5930,0.5150,0.5410,-4.81,1.52,2712,62325,4.35,4594473,Consumer Non-Durables,NASDAQ,fail,fail,no,prior close 0.5410,below PM low 0.5150,,no,n/a
+KSS,Kohl's Corporation,23.05,23.05,23.05,24.20,-4.75,-0.45,250,4367797,0.01,2685354288,Retail Trade,NYSE,fail,pass,no,prior close 24.20,below PM low 23.05,,no,n/a
+TGE,The Generation Essentials Group,2.82,2.82,2.82,2.96,-4.73,2.51,227,121945,0.19,48759382,Finance,NYSE,fail,fail,no,prior close 2.96,below PM low 2.82,,no,n/a
+HIHO,Highway Holdings Limited,0.5705,0.5823,0.5705,0.5984,-4.66,4.85,2313,6251592,0.04,2768603,Producer Manufacturing,NASDAQ,fail,fail,no,prior close 0.5984,below PM low 0.5705,,no,n/a
+ENTG,"Entegris, Inc.",140.63,143.50,140.63,147.39,-4.59,0.05,325,3719870,0.01,22521192357,Producer Manufacturing,NASDAQ,fail,pass,no,prior close 147.39,below PM low 140.63,,no,n/a
+AZTR,Azitra Inc,0.6680,0.6680,0.6680,0.7000,-4.57,5.90,226,253894,0.09,4242305,Health Technology,AMEX,fail,fail,no,prior close 0.7000,below PM low 0.6680,,no,n/a
+UPLD,"Upland Software, Inc.",0.9100,0.9500,0.8900,0.9534,-4.55,-31.90,805,120515,0.67,2706414,Technology Services,NASDAQ,fail,fail,no,prior close 0.9534,below PM low 0.8900,,no,n/a
+EHGO,Eshallgo International Inc,2.58,2.65,2.45,2.70,-4.44,5.88,6139,2095258,0.29,3187390,Distribution Services,NASDAQ,fail,fail,no,prior close 2.70,below PM low 2.45,,no,n/a
+MGRX,"Mangoceuticals, Inc.",0.2800,0.2800,0.2800,0.2930,-4.44,-7.10,100,755117,0.01,6511755,Health Technology,NASDAQ,fail,fail,no,prior close 0.2930,below PM low 0.2800,,no,n/a
+CHRS,"Coherus Oncology, Inc.",0.3880,0.4200,0.3680,0.4060,-4.43,-1.00,14087,3327406,0.42,62742542,Health Technology,NASDAQ,fail,fail,no,prior close 0.4060,below PM low 0.3680,,no,n/a
+YAAS,Youxin Technology Ltd,1.73,1.79,1.67,1.81,-4.42,-60.65,3833,17920,21.39,18233093,Technology Services,NASDAQ,fail,fail,no,prior close 1.81,below PM low 1.67,,no,n/a
+MSCI,MSCI Inc.,633.30,649.92,633.30,662.56,-4.42,-0.40,608,553874,0.11,47373039825,Technology Services,NYSE,fail,pass,no,prior close 662.56,below PM low 633.30,,no,n/a
+VCIG,VCI Global Limited,1.95,1.98,1.95,2.04,-4.41,0.00,1761,422137,0.42,1092487,Commercial Services,NASDAQ,fail,fail,no,prior close 2.04,below PM low 1.95,,no,n/a
+GMHS,Gamehaus Holdings Inc.,0.6000,0.6000,0.5626,0.6275,-4.38,-0.40,1714,61627,2.78,53033358,Technology Services,NASDAQ,fail,fail,no,prior close 0.6275,below PM low 0.5626,,no,n/a
+GTBP,"GT Biopharma, Inc.",2.20,2.20,2.20,2.30,-4.35,0.88,106,103083,0.10,4915652,Health Technology,NASDAQ,fail,fail,no,prior close 2.30,below PM low 2.20,,no,n/a
+INKT,"MiNK Therapeutics, Inc.",13.00,13.00,13.00,13.59,-4.34,21.45,150,18297,0.82,69766237,Health Technology,NASDAQ,fail,fail,no,prior close 13.59,below PM low 13.00,,no,n/a
+NG,NovaGold Corp Voting,5.10,5.19,5.10,5.33,-4.32,2.70,4780,6207231,0.08,2741795357,Non-Energy Minerals,NYSE,fail,pass,no,prior close 5.33,below PM low 5.10,,no,n/a
+DPRO,Draganfly Inc.,2.44,2.52,2.44,2.55,-4.31,6.69,1340,860031,0.16,99814028,Consumer Durables,NASDAQ,fail,fail,no,prior close 2.55,below PM low 2.44,,no,n/a
+CHSN,Chanson International Holding,4.00,4.00,3.90,4.18,-4.31,10.88,632,608766,0.10,97072,Consumer Non-Durables,NASDAQ,fail,fail,no,prior close 4.18,below PM low 3.90,,no,n/a
+PCLA,PicoCELA Inc.,5.91,5.91,5.91,6.17,-4.29,2.07,168,1055134,0.02,59365247,Electronic Technology,NASDAQ,fail,fail,no,prior close 6.17,below PM low 5.91,,no,n/a
+POM,POMDOCTOR LIMITED,1.53,1.55,1.50,1.60,-4.23,-1.23,2534,3567063,0.07,57545819,Distribution Services,NASDAQ,fail,fail,no,prior close 1.60,below PM low 1.50,,no,n/a
+MOLN,Molecular Partners AG,2.73,2.73,2.73,2.85,-4.21,10.04,129,3908,3.30,107377649,Health Technology,NASDAQ,fail,pass,no,prior close 2.85,below PM low 2.73,,no,n/a
+IRIX,IRIDEX Corporation,0.4167,0.4167,0.4167,0.4350,-4.21,-1.20,871,66469,1.31,7746249,Health Technology,NASDAQ,fail,fail,no,prior close 0.4350,below PM low 0.4167,,no,n/a
+GRI,"GRI Bio, Inc.",1.01,1.01,1.01,1.05,-4.16,-3.52,100,36407,0.27,2303728,Health Technology,NASDAQ,fail,fail,no,prior close 1.05,below PM low 1.01,,no,n/a
+USDE,StablecoinX Inc.,4.68,4.74,4.59,4.88,-4.10,10.91,11664,1025008,1.14,133210972,Technology Services,NASDAQ,fail,pass,no,prior close 4.88,below PM low 4.59,,no,n/a
+WS,"Worthington Steel, Inc.",35.23,35.23,35.23,36.72,-4.06,-2.42,3000,302031,0.99,1880696952,Non-Energy Minerals,NYSE,fail,pass,no,prior close 36.72,below PM low 35.23,,no,n/a
+LHSW,Lianhe Sowell International Group Ltd,1.43,1.43,1.43,1.49,-4.03,-6.94,162,39475,0.41,4743017,Electronic Technology,NASDAQ,fail,fail,no,prior close 1.49,below PM low 1.43,,no,n/a
+SNSC,SunScout Holding Limited,0.3848,0.3848,0.3700,0.4009,-4.02,0.25,3236,180026,1.80,15274290,Industrial Services,AMEX,fail,fail,no,prior close 0.4009,below PM low 0.3700,,no,n/a
+NPWR,NET Power Inc.,0.7004,0.7004,0.7004,0.7296,-4.00,-0.73,1100,490060,0.22,164234456,Producer Manufacturing,NYSE,fail,pass,no,prior close 0.7296,below PM low 0.7004,,no,n/a
+QUCY,Quantum Cyber N.V.,0.9700,1.00,0.9600,1.01,-3.96,7.94,916,822378,0.11,88114154,Health Technology,NASDAQ,fail,fail,no,prior close 1.01,below PM low 0.9600,,no,n/a
+VNTG,Vantage Corp,0.5400,0.5620,0.5300,0.5620,-3.91,5.40,5292,113937,4.64,17412513,Transportation,AMEX,fail,fail,no,prior close 0.5620,below PM low 0.5300,,no,n/a
+CNTY,"Century Casinos, Inc.",0.5160,0.5364,0.5160,0.5370,-3.91,11.30,610,835803,0.07,15109940,Consumer Services,NASDAQ,fail,fail,no,prior close 0.5370,below PM low 0.5160,,no,n/a
+HIT,"Health In Tech, Inc.",0.2394,0.2394,0.2394,0.2491,-3.89,3.88,5000,294505,1.70,19849797,Technology Services,NASDAQ,fail,fail,no,prior close 0.2491,below PM low 0.2394,,no,n/a
+BAND,Bandwidth Inc.,38.01,38.01,38.01,39.55,-3.89,-2.30,182,756463,0.02,1280763864,Technology Services,NASDAQ,fail,pass,no,prior close 39.55,below PM low 38.01,,no,n/a
+RDGT,"Ridgetech, Inc.",0.8800,0.8800,0.8800,0.9156,-3.89,-2.07,119,94247,0.13,3323207,Distribution Services,NASDAQ,fail,fail,no,prior close 0.9156,below PM low 0.8800,,no,n/a
+JACK,Jack In The Box Inc.,11.85,11.85,11.81,12.33,-3.89,-0.96,1025,508432,0.20,236481148,Consumer Services,NASDAQ,fail,pass,no,prior close 12.33,below PM low 11.81,,no,n/a
+ONCO,"Onconetix, Inc.",1.75,1.82,1.73,1.82,-3.85,-4.21,5080,381276,1.33,1493512,Health Technology,NASDAQ,fail,fail,no,prior close 1.82,below PM low 1.73,,no,n/a
+SPRC,SciSparc Ltd.,0.7800,0.7983,0.7800,0.8112,-3.85,-10.86,3202,883129,0.36,94257,Health Technology,NASDAQ,fail,fail,no,prior close 0.8112,below PM low 0.7800,,no,n/a
+NAMM,Namib Minerals,0.6505,0.6701,0.6505,0.6764,-3.83,7.14,861,363897,0.24,38467244,Non-Energy Minerals,NASDAQ,fail,fail,no,prior close 0.6764,below PM low 0.6505,,no,n/a
+LIMN,"Liminatus Pharma, Inc.",3.80,3.82,3.80,3.95,-3.80,21.17,200,31296,0.64,5305834,Health Technology,NASDAQ,fail,fail,no,prior close 3.95,below PM low 3.80,,no,n/a
+AIRE,reAlpha Tech Corp.,0.2276,0.2296,0.2213,0.2365,-3.77,-26.12,9246,419806,2.20,1758146,Technology Services,NASDAQ,fail,fail,no,prior close 0.2365,below PM low 0.2213,,no,n/a
+ZYBT,Zhengye Biotechnology Holding Limited,1.54,1.54,1.54,1.60,-3.76,-0.61,170,23741,0.72,75830943,Health Technology,NASDAQ,fail,fail,no,prior close 1.60,below PM low 1.54,,no,n/a
+FWDI,"Forward Industries, Inc.",2.97,2.99,2.93,3.09,-3.74,9.57,6859,1955597,0.35,235730580,Finance,NASDAQ,fail,pass,no,prior close 3.09,below PM low 2.93,,no,n/a
+COHU,"Cohu, Inc.",40.00,40.00,40.00,41.55,-3.73,-0.69,234,1209440,0.02,1967329000,Electronic Technology,NASDAQ,fail,pass,no,prior close 41.55,below PM low 40.00,,no,n/a
+TRON,Tron Inc.,1.43,1.43,1.43,1.48,-3.72,5.71,100,838910,0.01,702159469,Consumer Durables,NASDAQ,fail,pass,no,prior close 1.48,below PM low 1.43,,no,n/a
+BGLC,BioNexus Gene Lab Corp,0.5800,0.7000,0.5800,0.6022,-3.69,-12.89,4874,2099358,0.23,2103750,Distribution Services,NASDAQ,fail,fail,no,prior close 0.6022,below PM low 0.5800,,no,n/a
+TNMG,TNL Mediagene,1.57,1.57,1.57,1.63,-3.68,-14.27,100,2102876,0.00,1239733,Technology Services,NASDAQ,fail,fail,no,prior close 1.63,below PM low 1.57,,no,n/a
+AETR,Aetherion Technologies Inc.,1.31,1.31,1.31,1.36,-3.68,-7.48,100,45262,0.22,25834200,Producer Manufacturing,NASDAQ,fail,fail,no,prior close 1.36,below PM low 1.31,,no,n/a
+ZYMX,JBDI Holdings Limited,2.39,2.39,2.39,2.48,-3.63,-2.36,300,71782,0.42,23596068,Distribution Services,NASDAQ,fail,fail,no,prior close 2.48,below PM low 2.39,,no,n/a
+BENF,Beneficient,0.5200,0.5798,0.5200,0.5394,-3.60,-1.13,6592,14068191,0.05,10343888,Finance,NASDAQ,fail,fail,no,prior close 0.5394,below PM low 0.5200,,no,n/a
+YHC,LQR House Inc.,1.63,1.63,1.63,1.69,-3.58,-8.62,2369,28363,8.35,2204392,Commercial Services,NASDAQ,fail,fail,no,prior close 1.69,below PM low 1.63,,no,n/a
+SPHL,Springview Holdings Ltd,2.70,2.70,2.70,2.80,-3.57,0.72,603,28088,2.15,34332319,Consumer Durables,NASDAQ,fail,fail,no,prior close 2.80,below PM low 2.70,,no,n/a
+ALGS,"Aligos Therapeutics, Inc.",1.81,1.81,1.81,1.88,-3.55,6.82,115,1317140,0.01,13251137,Health Technology,NASDAQ,fail,fail,no,prior close 1.88,below PM low 1.81,,no,n/a
+CRMN,Skyline Builders Group Holding Limited,0.8092,0.8390,0.7565,0.8390,-3.55,27.12,3540,2525493,0.14,15053417,Industrial Services,NASDAQ,fail,fail,no,prior close 0.8390,below PM low 0.7565,,no,n/a
+ARTW,"Art's-Way Manufacturing Co., Inc.",2.46,2.46,2.46,2.55,-3.53,-0.39,100,5131,1.95,13276284,Producer Manufacturing,NASDAQ,fail,fail,no,prior close 2.55,below PM low 2.46,,no,n/a
+OCG,Oriental Culture Holding LTD,1.40,1.45,1.40,1.45,-3.45,3.57,236,27437,0.86,2810552,Retail Trade,NASDAQ,fail,fail,no,prior close 1.45,below PM low 1.40,,no,n/a
+GMTL,Guardian Metal Resources PLC,4.22,4.37,4.18,4.37,-3.43,1.63,1448,284438,0.51,178644155,Non-Energy Minerals,AMEX,fail,pass,no,prior close 4.37,below PM low 4.18,,no,n/a
+TELO,"Telomir Pharmaceuticals, Inc.",0.2510,0.2510,0.2510,0.2599,-3.42,4.71,301,242160,0.12,19148316,Health Technology,NASDAQ,fail,fail,no,prior close 0.2599,below PM low 0.2510,,no,n/a
+VUZI,Vuzix Corporation,1.13,1.18,1.11,1.17,-3.42,-4.10,7697,1447806,0.53,99633540,Electronic Technology,NASDAQ,fail,fail,no,prior close 1.17,below PM low 1.11,,no,n/a
+IPW,iPower Inc.,1.14,1.14,1.14,1.18,-3.39,-1.67,200,191379,0.10,946743,Retail Trade,NASDAQ,fail,fail,no,prior close 1.18,below PM low 1.14,,no,n/a
+ODYS,Odysight.ai Inc.,1.72,1.72,1.72,1.78,-3.37,-0.56,285,38607,0.74,36035038,Electronic Technology,NASDAQ,fail,fail,no,prior close 1.78,below PM low 1.72,,no,n/a
+NKLR,Terra Innovatum Global N.V.,1.15,1.19,1.15,1.19,-3.36,0.00,1306,432527,0.30,131565268,Producer Manufacturing,NASDAQ,fail,pass,no,prior close 1.19,below PM low 1.15,,no,n/a
+SMWB,Similarweb Ltd.,8.08,8.08,8.08,8.36,-3.35,-1.30,369,572628,0.06,732340486,Technology Services,NYSE,fail,pass,no,prior close 8.36,below PM low 8.08,,no,n/a
+LABT,Lakewood-Amedex Biotherapeutics Inc.,3.17,3.43,3.15,3.28,-3.34,5.47,3738,1806119,0.21,1679360,Health Technology,NASDAQ,fail,fail,no,prior close 3.28,below PM low 3.15,,no,n/a
+HXHX,Haoxin Holdings Limited,1.74,1.76,1.72,1.80,-3.33,-10.89,1200,253894,0.47,1562000,Transportation,NASDAQ,fail,fail,no,prior close 1.80,below PM low 1.72,,no,n/a
+EXYN,"Exyn Technologies, Inc.",0.7503,0.7503,0.7503,0.7761,-3.32,-4.50,100,126059,0.08,6173066,Technology Services,NASDAQ,fail,fail,no,prior close 0.7761,below PM low 0.7503,,no,n/a
+HYMC,Hycroft Mining Holding Corporation,18.09,18.35,17.50,18.71,-3.29,4.82,9241,2652773,0.35,1743464240,Non-Energy Minerals,NASDAQ,fail,pass,no,prior close 18.71,below PM low 17.50,,no,n/a
+AARD,"Aardvark Therapeutics, Inc.",0.9530,0.9530,0.9530,0.9854,-3.29,1.05,196,358723,0.05,21571659,Health Technology,NASDAQ,fail,fail,no,prior close 0.9854,below PM low 0.9530,,no,n/a
+PHAR,Pharming Group N.V.,11.21,11.21,11.21,11.59,-3.28,-1.36,200,26448,0.76,816249446,Health Technology,NASDAQ,fail,pass,no,prior close 11.59,below PM low 11.21,,no,n/a
+BHFAP,"Brighthouse Financial, Inc. - Depositary Shares 6.6% Non-Cumulative Preferred Stock, Series A",12.80,12.80,12.80,12.82,-3.25,-3.12,200,64987,0.31,1408187540,Finance,NASDAQ,fail,pass,no,prior close 12.82,below PM low 12.80,,no,n/a
+QMLS,"QumulusAI, Inc.",1.79,1.80,1.79,1.85,-3.24,1.65,2405,252971,0.95,64466577,Technology Services,NASDAQ,fail,fail,no,prior close 1.85,below PM low 1.79,,no,n/a
+WHLRD,"Wheeler Real Estate Investment Trust, Inc. - Series D Cumulative Preferred Stock",34.30,34.38,33.24,35.45,-3.24,-1.50,1312,1179,111.23,34342318,Finance,NASDAQ,fail,fail,no,prior close 35.45,below PM low 33.24,,no,n/a
+AEHL,Antelope Enterprise Holdings Limited,9.41,9.47,9.41,9.72,-3.19,9.46,584,1604487,0.04,184824416,Producer Manufacturing,NASDAQ,fail,pass,no,prior close 9.72,below PM low 9.41,,no,n/a
+ITRG,Integra Resources Corp.,1.64,1.67,1.61,1.69,-3.17,8.33,13449,2331985,0.58,343288719,Non-Energy Minerals,AMEX,pass,pass,no,prior close 1.69,below PM low 1.61,,no,n/a
+CHRN,ChronoScale Holdings Corporation,8.93,8.93,8.93,9.22,-3.15,-18.04,100,246696,0.04,1342777307,Technology Services,NASDAQ,fail,pass,no,prior close 9.22,below PM low 8.93,,no,n/a
+MTEN,Mingteng International Corporation Inc.,0.9395,0.9833,0.9205,0.9699,-3.13,-2.66,6591,222539,2.96,1483921,Producer Manufacturing,NASDAQ,fail,fail,no,prior close 0.9699,below PM low 0.9205,,no,n/a
+AIBZ,Bitzero Holdings Inc.,2.21,2.21,2.21,2.28,-3.07,10.14,5000,643477,0.78,130950908,Technology Services,NASDAQ,fail,pass,no,prior close 2.28,below PM low 2.21,,no,n/a
+GAU,Galiano Gold Inc.,2.21,2.23,2.21,2.28,-3.07,8.06,3398,2227012,0.15,597484130,Non-Energy Minerals,AMEX,fail,pass,no,prior close 2.28,below PM low 2.21,,no,n/a
+YYAI,AiRWA Inc.,0.6705,0.6917,0.6705,0.6917,-3.06,-3.39,744,189799,0.39,3169312,Process Industries,NASDAQ,fail,fail,no,prior close 0.6917,below PM low 0.6705,,no,n/a
+SSM,Sono Group N.V.,0.6700,0.7400,0.6700,0.6910,-3.04,6.65,1138,110131,1.03,2857397,Consumer Durables,NASDAQ,fail,fail,no,prior close 0.6910,below PM low 0.6700,,no,n/a
+RACC,Research Alliance Corporation III,9.26,9.62,9.13,9.55,-3.04,2.47,987,134369,0.73,86890955,Finance,NASDAQ,fail,fail,no,prior close 9.55,below PM low 9.13,,no,n/a
+AMBR,Amber International Holding Limited,0.7701,0.7943,0.7701,0.7941,-3.02,0.09,1428,1612934,0.09,73879306,Finance,NASDAQ,fail,fail,no,prior close 0.7941,below PM low 0.7701,,no,n/a
+WT,"WisdomTree, Inc.",20.25,20.25,20.25,20.88,-3.02,1.16,160,2573018,0.01,3150456255,Finance,NYSE,fail,pass,no,prior close 20.88,below PM low 20.25,,no,n/a
+ALB/PA,Albemarle Corporation Depositary Shares each representing a 1/20th of 7.25% Series A Mandatory Convertible Preferred Stock,36.00,36.00,36.00,37.12,-3.02,2.20,175,256426,0.07,9657925655,Process Industries,NYSE,fail,pass,no,prior close 37.12,below PM low 36.00,,no,n/a
+BMEA,"Biomea Fusion, Inc.",0.5286,0.5286,0.5286,0.5450,-3.01,2.99,992,915882,0.11,39609554,Health Technology,NASDAQ,fail,fail,no,prior close 0.5450,below PM low 0.5286,,no,n/a
+SAEN,Genenta Science S.p.A.,0.4287,0.4287,0.4287,0.4420,-3.01,2.70,177,128085,0.14,21311851,Electronic Technology,NASDAQ,fail,fail,no,prior close 0.4420,below PM low 0.4287,,no,n/a
+TURB,"Turbo Energy, S.A.",0.7290,0.7290,0.7290,0.7516,-3.01,-5.93,367,78268,0.47,9451687,Technology Services,NASDAQ,fail,fail,no,prior close 0.7516,below PM low 0.7290,,no,n/a
+BMY,Bristol-Myers Squibb Company,62.12,62.12,62.10,62.35,-0.36,0.43,350,11092617,0.00,127448747473,Health Technology,NYSE,fail,pass,no,prior close 62.35,below PM low 62.10,,no,n/a
+COST,Costco Wholesale Corporation,1078.00,1082.47,1076.65,1081.25,-0.30,-0.42,1353,2521302,0.05,479133591842,Retail Trade,NASDAQ,fail,pass,no,prior close 1081.25,below PM low 1076.65,,no,n/a
+DAL,"Delta Air Lines, Inc.",81.15,81.85,81.15,82.14,-1.21,3.40,3291,5441351,0.06,54040920316,Transportation,NYSE,fail,pass,no,prior close 82.14,below PM low 81.15,,no,n/a
+ENPH,"Enphase Energy, Inc.",20.40,20.62,20.26,20.68,-1.35,-0.10,11025,7005907,0.16,2736259460,Producer Manufacturing,NASDAQ,pass,pass,no,prior close 20.68,below PM low 20.26,,no,n/a
+GLD,SPDR Gold Shares,347.03,347.15,344.24,352.71,-1.61,2.35,238534,10754379,2.22,,Miscellaneous,AMEX,pass,fail,no,prior close 352.71,below PM low 344.24,,no,n/a
+IWM,iShares Russell 2000 ETF,271.04,271.22,269.81,272.44,-0.51,0.72,104004,25601602,0.41,,Miscellaneous,AMEX,pass,fail,no,prior close 272.44,below PM low 269.81,,no,n/a
+MUU,Direxion Daily MU Bull 2X ETF,12.78,13.02,12.26,13.14,-6.31,-3.66,2250901,39774306,5.66,,Miscellaneous,NASDAQ,pass,fail,no,prior close 13.14,below PM low 12.26,,no,n/a
+TLT,iShares 20+ Year Treasury Bond ETF,81.22,81.40,81.04,81.07,0.19,0.86,193429,37363431,0.52,,Miscellaneous,NASDAQ,pass,fail,no,prior close 81.07,back to/below prior close 81.07,,no,n/a
