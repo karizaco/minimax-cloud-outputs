@@ -1,0 +1,16 @@
+{
+  "cron_date": "2026-12-10",
+  "data_as_of": "2026-12-09",
+  "regime": {
+    "size_cut_pct": 50,
+    "uncertainty": true,
+    "late_cycle": false
+  },
+  "counts": {
+    "candidates": 743,
+    "focus": 12,
+    "tier_a": 6,
+    "short_candidates": 5,
+    "long_reversal_candidates": 3
+  }
+}
