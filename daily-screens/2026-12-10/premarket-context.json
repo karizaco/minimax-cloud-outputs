@@ -1,0 +1,106 @@
+{
+  "catalysts": {
+    "VNDA": {
+      "confirmed": true,
+      "source": "Bausch Health press release (PR Newswire), 10 Dec 2026 08:00 ET",
+      "note": "Bausch Health made public a non-binding, hostile all-cash proposal to acquire Vanda at $7.00/share - a 66% premium to the $4.21 close of 30 Nov. The board has not accepted; Bausch declined to comment and Vanda did not respond, so no deal is assured."
+    },
+    "AGXI": {
+      "confirmed": true,
+      "source": "Ace Green Holdings PR (9 Dec) / Benzinga / Longbridge, 10 Dec",
+      "note": "Post-SPAC share-structure event, not a fundamental re-rating: Ace Green Recycling closed its merger with Athena Technology Acquisition Corp II on 1 Dec and began trading as AGXI on 2 Dec (+480% Monday, -16% overnight, then a fresh pre-market spike); a Water Tower Research fireside chat ran today."
+    },
+    "MEI": {
+      "confirmed": true,
+      "source": "Methode Electronics FQ2 FY2027 release (GlobeNewswire), 9 Dec 2026",
+      "note": "FQ2 net sales $267.0M (+8.1% y/y) beat the ~$255.7M consensus, but adjusted loss per share was $0.33 vs a $0.20 loss expected and adjusted EBITDA fell 55.7% to $7.8M; FY2027 adjusted EBITDA guidance cut to $67-72M from $72-82M.",
+      "guidance_prior": 77,
+      "guidance_new": 69.5,
+      "guidance_metric": "FY2027 adjusted EBITDA guidance midpoint ($M)"
+    },
+    "MATW": {
+      "confirmed": true,
+      "source": "Dow Jones Newswires via MarketWatch, 10 Dec 2026 09:12 ET",
+      "note": "Matthews signed an intellectual-property transfer, licence and settlement agreement with Tesla ending the dry-battery-electrode fight; Matthews receives full payment for equipment already delivered plus other amounts and the DBE litigation claims are dismissed."
+    },
+    "BIRK": {
+      "confirmed": true,
+      "source": "Birkenstock FY2026 results, Form 6-K (PR Newswire), 10 Dec 2026",
+      "note": "FY2026 revenue EUR 2,350M (+12% reported, +15% cc) and adjusted EBITDA EUR 728M ahead of guidance, but FY2027 revenue is guided to EUR 2.53-2.56B vs the LSEG consensus of EUR 2.68B, with FY2027 adjusted EPS guided to EUR 2.15-2.30 vs EUR 2.46 expected, on slower US demand and heavier promotions."
+    },
+    "CIEN": {
+      "confirmed": true,
+      "source": "Ciena FQ4 FY2026 results, SEC EX-99.1, 10 Dec 2026",
+      "note": "FQ4 revenue $1.80B (+33% y/y) beat the $1.76B consensus and FY2027 revenue guidance was raised to $8.60B +/- $200M with a new $5.0B buyback, but adjusted EPS was $1.89 vs the $2.08 consensus - the EPS miss, not the revenue, drove the gap."
+    },
+    "ADBE": {
+      "confirmed": true,
+      "source": "Adobe Q4 FY2026 results (Business Wire), 9 Dec 2026 18:05 ET",
+      "note": "Q4 beat (adjusted EPS $6.38 vs $6.33 est; revenue $6.87B vs $6.83B est) but FY2027 revenue is guided to $27.90-28.10B vs the $29.05B consensus, with ARR growth slowing to about 3% and Creativity revenue roughly flat; first report under new CEO Anil Chakravarthy."
+    },
+    "OXM": {
+      "confirmed": true,
+      "source": "Oxford Industries Q3 FY2026 results (Benzinga), 10 Dec 2026 08:02 ET",
+      "note": "Mixed third-quarter results and FY2026 guidance cut below estimates."
+    },
+    "COTY": {
+      "confirmed": true,
+      "source": "Goldman Sachs action reported by Investing.com, 10 Dec 2026 06:34 ET",
+      "note": "Goldman Sachs downgraded Coty to Sell from Neutral and cut its price target to $2.80, citing structural challenges including the expected loss of the Gucci fragrance licence by June 2027."
+    },
+    "ACIU": {
+      "confirmed": true,
+      "source": "AC Immune press release, 10 Dec 2026",
+      "note": "Exclusive global licensing agreement with Kiniksa Pharmaceuticals for the NLRP3 inhibitor portfolio."
+    },
+    "FRHC": {
+      "confirmed": true,
+      "source": "Pomerantz and Kahn Swick & Foti investor-alert releases (PR Newswire), 10 Dec 2026 09:00 ET; S&P Global Ratings affirmation, 10 Dec",
+      "note": "The SEC fraud charges filed 4 Dec and the resulting shareholder investigations kept the name in the headlines into this morning; S&P affirmed the B- long-term rating today. The pre-market print itself was one share - the gap is a quote, not a market."
+    },
+    "LAES": {
+      "confirmed": true,
+      "source": "SEALSQ press coverage, 10 Dec 2026",
+      "note": "SEALSQ continued its post-1-December run on its secure-element and crypto-infrastructure story; the move came with no fresh company-specific release located in this run."
+    },
+    "APP": {
+      "confirmed": true,
+      "source": "Culper Research short report (8 Dec) and Stifel initiation (7 Dec), per Benzinga / Investing.com",
+      "note": "No fresh 10 Dec catalyst: the name still carries the Culper short report alleging 14,062 AXON-pixel storefronts are shells or scams, and a Stifel Buy initiation on 7 Dec. The pre-market tape barely moved."
+    }
+  },
+  "notes": [
+    "LATE RUN: this fire was scheduled for 08:34 ET but the tape was pulled at 10:0x ET, after the 09:30 ET pre-market close - so the published gaps are the FINAL pre-market prints, not an 08:34 snapshot.",
+    "The market opened risk-off: SPY -0.94%, QQQ -1.08% and SMH -2.00% pre-market after Nscale paused a major data-centre build for Anthropic, which weighed on AI-infrastructure names.",
+    "A cluster of crypto-linked names fell together on a fresh crypto slide (BTDR -5.66%, SARO -5.30%, NG -5.25%, HIVE -4.26%) alongside MSTR and COIN; the engine's crypto proxy was unavailable this run, so those ladder rows were classified from the index/sector proxies alone and read IDIOSYNCRATIC.",
+    "The Focus book is a momentum screen built on the 2026-12-09 session, so it structurally cannot contain today's gappers - every one of the day's real movers is in the market ladder, and the Focus book held none of them.",
+    "Catalysts were sourced from issuer releases and the wire via web_search; no preopen-feed/ directory was used this run."
+  ],
+  "source_health": [
+    {
+      "source": "web_search (issuer releases, wire)",
+      "status": "ok",
+      "role": "confirmed catalysts for the market ladder and the Focus names"
+    },
+    {
+      "source": "Nasdaq extended-trading tape (pull)",
+      "status": "ok",
+      "role": "pre-market prints, volumes and lag"
+    },
+    {
+      "source": "TradingView america scanner",
+      "status": "ok",
+      "role": "market ladder, proxies, independent close cross-check"
+    },
+    {
+      "source": "Cboe delayed-quote CDN",
+      "status": "degraded",
+      "role": "endpoint reachable but returned no per-symbol close for the focus names, so the independent price cross-check carries no values this run"
+    },
+    {
+      "source": "bridge market-recap",
+      "status": "degraded",
+      "role": "bridge reachable but it published no crypto proxy this run, so crypto-linked ladder rows were classified from the index/sector proxies alone"
+    }
+  ]
+}
