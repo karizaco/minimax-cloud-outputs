@@ -1,0 +1,140 @@
+{
+  "us": [
+    {
+      "name": "BIRK",
+      "tag": "PRE_GAP",
+      "company": "Birkenstock Holding plc",
+      "market": "us",
+      "last_earnings": "2026-12-10",
+      "event_freshness": 0,
+      "premarket_pct": -14.369230769230775
+    },
+    {
+      "name": "CIEN",
+      "tag": "PRE_GAP",
+      "company": "Ciena Corporation",
+      "market": "us",
+      "last_earnings": "2026-12-10",
+      "event_freshness": 0,
+      "premarket_pct": -6.995269631031226
+    },
+    {
+      "name": "MEI",
+      "tag": "PRE_GAP",
+      "company": "Methode Electronics, Inc.",
+      "market": "us",
+      "last_earnings": "2026-12-09",
+      "event_freshness": 1,
+      "premarket_pct": -29.891838741396263
+    },
+    {
+      "name": "OXM",
+      "tag": "PRE_GAP",
+      "company": "Oxford Industries, Inc.",
+      "market": "us",
+      "last_earnings": "2026-12-09",
+      "event_freshness": 1,
+      "premarket_pct": -18.12327506899723
+    },
+    {
+      "name": "ADBE",
+      "tag": "PRE_GAP",
+      "company": "Adobe Inc.",
+      "market": "us",
+      "last_earnings": "2026-12-09",
+      "event_freshness": 1,
+      "premarket_pct": -5.78567996155694
+    },
+    {
+      "name": "AVGO",
+      "tag": "PRE_GAP",
+      "company": "Broadcom Inc.",
+      "market": "us",
+      "last_earnings": "2026-12-09",
+      "event_freshness": 1,
+      "premarket_pct": 2.169295445206562
+    }
+  ],
+  "eu": [
+    {
+      "name": "FRAS",
+      "company": "Frasers Group PLC",
+      "market": "uk",
+      "chg": 6.74
+    },
+    {
+      "name": "XVIVO",
+      "company": "Xvivo Perfusion AB",
+      "market": "sweden",
+      "chg": -5.73
+    },
+    {
+      "name": "ATS",
+      "company": "AT & S Austria Technologie & Systemtechnik Aktiengesellschaft",
+      "market": "austria",
+      "chg": 4.32
+    },
+    {
+      "name": "SF",
+      "company": "Stillfront Group AB",
+      "market": "sweden",
+      "chg": 10.42
+    },
+    {
+      "name": "NOBI",
+      "company": "Nobia AB",
+      "market": "sweden",
+      "chg": 4.09
+    }
+  ],
+  "au": [
+    {
+      "name": "LLC",
+      "company": "Lendlease Group",
+      "market": "australia",
+      "chg": 8.86
+    },
+    {
+      "name": "SRL",
+      "company": "Sunrise Energy Metals Limited",
+      "market": "australia",
+      "chg": 12.94
+    }
+  ],
+  "apac": [
+    {
+      "name": "HPL",
+      "market": "india",
+      "company": "HPL Electric & Power Limited",
+      "chg": 20.0
+    },
+    {
+      "name": "BE8",
+      "market": "thailand",
+      "company": "Beryl 8 Plus Public Company Limited",
+      "chg": 12.02
+    },
+    {
+      "name": "RBF",
+      "market": "thailand",
+      "company": "R&B Food Supply Public Company Limited",
+      "chg": 8.33
+    }
+  ],
+  "budget": {
+    "US": 6,
+    "EU": 5,
+    "AU": 2,
+    "APAC": 3
+  },
+  "budget_total": 16,
+  "budget_cap": 16,
+  "budget_rule": "the US slice covers the rows whose earnings event can still explain today's move (fresh = the report is dated on the scan date), the EU/AU/APAC floors are never squeezed, and the leftover goes to the region with the most unexplained rows",
+  "earnings_calendar_rows": 156,
+  "asx_announcement_rows": 1,
+  "asx_fresh": [
+    "VGL"
+  ],
+  "earnings_field_stale_rows": 1,
+  "catalyst_file": "/workspace/catalog/catalysts/2026-12-10.md"
+}
