@@ -158,7 +158,7 @@ Real prints on thin books: the Gate-A-passing, Gate-B-failing names, published i
 
 The names the gates and the table cap left out, on this pull's print (**14:05:50**) instead of the 08:30 one, ranked by `|gap|` and direction-agnostic. `gate-fail` failed the liquidity or the quality gate, `unranked` cleared both gates but did not make the headline tables. This is a watchlist, not a second set of setups - no name here is promoted into the top-of-book. The `flat-print` cohort (a gap inside 3%) is absent by construction: those names are outside the band and therefore not in this file's CSV. **30 of 547** candidates are shown, and the cohorts are mixed on purpose - the gate-failing cohort alone is 453 names deep and would read as noise.
 
-| Ticker | Cohort | Prior close | Pre-market last | Gap % | PM range | Key level | Key level | Invalidation |
+| Ticker | Cohort | Prior close | Pre-market last | Gap % | PM range | Key level | Invalidation |
 |---|---|---|---|---|---|---|---|
 | GNLN | gate-fail | 0.48 | 1.35 | +178.35% | 0.47-1.7447 | prior close 0.48 | back to/below prior close 0.48 |
 | FBLG | gate-fail | 0.31 | 0.1281 | -58.92% | 0.1238-0.5 | prior close 0.31 | below PM low 0.1238 |
