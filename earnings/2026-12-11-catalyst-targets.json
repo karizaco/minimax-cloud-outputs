@@ -1,0 +1,135 @@
+{
+  "us": [
+    {
+      "name": "SFIX",
+      "tag": "PRE_GAP",
+      "company": "Stitch Fix, Inc.",
+      "market": "us",
+      "last_earnings": "2026-12-10",
+      "event_freshness": 1,
+      "premarket_pct": 17.11711711711711
+    },
+    {
+      "name": "PL",
+      "tag": "PRE_GAP",
+      "company": "Planet Labs PBC",
+      "market": "us",
+      "last_earnings": "2026-12-10",
+      "event_freshness": 1,
+      "premarket_pct": -14.239482200647249
+    },
+    {
+      "name": "RH",
+      "tag": "PRE_GAP",
+      "company": "RH",
+      "market": "us",
+      "last_earnings": "2026-12-10",
+      "event_freshness": 1,
+      "premarket_pct": -10.342418057389855
+    },
+    {
+      "name": "MITK",
+      "tag": "PRE_GAP",
+      "company": "Mitek Systems, Inc.",
+      "market": "us",
+      "last_earnings": "2026-12-10",
+      "event_freshness": 1,
+      "premarket_pct": 8.253012048192755
+    },
+    {
+      "name": "UEC",
+      "tag": "PRE_GAP",
+      "company": "Uranium Energy Corp.",
+      "market": "us",
+      "last_earnings": "2026-12-10",
+      "event_freshness": 1,
+      "premarket_pct": 2.1782178217821846
+    }
+  ],
+  "eu": [
+    {
+      "name": "FLERIE",
+      "company": "Flerie AB",
+      "market": "sweden",
+      "chg": 4.07
+    },
+    {
+      "name": "RYA",
+      "company": "Ryanair Holdings PLC",
+      "market": "ireland",
+      "chg": 4.83
+    },
+    {
+      "name": "VOLCAR_B",
+      "company": "Volvo Car AB Class B",
+      "market": "sweden",
+      "chg": -8.76
+    },
+    {
+      "name": "DNO",
+      "company": "DNO ASA Class A",
+      "market": "norway",
+      "chg": -5.01
+    },
+    {
+      "name": "OMV",
+      "company": "OMV Aktiengesellschaft",
+      "market": "austria",
+      "chg": -4.01
+    },
+    {
+      "name": "VAR",
+      "company": "Var Energi ASA",
+      "market": "norway",
+      "chg": -4.69
+    }
+  ],
+  "au": [
+    {
+      "name": "CIA",
+      "company": "Champion Iron Ltd.",
+      "market": "australia",
+      "chg": -10.3
+    },
+    {
+      "name": "INA",
+      "company": "Ingenia Communities Group",
+      "market": "australia",
+      "chg": -25.34
+    }
+  ],
+  "apac": [
+    {
+      "name": "PATANJALI",
+      "market": "india",
+      "company": "Patanjali Foods Limited",
+      "chg": -15.47
+    },
+    {
+      "name": "PIIND",
+      "market": "india",
+      "company": "PI Industries Limited",
+      "chg": -15.27
+    },
+    {
+      "name": "TOP",
+      "market": "thailand",
+      "company": "Thai Oil Public Co. Ltd.",
+      "chg": -9.52
+    }
+  ],
+  "budget": {
+    "US": 5,
+    "EU": 6,
+    "AU": 2,
+    "APAC": 3
+  },
+  "budget_total": 16,
+  "budget_cap": 16,
+  "budget_rule": "the US slice covers the rows whose earnings event can still explain today's move (fresh = the report is dated on the scan date), the EU/AU/APAC floors are never squeezed, and the leftover goes to the region with the most unexplained rows",
+  "earnings_calendar_rows": 114,
+  "asx_announcement_rows": 0,
+  "asx_fresh": [],
+  "earnings_field_stale_rows": 0,
+  "catalyst_file": "/workspace/catalog/catalysts/2026-12-11.md"
+}
