@@ -1,5 +1,7 @@
 # Earnings reaction scanner — 2026-12-11 (EU settlement pass)
 
+**DEGRADED 1 · EU/UK earnings-reaction settlement, 30 rows · US gap path is mid-session, not a settled close**
+
 - Cron: `15 12 * * 1-5` America/New_York (weekdays, 12:15 ET)
 - Fire time (ET): 2026-12-11 12:17:45 Fri
 - Run type: `settlement_pass` — the EU/UK session has closed, so the same rows as
