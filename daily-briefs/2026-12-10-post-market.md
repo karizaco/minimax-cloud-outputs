@@ -9,7 +9,7 @@ scheduled_at_ms: 1796959800472
 status: degraded
 source: bridge market-recap (quotes, price_history, market_snapshot); TradingView scanner (after-hours, breadth, watchlist); cron #20 us-eod/2026-12-10.csv (universe); CBOE daily statistics; CBOE VIX/VXN dated history; web_search/web_fetch (catalysts, calendars)
 primary_source: bridge market-recap get_quotes / price_history (Yahoo-sourced, not rate-limited)
-universe: cron #20 us-eod/2026-12-10.csv, 4,858 rows, 4,293 after share-class de-duplication
+universe: cron #20 us-eod/2026-12-10.csv, 4,858 rows (4,737 priced; 4,293 de-duplicated for cap-weighting)
 degraded_sources: 2
 ---
 
@@ -19,7 +19,7 @@ degraded_sources: 2
 
 ## TL;DR
 
-The index was green on nothing: the S&P 500 closed 7046.57, **-2.91%**, on a 3.13% high-to-low range, and the median name fell further than the median stock. Participation was one-sided — **688 advancers** against **3,966 decliners** and 83 unchanged, with **median_name_move_pct -2.40%** across 4,293 de-duplicated names — and the cap-weighted index gave nothing back: **cap_weight_penalty_bp -18** (SPY -2.93% vs RSP -2.75%), so mega-cap tech led the decline rather than cushioning it, with **liquid_adv_dec_ratio 0.08** (111 advancers against 1,438 decliners above a $2B market-cap floor). Two things broke the tape: AI-financing anxiety (Nscale halted construction on its $45bn West Virginia data centre and Nvidia's delayed 10-Q disclosed possible export-control fines) and a hawkish CPI read that pushed rate-hike bets up, with year-end tax-loss selling on top. VIX closed 26.23, **+26.53%**, and VXN 34.14, **+18.25%**, both dated from the 10 Dec session and cross-checked to the cent against CBOE's own files. The put/call ratio for that same session was 0.83. Overnight, Asia is trading the 11 Dec session lower (Nikkei -2.97%, Hang Seng -1.17%) while the live Globex print has ES at 7030.75, -0.32% against the 7053 settle — a thin, contested overnight rather than a verdict. Tomorrow's US macro slate is nearly empty: no CPI (November printed this morning), no PPI (15 Dec), no claims (released this morning), and a University of Michigan preliminary sentiment print at 10:00 ET whose release date the sources do not agree on.
+The index was green on nothing: the S&P 500 closed 7046.57, **-2.91%**, on a 3.13% high-to-low range, and the typical stock did better than the index, not worse. Participation was one-sided — **688 advancers** against **3,966 decliners** and 83 unchanged, with **median_name_move_pct -2.20%** across the 4,737 priced names of the published universe — and the cap-weighted index gave nothing back: **cap_weight_penalty_bp -18** (SPY -2.93% vs RSP -2.75%), so mega-cap tech led the decline rather than cushioning it, with **liquid_adv_dec_ratio 0.10** (153 advancers against 1,594 decliners above a $2B market-cap floor). Two things broke the tape: AI-financing anxiety (Nscale halted construction on its $45bn West Virginia data centre and Nvidia's delayed 10-Q disclosed possible export-control fines) and a hawkish CPI read that pushed rate-hike bets up, with year-end tax-loss selling on top. VIX closed 26.23, **+26.53%**, and VXN 34.14, **+18.25%**, both dated from the 10 Dec session and cross-checked to the cent against CBOE's own files. The put/call ratio for that same session was 0.83. Overnight, Asia is trading the 11 Dec session lower (Nikkei -2.97%, Hang Seng -1.17%) while the live Globex print has ES at 7030.75, -0.32% against the 7053 settle — a thin, contested overnight rather than a verdict. Tomorrow's US macro slate is nearly empty: no CPI (November printed this morning), no PPI (15 Dec), no claims (released this morning), and a University of Michigan preliminary sentiment print at 10:00 ET whose release date the sources do not agree on.
 
 ## Tomorrow's setup — Friday, 11 December 2026
 
@@ -95,11 +95,11 @@ For JOUT the wider consensus on screen is revenue 125.05m against a 189.73m prio
 | advancers | 688 | names closing higher |
 | decliners | 3,966 | names closing lower |
 | unchanged | 83 | names closing flat |
-| median_name_move_pct | -2.40% | median move of the de-duplicated universe |
+| median_name_move_pct | -2.20% | median move of the published universe |
 | cap_weight_penalty_bp | -18 | SPY -2.93% minus RSP -2.75%, in basis points; negative = cap-weighted underperformed equal-weight |
-| liquid_adv_dec_ratio | 0.08 | 111 advancers against 1,438 decliners above a $2B market-cap floor |
+| liquid_adv_dec_ratio | 0.10 | 153 advancers against 1,594 decliners above a $2B market-cap floor |
 
-The population for all six rows is cron #20's us-eod/2026-12-10.csv: 4,858 published rows, 4,293 after dropping share-class duplicate rows and one carrier-only group (SPG), of which 4,237 carry a close. The liquid set is the 1,558 names with a market cap above $2B.
+One population for all six rows: cron #20's published us-eod/2026-12-10.csv, 4,858 rows of which 4,737 carry a close (121 rows have none and are excluded). The liquid set is the 1,757 priced names with a market cap above $2B. Share-class de-duplication is applied only to the cap-weighted sector columns below, never to the participation read, so the two are never mixed.
 
 ### Cap-weight penalty — 5-day history
 
@@ -111,7 +111,7 @@ The population for all six rows is cron #20's us-eod/2026-12-10.csv: 4,858 publi
 | 2026-12-09 | +0.05 | +0.22 | -17 |
 | 2026-12-10 | -2.93 | -2.75 | -18 |
 
-Today's -18bp is the mildest of the five: on 4 December the cap-weighted index gave up 143bp against equal weight, and today's -18bp is a different tape entirely — a broad, roughly one-sided decline in which the median name (-2.40%) fell less than both SPY and RSP.
+Today's -18bp is the mildest of the five: on 4 December the cap-weighted index gave up 143bp against equal weight, and today's -18bp is a different tape entirely — a broad, roughly one-sided decline in which the median name (-2.20%) fell less than both SPY and RSP.
 
 ### Index, ETF and volatility levels
 
@@ -211,7 +211,7 @@ Two gaps exceed half a point and are constituent effects, not rotation:
 
 Information Technology's -3.74% against XLK's -4.15% is inside the threshold but concentrates the same way: Nvidia contributed -0.70pp (12.5% of sector cap, -5.57%) and Apple -0.65pp (20.5%, -3.15%), while Broadcom added +0.12pp on +1.83%. The cap-weighted columns inherit that concentration, so the sector tables are not a clean read of the rotation.
 
-The 24 priced names carrying no sector (a bucket, not a sector) are excluded from the ranking: cap-weighted -3.17%, median -1.35%, 13.9bn of cap. Had they been included they would rank third-worst and push Financials out of the bottom three. The 42 names with no market cap are excluded from every cap-weighted column and from the denominators; they remain in the unweighted participation read.
+The 24 priced names carrying no sector (a bucket, not a sector) are excluded from the ranking: cap-weighted -3.17%, median -1.35%, 13.9bn of cap. Had they been included they would rank third-worst and push Financials out of the bottom three. The 141 names carrying no market cap are excluded from every cap-weighted column and from the denominators; they remain in the unweighted participation read.
 
 ## After-hours movers
 
@@ -247,7 +247,7 @@ Three names reported after the close with a catalyst I could source, and one mor
 
 1. **Is today's AI-financing scare a financing problem or a demand problem?** It matters because the entire index move hangs on it: the Philadelphia Semiconductor index fell 4.69% and Nvidia contributed -0.70pp of Information Technology's -3.74%, so a financing reading says the capex cycle is delayed while a demand reading says it is being cancelled. What would resolve it: the next hyperscaler capex guides, and whether data-centre paper keeps clearing at current spreads rather than widening.
 2. **Is the core CPI reacceleration a broadening or an energy-base effect?** Headline CPI fell 0.4% on gasoline while core went to 2.9% year on year from 2.6%, and that combination pushed rate-hike bets up and moved the 10-year only 0.8bp lower. It matters because the sell-off is being read as hawkish rather than growth-driven, and the two readings imply opposite policy paths. What would resolve it: the 15 December PPI print and the core components of the January CPI, once the gasoline base rolls off.
-3. **How much of today's move was positioning rather than information?** Tax-loss selling into year-end was cited as an amplifier, and the median name fell 2.40% against a cap-weighted -2.93%, with the sector medians ranging from -1.47% in Utilities to -5.10% in Materials — a wide, information-driven spread rather than a uniform de-risking. What would resolve it: whether the 11 Dec session sees the same breadth, and whether the 0.08 liquid advance-decline ratio recovers or the tape gaps lower on no news.
+3. **How much of today's move was positioning rather than information?** Tax-loss selling into year-end was cited as an amplifier, and the median name fell 2.20% against a cap-weighted -2.93%, with the sector medians ranging from -1.47% in Utilities to -5.10% in Materials — a wide, information-driven spread rather than a uniform de-risking. What would resolve it: whether the 11 Dec session sees the same breadth, and whether the 0.10 liquid advance-decline ratio recovers or the tape gaps lower on no news.
 
 ## Source health
 
@@ -273,7 +273,7 @@ Two further divergences are recorded rather than counted as degraded sources, be
 - **Contract:** postmkt-artifact-v2. Section order follows the contract spine; the first line after the title is the status line.
 - **Prices:** all regular-session closes and levels are the settled 16:00 ET close from the bridge's market-recap pack, which is the quote source of record. After-hours levels are the TradingView scanner as of roughly 22:35 ET; futures are the live Globex print at 22:47 ET.
 - **Volatility indices:** ^VIX and ^VXN were read from the dated price history, not from the quote row, and cross-checked against CBOE's own dated close files for 12/10/2026 (26.23 and 34.14, agreeing to the cent).
-- **Participation:** one population — cron #20's published universe, de-duplicated on `cap_source_symbol` with the row that does not carry CAP_CARRIED preferred, EX_DISTRIBUTION rows dropped, and a carrier-only group (SPG) dropped for want of a primary row. 4,293 rows survive, of which 4,237 have a close.
+- **Participation:** one population — cron #20's published universe as published, 4,858 rows of which 4,737 carry a close. No de-duplication is applied to the participation read, because a share-class row is a separate listed name and dropping one would undercount breadth; de-duplication is applied only to the cap-weighted sector columns, which use 4,293 rows.
 - **Sector returns:** cap-weighted on the same de-duplicated universe, excluding the 42 NO_CAP rows from both numerator and denominator, with the 24 priced NO_SECTOR rows kept out of the ranking and disclosed; median returns are unweighted over the same rows. Every cap-weighted sector return was asserted inside ±20%.
 - **After-hours table:** identity-checked row by row, restricted to major US exchanges (one OTC row excluded), and the ten rows are the largest absolute moves on a screen that keeps names above 1bn of market cap with more than 50,000 after-hours shares. Gap-fill level is the prior close where the after-hours range brackets it, and the after-hours midpoint otherwise.
 - **Put/call:** published as sourced from a single CBOE payload with its session date; no component split is published that did not come from that same payload.
