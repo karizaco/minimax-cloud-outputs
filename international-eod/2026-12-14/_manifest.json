@@ -1,6 +1,6 @@
 {
  "date": "2026-12-14",
- "generated_at": "2026-12-14T21:38:07Z",
+ "generated_at": "2026-12-14T21:40:07Z",
  "provenance": "TradingView per-country scanners (issuer-country filtered, one complete pull per region, 16/16, each asserted on the set test) plus the America scanner for the US-listing map and the cross-venue cap check; index levels from Yahoo's daily bars and quote metadata, cross-checked against the venue's own close table or the market wire (the Nikkei, TOPIX, TAIEX, ASX 200, TSX Composite, ATHEX and the STOXX 600 all carry a second reading); FX from Frankfurter (rate date 2026-12-14) with TWD from open.er-api; catalysts sourced inline from the exchange wires, company releases and analyst notes named in each row.",
  "market_cap_unit": "USD",
  "price_currency": "listing (the currency column)",
