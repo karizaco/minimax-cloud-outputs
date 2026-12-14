@@ -1,17 +1,17 @@
 {
- "audit_date_et": "2026-12-12",
- "audit_date_dow": "Sat",
+ "audit_date_et": "2026-12-13",
+ "audit_date_dow": "Sun",
  "market_closed": false,
- "origin_main_sha": "3faf7ac5",
+ "origin_main_sha": "22772bb5",
  "prior_gaps": [
   {
    "routine": "19-earnings-reminder-daily",
    "path": "earnings/2026-12-11-reminders.md",
    "label": "MISSING",
    "cause": "platform_500",
-   "gap_age_hours": 25.0,
+   "gap_age_hours": 49.0,
    "streak": 1,
-   "detail": "the 06:00 ET fire was dispatched (run 472817664774213 -> session 472811843141991) and DID start - the session carries the fleet title [11-12] 19-earnings-reminder-daily and completed five turns (~2.8M cumulative tokens) - but its sixth turn ended finish_reason 'error' with usage.total_tokens == 0 and the session closed status 2 with status_message 'Internal server error. Please retry your request. (500)'. It died after the work but before the artifact was written or pushed: no commit on origin/main carries 'cron 19' for 2026-12-11 (commit-subject triage finds none) and earnings/2026-12-11-reminders.md is absent. The sibling earnings/2026-12-11-reactions.md is cron #15's, not a near-miss. A re-run of the 06:00 ET slot is needed.",
+   "detail": "the 06:00 ET fire was dispatched and DID start - the session carries the fleet title [11-12] 19-earnings-reminder-daily and completed five turns - but its sixth turn ended finish_reason 'error' with usage.total_tokens == 0 and the session closed status 2 with status_message 'Internal server error. Please retry your request. (500)'. It died after the work but before the artifact was written or pushed: re-measured today, earnings/2026-12-11-reminders.md is absent from origin/main and from every other ref, and no commit adds it; no commit carries 'cron 19' for 2026-12-11. The fire produced no model output on its last turn - re-run needed. 2nd consecutive audit reporting it.",
    "path_present": false,
    "reconstruction": false
   },
@@ -20,9 +20,9 @@
    "path": "ntrt/2026-12-11.md",
    "label": "MISSING",
    "cause": "quota_2056",
-   "gap_age_hours": 22.2,
+   "gap_age_hours": 46.2,
    "streak": 1,
-   "detail": "the 08:45 ET fire died on the platform Token Plan 5-hour window: run 472852504010932 carries CRON_TURN_FAILED 'Token Plan usage limit reached: Upgrade your Token Plan or purchase Credits for more usage. (2056)' and session 472852504010932 closed status 2 with the PLATFORM FALLBACK title '[cron] 25-ntrt-gap-brief-daily.md' - the routine never executed its first step, and its only assistant turn is 42212 with finish_reason error and usage.total_tokens == 0, i.e. the fire produced no model call. ntrt/2026-12-11.md is absent from origin/main and no commit carries 'cron 25' for 2026-12-11. The routine itself is healthy: it delivered ntrt/2026-12-10.md on the previous day. A re-run is needed, not a code change.",
+   "detail": "the 08:45 ET fire died on the platform Token Plan 5-hour window: session 472852504010932 still reads status 2 with status_message 'Token Plan usage limit reached: Upgrade your Token Plan or purchase Credits for more usage. (2056)' and the PLATFORM FALLBACK title '[cron] 25-ntrt-gap-brief-daily.md' - the routine never executed its first step - and its only assistant turn is 42212 with finish_reason error and usage.total_tokens == 0, i.e. the fire produced no model call. Re-measured today: ntrt/2026-12-11.md is absent from origin/main and every other ref, and no commit carries 'cron 25' for 2026-12-11. The routine itself is healthy - it delivered ntrt/2026-12-10.md on the previous day. A re-run is needed, not a code change. 2nd consecutive audit reporting it.",
    "path_present": false,
    "reconstruction": false
   },
@@ -31,9 +31,9 @@
    "path": "us-stocks-in-play/2026-12-11-settled.md",
    "label": "MISSING",
    "cause": "quota_2056",
-   "gap_age_hours": 13.8,
+   "gap_age_hours": 37.8,
    "streak": 1,
-   "detail": "the 17:10 ET fire died on the same Token Plan 5-hour wall: run 472977666834765 / session 472977666834765 closed status 2 with the platform fallback title '[cron] 17b-us-stocks-in-play-settlement.md' and a single assistant turn 42212 with finish_reason error and usage.total_tokens == 0 - the fire produced no model call. Unlike 2026-12-10, when this slot declined with a skip marker because the pre-close board was missing, the pre-close board us-stocks-in-play/2026-12-11.md DID land (cron 17 commit c84d5111, 21:09 UTC), so the settlement had an input and should have run; no skip marker was written for 2026-12-11. A re-run is needed.",
+   "detail": "the 17:10 ET fire died on the same Token Plan 5-hour wall: session 472977666834765 still reads status 2 with status_message 'Token Plan usage limit reached ... (2056)', the platform fallback title '[cron] 17b-us-stocks-in-play-settlement.md' and a single assistant turn 42212 with finish_reason error and usage.total_tokens == 0 - the fire produced no model call. Unlike 2026-12-10, when this slot declined with a skip marker because the pre-close board was missing, the pre-close board us-stocks-in-play/2026-12-11.md DID land (cron 17 commit c84d5111, 21:09 UTC), so the settlement had an input and should have run; no skip marker was written for 2026-12-11. Re-measured today: us-stocks-in-play/2026-12-11-settled.md is absent from origin/main and every other ref. A re-run is needed. 2nd consecutive audit reporting it.",
    "path_present": false,
    "reconstruction": false
   },
@@ -42,9 +42,9 @@
    "path": "daily-screens/2026-12-11/daily-sweep.md",
    "label": "MISSING",
    "cause": "quota_2056",
-   "gap_age_hours": 12.5,
+   "gap_age_hours": 36.5,
    "streak": 1,
-   "detail": "the 18:30 ET fire died on the Token Plan 5-hour window: run 473001215074631 / session 473001215074631 closed status 2 with the platform fallback title '[cron] 09-stock-screener-daily-sweep-18:30.md' and one assistant turn 42212 with finish_reason error and usage.total_tokens == 0 - the fire produced no model call. daily-screens/2026-12-11/daily-sweep.md is absent and no commit carries 'cron 09' for 2026-12-11; the other files in daily-screens/2026-12-11/ belong to #04, #07, #08, #10 and #09's own premarket-pull.md is not one of them. The routine is healthy again - it delivered daily-screens/2026-12-10/daily-sweep.md on the previous day. A re-run is needed.",
+   "detail": "the 18:30 ET fire died on the Token Plan 5-hour window: session 473001215074631 still reads status 2 with status_message 'Token Plan usage limit reached ... (2056)', the platform fallback title '[cron] 09-stock-screener-daily-sweep-18:30.md' and one assistant turn 42212 with finish_reason error and usage.total_tokens == 0 - the fire produced no model call. Re-measured today: daily-screens/2026-12-11/daily-sweep.md is absent from origin/main and every other ref, and no commit carries 'cron 09' for 2026-12-11; the other files in that directory belong to #04, #07, #08 and #10. The routine is healthy again - it delivered daily-screens/2026-12-10/daily-sweep.md on the previous day. A re-run is needed. 2nd consecutive audit reporting it.",
    "path_present": false,
    "reconstruction": false
   },
@@ -53,227 +53,49 @@
    "path": "us-stocks-in-play/2026-12-10.md",
    "label": "MISSING",
    "cause": "timeout",
-   "gap_age_hours": 39.2,
+   "gap_age_hours": 63.2,
    "streak": 1,
-   "detail": "carried forward from the 2026-12-10 audit and STILL absent on origin/main: the measurement engine reads the path as absent (path_present=false, no reconstruction marker) and no commit adds it. The 2026-12-10 15:50 ET preclose fire started (session 472600251011445 set the fleet title [10-12] 17-us-stocks-in-play-preclose and worked 20 min) but the turn was cut off mid-work on a malformed tool-call payload before it could write or push. The routine itself is healthy - its 2026-12-11 slots both delivered (us-stocks-in-play/2026-12-11-open.md at 47.9 min and us-stocks-in-play/2026-12-11.md at 19.2 min) - so only the 12-10 board is outstanding and a re-run of that 15:50 ET slot is needed. 2nd consecutive audit reporting it.",
+   "detail": "carried forward from the 2026-12-10 audit and STILL absent on origin/main: re-measured today, the path is absent from origin/main and every other ref and no commit adds it. The 2026-12-10 15:50 ET preclose fire started (session 472600251011445 set the fleet title [10-12] 17-us-stocks-in-play-preclose and worked ~20 min - its last turn is a diagnostic on two failing publish-gate checks at 16:12 ET) but was cut off before it could write or push. The routine itself is healthy - its 2026-12-11 slots both delivered (us-stocks-in-play/2026-12-11-open.md and us-stocks-in-play/2026-12-11.md) - so only the 12-10 board is outstanding, and #17b's 2026-12-10 skip marker (refs/skipped-markers/2026-12-10_SKIPPED_us_stocks_in_play_settled.md) records that its settlement correctly declined because this board was never published. A re-run of that 15:50 ET slot is needed. 3rd consecutive audit reporting it.",
    "path_present": false,
    "reconstruction": false
-  },
-  {
-   "routine": "13-macro-calendar-midweek",
-   "path": "macro-calendar/2026-12-02-midweek.md",
-   "label": "reconstructed",
-   "cause": "quota_2056",
-   "gap_age_hours": 233.0,
-   "streak": 1,
-   "detail": "the MISSING label is retired: the artifact is now on origin/main (commits 356c9ded and 8978b443, 'cron 13 macro-calendar-midweek 2026-12-02', pushed 2026-12-11 15:31-15:32 UTC) and the file declares itself a reconstruction - front matter reads 'reconstruction: yes - delayed replay, produced 2026-12-11 for the 2026-12-02 14:00 ET fire'. The original loss was the platform Token Plan 5-hour window (2026-12-02 14:00 ET fire died with 2056 and zero tokens, run 469743208153327 / session 469750581678211, platform fallback title); the cause of that loss is unchanged. The routine is healthy again (its own 2026-12-09 14:00 ET fire delivered macro-calendar/2026-12-09-midweek.md 6.7 min after schedule) and it was not due on 2026-12-11 (Wed only).",
-   "path_present": true,
-   "reconstruction": true
-  },
-  {
-   "routine": "04b-reversal-bullish-settled",
-   "path": "daily-screens/2026-12-11/reversal-bullish-settled.md",
-   "label": "reconstructed",
-   "cause": "delayed_replay",
-   "gap_age_hours": 14.6,
-   "streak": 0,
-   "detail": "the artifact is on origin/main (commits ec6921a0 and ffed2b9a) but declares itself a rebuild, not a live scan: 'This is a RECONSTRUCTION, not a live scan. The 16:25 ET fire for 2026-12-11 was blocked by the platform for 695 minutes and resumed on Saturday 2026-12-12' - mode SETTLED_REPLAY, rebuilt from the settled bars on Saturday 2026-12-12, signal session 2026-12-11. It carries the settled-bar layer (promotions list, degraded_sources for the partial Nasdaq history source), not a live 16:25 ET scan.",
-   "path_present": true,
-   "reconstruction": true
-  },
-  {
-   "routine": "20-eod-watchlist-csv",
-   "path": "us-eod/2026-12-11.csv",
-   "label": "reconstructed",
-   "cause": "delayed_replay",
-   "gap_age_hours": 15.0,
-   "streak": 0,
-   "detail": "the artifact is on origin/main (commit bfc50dd3, 'cron 20 eod-watchlist-csv-snapshot 2026-12-11 (delayed replay rebuild)') but is a rebuild: its companion us-eod/2026-12-11.md declares 'Provenance: delayed replay. This snapshot was rebuilt on 2026-12-12 (Sat) for the 2026-12-11 session, roughly 19 h after the scheduled 16:00 ET fire, after the run's sandbox was restarted mid-flight'. The fire's own session 472958578532703 was retitled '[soemthing wtf]' and completed the rebuild by hand; the CSV carries the full 34/34-check EOD watchlist layer rebuilt from the live session's quotes, with the venue /info settled block unavailable on a delayed replay.",
-   "path_present": true,
-   "reconstruction": false
-  },
-  {
-   "routine": "05-eod-international-daily",
-   "path": "international-eod/2026-12-11/summary.md",
-   "label": "reconstructed",
-   "cause": "delayed_replay",
-   "gap_age_hours": 14.5,
-   "streak": 0,
-   "detail": "the directory and its per-region CSVs are on origin/main (commit f7f08d8e) but international-eod/2026-12-11/summary.md declares 'This is a reconstruction, produced about 16 hours late. The platform blocked the 16:30 ET fire on 11 December' and 'This artifact is a late reconstruction'. It carries the per-region CSV layer (16 international markets, 18 CSV files) rebuilt from the settlement snapshot, not the live 16:30 ET print.",
-   "path_present": true,
-   "reconstruction": true
-  },
-  {
-   "routine": "16-unusual-options-flow",
-   "path": "options-flow/2026-12-11.md",
-   "label": "reconstructed",
-   "cause": "delayed_replay",
-   "gap_age_hours": 14.4,
-   "streak": 0,
-   "detail": "the board is on origin/main (commit 7c6dd407) but declares itself a late rebuild: 'production_note: delayed replay - this board was produced about 12 h after the 16:35 ET fire' and 'This board was produced late, as a delayed replay.' It carries the relative-volume ranking layer rebuilt from the Cboe historical options-data service after the platform stall; the live 16:35 ET snapshot was never taken.",
-   "path_present": true,
-   "reconstruction": true
-  },
-  {
-   "routine": "26-agentic-pre-market-brief",
-   "path": "daily-briefs/2026-12-11-pre-market.md",
-   "label": "stalled",
-   "cause": "quota_2056",
-   "gap_age_hours": 22.5,
-   "streak": 0,
-   "detail": "the artifact IS on origin/main (commit 6466d464, added 2026-12-12 09:32 UTC) but landed 1202.9 min after the 08:30 ET schedule, over the 45-min allowance. The Token Plan 5-hour window blocked the fire: the run record carries CRON_TURN_FAILED 'Token Plan usage limit reached ... (2056)' and the session's first turn ended msg_content '42212: Token Plan usage limit reached ... (2056)', finish_reason error and usage.total_tokens == 0, so the first model call produced nothing and the turn was only resumed in place much later. 1 of its last 3 due days over the allowance (12.3 / 14.8 / 102.5 min on 12-08 / 12-09 / 12-10) - not chronic: the stall was the quota wall, not a slow routine.",
-   "path_present": true,
-   "reconstruction": false
-  },
-  {
-   "routine": "08-pre-market-gapper",
-   "path": "daily-screens/2026-12-11/pre-market-gapper.md",
-   "label": "stalled",
-   "cause": "quota_2056",
-   "gap_age_hours": 22.4,
-   "streak": 0,
-   "detail": "the artifact IS on origin/main (commit 2893d6d1, added 2026-12-12 10:36 UTC) but landed 1262.5 min after the 08:34 ET schedule, over the 45-min allowance. Same Token Plan 5-hour wall as #26: the run record carries 'Token Plan usage limit reached ... (2056)' and the session's first turn ended 42212 with finish_reason error and usage.total_tokens == 0, so the first model call produced nothing and the turn was resumed in place later. 1 of its last 3 due days over the allowance (6.8 / 7.5 / 92.8 min on 12-08 / 12-09 / 12-10) - not chronic.",
-   "path_present": true,
-   "reconstruction": false
-  },
-  {
-   "routine": "26b-agentic-pre-market-brief-refresh",
-   "path": "daily-briefs/2026-12-11-pre-market-refresh.md",
-   "label": "stalled",
-   "cause": "quota_2056",
-   "gap_age_hours": 21.7,
-   "streak": 0,
-   "detail": "the artifact IS on origin/main (commits fc2b9f16 and 21d7c587) but landed 339.5 min after the 09:20 ET schedule, over its own 80-min allowance. The Token Plan 5-hour window blocked the 09:20 ET fire (run 472866017993035, CRON_TURN_FAILED 2056; the session's first turn ended 42212 with zero tokens) and the turn was resumed in place much later. 0 of its last 3 due days over the 80-min allowance (8.5 / 10.4 / 56.4 min on 12-08 / 12-09 / 12-10) - not chronic.",
-   "path_present": true,
-   "reconstruction": false
-  },
-  {
-   "routine": "07-focus-rvol-09:45",
-   "path": "daily-screens/2026-12-11/focus-rvol-snapshot.md",
-   "label": "stalled",
-   "cause": "quota_2056",
-   "gap_age_hours": 21.2,
-   "streak": 0,
-   "detail": "the artifact IS on origin/main (commit 99ae34b9, added 2026-12-11 15:30 UTC) but landed 45.1 min after the 09:45 ET schedule, just over the 45-min allowance. The 09:45 ET fire was blocked by the Token Plan 5-hour window (run 472868252500192, CRON_TURN_FAILED 2056; first turn 42212 with usage.total_tokens == 0) and was resumed in place about 20 min later. 0 of its last 3 due days over the allowance (8.8 / 11.8 / 22.8 min) - not chronic.",
-   "path_present": true,
-   "reconstruction": false
-  },
-  {
-   "routine": "92b-preopen-catalyst-capture",
-   "path": "preopen-feed/2026-12-11-0950.jsonl",
-   "label": "stalled",
-   "cause": "quota_2056",
-   "gap_age_hours": 21.2,
-   "streak": 0,
-   "detail": "the artifact IS on origin/main (commit a8386cb4, added 2026-12-11 19:09 UTC) but landed 259.4 min after the 09:50 ET schedule, over the 45-min allowance. The 09:50 ET checkpoint fire was blocked by the Token Plan 5-hour window (run 472868252500198, CRON_TURN_FAILED 2056; first turn 42212 with usage.total_tokens == 0) and only completed late - the digest records 220 priced-mover records, so the tape itself is intact. 0 of its last 3 due days over the allowance (7.1 / 3.5 / 15.8 min) - not chronic.",
-   "path_present": true,
-   "reconstruction": false
-  },
-  {
-   "routine": "17-us-stocks-in-play-open",
-   "path": "us-stocks-in-play/2026-12-11-open.md",
-   "label": "stalled",
-   "cause": "quota_2056",
-   "gap_age_hours": 21.2,
-   "streak": 0,
-   "detail": "the artifact IS on origin/main (commit e40c1c60, added 2026-12-11 15:37 UTC) but landed 47.9 min after the 09:50 ET schedule, over the 45-min allowance. The open slot's fire was blocked by the Token Plan 5-hour window (run 472868252500199, CRON_TURN_FAILED 2056; first turn 42212 with usage.total_tokens == 0) and resumed in place about 15 min later. 0 of its last 3 due days over the allowance (19.4 / 14.3 / 27.4 min) - not chronic.",
-   "path_present": true,
-   "reconstruction": false
-  },
-  {
-   "routine": "04b-reversal-bullish-settled",
-   "path": "daily-screens/2026-12-11/reversal-bullish-settled.md",
-   "label": "stalled",
-   "cause": "delayed_replay",
-   "gap_age_hours": 14.6,
-   "streak": 0,
-   "detail": "the artifact IS on origin/main (commits ec6921a0 / ffed2b9a) but landed 704.4 min after the 16:25 ET schedule, over the 45-min allowance. The routine measured the platform stall itself: window_check printed stall_min 695 and the fire was blocked by the Token Plan 5-hour window (run 472962267119729, CRON_TURN_FAILED 2056) until it was resumed on Saturday 2026-12-12. The board is a delayed-replay rebuild - see the reconstructed line for the same path.",
-   "path_present": true,
-   "reconstruction": true
-  },
-  {
-   "routine": "20-eod-watchlist-csv",
-   "path": "us-eod/2026-12-11.csv",
-   "label": "stalled",
-   "cause": "delayed_replay",
-   "gap_age_hours": 15.0,
-   "streak": 0,
-   "detail": "the artifact IS on origin/main (commit bfc50dd3) but landed 853.0 min after the 16:00 ET schedule, over its own 110-min allowance. The 16:00 ET fire was blocked by the Token Plan 5-hour window (run 472958578532703, CRON_TURN_FAILED 2056) and the sandbox was restarted mid-flight, so the snapshot was rebuilt roughly 19 h later in a manually retitled session. 0 of its last 3 due days over the 110-min allowance (96.3 / 101.8 / 74.5 min on 12-08 / 12-09 / 12-10) - not chronic, but the 853-min figure is the platform wall plus a sandbox restart, not the routine's own work.",
-   "path_present": true,
-   "reconstruction": false
-  },
-  {
-   "routine": "05-eod-international-daily",
-   "path": "international-eod/2026-12-11",
-   "label": "stalled",
-   "cause": "delayed_replay",
-   "gap_age_hours": 14.5,
-   "streak": 0,
-   "detail": "the artifact IS on origin/main (commit f7f08d8e) but landed 702.2 min after the 16:30 ET schedule, over the 45-min allowance. The 16:30 ET fire was blocked by the Token Plan 5-hour window (run 472964857024687, CRON_TURN_FAILED 2056) and completed roughly 16 h late. 0 of its last 3 due days over the allowance (10.4 / 11.5 / 7.3 min) - not chronic.",
-   "path_present": false,
-   "reconstruction": false
-  },
-  {
-   "routine": "16-unusual-options-flow",
-   "path": "options-flow/2026-12-11.md",
-   "label": "stalled",
-   "cause": "delayed_replay",
-   "gap_age_hours": 14.4,
-   "streak": 0,
-   "detail": "the artifact IS on origin/main (commit 7c6dd407) but landed 689.0 min after the 16:35 ET schedule, over the 45-min allowance. The 16:35 ET fire was blocked by the Token Plan 5-hour window (run 472973720948929, CRON_TURN_FAILED 2056) and produced the board about 12 h late. 0 of its last 3 due days over the allowance (2.7 / 5.0 / 3.8 min) - not chronic.",
-   "path_present": true,
-   "reconstruction": true
   }
  ],
  "path_presence": {
   "mcp-health/2026-W50.md": true,
-  "daily-screens/2026-12-12/peoplewish-backlog.md": true,
-  "daily-screens/2026-12-12/weekly-high-short-float.md": true,
-  "daily-screens/2026-12-12/weekly-ipo.md": true,
-  "earnings/2026-12-12-reminders.md": false,
-  "asia-pre-market/2026-12-12.md": false,
+  "macro-calendar/2026-12-13-week-ahead.md": true,
+  "weekly/2026-12-13-preview-tldr.md": true,
+  "weekly/2026-12-13-preview.md": true,
+  "earnings/2026-12-13-reminders.md": false,
+  "asia-pre-market/2026-12-13.md": false,
   "_audit/status.json (audit/status branch)": false,
-  "earnings/2026-12-12-reactions.md": false,
-  "daily-briefs/2026-12-12-pre-market.md": false,
-  "daily-screens/2026-12-12/pre-market-gapper.md": false,
-  "preopen-feed/2026-12-12-0830.md": false,
-  "ntrt/2026-12-12.md": false,
-  "daily-briefs/2026-12-12-pre-market-refresh.md": false,
-  "daily-screens/2026-12-12/focus-rvol-snapshot.md": false,
-  "preopen-feed/2026-12-12-0950.md": false,
-  "us-stocks-in-play/2026-12-12-open.md": false,
-  "cross-asset/2026-12-12.md": false,
-  "earnings/2026-12-12-reactions-settled.md": false,
-  "daily-screens/2026-12-12/breadth-snapshot.md": false,
-  "macro-calendar/2026-12-12-midweek.md": false,
-  "macro-calendar/2026-12-12-week-ahead.md": false,
-  "us-stocks-in-play/2026-12-12.md": false,
-  "daily-screens/2026-12-12/reversal-bullish-3_55.md": false,
-  "daily-screens/2026-12-12/reversal-bullish-settled.md": false,
-  "us-eod/2026-12-12.csv": false,
-  "international-eod/2026-12-12": false,
-  "options-flow/2026-12-12.md": false,
-  "us-stocks-in-play/2026-12-12-settled.md": false,
-  "weekly/2026-12-12-preview.md": false,
-  "daily-screens/2026-12-12/daily-sweep.md": false,
-  "daily-briefs/2026-12-12-post-market.md": false,
+  "earnings/2026-12-13-reactions.md": false,
+  "daily-briefs/2026-12-13-pre-market.md": false,
+  "daily-screens/2026-12-13/pre-market-gapper.md": false,
+  "preopen-feed/2026-12-13-0830.md": false,
+  "ntrt/2026-12-13.md": false,
+  "daily-briefs/2026-12-13-pre-market-refresh.md": false,
+  "daily-screens/2026-12-13/focus-rvol-snapshot.md": false,
+  "preopen-feed/2026-12-13-0950.md": false,
+  "us-stocks-in-play/2026-12-13-open.md": false,
+  "cross-asset/2026-12-13.md": false,
+  "earnings/2026-12-13-reactions-settled.md": false,
+  "daily-screens/2026-12-13/breadth-snapshot.md": false,
+  "macro-calendar/2026-12-13-midweek.md": false,
+  "daily-screens/2026-12-13/weekly-ipo.md": false,
+  "us-stocks-in-play/2026-12-13.md": false,
+  "daily-screens/2026-12-13/reversal-bullish-3_55.md": false,
+  "daily-screens/2026-12-13/reversal-bullish-settled.md": false,
+  "us-eod/2026-12-13.csv": false,
+  "international-eod/2026-12-13": false,
+  "options-flow/2026-12-13.md": false,
+  "us-stocks-in-play/2026-12-13-settled.md": false,
+  "daily-screens/2026-12-13/daily-sweep.md": false,
+  "daily-briefs/2026-12-13-post-market.md": false,
   "earnings/2026-12-11-reminders.md": false,
   "ntrt/2026-12-11.md": false,
   "us-stocks-in-play/2026-12-11-settled.md": false,
   "daily-screens/2026-12-11/daily-sweep.md": false,
-  "us-stocks-in-play/2026-12-10.md": false,
-  "macro-calendar/2026-12-02-midweek.md": true,
-  "daily-screens/2026-12-11/reversal-bullish-settled.md": true,
-  "us-eod/2026-12-11.csv": true,
-  "international-eod/2026-12-11/summary.md": true,
-  "options-flow/2026-12-11.md": true,
-  "daily-briefs/2026-12-11-pre-market.md": true,
-  "daily-screens/2026-12-11/pre-market-gapper.md": true,
-  "daily-briefs/2026-12-11-pre-market-refresh.md": true,
-  "daily-screens/2026-12-11/focus-rvol-snapshot.md": true,
-  "preopen-feed/2026-12-11-0950.jsonl": true,
-  "us-stocks-in-play/2026-12-11-open.md": true,
-  "international-eod/2026-12-11": false
+  "us-stocks-in-play/2026-12-10.md": false
  },
  "rows": [
   {
@@ -287,21 +109,24 @@
    "roster_schedule_agreement": true,
    "expected_path": "mcp-health/2026-W50.md",
    "alternates": [
-    "daily-screens/2026-12-12/peoplewish-backlog.md",
-    "daily-screens/2026-12-12/weekly-high-short-float.md",
-    "daily-screens/2026-12-12/weekly-ipo.md"
+    "macro-calendar/2026-12-13-week-ahead.md",
+    "weekly/2026-12-13-preview-tldr.md",
+    "weekly/2026-12-13-preview.md"
    ],
    "scheduled_times": [
     "02:00"
    ],
    "first_fire": null,
-   "state_hint": "not_due",
+   "state_hint": "due",
    "market_closed": false,
    "present": true,
    "is_directory": false,
    "size_bytes": 19957,
-   "last_delivered": "2026-12-12",
-   "age_days": 0,
+   "delivery_latency_min": 5.6,
+   "added_epoch": 1797145536,
+   "added_et": "02:05:36",
+   "last_delivered": "2026-12-14",
+   "age_days": -1,
    "tolerance_days": 7,
    "health": "ok",
    "lines": 269,
@@ -318,7 +143,7 @@
    "notes": [],
    "ground_truth_schedule": "0 6 * * 1-5",
    "roster_schedule_agreement": true,
-   "expected_path": "earnings/2026-12-12-reminders.md",
+   "expected_path": "earnings/2026-12-13-reminders.md",
    "alternates": [],
    "scheduled_times": [
     "06:00"
@@ -330,8 +155,8 @@
    "is_directory": false,
    "size_bytes": null,
    "near_miss": [],
-   "last_delivered": "2026-12-10",
-   "age_days": 2,
+   "last_delivered": "2026-12-14",
+   "age_days": -1,
    "tolerance_days": null,
    "prior_state": "missing",
    "prior_streak": 1,
@@ -346,11 +171,11 @@
    "notes": [],
    "ground_truth_schedule": "30 6 * * 1-5",
    "roster_schedule_agreement": true,
-   "expected_path": "asia-pre-market/2026-12-12.md",
+   "expected_path": "asia-pre-market/2026-12-13.md",
    "alternates": [
-    "daily-screens/2026-12-12/peoplewish-backlog.md",
-    "daily-screens/2026-12-12/weekly-high-short-float.md",
-    "daily-screens/2026-12-12/weekly-ipo.md"
+    "macro-calendar/2026-12-13-week-ahead.md",
+    "weekly/2026-12-13-preview-tldr.md",
+    "weekly/2026-12-13-preview.md"
    ],
    "scheduled_times": [
     "06:30"
@@ -362,12 +187,12 @@
    "is_directory": false,
    "size_bytes": null,
    "near_miss": [],
-   "last_delivered": "2026-12-12",
-   "age_days": 0,
+   "last_delivered": "2026-12-14",
+   "age_days": -1,
    "tolerance_days": null,
-   "prior_state": "delivered",
+   "prior_state": "not_due",
    "prior_streak": 0,
-   "prior_latency_min": 8.4
+   "prior_latency_min": null
   },
   {
    "routine": "91-schedule-drift-guard",
@@ -430,7 +255,7 @@
    "notes": [],
    "ground_truth_schedule": "0 8 * * 1-5",
    "roster_schedule_agreement": true,
-   "expected_path": "earnings/2026-12-12-reactions.md",
+   "expected_path": "earnings/2026-12-13-reactions.md",
    "alternates": [],
    "scheduled_times": [
     "08:00"
@@ -443,11 +268,11 @@
    "size_bytes": null,
    "near_miss": [],
    "last_delivered": "2026-12-11",
-   "age_days": 1,
+   "age_days": 2,
    "tolerance_days": null,
-   "prior_state": "delivered",
+   "prior_state": "not_due",
    "prior_streak": 0,
-   "prior_latency_min": 14.0
+   "prior_latency_min": null
   },
   {
    "routine": "26-agentic-pre-market-brief",
@@ -458,7 +283,7 @@
    "notes": [],
    "ground_truth_schedule": "30 8 * * 1-5",
    "roster_schedule_agreement": true,
-   "expected_path": "daily-briefs/2026-12-12-pre-market.md",
+   "expected_path": "daily-briefs/2026-12-13-pre-market.md",
    "alternates": [],
    "scheduled_times": [
     "08:30"
@@ -471,11 +296,11 @@
    "size_bytes": null,
    "near_miss": [],
    "last_delivered": "2026-12-11",
-   "age_days": 1,
+   "age_days": 2,
    "tolerance_days": null,
-   "prior_state": "delivered_late",
+   "prior_state": "not_due",
    "prior_streak": 0,
-   "prior_latency_min": 1202.9
+   "prior_latency_min": null
   },
   {
    "routine": "08-pre-market-gapper",
@@ -486,7 +311,7 @@
    "notes": [],
    "ground_truth_schedule": "34 8 * * 1-5",
    "roster_schedule_agreement": true,
-   "expected_path": "daily-screens/2026-12-12/pre-market-gapper.md",
+   "expected_path": "daily-screens/2026-12-13/pre-market-gapper.md",
    "alternates": [],
    "scheduled_times": [
     "08:34"
@@ -499,11 +324,11 @@
    "size_bytes": null,
    "near_miss": [],
    "last_delivered": "2026-12-11",
-   "age_days": 1,
+   "age_days": 2,
    "tolerance_days": null,
-   "prior_state": "delivered_late",
+   "prior_state": "not_due",
    "prior_streak": 0,
-   "prior_latency_min": 1262.5
+   "prior_latency_min": null
   },
   {
    "routine": "92a-preopen-catalyst-capture",
@@ -514,7 +339,7 @@
    "notes": [],
    "ground_truth_schedule": "30 8 * * 1-5",
    "roster_schedule_agreement": true,
-   "expected_path": "preopen-feed/2026-12-12-0830.md",
+   "expected_path": "preopen-feed/2026-12-13-0830.md",
    "alternates": [],
    "scheduled_times": [
     "08:30"
@@ -527,11 +352,11 @@
    "size_bytes": null,
    "near_miss": [],
    "last_delivered": "2026-12-11",
-   "age_days": 1,
+   "age_days": 2,
    "tolerance_days": null,
-   "prior_state": "delivered",
+   "prior_state": "not_due",
    "prior_streak": 0,
-   "prior_latency_min": 4.2
+   "prior_latency_min": null
   },
   {
    "routine": "25-ntrt-gap-brief-daily",
@@ -542,11 +367,11 @@
    "notes": [],
    "ground_truth_schedule": "45 8 * * 1-5",
    "roster_schedule_agreement": true,
-   "expected_path": "ntrt/2026-12-12.md",
+   "expected_path": "ntrt/2026-12-13.md",
    "alternates": [
-    "daily-screens/2026-12-12/peoplewish-backlog.md",
-    "daily-screens/2026-12-12/weekly-high-short-float.md",
-    "daily-screens/2026-12-12/weekly-ipo.md"
+    "macro-calendar/2026-12-13-week-ahead.md",
+    "weekly/2026-12-13-preview-tldr.md",
+    "weekly/2026-12-13-preview.md"
    ],
    "scheduled_times": [
     "08:45"
@@ -558,8 +383,8 @@
    "is_directory": false,
    "size_bytes": null,
    "near_miss": [],
-   "last_delivered": "2026-12-12",
-   "age_days": 0,
+   "last_delivered": "2026-12-14",
+   "age_days": -1,
    "tolerance_days": null,
    "prior_state": "missing",
    "prior_streak": 1,
@@ -574,7 +399,7 @@
    "notes": [],
    "ground_truth_schedule": "20 9 * * 1-5",
    "roster_schedule_agreement": true,
-   "expected_path": "daily-briefs/2026-12-12-pre-market-refresh.md",
+   "expected_path": "daily-briefs/2026-12-13-pre-market-refresh.md",
    "alternates": [],
    "scheduled_times": [
     "09:20"
@@ -587,11 +412,11 @@
    "size_bytes": null,
    "near_miss": [],
    "last_delivered": "2026-12-11",
-   "age_days": 1,
+   "age_days": 2,
    "tolerance_days": null,
-   "prior_state": "delivered_late",
+   "prior_state": "not_due",
    "prior_streak": 0,
-   "prior_latency_min": 339.5
+   "prior_latency_min": null
   },
   {
    "routine": "07-focus-rvol-09:45",
@@ -602,7 +427,7 @@
    "notes": [],
    "ground_truth_schedule": "45 9 * * 1-5",
    "roster_schedule_agreement": true,
-   "expected_path": "daily-screens/2026-12-12/focus-rvol-snapshot.md",
+   "expected_path": "daily-screens/2026-12-13/focus-rvol-snapshot.md",
    "alternates": [],
    "scheduled_times": [
     "09:45"
@@ -615,11 +440,11 @@
    "size_bytes": null,
    "near_miss": [],
    "last_delivered": "2026-12-11",
-   "age_days": 1,
+   "age_days": 2,
    "tolerance_days": null,
-   "prior_state": "delivered_late",
+   "prior_state": "not_due",
    "prior_streak": 0,
-   "prior_latency_min": 45.1
+   "prior_latency_min": null
   },
   {
    "routine": "92b-preopen-catalyst-capture",
@@ -630,7 +455,7 @@
    "notes": [],
    "ground_truth_schedule": "50 9 * * 1-5",
    "roster_schedule_agreement": true,
-   "expected_path": "preopen-feed/2026-12-12-0950.md",
+   "expected_path": "preopen-feed/2026-12-13-0950.md",
    "alternates": [],
    "scheduled_times": [
     "09:50"
@@ -643,11 +468,11 @@
    "size_bytes": null,
    "near_miss": [],
    "last_delivered": "2026-12-11",
-   "age_days": 1,
+   "age_days": 2,
    "tolerance_days": null,
-   "prior_state": "delivered_late",
+   "prior_state": "not_due",
    "prior_streak": 0,
-   "prior_latency_min": 259.4
+   "prior_latency_min": null
   },
   {
    "routine": "17-us-stocks-in-play-open",
@@ -659,11 +484,11 @@
    "ground_truth_schedule": "50 9,15 * * 1-5",
    "roster_schedule_agreement": true,
    "slot_regex": "^\\d{4}-\\d{2}-\\d{2}-open\\.md$",
-   "expected_path": "us-stocks-in-play/2026-12-12-open.md",
+   "expected_path": "us-stocks-in-play/2026-12-13-open.md",
    "alternates": [
-    "daily-screens/2026-12-12/peoplewish-backlog.md",
-    "daily-screens/2026-12-12/weekly-high-short-float.md",
-    "daily-screens/2026-12-12/weekly-ipo.md"
+    "macro-calendar/2026-12-13-week-ahead.md",
+    "weekly/2026-12-13-preview-tldr.md",
+    "weekly/2026-12-13-preview.md"
    ],
    "scheduled_times": [
     "09:50",
@@ -677,11 +502,11 @@
    "size_bytes": null,
    "near_miss": [],
    "last_delivered": "2026-12-11",
-   "age_days": 1,
+   "age_days": 2,
    "tolerance_days": null,
-   "prior_state": "delivered_late",
+   "prior_state": "not_due",
    "prior_streak": 0,
-   "prior_latency_min": 47.9
+   "prior_latency_min": null
   },
   {
    "routine": "12-cross-asset-correlation",
@@ -692,11 +517,11 @@
    "notes": [],
    "ground_truth_schedule": "0 10 * * 1-5",
    "roster_schedule_agreement": true,
-   "expected_path": "cross-asset/2026-12-12.md",
+   "expected_path": "cross-asset/2026-12-13.md",
    "alternates": [
-    "daily-screens/2026-12-12/peoplewish-backlog.md",
-    "daily-screens/2026-12-12/weekly-high-short-float.md",
-    "daily-screens/2026-12-12/weekly-ipo.md"
+    "macro-calendar/2026-12-13-week-ahead.md",
+    "weekly/2026-12-13-preview-tldr.md",
+    "weekly/2026-12-13-preview.md"
    ],
    "scheduled_times": [
     "10:00"
@@ -708,12 +533,12 @@
    "is_directory": false,
    "size_bytes": null,
    "near_miss": [],
-   "last_delivered": "2026-12-12",
-   "age_days": 0,
+   "last_delivered": "2026-12-14",
+   "age_days": -1,
    "tolerance_days": null,
-   "prior_state": "delivered",
+   "prior_state": "not_due",
    "prior_streak": 0,
-   "prior_latency_min": 2.0
+   "prior_latency_min": null
   },
   {
    "routine": "15b-earnings-reaction-settlement",
@@ -724,7 +549,7 @@
    "notes": [],
    "ground_truth_schedule": "15 12 * * 1-5",
    "roster_schedule_agreement": true,
-   "expected_path": "earnings/2026-12-12-reactions-settled.md",
+   "expected_path": "earnings/2026-12-13-reactions-settled.md",
    "alternates": [],
    "scheduled_times": [
     "12:15"
@@ -737,11 +562,11 @@
    "size_bytes": null,
    "near_miss": [],
    "last_delivered": "2026-12-11",
-   "age_days": 1,
+   "age_days": 2,
    "tolerance_days": null,
-   "prior_state": "delivered",
+   "prior_state": "not_due",
    "prior_streak": 0,
-   "prior_latency_min": 4.1
+   "prior_latency_min": null
   },
   {
    "routine": "10-breadth-snapshot",
@@ -752,7 +577,7 @@
    "notes": [],
    "ground_truth_schedule": "0 14 * * 1-5",
    "roster_schedule_agreement": true,
-   "expected_path": "daily-screens/2026-12-12/breadth-snapshot.md",
+   "expected_path": "daily-screens/2026-12-13/breadth-snapshot.md",
    "alternates": [],
    "scheduled_times": [
     "14:00"
@@ -765,11 +590,11 @@
    "size_bytes": null,
    "near_miss": [],
    "last_delivered": "2026-12-11",
-   "age_days": 1,
+   "age_days": 2,
    "tolerance_days": null,
-   "prior_state": "delivered",
+   "prior_state": "not_due",
    "prior_streak": 0,
-   "prior_latency_min": 5.1
+   "prior_latency_min": null
   },
   {
    "routine": "13-macro-calendar-midweek",
@@ -780,7 +605,7 @@
    "notes": [],
    "ground_truth_schedule": "0 14 * * 3",
    "roster_schedule_agreement": true,
-   "expected_path": "macro-calendar/2026-12-12-midweek.md",
+   "expected_path": "macro-calendar/2026-12-13-midweek.md",
    "alternates": [],
    "scheduled_times": [
     "14:00"
@@ -793,7 +618,7 @@
    "size_bytes": null,
    "near_miss": [],
    "last_delivered": "2026-12-09",
-   "age_days": 3,
+   "age_days": 4,
    "tolerance_days": 7,
    "prior_state": "not_due",
    "prior_streak": 1,
@@ -808,21 +633,27 @@
    "notes": [],
    "ground_truth_schedule": "0 15 * * 0",
    "roster_schedule_agreement": true,
-   "expected_path": "macro-calendar/2026-12-12-week-ahead.md",
-   "alternates": [],
+   "expected_path": "macro-calendar/2026-12-13-week-ahead.md",
+   "alternates": [
+    "macro-calendar/2026-12-13-week-ahead.md"
+   ],
    "scheduled_times": [
     "15:00"
    ],
    "first_fire": "2026-11-01",
-   "state_hint": "not_due",
+   "state_hint": "due",
    "market_closed": false,
-   "present": false,
+   "present": true,
    "is_directory": false,
-   "size_bytes": null,
-   "near_miss": [],
-   "last_delivered": "2026-12-06",
-   "age_days": 6,
+   "size_bytes": 10957,
+   "delivery_latency_min": 6.9,
+   "added_epoch": 1797192413,
+   "added_et": "15:06:53",
+   "last_delivered": "2026-12-13",
+   "age_days": 0,
    "tolerance_days": 7,
+   "health": "ok",
+   "lines": 148,
    "prior_state": "not_due",
    "prior_streak": 0,
    "prior_latency_min": null
@@ -836,30 +667,24 @@
    "notes": [],
    "ground_truth_schedule": "0 15 * * 6",
    "roster_schedule_agreement": true,
-   "expected_path": "daily-screens/2026-12-12/weekly-ipo.md",
-   "alternates": [
-    "daily-screens/2026-12-12/weekly-ipo.md"
-   ],
+   "expected_path": "daily-screens/2026-12-13/weekly-ipo.md",
+   "alternates": [],
    "scheduled_times": [
     "15:00"
    ],
    "first_fire": null,
-   "state_hint": "due",
+   "state_hint": "not_due",
    "market_closed": false,
-   "present": true,
+   "present": false,
    "is_directory": false,
-   "size_bytes": 13569,
-   "delivery_latency_min": 7.8,
-   "added_epoch": 1797106068,
-   "added_et": "15:07:48",
+   "size_bytes": null,
+   "near_miss": [],
    "last_delivered": "2026-12-12",
-   "age_days": 0,
+   "age_days": 1,
    "tolerance_days": 7,
-   "health": "ok",
-   "lines": 115,
-   "prior_state": "not_due",
+   "prior_state": "delivered",
    "prior_streak": 0,
-   "prior_latency_min": null
+   "prior_latency_min": 7.8
   },
   {
    "routine": "17-us-stocks-in-play",
@@ -871,11 +696,11 @@
    "ground_truth_schedule": "50 9,15 * * 1-5",
    "roster_schedule_agreement": true,
    "slot_regex": "^\\d{4}-\\d{2}-\\d{2}\\.md$",
-   "expected_path": "us-stocks-in-play/2026-12-12.md",
+   "expected_path": "us-stocks-in-play/2026-12-13.md",
    "alternates": [
-    "daily-screens/2026-12-12/peoplewish-backlog.md",
-    "daily-screens/2026-12-12/weekly-high-short-float.md",
-    "daily-screens/2026-12-12/weekly-ipo.md"
+    "macro-calendar/2026-12-13-week-ahead.md",
+    "weekly/2026-12-13-preview-tldr.md",
+    "weekly/2026-12-13-preview.md"
    ],
    "scheduled_times": [
     "09:50",
@@ -888,8 +713,8 @@
    "is_directory": false,
    "size_bytes": null,
    "near_miss": [],
-   "last_delivered": "2026-12-11",
-   "age_days": 1,
+   "last_delivered": "2026-12-14",
+   "age_days": -1,
    "tolerance_days": null,
    "prior_state": "missing",
    "prior_streak": 1,
@@ -904,7 +729,7 @@
    "notes": [],
    "ground_truth_schedule": "40 15 * * 1-5",
    "roster_schedule_agreement": true,
-   "expected_path": "daily-screens/2026-12-12/reversal-bullish-3_55.md",
+   "expected_path": "daily-screens/2026-12-13/reversal-bullish-3_55.md",
    "alternates": [],
    "scheduled_times": [
     "15:40"
@@ -917,11 +742,11 @@
    "size_bytes": null,
    "near_miss": [],
    "last_delivered": "2026-12-11",
-   "age_days": 1,
+   "age_days": 2,
    "tolerance_days": null,
-   "prior_state": "delivered",
+   "prior_state": "not_due",
    "prior_streak": 0,
-   "prior_latency_min": 3.6
+   "prior_latency_min": null
   },
   {
    "routine": "04b-reversal-bullish-settled",
@@ -932,7 +757,7 @@
    "notes": [],
    "ground_truth_schedule": "25 16 * * 1-5",
    "roster_schedule_agreement": true,
-   "expected_path": "daily-screens/2026-12-12/reversal-bullish-settled.md",
+   "expected_path": "daily-screens/2026-12-13/reversal-bullish-settled.md",
    "alternates": [],
    "scheduled_times": [
     "16:25"
@@ -945,11 +770,11 @@
    "size_bytes": null,
    "near_miss": [],
    "last_delivered": "2026-12-11",
-   "age_days": 1,
+   "age_days": 2,
    "tolerance_days": null,
-   "prior_state": "delivered_late",
+   "prior_state": "not_due",
    "prior_streak": 0,
-   "prior_latency_min": 704.4
+   "prior_latency_min": null
   },
   {
    "routine": "20-eod-watchlist-csv",
@@ -960,7 +785,7 @@
    "notes": [],
    "ground_truth_schedule": "0 16 * * 1-5",
    "roster_schedule_agreement": true,
-   "expected_path": "us-eod/2026-12-12.csv",
+   "expected_path": "us-eod/2026-12-13.csv",
    "alternates": [],
    "scheduled_times": [
     "16:00"
@@ -973,11 +798,11 @@
    "size_bytes": null,
    "near_miss": [],
    "last_delivered": "2026-12-11",
-   "age_days": 1,
+   "age_days": 2,
    "tolerance_days": null,
-   "prior_state": "delivered_late",
+   "prior_state": "not_due",
    "prior_streak": 0,
-   "prior_latency_min": 853.0
+   "prior_latency_min": null
   },
   {
    "routine": "05-eod-international-daily",
@@ -988,7 +813,7 @@
    "notes": [],
    "ground_truth_schedule": "30 16 * * 1-5",
    "roster_schedule_agreement": true,
-   "expected_path": "international-eod/2026-12-12",
+   "expected_path": "international-eod/2026-12-13",
    "alternates": [],
    "scheduled_times": [
     "16:30"
@@ -1001,11 +826,11 @@
    "size_bytes": null,
    "near_miss": [],
    "last_delivered": "2026-12-11",
-   "age_days": 1,
+   "age_days": 2,
    "tolerance_days": null,
-   "prior_state": "delivered_late",
+   "prior_state": "not_due",
    "prior_streak": 0,
-   "prior_latency_min": 702.2
+   "prior_latency_min": null
   },
   {
    "routine": "16-unusual-options-flow",
@@ -1016,11 +841,11 @@
    "notes": [],
    "ground_truth_schedule": "35 16 * * 1-5",
    "roster_schedule_agreement": true,
-   "expected_path": "options-flow/2026-12-12.md",
+   "expected_path": "options-flow/2026-12-13.md",
    "alternates": [
-    "daily-screens/2026-12-12/peoplewish-backlog.md",
-    "daily-screens/2026-12-12/weekly-high-short-float.md",
-    "daily-screens/2026-12-12/weekly-ipo.md"
+    "macro-calendar/2026-12-13-week-ahead.md",
+    "weekly/2026-12-13-preview-tldr.md",
+    "weekly/2026-12-13-preview.md"
    ],
    "scheduled_times": [
     "16:35"
@@ -1032,12 +857,12 @@
    "is_directory": false,
    "size_bytes": null,
    "near_miss": [],
-   "last_delivered": "2026-12-12",
-   "age_days": 0,
+   "last_delivered": "2026-12-14",
+   "age_days": -1,
    "tolerance_days": null,
-   "prior_state": "delivered_late",
+   "prior_state": "not_due",
    "prior_streak": 0,
-   "prior_latency_min": 689.0
+   "prior_latency_min": null
   },
   {
    "routine": "17b-us-stocks-in-play-settlement",
@@ -1048,7 +873,7 @@
    "notes": [],
    "ground_truth_schedule": "10 17 * * 1-5",
    "roster_schedule_agreement": true,
-   "expected_path": "us-stocks-in-play/2026-12-12-settled.md",
+   "expected_path": "us-stocks-in-play/2026-12-13-settled.md",
    "alternates": [],
    "scheduled_times": [
     "17:10"
@@ -1061,7 +886,7 @@
    "size_bytes": null,
    "near_miss": [],
    "last_delivered": "2026-12-11",
-   "age_days": 1,
+   "age_days": 2,
    "tolerance_days": null,
    "prior_state": "missing",
    "prior_streak": 1,
@@ -1076,21 +901,27 @@
    "notes": [],
    "ground_truth_schedule": "47 17 * * 0",
    "roster_schedule_agreement": true,
-   "expected_path": "weekly/2026-12-12-preview.md",
-   "alternates": [],
+   "expected_path": "weekly/2026-12-13-preview.md",
+   "alternates": [
+    "weekly/2026-12-13-preview.md"
+   ],
    "scheduled_times": [
     "17:47"
    ],
    "first_fire": "2026-11-01",
-   "state_hint": "not_due",
+   "state_hint": "due",
    "market_closed": false,
-   "present": false,
+   "present": true,
    "is_directory": false,
-   "size_bytes": null,
-   "near_miss": [],
-   "last_delivered": "2026-12-06",
-   "age_days": 6,
+   "size_bytes": 61453,
+   "delivery_latency_min": 28.0,
+   "added_epoch": 1797203701,
+   "added_et": "18:15:01",
+   "last_delivered": "2026-12-13",
+   "age_days": 0,
    "tolerance_days": 7,
+   "health": "ok",
+   "lines": 346,
    "prior_state": "not_due",
    "prior_streak": 0,
    "prior_latency_min": null
@@ -1104,7 +935,7 @@
    "notes": [],
    "ground_truth_schedule": "30 18 * * 1-5",
    "roster_schedule_agreement": true,
-   "expected_path": "daily-screens/2026-12-12/daily-sweep.md",
+   "expected_path": "daily-screens/2026-12-13/daily-sweep.md",
    "alternates": [],
    "scheduled_times": [
     "18:30"
@@ -1117,7 +948,7 @@
    "size_bytes": null,
    "near_miss": [],
    "last_delivered": "2026-12-10",
-   "age_days": 2,
+   "age_days": 3,
    "tolerance_days": null,
    "prior_state": "missing",
    "prior_streak": 1,
@@ -1132,7 +963,7 @@
    "notes": [],
    "ground_truth_schedule": "30 22 * * 1-5",
    "roster_schedule_agreement": true,
-   "expected_path": "daily-briefs/2026-12-12-post-market.md",
+   "expected_path": "daily-briefs/2026-12-13-post-market.md",
    "alternates": [],
    "scheduled_times": [
     "22:30"
@@ -1145,11 +976,11 @@
    "size_bytes": null,
    "near_miss": [],
    "last_delivered": "2026-12-11",
-   "age_days": 1,
+   "age_days": 2,
    "tolerance_days": null,
-   "prior_state": "delivered",
+   "prior_state": "not_due",
    "prior_streak": 0,
-   "prior_latency_min": 34.9
+   "prior_latency_min": null
   }
  ]
 }
