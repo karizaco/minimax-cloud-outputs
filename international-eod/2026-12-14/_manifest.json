@@ -1,0 +1,558 @@
+{
+ "date": "2026-12-14",
+ "generated_at": "2026-12-14T21:38:07Z",
+ "provenance": "TradingView per-country scanners (issuer-country filtered, one complete pull per region, 16/16, each asserted on the set test) plus the America scanner for the US-listing map and the cross-venue cap check; index levels from Yahoo's daily bars and quote metadata, cross-checked against the venue's own close table or the market wire (the Nikkei, TOPIX, TAIEX, ASX 200, TSX Composite, ATHEX and the STOXX 600 all carry a second reading); FX from Frankfurter (rate date 2026-12-14) with TWD from open.er-api; catalysts sourced inline from the exchange wires, company releases and analyst notes named in each row.",
+ "market_cap_unit": "USD",
+ "price_currency": "listing (the currency column)",
+ "change_pct_unit": "percent",
+ "csv_columns": 18,
+ "fx_source": {
+  "provider": "frankfurter.dev (local currency per 1 USD)",
+  "updated_utc": "2026-12-14",
+  "twd_provider": "open.er-api.com/v6/latest/USD",
+  "twd_updated_utc": "Mon, 14 Dec 2026 00:02:31 +0000",
+  "per_usd": {
+   "AUD": 1.542,
+   "BRL": 5.7655,
+   "CAD": 1.442,
+   "CHF": 0.86535,
+   "CNY": 6.692,
+   "CZK": 22.796,
+   "DKK": 6.9513,
+   "EUR": 0.92989,
+   "GBP": 0.77681,
+   "HKD": 7.833,
+   "HUF": 342.34,
+   "IDR": 18417,
+   "ILS": 3.3221,
+   "INR": 92.19,
+   "ISK": 127.21,
+   "JPY": 161.87,
+   "KRW": 1325.38,
+   "MXN": 19.9321,
+   "MYR": 4.174,
+   "NOK": 10.0144,
+   "NZD": 1.8638,
+   "PHP": 64.113,
+   "PLN": 4.1532,
+   "RON": 4.9737,
+   "SEK": 10.4998,
+   "SGD": 1.2989,
+   "THB": 34.06,
+   "TRY": 51.231,
+   "ZAR": 17.5733,
+   "USD": 1.0,
+   "TWD": 33.062467
+  }
+ },
+ "floors_usd": {
+  "au": {
+   "floor_usd": 300000000,
+   "min_volume": 100000
+  },
+  "jp": {
+   "floor_usd": 300000000,
+   "min_volume": null
+  },
+  "tw": {
+   "floor_usd": 200000000,
+   "min_volume": null
+  },
+  "ca": {
+   "floor_usd": 200000000,
+   "min_volume": null
+  },
+  "eu-de": {
+   "floor_usd": 300000000,
+   "min_volume": 50000
+  },
+  "eu-fr": {
+   "floor_usd": 100000000,
+   "min_volume": null
+  },
+  "eu-it": {
+   "floor_usd": 100000000,
+   "min_volume": null
+  },
+  "eu-es": {
+   "floor_usd": 100000000,
+   "min_volume": null
+  },
+  "eu-nl": {
+   "floor_usd": 100000000,
+   "min_volume": null
+  },
+  "eu-be": {
+   "floor_usd": 100000000,
+   "min_volume": null
+  },
+  "eu-at": {
+   "floor_usd": 100000000,
+   "min_volume": null
+  },
+  "eu-pt": {
+   "floor_usd": 50000000,
+   "min_volume": null
+  },
+  "eu-ie": {
+   "floor_usd": 200000000,
+   "min_volume": null
+  },
+  "eu-fi": {
+   "floor_usd": 100000000,
+   "min_volume": null
+  },
+  "eu-dk": {
+   "floor_usd": 100000000,
+   "min_volume": null
+  },
+  "eu-gr": {
+   "floor_usd": 50000000,
+   "min_volume": null
+  }
+ },
+ "regions": {
+  "au": {
+   "universe_rows": 1537,
+   "unique_instruments": 1537,
+   "written": 293,
+   "excluded": {
+    "no_market_cap": 4,
+    "below_cap_floor": 1216,
+    "below_volume": 23,
+    "issuer_unresolved": 1,
+    "cap_issuer_mismatch": 0,
+    "stale_venue_print": 0
+   },
+   "carryover_rows": 1,
+   "off_official_rows": 0,
+   "mover_rows": 5,
+   "mover_candidates": 7,
+   "below_gate_rows": 3,
+   "below_gate_candidates": 189,
+   "no_catalyst_rows": 2,
+   "corporate_action_rows": 0,
+   "floor_usd": 300000000,
+   "min_volume": 100000,
+   "file": "au.csv",
+   "venues": [
+    "ASX"
+   ]
+  },
+  "jp": {
+   "universe_rows": 3895,
+   "unique_instruments": 3870,
+   "written": 1366,
+   "excluded": {
+    "no_market_cap": 3,
+    "below_cap_floor": 2500,
+    "below_volume": 0,
+    "issuer_unresolved": 1,
+    "cap_issuer_mismatch": 0,
+    "stale_venue_print": 0
+   },
+   "carryover_rows": 0,
+   "off_official_rows": 0,
+   "mover_rows": 7,
+   "mover_candidates": 13,
+   "below_gate_rows": 3,
+   "below_gate_candidates": 85,
+   "no_catalyst_rows": 6,
+   "corporate_action_rows": 0,
+   "floor_usd": 300000000,
+   "min_volume": null,
+   "file": "jp.csv",
+   "venues": [
+    "NAG",
+    "SAPSE",
+    "TSE"
+   ]
+  },
+  "tw": {
+   "universe_rows": 2349,
+   "unique_instruments": 2349,
+   "written": 832,
+   "excluded": {
+    "no_market_cap": 57,
+    "below_cap_floor": 1460,
+    "below_volume": 0,
+    "issuer_unresolved": 0,
+    "cap_issuer_mismatch": 0,
+    "stale_venue_print": 0
+   },
+   "carryover_rows": 1,
+   "off_official_rows": 0,
+   "mover_rows": 11,
+   "mover_candidates": 38,
+   "below_gate_rows": 3,
+   "below_gate_candidates": 88,
+   "no_catalyst_rows": 27,
+   "corporate_action_rows": 0,
+   "floor_usd": 200000000,
+   "min_volume": null,
+   "file": "tw.csv",
+   "venues": [
+    "TPEX",
+    "TWSE"
+   ]
+  },
+  "ca": {
+   "universe_rows": 4238,
+   "unique_instruments": 2687,
+   "written": 582,
+   "excluded": {
+    "no_market_cap": 55,
+    "below_cap_floor": 1904,
+    "below_volume": 0,
+    "issuer_unresolved": 146,
+    "cap_issuer_mismatch": 0,
+    "stale_venue_print": 0
+   },
+   "carryover_rows": 24,
+   "off_official_rows": 0,
+   "mover_rows": 10,
+   "mover_candidates": 10,
+   "below_gate_rows": 3,
+   "below_gate_candidates": 250,
+   "no_catalyst_rows": 0,
+   "corporate_action_rows": 0,
+   "floor_usd": 200000000,
+   "min_volume": null,
+   "file": "ca.csv",
+   "venues": [
+    "CSE",
+    "TSX",
+    "TSXV"
+   ]
+  },
+  "eu-de": {
+   "universe_rows": 4272,
+   "unique_instruments": 713,
+   "written": 111,
+   "excluded": {
+    "no_market_cap": 7,
+    "below_cap_floor": 403,
+    "below_volume": 192,
+    "issuer_unresolved": 0,
+    "cap_issuer_mismatch": 0,
+    "stale_venue_print": 0
+   },
+   "carryover_rows": 0,
+   "off_official_rows": 0,
+   "mover_rows": 2,
+   "mover_candidates": 2,
+   "below_gate_rows": 0,
+   "below_gate_candidates": 0,
+   "no_catalyst_rows": 0,
+   "corporate_action_rows": 0,
+   "floor_usd": 300000000,
+   "min_volume": 50000,
+   "file": "eu-de.csv",
+   "venues": [
+    "XETR"
+   ]
+  },
+  "eu-fr": {
+   "universe_rows": 541,
+   "unique_instruments": 541,
+   "written": 258,
+   "excluded": {
+    "no_market_cap": 1,
+    "below_cap_floor": 282,
+    "below_volume": 0,
+    "issuer_unresolved": 0,
+    "cap_issuer_mismatch": 0,
+    "stale_venue_print": 0
+   },
+   "carryover_rows": 4,
+   "off_official_rows": 0,
+   "mover_rows": 0,
+   "mover_candidates": 1,
+   "below_gate_rows": 3,
+   "below_gate_candidates": 6,
+   "no_catalyst_rows": 1,
+   "corporate_action_rows": 0,
+   "floor_usd": 100000000,
+   "min_volume": null,
+   "file": "eu-fr.csv",
+   "venues": [
+    "EURONEXT"
+   ]
+  },
+  "eu-it": {
+   "universe_rows": 374,
+   "unique_instruments": 374,
+   "written": 174,
+   "excluded": {
+    "no_market_cap": 2,
+    "below_cap_floor": 198,
+    "below_volume": 0,
+    "issuer_unresolved": 0,
+    "cap_issuer_mismatch": 0,
+    "stale_venue_print": 0
+   },
+   "carryover_rows": 6,
+   "off_official_rows": 0,
+   "mover_rows": 0,
+   "mover_candidates": 0,
+   "below_gate_rows": 3,
+   "below_gate_candidates": 7,
+   "no_catalyst_rows": 0,
+   "corporate_action_rows": 0,
+   "floor_usd": 100000000,
+   "min_volume": null,
+   "file": "eu-it.csv",
+   "venues": [
+    "MIL"
+   ]
+  },
+  "eu-es": {
+   "universe_rows": 227,
+   "unique_instruments": 227,
+   "written": 131,
+   "excluded": {
+    "no_market_cap": 23,
+    "below_cap_floor": 73,
+    "below_volume": 0,
+    "issuer_unresolved": 0,
+    "cap_issuer_mismatch": 0,
+    "stale_venue_print": 0
+   },
+   "carryover_rows": 14,
+   "off_official_rows": 0,
+   "mover_rows": 0,
+   "mover_candidates": 1,
+   "below_gate_rows": 1,
+   "below_gate_candidates": 1,
+   "no_catalyst_rows": 0,
+   "corporate_action_rows": 1,
+   "floor_usd": 100000000,
+   "min_volume": null,
+   "file": "eu-es.csv",
+   "venues": [
+    "BME"
+   ]
+  },
+  "eu-nl": {
+   "universe_rows": 77,
+   "unique_instruments": 77,
+   "written": 55,
+   "excluded": {
+    "no_market_cap": 0,
+    "below_cap_floor": 22,
+    "below_volume": 0,
+    "issuer_unresolved": 0,
+    "cap_issuer_mismatch": 0,
+    "stale_venue_print": 0
+   },
+   "carryover_rows": 1,
+   "off_official_rows": 0,
+   "mover_rows": 0,
+   "mover_candidates": 0,
+   "below_gate_rows": 1,
+   "below_gate_candidates": 1,
+   "no_catalyst_rows": 0,
+   "corporate_action_rows": 0,
+   "floor_usd": 100000000,
+   "min_volume": null,
+   "file": "eu-nl.csv",
+   "venues": [
+    "EURONEXT"
+   ]
+  },
+  "eu-be": {
+   "universe_rows": 102,
+   "unique_instruments": 102,
+   "written": 74,
+   "excluded": {
+    "no_market_cap": 1,
+    "below_cap_floor": 27,
+    "below_volume": 0,
+    "issuer_unresolved": 0,
+    "cap_issuer_mismatch": 0,
+    "stale_venue_print": 0
+   },
+   "carryover_rows": 2,
+   "off_official_rows": 0,
+   "mover_rows": 0,
+   "mover_candidates": 0,
+   "below_gate_rows": 2,
+   "below_gate_candidates": 2,
+   "no_catalyst_rows": 0,
+   "corporate_action_rows": 0,
+   "floor_usd": 100000000,
+   "min_volume": null,
+   "file": "eu-be.csv",
+   "venues": [
+    "EURONEXT"
+   ]
+  },
+  "eu-at": {
+   "universe_rows": 65,
+   "unique_instruments": 65,
+   "written": 52,
+   "excluded": {
+    "no_market_cap": 0,
+    "below_cap_floor": 13,
+    "below_volume": 0,
+    "issuer_unresolved": 0,
+    "cap_issuer_mismatch": 0,
+    "stale_venue_print": 0
+   },
+   "carryover_rows": 1,
+   "off_official_rows": 0,
+   "mover_rows": 0,
+   "mover_candidates": 0,
+   "below_gate_rows": 0,
+   "below_gate_candidates": 0,
+   "no_catalyst_rows": 0,
+   "corporate_action_rows": 0,
+   "floor_usd": 100000000,
+   "min_volume": null,
+   "file": "eu-at.csv",
+   "venues": [
+    "VIE"
+   ]
+  },
+  "eu-pt": {
+   "universe_rows": 31,
+   "unique_instruments": 31,
+   "written": 26,
+   "excluded": {
+    "no_market_cap": 0,
+    "below_cap_floor": 5,
+    "below_volume": 0,
+    "issuer_unresolved": 0,
+    "cap_issuer_mismatch": 0,
+    "stale_venue_print": 0
+   },
+   "carryover_rows": 0,
+   "off_official_rows": 0,
+   "mover_rows": 0,
+   "mover_candidates": 0,
+   "below_gate_rows": 0,
+   "below_gate_candidates": 0,
+   "no_catalyst_rows": 0,
+   "corporate_action_rows": 0,
+   "floor_usd": 50000000,
+   "min_volume": null,
+   "file": "eu-pt.csv",
+   "venues": [
+    "EURONEXT"
+   ]
+  },
+  "eu-ie": {
+   "universe_rows": 18,
+   "unique_instruments": 18,
+   "written": 15,
+   "excluded": {
+    "no_market_cap": 0,
+    "below_cap_floor": 3,
+    "below_volume": 0,
+    "issuer_unresolved": 0,
+    "cap_issuer_mismatch": 0,
+    "stale_venue_print": 0
+   },
+   "carryover_rows": 0,
+   "off_official_rows": 0,
+   "mover_rows": 0,
+   "mover_candidates": 0,
+   "below_gate_rows": 0,
+   "below_gate_candidates": 0,
+   "no_catalyst_rows": 0,
+   "corporate_action_rows": 0,
+   "floor_usd": 200000000,
+   "min_volume": null,
+   "file": "eu-ie.csv",
+   "venues": [
+    "EURONEXT"
+   ]
+  },
+  "eu-fi": {
+   "universe_rows": 190,
+   "unique_instruments": 190,
+   "written": 105,
+   "excluded": {
+    "no_market_cap": 3,
+    "below_cap_floor": 82,
+    "below_volume": 0,
+    "issuer_unresolved": 0,
+    "cap_issuer_mismatch": 0,
+    "stale_venue_print": 0
+   },
+   "carryover_rows": 0,
+   "off_official_rows": 0,
+   "mover_rows": 0,
+   "mover_candidates": 1,
+   "below_gate_rows": 3,
+   "below_gate_candidates": 3,
+   "no_catalyst_rows": 1,
+   "corporate_action_rows": 0,
+   "floor_usd": 100000000,
+   "min_volume": null,
+   "file": "eu-fi.csv",
+   "venues": [
+    "OMXHEX"
+   ]
+  },
+  "eu-dk": {
+   "universe_rows": 134,
+   "unique_instruments": 134,
+   "written": 75,
+   "excluded": {
+    "no_market_cap": 1,
+    "below_cap_floor": 58,
+    "below_volume": 0,
+    "issuer_unresolved": 0,
+    "cap_issuer_mismatch": 0,
+    "stale_venue_print": 0
+   },
+   "carryover_rows": 1,
+   "off_official_rows": 0,
+   "mover_rows": 1,
+   "mover_candidates": 1,
+   "below_gate_rows": 1,
+   "below_gate_candidates": 1,
+   "no_catalyst_rows": 0,
+   "corporate_action_rows": 0,
+   "floor_usd": 100000000,
+   "min_volume": null,
+   "file": "eu-dk.csv",
+   "venues": [
+    "OMXCOP"
+   ]
+  },
+  "eu-gr": {
+   "universe_rows": 132,
+   "unique_instruments": 132,
+   "written": 82,
+   "excluded": {
+    "no_market_cap": 0,
+    "below_cap_floor": 50,
+    "below_volume": 0,
+    "issuer_unresolved": 0,
+    "cap_issuer_mismatch": 0,
+    "stale_venue_print": 0
+   },
+   "carryover_rows": 1,
+   "off_official_rows": 0,
+   "mover_rows": 5,
+   "mover_candidates": 5,
+   "below_gate_rows": 0,
+   "below_gate_candidates": 0,
+   "no_catalyst_rows": 0,
+   "corporate_action_rows": 0,
+   "floor_usd": 50000000,
+   "min_volume": null,
+   "file": "eu-gr.csv",
+   "venues": [
+    "ATHEX"
+   ]
+  }
+ },
+ "totals": {
+  "written": 4231,
+  "excluded": 8816
+ },
+ "closed_regions": {}
+}
