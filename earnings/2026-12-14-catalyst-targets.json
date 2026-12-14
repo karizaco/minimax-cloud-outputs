@@ -1,0 +1,119 @@
+{
+  "us": [],
+  "eu": [
+    {
+      "name": "ARG",
+      "company": "Argan",
+      "market": "france",
+      "chg": -14.08
+    },
+    {
+      "name": "HEM",
+      "company": "Hemnet Group AB",
+      "market": "sweden",
+      "chg": 9.52
+    },
+    {
+      "name": "DYVOX",
+      "company": "Dynavox Group AB",
+      "market": "sweden",
+      "chg": 7.09
+    },
+    {
+      "name": "CLAV",
+      "company": "Clavister AB",
+      "market": "sweden",
+      "chg": 6.68
+    },
+    {
+      "name": "IWS",
+      "company": "Integrated Wind Solutions ASA",
+      "market": "norway",
+      "chg": 6.31
+    },
+    {
+      "name": "BTS_B",
+      "company": "BTS Group AB Class B",
+      "market": "sweden",
+      "chg": 13.52
+    },
+    {
+      "name": "PUM",
+      "company": "PUMA SE",
+      "market": "germany",
+      "chg": -12.76
+    },
+    {
+      "name": "A3M",
+      "company": "Atresmedia Corporacion de Medios de Comunicacion SA",
+      "market": "spain",
+      "chg": -15.32
+    },
+    {
+      "name": "GXI",
+      "company": "Gerresheimer AG",
+      "market": "germany",
+      "chg": 6.69
+    },
+    {
+      "name": "DFENS",
+      "company": "Fjord Defence Group ASA",
+      "market": "norway",
+      "chg": 4.04
+    },
+    {
+      "name": "PHM",
+      "company": "Pharma Mar SA",
+      "market": "spain",
+      "chg": -5.31
+    }
+  ],
+  "au": [
+    {
+      "name": "SRL",
+      "company": "Sunrise Energy Metals Limited",
+      "market": "australia",
+      "chg": 22.12
+    },
+    {
+      "name": "MGH",
+      "company": "MAAS Group Holdings Ltd.",
+      "market": "australia",
+      "chg": 14.29
+    }
+  ],
+  "apac": [
+    {
+      "name": "H22",
+      "market": "singapore",
+      "company": "Hong Leong Asia Ltd.",
+      "chg": 3.64
+    },
+    {
+      "name": "U96",
+      "market": "singapore",
+      "company": "Sembcorp Industries Ltd.",
+      "chg": 3.94
+    },
+    {
+      "name": "SCL",
+      "market": "newzealand",
+      "company": "Scales Corp. Ltd.",
+      "chg": 3.64
+    }
+  ],
+  "budget": {
+    "US": 0,
+    "EU": 11,
+    "AU": 2,
+    "APAC": 3
+  },
+  "budget_total": 16,
+  "budget_cap": 16,
+  "budget_rule": "the US slice covers the rows whose earnings event can still explain today's move (fresh = the report is dated on the scan date), the EU/AU/APAC floors are never squeezed, and the leftover goes to the region with the most unexplained rows",
+  "earnings_calendar_rows": 119,
+  "asx_announcement_rows": 0,
+  "asx_fresh": [],
+  "earnings_field_stale_rows": 1,
+  "catalyst_file": "/workspace/catalog/catalysts/2026-12-14.md"
+}
