@@ -1,0 +1,72 @@
+{
+  "catalysts": {
+    "ORKA": {
+      "confirmed": true,
+      "source": "issuer press release, 12/14/2026 07:00 ET (stocktitan wire)",
+      "note": "EVERLAST-A Week 52 psoriasis results: 89% of participants with complete clearance at Week 28 retained it at Week 52 without another active dose; 71% of initially assigned participants completely clear at Week 52"
+    },
+    "CRMD": {
+      "confirmed": true,
+      "source": "Form 8-K / press release, 12/14/2026 07:38 ET (SEC EDGAR)",
+      "note": "signed a Medicare Part B Coverage Agreement with a major Medicare Advantage provider - separate payment reimbursement for DefenCath beginning January 1, 2027; company says it could cover potentially tens of thousands of new patients"
+    },
+    "BMY": {
+      "confirmed": true,
+      "source": "issuer corporate news, 12/14/2026 (news.bms.com)",
+      "note": "Phase 3 LIBREXIA Stroke (milvexian, with J&J) did not meet its primary endpoint of reducing recurrent stroke after non-cardioembolic ischemic stroke / high-risk TIA; numerical reduction but superiority not established"
+    },
+    "VNDA": {
+      "confirmed": true,
+      "source": "Reuters, 12/11/2026 18:14 ET; company Complete Response Letter announcement",
+      "note": "FDA declined to approve Quimilza (imsidololimab) over third-party manufacturing issues and vial-seal testing - no safety/efficacy concerns raised"
+    },
+    "KODK": {
+      "confirmed": true,
+      "source": "issuer release 12/08/2026 (return to microfilm manufacturing) plus market coverage 12/14/2026 08:07 ET",
+      "note": "microfilm-manufacturing restart is being re-rated amid a wave of high-profile cybersecurity incidents - a narrative re-rating of a 12/08 issuer announcement, not a new filing today"
+    },
+    "BHF": {
+      "confirmed": true,
+      "source": "issuer press release, 12/14/2026 01:59 ET",
+      "note": "CFO transition - Ed Spehar stepping down, staying through the 10-K filing; David Rosenbaum named deputy CFO effective 12/14 and interim CFO after the transition - plus an update on the ongoing sale process"
+    },
+    "QSI": {
+      "confirmed": true,
+      "source": "issuer press release, 12/10/2026 (SEC EDGAR EX-99.1)",
+      "note": "presenting at the A.G.P. Emerging Medical Technology Virtual Showcase today at 2:00 PM ET - corporate overview plus Q&A"
+    },
+    "SRPT": {
+      "confirmed": true,
+      "source": "company announcement, 12/14/2026 (stocktitan digest)",
+      "note": "early-stage SRP-1001 data in FSHD1: ~90% placebo-adjusted suppression of DUX4-regulated genes through day 90 at 8 mg/kg; SRP-1003 reached 54% DMPK suppression at day ..."
+    }
+  },
+  "notes": [
+    "CRYPTO_BETA GROUP: the Focus names MARA, CIFR, CLSK and BTDR are moving with the overnight crypto tape (BTC proxy -2.09% from 12/13 16:00 ET), not with a company-specific catalyst - read those gaps as beta, not as setups.",
+    "QUANTUM / AI-NAMED GROUP: PSQL, QSI and ANT are gapping together (PSQL +11.8%, QSI +7.8%, ANT -4.2%); QSI has a confirmed issuer showcase today, PSQL and ANT do not - the engine classified all three IDIOSYNCRATIC because no sector proxy sits within 1.5pp.",
+    "FISN gapped down hard with no confirmed company catalyst in this run - the name closed up 51.8% on Friday 12/11, so the move reads as a give-back of that spike rather than a fresh event; the issuer's last release was the 12/03 NRC lawsuit settlement.",
+    "The Focus universe is one session stale (see ## Flags): the 12/11 sweep did not publish, so the universe is the 12/10 Focus list and every reference close was taken from the independent sources for the 12/11 session."
+  ],
+  "source_health": [
+    {
+      "source": "web_search (issuer releases / Reuters / SEC EDGAR via wire digests)",
+      "status": "ok",
+      "role": "the catalysts"
+    },
+    {
+      "source": "bridge market-recap / TradingView scanner / Cboe delayed quote / Nasdaq extended-trading tape",
+      "status": "ok",
+      "role": "the numbers (pull + ladder)"
+    },
+    {
+      "source": "premarket_universe.py strict run",
+      "status": "failed:H3 (12/11 sweep not published)",
+      "role": "the universe"
+    },
+    {
+      "source": "premarket_universe.py --allow-stale-universe",
+      "status": "ok (degraded: universe_stale)",
+      "role": "the universe"
+    }
+  ]
+}
