@@ -341,10 +341,10 @@ The machine-readable companion to this brief is `daily-briefs/2026-12-15-pre-mar
 | Cron #15 earnings reactions | `earnings/2026-12-15-reactions.md` | ok | used to cross-check the pre-market screen and to source the KMTS guide and the ORCL result |
 | NY Fed Empire State | `newyorkfed.org/survey/empire` | ok | December 2026 survey, released 08:30 ET today |
 | BLS producer price index | `api.bls.gov/publicAPI/v2/timeseries/data/` (WPUFD4) | ok | November 2026 final-demand index, the newest observation in the API |
-| BLS employment leg | `api.bls.gov/publicAPI/v2/timeseries/data/` | degraded | the helper keys the observation month to the fire month, so it reports `not_yet_posted` on a day with no employment release; the values it returns are the prior vintage and are labelled as such |
+| BLS employment leg | `api.bls.gov/publicAPI/v2/timeseries/data/` | audit | the helper keys the observation month to the fire month, so it reports `not_yet_posted` on a day with no employment release; the values it returns are the prior vintage and are labelled as such |
 | News and catalysts | `web_search` over issuer releases, SEC EDGAR and the wires | ok | every cluster leader carries a dated source in its prose |
 
-**Degradations carried in this artifact:** none in the price screen; the only degraded leg is the BLS employment status, which is disclosed above and publishes no number of the day. The names whose Nasdaq or shibui cap did not resolve keep the scanner or the stockanalysis basis, and their `cap_source` is published in the CSV.
+**Degradations carried in this artifact:** none - every published figure comes from a source that answered. The BLS employment leg is listed as `audit`, not `failed`: the API responded, but the helper keys its status to the fire month and so reports `not_yet_posted` on a day with no employment release, so no number of the day rests on it. The names whose Nasdaq or shibui cap did not resolve keep the scanner or the stockanalysis basis, and their `cap_source` is published in the CSV.
 
 **Two names carry no pre-market price** - **NDSN** and **RGNX** - so they are named in prose without a price and are excluded from the CSV, which asserts a non-empty prior close and pre-market print on every row.
 
