@@ -6,6 +6,7 @@ snapshot_et: 06:32
 source: EarningsWhispers earnings calendar + Nasdaq earnings calendar + Yahoo Finance + TradingView scanner
 primary_source: Yahoo Finance (EPS est, revenue est, prior result) | TradingView scanner (market cap, issuer-level USD) | EarningsWhispers + Nasdaq (release timing)
 status: ok
+degraded_sources: 2
 pending_count: 1
 already_reported_count: 0
 non_us_count: 0
