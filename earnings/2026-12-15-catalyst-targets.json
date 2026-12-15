@@ -1,0 +1,130 @@
+{
+  "us": [
+    {
+      "name": "KMTS",
+      "tag": "PRE_GAP",
+      "company": "Kestra Medical Technologies, Ltd.",
+      "market": "us",
+      "last_earnings": "2026-12-14",
+      "event_freshness": 1,
+      "premarket_pct": -17.860887801468017
+    },
+    {
+      "name": "ORCL",
+      "tag": "PRE_GAP",
+      "company": "Oracle Corporation",
+      "market": "us",
+      "last_earnings": "2026-12-14",
+      "event_freshness": 1,
+      "premarket_pct": 4.381338742393517
+    }
+  ],
+  "eu": [
+    {
+      "name": "LLOY",
+      "company": "Lloyds Banking Group plc",
+      "market": "uk",
+      "chg": -2.78
+    },
+    {
+      "name": "MBK",
+      "company": "mBank SA",
+      "market": "poland",
+      "chg": -4.05
+    },
+    {
+      "name": "SECARE",
+      "company": "Swedencare AB",
+      "market": "sweden",
+      "chg": -17.46
+    },
+    {
+      "name": "AUTO",
+      "company": "AutoStore Holdings Ltd.",
+      "market": "norway",
+      "chg": 7.99
+    },
+    {
+      "name": "VOLO",
+      "company": "Volati AB",
+      "market": "sweden",
+      "chg": 5.79
+    },
+    {
+      "name": "KOMPL",
+      "company": "Komplett ASA",
+      "market": "norway",
+      "chg": -5.13
+    },
+    {
+      "name": "FLS",
+      "company": "FLSmidth & Co. A/S",
+      "market": "denmark",
+      "chg": -3.65
+    },
+    {
+      "name": "LYKO_A",
+      "company": "Lyko Group AB Class A",
+      "market": "sweden",
+      "chg": 6.12
+    },
+    {
+      "name": "VCT",
+      "company": "Vicat SA",
+      "market": "france",
+      "chg": -4.11
+    }
+  ],
+  "au": [
+    {
+      "name": "MAQ",
+      "company": "Macquarie Technology Group Limited",
+      "market": "australia",
+      "chg": 40
+    },
+    {
+      "name": "REG",
+      "company": "Regis Healthcare Ltd.",
+      "market": "australia",
+      "chg": 10.15
+    }
+  ],
+  "apac": [
+    {
+      "name": "ATM",
+      "market": "newzealand",
+      "company": "a2 Milk Company Limited",
+      "chg": 5.5
+    },
+    {
+      "name": "LTMH",
+      "market": "thailand",
+      "company": "LTMH Public Co., Ltd.",
+      "chg": -8.94
+    },
+    {
+      "name": "AWX",
+      "market": "singapore",
+      "company": "AEM Holdings Ltd.",
+      "chg": -2.95
+    }
+  ],
+  "budget": {
+    "US": 2,
+    "EU": 9,
+    "AU": 2,
+    "APAC": 3
+  },
+  "budget_total": 16,
+  "budget_cap": 16,
+  "budget_rule": "the US slice covers the rows whose earnings event can still explain today's move (fresh = the report is dated on the scan date), the EU/AU/APAC floors are never squeezed, and the leftover goes to the region with the most unexplained rows",
+  "earnings_calendar_rows": 127,
+  "asx_announcement_rows": 3,
+  "asx_fresh": [
+    "IMI",
+    "MIO",
+    "OLY"
+  ],
+  "earnings_field_stale_rows": 0,
+  "catalyst_file": "/workspace/catalog/catalysts/2026-12-15.md"
+}
