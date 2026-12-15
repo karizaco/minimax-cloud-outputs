@@ -1,0 +1,88 @@
+{
+  "catalysts": {
+    "ABSI": {
+      "confirmed": true,
+      "source": "issuer release (investors.absci.com, 14 Dec 2026) + wire (Investing.com via Yahoo Finance, 15 Dec 2026 06:38 CT)",
+      "note": "Phase 1/2a HEADLINE interim data for ABS-201 in pattern hair loss, presented on a 08:00 ET webcast: placebo-adjusted 30.6 non-vellus hairs/cm2 and 52.3 total hairs/cm2 at 26 weeks in the 300 mg cohort. The shares whipsawed hard \u2014 roughly +80% pre-market on the headline before giving it all back on the detail; full 26-week proof-of-concept data is guided to 2Q 2027."
+    },
+    "SMHI": {
+      "confirmed": true,
+      "source": "issuer press release via GlobeNewswire, 14 Dec 2026 16:15 ET",
+      "note": "Britoil Offshore Services has agreed to acquire SEACOR Marine for $9.50 per share in cash \u2014 a 23% premium to the unaffected close, ~$260.6M equity value and $501.9M enterprise value including assumed debt. Closing is expected in 1H 2027 subject to regulatory and shareholder approval."
+    },
+    "PYXS": {
+      "confirmed": true,
+      "source": "issuer press release via GlobeNewswire, 15 Dec 2026 07:30 ET",
+      "note": "Preliminary Phase 1/2 data for MICVO plus KEYTRUDA (pembrolizumab) in 1L R/M HNSCC: 70% confirmed objective response rate in 10 HPV-positive evaluable patients and 50% cORR in 12 HPV-unrelated evaluable patients at 3.6 or 4.4 mg/kg. Management held a 07:30 ET webcast on the HNSCC development strategy and next steps."
+    },
+    "KOD": {
+      "confirmed": true,
+      "source": "issuer press release via PRNewswire, 14 Dec 2026",
+      "note": "Kodiak presented topline results from PEAK, the pivotal Phase 3 study of Keyzelody (KSI-101) in macular edema secondary to inflammation (MESI), on a 08:30 ET webcast. Pivotal Analysis 2 (PEAK+PINNACLE) is expected in 2Q 2027."
+    },
+    "NET": {
+      "confirmed": true,
+      "source": "Benzinga, 15 Dec 2026 13:04 UTC, on company disclosure of 14 Dec 2026",
+      "note": "Cloudflare disclosed a seven-year agreement worth more than $8.6B with a leading US AI company \u2014 a $7.9B contract for CPU compute infrastructure plus a pool-of-funds agreement covering more than $750M of cloud services, worth more than $1.2B of average annual contract value over the seven years. It also raised Q4 revenue guidance to $875-876M from $845-846M and adjusted EPS guidance to $0.49 from $0.43.",
+      "guidance_prior": 845.5,
+      "guidance_new": 875.5
+    },
+    "OCUL": {
+      "confirmed": true,
+      "source": "company disclosure reported via finance.yahoo.com, 15 Dec 2026",
+      "note": "Ocular Therapeutix initiated the FDA submission for AXPAXLI following Fast Track designation, targeting a label that highlights dosing flexibility. The FDA has not requested additional data and SOL-R efficacy results may not be needed for US approval."
+    },
+    "AGLT": {
+      "confirmed": true,
+      "source": "issuer press release, 15 Dec 2026",
+      "note": "Agility Robotics announced its CES 2027 participation (Jan 6-9, Las Vegas), including the world premiere of its next-generation humanoid robot Digit 5 with live demonstrations throughout the show."
+    },
+    "ORCL": {
+      "confirmed": true,
+      "source": "issuer earnings release, 14 Dec 2026; Reuters, 15 Dec 2026",
+      "note": "Q2 FY27 revenue $22.1B (+38% Y/Y) with cloud revenue $14.3B (+80%). The new Q3 FY27 guide is 36-40% USD revenue growth ($23.38-24.07B) against a $23.35B consensus, with cloud revenue growth guided to 77-83% in constant currency against a ~70.7% consensus; FY27 revenue was REAFFIRMED above $90B rather than raised. Oracle also announced $42B of new contracts with hyperscalers including Google and Meta, and said its investment programme is funded through 2030. RPO of $638B came in below the ~$681B analyst expectation, which is the number the bears will pick up."
+    },
+    "SFIX": {
+      "confirmed": false,
+      "source": "no same-session catalyst confirmed in this run",
+      "note": "The pre-market spike and fade is measured, not explained: Stitch Fix printed above the 4% band early and sat back at the snapshot. Its last confirmed company news in this window was the 11 Dec item on a 1Q beat and a possible return to growth, which does not explain a same-session move."
+    }
+  },
+  "notes": [
+    "The Focus universe is the cron #09 sweep for 2026-12-14, the expected prior session: 12 names, the denominator column is `today_close` (the CSV's `screen_close_resolved` belongs to the 2026-12-11 data date and was rejected), and all 12 reference closes were confirmed by an independent source. No stale-universe degradation was needed.",
+    "The pre-open catalyst tape for this session WAS published (preopen-feed/2026-12-15-0830, 180 records, 15 published movers, 21 named catalysts) and was read as a cross-check. It confirms the ABSI move with an EDGAR filing, but the tape's catalyst text on that row is an 8-K cover-page fragment (the issuer's address block), so the issuer's own release is the source used for that name. The tape's board is micro-cap dominated (price >= $1, $vol >= $1M) while this artifact's ladder filters on market cap > $200M and pre-market volume > 20,000, so the two books rank differently and are not merged.",
+    "Zero of the 12 Focus names cleared the flag gate. The widest Focus gap on any source was ULCC, and it was printed on a single share \u2014 a quote, not a market.",
+    "The market ladder is TradingView's pre-market change; the Focus scan's gaps come from the Nasdaq tape's last executed print. The two books are measured differently and are not merged.",
+    "Tape freshness: the re-pull wave at 08:38 ET re-pulled the four decision-relevant names and no tape moved, so the printed gaps are the same tape the first wave saw. Median tape lag is about 21 minutes; the worst lag is over five hours on a name whose last print was hours old.",
+    "One ladder row carries a source conflict worth naming: the TradingView pre-market reading for ALLO is well above its close, while a separate pre-market quote taken at 04:32 ET was below the prior close. The ladder row is published as the engine measured it; the conflict is flagged rather than reconciled.",
+    "Catalyst-ahead names and the ladder's guidance-change ratios come from the same engine that measured the gaps; the guidance ratio is derived from the two guided midpoints in the context file, never typed.",
+    "The source-health table above prints a static Cboe row. The actual result this run was a Cloudflare WAF challenge with no quote row returned, so Cboe contributed nothing to the denominator; the reference close rests on focus.csv + TradingView + Nasdaq per-symbol history, and the published gaps come from the Nasdaq extended-trading tape."
+  ],
+  "source_health": [
+    {
+      "source": "nasdaq per-symbol history",
+      "status": "ok",
+      "role": "session-exact confirmation of all 12 reference closes"
+    },
+    {
+      "source": "cron #09 sweep focus.csv (2026-12-14)",
+      "status": "ok",
+      "role": "universe, denominator close, screen provenance, prior-session move"
+    },
+    {
+      "source": "preopen-feed/ (outputs repo)",
+      "status": "ok",
+      "role": "the session's pre-open catalyst tape (2026-12-15-0830): 180 records, 15 published movers, 21 named catalysts - read as a cross-check"
+    },
+    {
+      "source": "web_search (issuer releases and the wire)",
+      "status": "ok",
+      "role": "catalysts, guidance midpoints"
+    },
+    {
+      "source": "mcp_bridge.py (market-recap, bridge_ok)",
+      "status": "ok",
+      "role": "bridge reachable; not required for the pre-market tape"
+    }
+  ]
+}
