@@ -21,6 +21,8 @@ coverage_floor: floor_usd=50000000000 band_low_usd=40000000000 us_population=545
 
 # Earnings - Wed 2026-12-16
 
+**DEGRADED 2 · Earnings reminder Dec 16 · no implied moves; Cboe stale, Yahoo 429**
+
 ## TL;DR
 
 - **Coverage floor - a scope limit, not a missing company.** This reminder covers S&P 500 constituents plus US-listed reporters with a market cap of **$50B or more** (TradingView scanner, `market_cap_basic`, issuer-level USD). The band just under the floor - **$40B to $50B** - is published in the *Just below the line* table so the cliff is visible. **A US reporter below $40B market cap is out of scope for this reminder: it is not on this list, and its absence does not mean it did not report.** Of the scanner's **5,453** US names, **4,878** are below the $40B band floor and therefore out of scope, **68** sit in the $40B-$50B band, **404** are at or above the $50B floor, and **103** carry no market cap at all.
