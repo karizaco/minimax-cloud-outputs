@@ -16,7 +16,7 @@ degraded_sources: 1
 ---
 # Agentic pre-market brief - 2026-12-16
 
-**DEGRADED 1 · Jabil's beat anchors an AI bid on a China export headline · the Census release was unreachable from this run**
+**DEGRADED 1 · Jabil's beat anchors the AI bid · the Census release was unreachable from this run**
 
 ## Bottom line
 
