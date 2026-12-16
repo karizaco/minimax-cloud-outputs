@@ -1,0 +1,203 @@
+{
+  "_contract": "breadth-artifact-v1",
+  "_schema": 1,
+  "generated_at_et": "2026-12-16T19:03:06+00:00",
+  "data_date": "2026-12-15",
+  "history": {
+    "sessions": 262,
+    "start": "2025-12-01",
+    "end": "2026-12-15",
+    "lookback_days": 380
+  },
+  "universe": {
+    "filter": "NYSE/NASDAQ/AMEX, market cap > $10B",
+    "n": 870,
+    "market_cap_floor": 10000000000
+  },
+  "breadth": {
+    "pct_above_sma_20": 22.76,
+    "pctile_1y": 5.7,
+    "band": "BELOW_NORMAL",
+    "pct_above_sma_50": 31.15,
+    "pctile_1y_50dma": 8.4,
+    "band_50dma": "BELOW_NORMAL"
+  },
+  "index_etfs": {
+    "symbols": [
+      "SPY",
+      "RSP",
+      "QQQ",
+      "QQQE",
+      "IWM"
+    ],
+    "n_etf": 5,
+    "n_above_sma_20": 0,
+    "n_above_sma_50": 0,
+    "pct_above_sma_20": 0.0,
+    "pctile_1y": 15.6
+  },
+  "divergence": {
+    "pp": 22.76,
+    "band": "BROAD",
+    "pctile_1y": 71.8,
+    "history_5d": [
+      {
+        "date": "2026-12-09",
+        "pp": -3.68
+      },
+      {
+        "date": "2026-12-10",
+        "pp": 29.66
+      },
+      {
+        "date": "2026-12-11",
+        "pp": 31.26
+      },
+      {
+        "date": "2026-12-14",
+        "pp": 28.05
+      },
+      {
+        "date": "2026-12-15",
+        "pp": 22.76
+      }
+    ]
+  },
+  "advance_decline": {
+    "advancing": 171,
+    "declining": 698,
+    "unchanged": 1,
+    "ad_ratio": 0.245,
+    "ad_net": -527,
+    "ad_net_10d": -1499,
+    "ad_ratio_10d": 0.705,
+    "adl_slope_10d": -195.03,
+    "adl_since_start": -801.0,
+    "adl_base_date": "2026-09-21",
+    "adl_window_start": "2026-12-02",
+    "adl_window_end": "2026-12-15"
+  },
+  "vix": {
+    "vix": 23.72,
+    "vix3m": 24.53,
+    "quote_time_et": "2026-12-16 13:51:31 ET",
+    "source": "Yahoo chart API (^VIX / ^VIX3M) \u2014 FALLBACK: the Cboe delayed-quote CDN answered HTTP 403 (Cloudflare) from this egress; both symbols read from the SAME 5m bar, pinned to the fire day and the fire clock",
+    "session_mode": "regular hours \u2014 live print (Yahoo 5m bar stamped 13:46:31 ET, closed 13:51:31 ET; it is the latest bar the feed carries for this session, and the session was still running at the 14:00:01 ET fire clock)",
+    "prev_close": {
+      "vix": 25.38,
+      "vix3m": 25.83
+    },
+    "price_change_pct": {
+      "vix": -6.54,
+      "vix3m": -5.03
+    },
+    "vix_stable": true,
+    "session_bar_date": "2026-12-16",
+    "session_bar_stamp_et": "2026-12-16 13:46:31 ET",
+    "session_bar_close_et": "2026-12-16 13:51:31 ET",
+    "_fallback": "agent-supplied --vix-json override",
+    "vix_fetches": [
+      {
+        "vix": null,
+        "vix3m": null,
+        "quote_time_et": null
+      }
+    ],
+    "cboe_blocked": true
+  },
+  "regime": {
+    "_schema": 2,
+    "_note": "cron #10 intraday breadth snapshot \u2014 flat regime schema, see SKILL.md \u00a73.5",
+    "size_cut_pct": 50,
+    "uncertainty": false,
+    "late_cycle": false,
+    "breadth_pct_spx": 22.76,
+    "index_below_20sma": true,
+    "vix": 23.72,
+    "vix3m": 24.53,
+    "atr_extensions": {
+      "IWM": {
+        "extension_pct": -6.37
+      },
+      "QQQ": {
+        "extension_pct": -8.37
+      },
+      "QQQE": {
+        "extension_pct": -5.84
+      },
+      "RSP": {
+        "extension_pct": -4.05
+      },
+      "SPY": {
+        "extension_pct": -7.67
+      }
+    },
+    "_vix_source": "Yahoo chart API (^VIX / ^VIX3M) \u2014 FALLBACK: the Cboe delayed-quote CDN answered HTTP 403 (Cloudflare) from this egress; both symbols read from the SAME 5m bar, pinned to the fire day and the fire clock",
+    "_vix_quote_time_et": "2026-12-16 13:51:31 ET",
+    "_vix_session_mode": "regular hours \u2014 live print (Yahoo 5m bar stamped 13:46:31 ET, closed 13:51:31 ET; it is the latest bar the feed carries for this session, and the session was still running at the 14:00:01 ET fire clock)",
+    "_data_date": "2026-12-15"
+  },
+  "etf_positioning": [
+    {
+      "ticker": "IWM",
+      "close": 256.57,
+      "sma_20": 268.66900000000066,
+      "sma_50": 274.0176000000002,
+      "atr_14": 5.098949932186985,
+      "atr_252d_avg": 4.600838146296908,
+      "extension_pct": -6.37,
+      "atr_extension_multiple": -3.79,
+      "above_sma_20": false,
+      "above_sma_50": false
+    },
+    {
+      "ticker": "QQQ",
+      "close": 626.53,
+      "sma_20": 647.2034999999997,
+      "sma_50": 683.7477999999999,
+      "atr_14": 17.335294934175835,
+      "atr_252d_avg": 11.874755182144115,
+      "extension_pct": -8.37,
+      "atr_extension_multiple": -4.82,
+      "above_sma_20": false,
+      "above_sma_50": false
+    },
+    {
+      "ticker": "QQQE",
+      "close": 108.6,
+      "sma_20": 111.60099999999997,
+      "sma_50": 115.33200000000008,
+      "atr_14": 2.2822954626209824,
+      "atr_252d_avg": 1.5953898548490049,
+      "extension_pct": -5.84,
+      "atr_extension_multiple": -4.22,
+      "above_sma_20": false,
+      "above_sma_50": false
+    },
+    {
+      "ticker": "RSP",
+      "close": 207.44,
+      "sma_20": 215.1219999999997,
+      "sma_50": 216.19960000000015,
+      "atr_14": 3.2137718919855756,
+      "atr_252d_avg": 2.2717497433938667,
+      "extension_pct": -4.05,
+      "atr_extension_multiple": -3.86,
+      "above_sma_20": false,
+      "above_sma_50": false
+    },
+    {
+      "ticker": "SPY",
+      "close": 688.57,
+      "sma_20": 719.8769999999987,
+      "sma_50": 745.7495999999995,
+      "atr_14": 13.082751916137903,
+      "atr_252d_avg": 8.401313345913863,
+      "extension_pct": -7.67,
+      "atr_extension_multiple": -6.81,
+      "above_sma_20": false,
+      "above_sma_50": false
+    }
+  ],
+  "series_csv": "breadth-snapshot.csv"
+}
