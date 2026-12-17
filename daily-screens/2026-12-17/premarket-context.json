@@ -1,0 +1,174 @@
+{
+  "catalysts": {
+    "MRNA": {
+      "confirmed": true,
+      "source": "Moderna/Merck joint announcement, 2026-12-17 pre-open (Morningstar/MarketWatch wire)",
+      "note": "Phase 2 interim analysis of the Merck-partnered bladder-cancer vaccine met the efficacy threshold with Keytruda; the pair moves to a Phase 2 trial"
+    },
+    "MLKN": {
+      "confirmed": true,
+      "source": "MillerKnoll Q2 FY2027 results release, 2026-12-16 after the close (wire)",
+      "note": "Q2 adj EPS $0.43 vs $0.46 consensus; net sales $940.1M vs $986.6M consensus (-1.6% YoY); Q3 FY27 net sales guided $928-968M (mid $948M) vs $963M consensus"
+    },
+    "KMX": {
+      "confirmed": true,
+      "source": "CarMax Q3 FY2027 results release, 2026-12-17 05:50 ET (BusinessWire) + 8-K",
+      "note": "Net revenues +15.3% to $6.68B; net earnings $82.4M (+32.4%); adj diluted EPS $0.76 vs $0.52 a year ago; units 337,084 (+13.4%)"
+    },
+    "LEN": {
+      "confirmed": true,
+      "source": "Lennar Q4 FY2026 results, 2026-12-16 17:12 ET (WSJ)",
+      "note": "Q4 profit $14M vs $490.2M a year earlier; adj EPS $0.79; revenue $7.65B vs $9.37B; shares fell about 9.6% after hours"
+    },
+    "TE": {
+      "confirmed": true,
+      "source": "T1 Energy press release (GlobeNewswire), 2026-12-16",
+      "note": "Launched a public offering of common shares and warrants - a dilution event, not an earnings event"
+    },
+    "FCEL": {
+      "confirmed": true,
+      "source": "FuelCell Energy FY2026 Q4 release, 2026-12-17 pre-open (GlobeNewswire)",
+      "note": "Q4 revenue $52.7M vs $55.0M; gross loss $26.4M; 100MW annualised production rate reached in December and data-centre deliveries advancing"
+    },
+    "NET": {
+      "confirmed": true,
+      "source": "Cloudflare announcement, 2026-12-14 (Yahoo Finance)",
+      "note": "Seven-year, $8.6B AI-lab contract ($7.9B dedicated CPU infrastructure plus a $750M prepaid cloud commitment); Q4 revenue guide raised to $875-876M from $845-846M",
+      "guidance_prior": 845.5,
+      "guidance_new": 875.5
+    },
+    "INFQ": {
+      "confirmed": false,
+      "source": "no catalyst confirmed in this run",
+      "note": "gapped with the quantum complex (QUBT, QNT, RGTI also higher pre-market) on no company-specific news; the Rosenblatt initiation and the GBP14M UK contract are 2026-12-15/16 items, not this morning's driver"
+    },
+    "QNT": {
+      "confirmed": false,
+      "source": "no catalyst confirmed in this run",
+      "note": "moved with the quantum complex (INFQ, RGTI, QUBT) on no company-specific news confirmed this run"
+    },
+    "WOLF": {
+      "confirmed": false,
+      "source": "no catalyst confirmed in this run",
+      "note": "moved with the semiconductor complex (SMH) on no company-specific news confirmed this run"
+    },
+    "BTDR": {
+      "confirmed": false,
+      "source": "crypto-complex beta move",
+      "note": "moved with bitcoin over the overnight window, not on company news"
+    },
+    "IREN": {
+      "confirmed": false,
+      "source": "crypto-complex beta move",
+      "note": "moved with bitcoin over the overnight window, not on company news"
+    },
+    "GLXY": {
+      "confirmed": false,
+      "source": "crypto-complex beta move",
+      "note": "moved with bitcoin over the overnight window, not on company news"
+    },
+    "BMNR": {
+      "confirmed": false,
+      "source": "crypto-complex beta move",
+      "note": "moved with bitcoin over the overnight window, not on company news"
+    },
+    "APLD": {
+      "confirmed": false,
+      "source": "crypto-complex beta move",
+      "note": "moved with bitcoin over the overnight window, not on company news"
+    },
+    "SBET": {
+      "confirmed": false,
+      "source": "crypto-complex beta move",
+      "note": "moved with bitcoin over the overnight window, not on company news"
+    },
+    "UMAC": {
+      "confirmed": false,
+      "source": "crypto-complex beta move",
+      "note": "moved with bitcoin over the overnight window, not on company news"
+    },
+    "MSTR": {
+      "confirmed": false,
+      "source": "crypto-complex beta move",
+      "note": "moved with bitcoin over the overnight window, not on company news"
+    },
+    "HUT": {
+      "confirmed": false,
+      "source": "crypto-complex beta move",
+      "note": "moved with bitcoin over the overnight window, not on company news"
+    },
+    "CORZ": {
+      "confirmed": false,
+      "source": "crypto-complex beta move",
+      "note": "moved with bitcoin over the overnight window, not on company news"
+    },
+    "CLSK": {
+      "confirmed": false,
+      "source": "crypto-complex beta move",
+      "note": "moved with bitcoin over the overnight window, not on company news"
+    },
+    "WULF": {
+      "confirmed": false,
+      "source": "crypto-complex beta move",
+      "note": "moved with bitcoin over the overnight window, not on company news"
+    },
+    "RIOT": {
+      "confirmed": false,
+      "source": "crypto-complex beta move",
+      "note": "moved with bitcoin over the overnight window, not on company news"
+    }
+  },
+  "notes": [
+    "The Focus universe is the 2026-12-16 sweep's book, so it structurally cannot hold this morning's gappers - the market ladder is the board that carries them, and the Focus scan is the feedback on yesterday's setups.",
+    "The quantum complex moved together pre-market (INFQ, QNT, RGTI, QUBT) with no company-specific news confirmed in this run.",
+    "Thirteen ladder rows are crypto-linked equities (BTDR, IREN, GLXY, BMNR, APLD, SBET, UMAC, MSTR, HUT, CORZ, CLSK, WULF, RIOT) moving with bitcoin over the overnight window. The engine fetches its crypto proxy only when a crypto name sits in the FOCUS roster, and none does today, so those rows publish driver class IDIOSYNCRATIC - a gap in the engine's proxy coverage, not a fact about the names.",
+    "The day's two extremes are both issuer-confirmed: a Merck-partnered bladder-cancer vaccine readout (MRNA) and a guidance cut (MLKN)."
+  ],
+  "source_health": [
+    {
+      "source": "Nasdaq extended-trading tape (api.nasdaq.com/api/quote/{SYM}/extended-trading)",
+      "status": "ok",
+      "role": "pre-market executed prints, cumulative volume, tape lag"
+    },
+    {
+      "source": "TradingView america scanner (scanner.tradingview.com/america/scan)",
+      "status": "ok",
+      "role": "reference closes, market ladder, index and sector proxies"
+    },
+    {
+      "source": "Nasdaq /historical (SPY sessions + per-symbol session-exact close)",
+      "status": "ok",
+      "role": "prior-session resolution and independent reference-close confirmation"
+    },
+    {
+      "source": "Cboe delayed-quote CDN (cdn.cboe.com/api/global/delayed_quotes/quotes/{SYM}.json)",
+      "status": "failed:no row returned for any of the 12 focus names",
+      "role": "third reference-close cross-check - dropped; the other two confirmed all 12"
+    },
+    {
+      "source": "CoinGecko bitcoin chart (2-day)",
+      "status": "ok",
+      "role": "crypto driver for the crypto-linked ladder rows"
+    },
+    {
+      "source": "cron #92 pre-open tape (preopen-feed/2026-12-17-0830.md, outputs repo)",
+      "status": "ok",
+      "role": "catalyst corroboration for the market-wide movers"
+    },
+    {
+      "source": "web_search (issuer releases and wire)",
+      "status": "ok",
+      "role": "catalysts for the focus and ladder names"
+    },
+    {
+      "source": "web_fetch on issuer IR pages (CarMax, MillerKnoll)",
+      "status": "failed:page load failed in this runtime; the same facts were taken from the wire and from the 8-K summaries",
+      "role": "primary issuer pages - substituted, not a gap in the catalyst set"
+    },
+    {
+      "source": "MCP availability probe",
+      "status": "catalog_ok total=176 finance_tools=0 (bridge reachable with packs tradier, marketdata-app, market-recap)",
+      "role": "probe - not used by this routine's engines"
+    }
+  ]
+}
