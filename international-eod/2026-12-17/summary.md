@@ -1,6 +1,6 @@
 # Cron #05 eod-international-daily - Thursday, 17 December 2026
 
-**OK - 16 international EOD markets - caps in USD, prices in listing currency**
+**DEGRADED 1 · 16 international EOD markets · two index closes from wires, not the quote vendor**
 
 ## TL;DR
 

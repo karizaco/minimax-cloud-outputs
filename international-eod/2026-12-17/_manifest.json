@@ -642,5 +642,13 @@
   "below_gate_rows": 30,
   "no_catalyst_rows": 7
  },
- "closed_regions": {}
+ "closed_regions": {},
+ "degraded_sources": 1,
+ "degraded_detail": [
+  {
+   "source": "quote vendor index chart pull",
+   "reason": "2 of 18 index symbols have no daily bar (^TOPX, ATHEX.GR); the TOPIX and the ATHEX close were taken from exchange-wire closes (Barron's/WSJ/kabutowire and eKathimerini/euro2day)",
+   "impact": "none on coverage: all 16 regional index levels are published"
+  }
+ ]
 }
