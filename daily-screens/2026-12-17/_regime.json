@@ -1,0 +1,27 @@
+{
+  "_schema": 2,
+  "size_cut_pct": 0,
+  "uncertainty": false,
+  "late_cycle": false,
+  "breadth_pct_spx": 34.171322160148975,
+  "index_below_20sma": false,
+  "vix": 20.38,
+  "vix3m": 22.01,
+  "atr_extensions": {
+    "QQQE": {
+      "extension_pct": -0.6919283151127886
+    },
+    "QQQ": {
+      "extension_pct": -1.7860375149405527
+    },
+    "RSP": {
+      "extension_pct": -1.6660837963913933
+    },
+    "SPY": {
+      "extension_pct": -3.202081705766857
+    },
+    "IWM": {
+      "extension_pct": -3.0683556160494008
+    }
+  }
+}
