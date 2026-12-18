@@ -26,38 +26,55 @@ degraded_sources: 1
 
 ## Yesterday's brief - what happened
 
-Reviewed the **2026-12-16** pre-market brief. "Yesterday's close" is the close of the last completed regular session (**2026-12-16**); "Today's move" is that session's % change vs its own prior close. "Thesis held?" is tested against the invalidation level the 2026-12-16 brief published, across every session from 2026-12-16 to 2026-12-16: **WORKED** = the invalidation held, the setup's trigger was reached and the session moved with it, **HELD** = the invalidation held and the session moved with the setup but the trigger could not be resolved, **SURVIVED** = the invalidation held but the trigger was never reached, so the setup never activated, **BROKE** = the level was traded through, **PARTIAL** = the level held but the session moved against it, **UNJUDGED** = no level or no price. Price cross-check: closes agree with the 2026-12-16 post-market brief.
+Reviewed the **2026-12-17** pre-market brief. "Yesterday's close" is the close of the last completed regular session (**2026-12-17**); "Today's move" is that session's % change vs its own prior close. "Thesis held?" is tested against the invalidation level the 2026-12-17 brief published, across every session from 2026-12-17 to 2026-12-17: **WORKED** = the invalidation held, the setup's trigger was reached and the session moved with it, **HELD** = the invalidation held and the session moved with the setup but the trigger could not be resolved, **SURVIVED** = the invalidation held but the trigger was never reached, so the setup never activated, **BROKE** = the level was traded through, **PARTIAL** = the level held but the session moved against it, **UNJUDGED** = no level or no price. Price cross-check: closes agree with the 2026-12-17 post-market brief.
 
 | Name | Setup (yesterday) | Yesterday's close | Today's move | Thesis held? |
 |---|---|---|---|---|
-| AG | First Majestic buys Endeavour Silver, and the acquirer pays for it | 10.48 | -10.96% | BROKE (the 10.33 invalidation was traded through on 2026-12-16) |
-| ALAB | The AI complex re-rates on a China export headline | 207.41 | +10.44% | WORKED (the 187.8 invalidation held, the 199.5 pre-market-high break was reached on 2026-12-16, and the session moved with the setup) |
-| ALKS | Clinical reads that worked | 67.91 | +27.20% | WORKED (the 53.39 invalidation held, the 61.84 pre-market-high break was reached on 2026-12-16, and the session moved with the setup) |
-| AMD | The AI complex re-rates on a China export headline | 454.45 | +9.30% | WORKED (the 415.79 invalidation held, the 448.87 pre-market-high break was reached on 2026-12-16, and the session moved with the setup) |
-| ANNX | Clinical and regulatory reads that did not | 1.54 | -44.40% | BROKE (the 1.63 invalidation was traded through on 2026-12-16) |
-| CBRS | The AI complex re-rates on a China export headline | 127.61 | +17.11% | WORKED (the 108.97 invalidation held, the 117.53 pre-market-high break was reached on 2026-12-16, and the session moved with the setup) |
-| CLS | The AI complex re-rates on a China export headline | 230.11 | +13.12% | WORKED (the 203.42 invalidation held, the 218.47 pre-market-high break was reached on 2026-12-16, and the session moved with the setup) |
-| COHR | The AI complex re-rates on a China export headline | 258.98 | +3.10% | BROKE (the 251.19 invalidation was traded through on 2026-12-16) |
-| CRDO | The AI complex re-rates on a China export headline | 92.63 | +9.87% | WORKED (the 84.31 invalidation held, the 89.99 pre-market-high break was reached on 2026-12-16, and the session moved with the setup) |
-| CUVL | Clinical and regulatory reads that did not | 3.41 | -33.91% | BROKE (the 3.24 invalidation was traded through on 2026-12-16) |
-| EXK | First Majestic buys Endeavour Silver, and the acquirer pays for it | 7.79 | +16.27% | SURVIVED (the 6.7 invalidation held but the 8.18 pre-market-high break was never reached - the setup never activated) |
-| GYRE | Clinical reads that worked | 4.22 | -6.01% | BROKE (the 4.49 invalidation was traded through on 2026-12-16) |
-| IQ | Equity raises, an ADS ratio change and an initiation | 0.45 | -13.46% | BROKE (the 0.451 invalidation was traded through on 2026-12-16) |
-| JBL | Earnings that moved the tape | 287.42 | +20.99% | WORKED (the 237.56 invalidation held, the 286.22 pre-market-high break was reached on 2026-12-16, and the session moved with the setup) |
-| KLAC | The AI complex re-rates on a China export headline | 140.91 | +6.18% | WORKED (the 132.71 invalidation held, the 141 pre-market-high break was reached on 2026-12-16, and the session moved with the setup) |
-| LAES | Equity raises, an ADS ratio change and an initiation | 3 | -25.09% | BROKE (the 2.91 invalidation was traded through on 2026-12-16) |
-| LIDR | A five-year lidar contract | 1.07 | +82.59% | SURVIVED (the 0.5861 invalidation held but the 1.45 pre-market-high break was never reached - the setup never activated) |
-| MU | The AI complex re-rates on a China export headline | 801.79 | +7.88% | WORKED (the 743.26 invalidation held, the 780.4 pre-market-high break was reached on 2026-12-16, and the session moved with the setup) |
-| MXL | The AI complex re-rates on a China export headline | 48.25 | +12.03% | WORKED (the 43.07 invalidation held, the 46.29 pre-market-high break was reached on 2026-12-16, and the session moved with the setup) |
-| NHP | Equity raises, an ADS ratio change and an initiation | 16.46 | +0.67% | HELD (the 15.4 invalidation held and the session moved with the setup) |
-| PRAX | Clinical and regulatory reads that did not | 355.35 | -8.57% | PARTIAL (the 310.01 invalidation held but the session moved against the setup) |
-| PROK | Equity raises, an ADS ratio change and an initiation | 1.04 | -6.31% | BROKE (the 1.11 invalidation was traded through on 2026-12-16) |
-| REA | Critical minerals: permits and drills while the metals fall | 3.05 | -1.61% | BROKE (the 3.1 invalidation was traded through on 2026-12-16) |
-| STM | Earnings that moved the tape | 43.84 | +9.71% | WORKED (the 39.96 invalidation held, the 43.52 pre-market-high break was reached on 2026-12-16, and the session moved with the setup) |
-| TMC | Critical minerals: permits and drills while the metals fall | 1.93 | +2.66% | BROKE (the 1.88 invalidation was traded through on 2026-12-16) |
-| TSEM | The AI complex re-rates on a China export headline | 137.1 | +11.30% | WORKED (the 123.18 invalidation held, the 131.15 pre-market-high break was reached on 2026-12-16, and the session moved with the setup) |
-| WOR | Earnings that moved the tape | 64.95 | +19.61% | WORKED (the 54.3 invalidation held, the 64.6 pre-market-high break was reached on 2026-12-16, and the session moved with the setup) |
-| XENE | Clinical reads that worked | 52.86 | +24.88% | WORKED (the 42.33 invalidation held, the 53.21 pre-market-high break was reached on 2026-12-16, and the session moved with the setup) |
+| ABTC | Bitcoin above $45,000 drags the crypto complex up | 4.53 | +2.96% | WORKED (the 4.4 invalidation held, the 4.68 pre-market-high break was reached on 2026-12-17, and the session moved with the setup) |
+| AG | Metals: bullion recovers as the dollar backs off the highs | 11.13 | +6.20% | WORKED (the 10.48 invalidation held, the 10.94 pre-market-high break was reached on 2026-12-17, and the session moved with the setup) |
+| AMD | Chips extend the rally on an export story, with Micron after the close | 507.18 | +11.60% | WORKED (the 454.45 invalidation held, the 475.05 pre-market-high break was reached on 2026-12-17, and the session moved with the setup) |
+| ARM | Chips extend the rally on an export story, with Micron after the close | 192.6 | +12.77% | WORKED (the 170.79 invalidation held, the 187.87 pre-market-high break was reached on 2026-12-17, and the session moved with the setup) |
+| ASST | Bitcoin above $45,000 drags the crypto complex up | 9.18 | +12.64% | WORKED (the 8.15 invalidation held, the 8.95 pre-market-high break was reached on 2026-12-17, and the session moved with the setup) |
+| BMNR | Bitcoin above $45,000 drags the crypto complex up | 12.51 | +17.36% | WORKED (the 10.66 invalidation held, the 11.57 pre-market-high break was reached on 2026-12-17, and the session moved with the setup) |
+| BTDR | Bitcoin above $45,000 drags the crypto complex up | 3.06 | +3.03% | WORKED (the 2.97 invalidation held, the 3.25 pre-market-high break was reached on 2026-12-17, and the session moved with the setup) |
+| CLSK | Bitcoin above $45,000 drags the crypto complex up | 5.075 | +13.79% | WORKED (the 4.46 invalidation held, the 4.69 pre-market-high break was reached on 2026-12-17, and the session moved with the setup) |
+| COIN | Bitcoin above $45,000 drags the crypto complex up | 92.87 | +7.28% | WORKED (the 86.57 invalidation held, the 91.56 pre-market-high break was reached on 2026-12-17, and the session moved with the setup) |
+| CORZ | Bitcoin above $45,000 drags the crypto complex up | 11.05 | +3.17% | WORKED (the 10.71 invalidation held, the 11.42 pre-market-high break was reached on 2026-12-17, and the session moved with the setup) |
+| CRCL | Bitcoin above $45,000 drags the crypto complex up | 44.86 | +10.19% | WORKED (the 40.71 invalidation held, the 43.21 pre-market-high break was reached on 2026-12-17, and the session moved with the setup) |
+| CRML | Pentagon money lands on the rare-earth complex | 2.33 | +7.37% | WORKED (the 2.17 invalidation held, the 2.33 pre-market-high break was reached on 2026-12-17, and the session moved with the setup) |
+| FCEL | Single-name prints: an asset sale, an index seat, a licence and a raise | 7.5 | -6.48% | BROKE (the 8.02 invalidation was traded through on 2026-12-17) |
+| FORM | Chips extend the rally on an export story, with Micron after the close | 84.26 | +8.77% | WORKED (the 77.47 invalidation held, the 84 pre-market-high break was reached on 2026-12-17, and the session moved with the setup) |
+| GLXY | Bitcoin above $45,000 drags the crypto complex up | 10.48 | +16.19% | WORKED (the 9.02 invalidation held, the 9.65 pre-market-high break was reached on 2026-12-17, and the session moved with the setup) |
+| HIVE | Bitcoin above $45,000 drags the crypto complex up | 1.46 | +3.55% | WORKED (the 1.41 invalidation held, the 1.48 pre-market-high break was reached on 2026-12-17, and the session moved with the setup) |
+| HL | Metals: bullion recovers as the dollar backs off the highs | 11.53 | +1.50% | SURVIVED (the 11.36 invalidation held but the 11.85 pre-market-high break was never reached - the setup never activated) |
+| INTC | Chips extend the rally on an export story, with Micron after the close | 58.59 | +9.21% | WORKED (the 53.65 invalidation held, the 55.7 pre-market-high break was reached on 2026-12-17, and the session moved with the setup) |
+| IREN | Bitcoin above $45,000 drags the crypto complex up | 13.19 | +7.32% | WORKED (the 12.29 invalidation held, the 13.38 pre-market-high break was reached on 2026-12-17, and the session moved with the setup) |
+| KMX | A housing split: CarMax's turnaround against Lennar and MillerKnoll | 56.29 | +13.90% | WORKED (the 49.42 invalidation held, the 54.32 pre-market-high break was reached on 2026-12-17, and the session moved with the setup) |
+| LEN | A housing split: CarMax's turnaround against Lennar and MillerKnoll | 66.09 | -5.49% | PARTIAL (the 64.04 invalidation held but the session moved against the setup) |
+| MEI | Single-name prints: an asset sale, an index seat, a licence and a raise | 7.81 | +37.74% | WORKED (the 5.67 invalidation held, the 6.5 pre-market-high break was reached on 2026-12-17, and the session moved with the setup) |
+| MLKN | A housing split: CarMax's turnaround against Lennar and MillerKnoll | 13 | -21.45% | BROKE (the 13.3 invalidation was traded through on 2026-12-17) |
+| MRK | Moderna's vaccine print spiked the tape and then gave it back | 137.89 | +2.70% | SURVIVED (the 134.27 invalidation held but the 145 pre-market-high break was never reached - the setup never activated) |
+| MRNA | Moderna's vaccine print spiked the tape and then gave it back | 242.05 | +9.61% | SURVIVED (the 220.83 invalidation held but the 315.07 pre-market-high break was never reached - the setup never activated) |
+| MRVL | Chips extend the rally on an export story, with Micron after the close | 176.69 | +11.02% | WORKED (the 159.15 invalidation held, the 166.5 pre-market-high break was reached on 2026-12-17, and the session moved with the setup) |
+| MSTR | Bitcoin above $45,000 drags the crypto complex up | 58.8 | +9.64% | WORKED (the 53.63 invalidation held, the 57.84 pre-market-high break was reached on 2026-12-17, and the session moved with the setup) |
+| MU | Chips extend the rally on an export story, with Micron after the close | 859.81 | +7.24% | WORKED (the 801.79 invalidation held, the 834.2 pre-market-high break was reached on 2026-12-17, and the session moved with the setup) |
+| NVAX | Single-name prints: an asset sale, an index seat, a licence and a raise | 7.5 | +8.07% | WORKED (the 6.94 invalidation held, the 7.5 pre-market-high break was reached on 2026-12-17, and the session moved with the setup) |
+| NVDA | Chips extend the rally on an export story, with Micron after the close | 137.77 | +11.75% | WORKED (the 123.28 invalidation held, the 130.5 pre-market-high break was reached on 2026-12-17, and the session moved with the setup) |
+| NVTS | Chips extend the rally on an export story, with Micron after the close | 7.66 | +10.69% | WORKED (the 6.92 invalidation held, the 7.44 pre-market-high break was reached on 2026-12-17, and the session moved with the setup) |
+| PAAS | Metals: bullion recovers as the dollar backs off the highs | 33.78 | +2.36% | WORKED (the 33 invalidation held, the 34.09 pre-market-high break was reached on 2026-12-17, and the session moved with the setup) |
+| PURR | Bitcoin above $45,000 drags the crypto complex up | 8.02 | +5.39% | WORKED (the 7.61 invalidation held, the 8.1 pre-market-high break was reached on 2026-12-17, and the session moved with the setup) |
+| RIG | Oil on tankers: Iran widens the shipping attacks | 4.67 | +6.62% | WORKED (the 4.38 invalidation held, the 4.54 pre-market-high break was reached on 2026-12-17, and the session moved with the setup) |
+| RIOT | Bitcoin above $45,000 drags the crypto complex up | 17.52 | +4.66% | WORKED (the 16.74 invalidation held, the 17.68 pre-market-high break was reached on 2026-12-17, and the session moved with the setup) |
+| SBET | Bitcoin above $45,000 drags the crypto complex up | 4.26 | +11.81% | WORKED (the 3.81 invalidation held, the 4.14 pre-market-high break was reached on 2026-12-17, and the session moved with the setup) |
+| SBSW | Metals: bullion recovers as the dollar backs off the highs | 7.84 | +4.25% | SURVIVED (the 7.52 invalidation held but the 7.87 pre-market-high break was never reached - the setup never activated) |
+| SSNC | Single-name prints: an asset sale, an index seat, a licence and a raise | 77.83 | +4.16% | SURVIVED (the 74.72 invalidation held but the 80.48 pre-market-high break was never reached - the setup never activated) |
+| STM | Chips extend the rally on an export story, with Micron after the close | 46.48 | +6.02% | WORKED (the 43.84 invalidation held, the 45.95 pre-market-high break was reached on 2026-12-17, and the session moved with the setup) |
+| TE | Single-name prints: an asset sale, an index seat, a licence and a raise | 0.778 | -27.96% | BROKE (the 0.85 invalidation was traded through on 2026-12-17) |
+| TMC | Metals: bullion recovers as the dollar backs off the highs | 1.8200000524520874 | -5.70% | BROKE (the 1.93 invalidation was traded through on 2026-12-17) |
+| TTMI | Chips extend the rally on an export story, with Micron after the close | 74.08999633789062 | +11.97% | WORKED (the 66.17 invalidation held, the 72 pre-market-high break was reached on 2026-12-17, and the session moved with the setup) |
+| USAR | Pentagon money lands on the rare-earth complex | 4.949999809265137 | +10.99% | WORKED (the 4.46 invalidation held, the 4.85 pre-market-high break was reached on 2026-12-17, and the session moved with the setup) |
+| USDE | Bitcoin above $45,000 drags the crypto complex up | 5.130000114440918 | +16.06% | WORKED (the 4.42 invalidation held, the 5.19 pre-market-high break was reached on 2026-12-17, and the session moved with the setup) |
+| UUUU | Pentagon money lands on the rare-earth complex | 5.579999923706055 | +8.56% | WORKED (the 5.14 invalidation held, the 5.4 pre-market-high break was reached on 2026-12-17, and the session moved with the setup) |
 
 ## 1. TL;DR
 
