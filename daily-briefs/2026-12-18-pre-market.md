@@ -110,9 +110,9 @@ Source: https://news.google.com/rss/articles/CBMi0AFBVV95cUxOQjBfSTVZaGxKWTVNczl
 
 ### Bitcoin back under $45,000 drags the crypto complex
 
-Bitcoin was **43,973.20**, down **1.78%** from its **44,769.47** prior close and below the **45,415.12** it reached earlier in the session, at 08:32 ET (MCP bridge market-recap, BTC-USD, stamped 13:32:50Z). Yesterday's brief called the complex up on bitcoin above **$45,000**; that level is gone this morning, and the whole treasury-and-miner complex is selling it: **ASST -8.93%**, **MSTR -6.38%**, **BMNR -5.68%**, **CRCL -5.62%**, **MARA -4.47%**, **COIN -4.33%**, **PURR -3.43%**, **SBET -3.76%**, **ABTC -3.31%**, **GLXY -3.15%**, **HOOD -3.70%**, **CLSK -3.05%**, **IREN -2.50%** and **USDE -4.29%**. This is the mirror image of yesterday's setup: the same names, the same levels, the other side of the trigger.
+Bitcoin was **43946.81**, down **1.84%** from its **44769.47** prior close and below the **45415.12** it reached earlier in the session (MCP bridge market-recap, BTC-USD). Yesterday's brief called the complex up on bitcoin above **$45,000**; that level is gone this morning, and the whole treasury-and-miner complex is selling it: **ASST -8.93%**, **MSTR -6.38%**, **BMNR -5.68%**, **CRCL -5.62%**, **MARA -4.47%**, **COIN -4.33%**, **PURR -3.43%**, **SBET -3.76%**, **ABTC -3.31%**, **GLXY -3.15%**, **HOOD -3.70%**, **CLSK -3.05%**, **IREN -2.50%** and **USDE -4.29%**. This is the mirror image of yesterday's setup: the same names, the same levels, the other side of the trigger.
 
-Source: market-recap get_quotes (BTC-USD, ETH-USD) - MCP bridge, stamped 2026-12-18 13:32:50Z
+Source: market-recap get_quotes (BTC-USD, ETH-USD) - MCP bridge, stamped 2026-12-18 13:33:15Z
 
 | Ticker | Prior close | Pre-market last | Gap % | PM range | Key level | Invalidation | Gap:raise |
 |---|---|---|---|---|---|---|---|
@@ -307,30 +307,30 @@ The published watchlist file (refs/watchlist.yaml, eight tickers), each with its
 
 ## 7. Overnight / futures / index / crypto
 
-Futures are slightly lower after a three-day rally: the December S&P 500 E-mini is **-0.29%** at **7240** against a prior close of **7260.75**, the Nasdaq 100 futures are **-0.57%** at **27509.75**, the Mini Dow is **-0.05%** at **49339** and the Russell 2000 E-mini is **-0.08%** at **2687**. Every print carries its own timestamp: the futures and the crypto are live, and the US cash indices are the December 17 settlement - the S&P 500 closed at **7196.6** after a **3.19%** session and the Nasdaq Composite at **24420.18** after **4.14%**.
+Futures are slightly lower after a three-day rally: the December S&P 500 E-mini is **-0.26%** at **7241.75** against a prior close of **7260.75**, the Nasdaq 100 futures are **-0.57%** at **27510.25**, the Mini Dow is **-0.03%** at **49353.00** and the Russell 2000 E-mini is **-0.06%** at **2687.70**. Every print carries its own timestamp: the futures and the crypto are live, and the US cash indices are the December 17 settlement - the S&P 500 closed at **7196.60** after a **+3.19%** session and the Nasdaq Composite at **24420.18** after **+4.14%**.
 
 | Instrument | Name | Last | Change | As of |
 |---|---|---|---|---|
-| ES=F | E-Mini S&P 500 (Dec) | 7241.75 | -0.26% | 09:23 ET |
-| NQ=F | Nasdaq 100 (Dec) | 27510.25 | -0.57% | 09:23 ET |
-| YM=F | Mini Dow Jones (Dec) | 49353 | -0.03% | 09:23 ET |
-| RTY=F | E-mini Russell 2000 (Dec) | 2687.7 | -0.06% | 09:23 ET |
-| ^GSPC | S&P 500 cash close (Dec 17) | 7196.6 | +3.19% | 18:04 ET |
-| ^IXIC | Nasdaq Composite cash close (Dec 17) | 24420.176 | +4.14% | 18:15 ET |
-| ^DJI | Dow cash close (Dec 17) | 48973.79 | +2.21% | 18:04 ET |
-| ^RUT | Russell 2000 cash close (Dec 17) | 2667.863 | +2.34% | 17:30 ET |
-| CL=F | WTI crude (Jan) | 80.35 | -0.69% | 09:23 ET |
-| BTC-USD | Bitcoin | 43946.81 | -1.84% | 09:33 ET |
-| ETH-USD | Ethereum | 1427.29 | -0.55% | 09:33 ET |
-| GLD | SPDR Gold Shares (Dec 17 close) | 339.19 | +1.22% | 17:00 ET |
-| ^VIX | CBOE VIX | 20.8 | +2.06% | 09:18 ET |
+| ES=F | E-Mini S&P 500 (Dec) | 7241.75 | -0.26% | 08:23 ET |
+| NQ=F | Nasdaq 100 (Dec) | 27510.25 | -0.57% | 08:23 ET |
+| YM=F | Mini Dow Jones (Dec) | 49353 | -0.03% | 08:23 ET |
+| RTY=F | E-mini Russell 2000 (Dec) | 2687.7 | -0.06% | 08:23 ET |
+| ^GSPC | S&P 500 cash close (Dec 17) | 7196.6 | +3.19% | Dec 17 settlement |
+| ^IXIC | Nasdaq Composite cash close (Dec 17) | 24420.176 | +4.14% | Dec 17 settlement |
+| ^DJI | Dow cash close (Dec 17) | 48973.79 | +2.21% | Dec 17 settlement |
+| ^RUT | Russell 2000 cash close (Dec 17) | 2667.863 | +2.34% | Dec 17 settlement |
+| CL=F | WTI crude (Jan) | 80.35 | -0.69% | 08:23 ET |
+| BTC-USD | Bitcoin | 43946.81 | -1.84% | 08:33 ET |
+| ETH-USD | Ethereum | 1427.29 | -0.55% | 08:33 ET |
+| GLD | SPDR Gold Shares (Dec 17 close) | 339.19 | +1.22% | Dec 17 settlement |
+| ^VIX | CBOE VIX | 20.8 | +2.06% | 08:18 ET |
 
 ## 8. Macro calendar
 
 - **No 08:30 ET macro release today.** Every US calendar slot for December 18 is empty at that hour: the Bureau of Economic Analysis carries nothing until its December 23 GDP and corporate-profits release (BEA release schedule), the New York Fed's December Empire State survey went out on **December 15** with a headline of **15.9** - the macro helper reports it as current because it matches the release month rather than the release date - and the BLS Employment Situation last printed on December 4, where the API's newest observation is November at **-6.0k** payrolls and **4.0%** unemployment, with the December report due in January.
 - **The day's macro events are after the open, at 10:00 ET:** the University of Michigan final sentiment, expectations and one-year inflation readings for December, and the Conference Board leading index for November.
 - **Census housing data was yesterday's print, not today's:** building permits and housing starts for November were released at 08:30 ET on December 17, with starts at **1.19m** against a **1.26m** forecast, a **7.1%** monthly fall.
-- **Rates and the dollar set the backdrop:** the 10-year yield closed at **4.971%** and WTI is **-0.66%** at **80.38** in this run's quote, with the energy leg quiet on a tape where Gran Tierra is the only oil name that matters.
+- **Rates and the dollar set the backdrop:** the 10-year yield closed at **4.971%** and WTI is **-0.69%** at **80.35** in this run's quote, with the energy leg quiet on a tape where Gran Tierra is the only oil name that matters.
 
 ## 9. Earnings today
 
