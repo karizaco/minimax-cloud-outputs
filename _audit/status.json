@@ -1,6 +1,6 @@
 {
  "audit_date_et": "2026-12-17",
- "audit_run_et": "2026-12-18T07:21:03-05:00",
+ "audit_run_et": "2026-12-18T07:22:58-05:00",
  "origin_main_sha": "2855481e",
  "due": 23,
  "delivered": 17,
@@ -20,7 +20,7 @@
    "cause": "timeout",
    "gap_age_hours": 21.5,
    "streak": 1,
-   "detail": "the 09:50 ET open fire ran and did most of the work - session 474996922482890 carries the fleet title [17-12] 17-us-stocks-in-play-open, spent 175,252 tokens and built the open candidates dataset - but its last turn was a tool_use at 10:04:34 ET with no closing message, no board and no push: the turn was cut off before it could write or push us-stocks-in-play/2026-12-17-open.md (session status 0, status_message empty, so no platform error is recorded). Re-measured today (2026-12-18 07:1x ET): the path is absent from origin/main and from every other ref (0 commits add it anywhere), and the 15:50 ET preclose slot's own push (commit 32100898, cron 17 us-stocks-in-play 2026-12-17) swept up the open slot's leftover candidates file us-stocks-in-play/2026-12-17-open-candidates.csv - so the routine ran and wrote a different path (near-miss), not the board. The preclose board us-stocks-in-play/2026-12-17.md and its settlement DID land (20.7 and 9.6 min after their slots), so the task itself is healthy; only the 09:50 slot needs a re-run."
+   "detail": "the 09:50 ET open fire ran and did most of the work - session 474996922482890 carries the fleet title [17-12] 17-us-stocks-in-play-open, spent 175,252 tokens and built the open candidates dataset - but its last turn was a tool_use at 10:04:34 ET with no closing message, no board and no push: the turn was cut off before it could write or push us-stocks-in-play/2026-12-17-open.md (session status 0, status_message empty, so no platform error is recorded). Re-measured today (2026-12-18 07:2x ET): the path is absent from origin/main and from every other ref (0 commits add it anywhere), and the 15:50 ET preclose slot's own push (commit 32100898, cron 17 us-stocks-in-play 2026-12-17) swept up the open slot's leftover candidates file us-stocks-in-play/2026-12-17-open-candidates.csv - so the routine ran and wrote a different path (near-miss), not the board. The preclose board us-stocks-in-play/2026-12-17.md and its settlement DID land (20.7 and 9.6 min after their slots), so the task itself is healthy; only the 09:50 slot needs a re-run."
   },
   {
    "routine": "19-earnings-reminder-daily",
@@ -29,7 +29,7 @@
    "cause": "platform_500",
    "gap_age_hours": 169.4,
    "streak": 1,
-   "detail": "the 06:00 ET fire on 2026-12-11 was dispatched and DID start - session 472811843141991 carried the fleet title [11-12] 19-earnings-reminder-daily and completed five turns - but its sixth turn ended finish_reason 'error' with usage.total_tokens == 0 and the session closed status 2 with status_message 'Internal server error. Please retry your request. (500)'. It died after the work but before the artifact was written or pushed. Re-measured today (2026-12-18 07:1x ET): earnings/2026-12-11-reminders.md is still absent from origin/main and from every other ref (0 objects for that path across all refs), and no commit carries 'cron 19' for 2026-12-11. The fire produced no model output on its last turn - re-run needed. The routine itself is healthy: it delivered earnings/2026-12-17-reminders.md (cron 19 commit 25fb63b1, 7.5 min after its slot). 7th consecutive audit reporting it."
+   "detail": "the 06:00 ET fire on 2026-12-11 was dispatched and DID start - session 472811843141991 carried the fleet title [11-12] 19-earnings-reminder-daily and completed five turns - but its sixth turn ended finish_reason 'error' with usage.total_tokens == 0 and the session closed status 2 with status_message 'Internal server error. Please retry your request. (500)'. It died after the work but before the artifact was written or pushed. Re-measured today (2026-12-18 07:2x ET): earnings/2026-12-11-reminders.md is still absent from origin/main and from every other ref (0 objects for that path across all refs), and no commit carries 'cron 19' for 2026-12-11. The fire produced no model output on its last turn - re-run needed. The routine itself is healthy: it delivered earnings/2026-12-17-reminders.md (cron 19 commit 25fb63b1, 7.5 min after its slot). 7th consecutive audit reporting it."
   },
   {
    "routine": "25-ntrt-gap-brief-daily",
@@ -38,7 +38,7 @@
    "cause": "quota_2056",
    "gap_age_hours": 166.6,
    "streak": 1,
-   "detail": "the 08:45 ET fire on 2026-12-11 died on the platform Token Plan 5-hour window: session 472852504010932 still reads status 2 with status_message 'Token Plan usage limit reached: Upgrade your Token Plan or purchase Credits for more usage. (2056)' and the PLATFORM FALLBACK title '[cron] 25-ntrt-gap-brief-daily.md' - the routine never executed its first step - and its only assistant turn is 42212 with finish_reason error and usage.total_tokens == 0, i.e. the fire produced no model call. Re-measured today (2026-12-18 07:1x ET): ntrt/2026-12-11.md is still absent from origin/main and every other ref, and no commit carries 'cron 25' for 2026-12-11. The routine itself is healthy - it delivered ntrt/2026-12-17.md (cron 25 commit 651aaffa, 7.6 min after its slot). A re-run of that 08:45 ET slot is needed, not a code change. 7th consecutive audit reporting it."
+   "detail": "the 08:45 ET fire on 2026-12-11 died on the platform Token Plan 5-hour window: session 472852504010932 still reads status 2 with status_message 'Token Plan usage limit reached: Upgrade your Token Plan or purchase Credits for more usage. (2056)' and the PLATFORM FALLBACK title '[cron] 25-ntrt-gap-brief-daily.md' - the routine never executed its first step - and its only assistant turn is 42212 with finish_reason error and usage.total_tokens == 0, i.e. the fire produced no model call. Re-measured today (2026-12-18 07:2x ET): ntrt/2026-12-11.md is still absent from origin/main and every other ref, and no commit carries 'cron 25' for 2026-12-11. The routine itself is healthy - it delivered ntrt/2026-12-17.md (cron 25 commit 651aaffa, 7.6 min after its slot). A re-run of that 08:45 ET slot is needed, not a code change. 7th consecutive audit reporting it."
   },
   {
    "routine": "17b-us-stocks-in-play-settlement",
@@ -47,7 +47,7 @@
    "cause": "quota_2056",
    "gap_age_hours": 158.2,
    "streak": 1,
-   "detail": "the 17:10 ET fire on 2026-12-11 died on the same Token Plan 5-hour wall: session 472977666834765 still reads status 2 with status_message 'Token Plan usage limit reached ... (2056)', the platform fallback title '[cron] 17b-us-stocks-in-play-settlement.md' and a single assistant turn 42212 with finish_reason error and usage.total_tokens == 0 - the fire produced no model call. The pre-close board us-stocks-in-play/2026-12-11.md DID land (cron 17 commit c84d5111), so the settlement had an input and should have run; no skip marker was written for 2026-12-11. Re-measured today (2026-12-18 07:1x ET): us-stocks-in-play/2026-12-11-settled.md is still absent from origin/main and every other ref. The routine has since recovered - it delivered us-stocks-in-play/2026-12-17-settled.md (cron 17b commit ec810618, 9.6 min after its slot). A re-run of that 17:10 ET slot is needed. 7th consecutive audit reporting it."
+   "detail": "the 17:10 ET fire on 2026-12-11 died on the same Token Plan 5-hour wall: session 472977666834765 still reads status 2 with status_message 'Token Plan usage limit reached ... (2056)', the platform fallback title '[cron] 17b-us-stocks-in-play-settlement.md' and a single assistant turn 42212 with finish_reason error and usage.total_tokens == 0 - the fire produced no model call. The pre-close board us-stocks-in-play/2026-12-11.md DID land (cron 17 commit c84d5111), so the settlement had an input and should have run; no skip marker was written for 2026-12-11. Re-measured today (2026-12-18 07:2x ET): us-stocks-in-play/2026-12-11-settled.md is still absent from origin/main and every other ref. The routine has since recovered - it delivered us-stocks-in-play/2026-12-17-settled.md (cron 17b commit ec810618, 9.6 min after its slot). A re-run of that 17:10 ET slot is needed. 7th consecutive audit reporting it."
   },
   {
    "routine": "09-daily-sweep-18:30",
@@ -56,7 +56,7 @@
    "cause": "quota_2056",
    "gap_age_hours": 156.9,
    "streak": 1,
-   "detail": "the 18:30 ET fire on 2026-12-11 died on the Token Plan 5-hour window: session 473001215074631 still reads status 2 with status_message 'Token Plan usage limit reached ... (2056)', the platform fallback title '[cron] 09-stock-screener-daily-sweep-18:30.md' and one assistant turn 42212 with finish_reason error and usage.total_tokens == 0 - the fire produced no model call. Re-measured today (2026-12-18 07:1x ET): daily-screens/2026-12-11/daily-sweep.md is still absent from origin/main and every other ref, and no commit carries 'cron 09' for 2026-12-11; the other files in that directory belong to #04, #07, #08 and #10. The routine is healthy again - it delivered daily-screens/2026-12-17/daily-sweep.md (cron #09 commit 971d8a5c, 3.5 min after its slot). A re-run of that 18:30 ET slot is needed, not a code change. 7th consecutive audit reporting it."
+   "detail": "the 18:30 ET fire on 2026-12-11 died on the Token Plan 5-hour window: session 473001215074631 still reads status 2 with status_message 'Token Plan usage limit reached ... (2056)', the platform fallback title '[cron] 09-stock-screener-daily-sweep-18:30.md' and one assistant turn 42212 with finish_reason error and usage.total_tokens == 0 - the fire produced no model call. Re-measured today (2026-12-18 07:2x ET): daily-screens/2026-12-11/daily-sweep.md is still absent from origin/main and every other ref, and no commit carries 'cron 09' for 2026-12-11; the other files in that directory belong to #04, #07, #08 and #10. The routine is healthy again - it delivered daily-screens/2026-12-17/daily-sweep.md (cron #09 commit 971d8a5c, 3.5 min after its slot). A re-run of that 18:30 ET slot is needed, not a code change. 7th consecutive audit reporting it."
   },
   {
    "routine": "17-us-stocks-in-play",
@@ -65,7 +65,7 @@
    "cause": "timeout",
    "gap_age_hours": 183.5,
    "streak": 1,
-   "detail": "the 15:50 ET pre-close fire on 2026-12-10 was cut off before it could write or push; session 472600251011445 reads status 0 with an empty status_message, i.e. it recovered without ever publishing the board. Re-measured today (2026-12-18 07:1x ET): us-stocks-in-play/2026-12-10.md is still absent from origin/main and every other ref. The only #17 commit for 2026-12-10 (ac9f6cf9) added the OPEN-slot board us-stocks-in-play/2026-12-10-open.md and its candidates CSV - the pre-close board was never pushed, so this is the pre-close slot that is missing, not a path typo. #17b's skip marker refs/skipped-markers/2026-12-10_SKIPPED_us_stocks_in_play_settled.md records that its settlement correctly declined because this board was never published. The routine itself is healthy - both 2026-12-17 slots delivered (preclose 20.7 min, settlement 9.6 min) - so only the 12-10 board is outstanding. A re-run of that 15:50 ET slot is needed. 7th consecutive audit reporting it."
+   "detail": "the 15:50 ET pre-close fire on 2026-12-10 was cut off before it could write or push; session 472600251011445 reads status 0 with an empty status_message, i.e. it recovered without ever publishing the board. Re-measured today (2026-12-18 07:2x ET): us-stocks-in-play/2026-12-10.md is still absent from origin/main and every other ref. The only #17 commit for 2026-12-10 (ac9f6cf9) added the OPEN-slot board us-stocks-in-play/2026-12-10-open.md and its candidates CSV - the pre-close board was never pushed, so this is the pre-close slot that is missing, not a path typo. #17b's skip marker refs/skipped-markers/2026-12-10_SKIPPED_us_stocks_in_play_settled.md records that its settlement correctly declined because this board was never published. The routine itself is healthy - both 2026-12-17 slots delivered (preclose 20.7 min, settlement 9.6 min) - so only the 12-10 board is outstanding. A re-run of that 15:50 ET slot is needed. 7th consecutive audit reporting it."
   }
  ],
  "routines": {
