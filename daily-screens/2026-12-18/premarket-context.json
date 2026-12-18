@@ -1,0 +1,54 @@
+{
+  "catalysts": {
+    "PRGS": {
+      "confirmed": true,
+      "source": "Progress Software Q4 revenue outlook cut - CNBC, 2026-12-18 07:57 ET",
+      "note": "Cut its fourth-quarter revenue outlook; the shares fell about 15% pre-market before easing to -13.4%, the market ladder's biggest gap down"
+    },
+    "TROO": {
+      "confirmed": true,
+      "source": "TROOPS, Inc. press release, 2026-12-18",
+      "note": "Strategic alliance with Blockbox LLC and FFHoldings Pte. Ltd. to integrate Wield Money digital-wallet access for eligible EFFORCE platform users, plus a six-month equity call option on Blockbox and an AI platform strategy"
+    },
+    "MU": {
+      "confirmed": true,
+      "source": "Micron Q1 FY27 results, released 2026-12-17 after the close (CNBC)",
+      "note": "Revenue $63.61B vs $62.12B consensus and a Q2 revenue guide of about $68B, but management flagged slower global smartphone and laptop shipments next year; the stock fell in extended trading and led the memory complex down"
+    },
+    "NKE": {
+      "confirmed": true,
+      "source": "Nike Q2 FY27 results, reported 2026-12-17 after the close (CNBC)",
+      "note": "Second-quarter revenue miss; the shares were seen about 2.4% lower pre-market"
+    },
+    "ALKS": {"confirmed": false, "source": "", "note": "no catalyst confirmed in this run"},
+    "CBRS": {"confirmed": false, "source": "", "note": "no catalyst confirmed in this run"},
+    "EXK": {"confirmed": false, "source": "", "note": "no catalyst confirmed in this run"},
+    "FLNC": {"confirmed": false, "source": "", "note": "no catalyst confirmed in this run"},
+    "FRVO": {"confirmed": false, "source": "", "note": "no catalyst confirmed in this run"},
+    "ICHR": {"confirmed": false, "source": "", "note": "no catalyst confirmed in this run"},
+    "JBL": {"confirmed": false, "source": "", "note": "no catalyst confirmed in this run"},
+    "ORKA": {"confirmed": false, "source": "", "note": "no catalyst confirmed in this run"},
+    "SHAZ": {"confirmed": false, "source": "", "note": "no catalyst confirmed in this run"},
+    "TXG": {"confirmed": false, "source": "", "note": "no catalyst confirmed in this run"},
+    "WOR": {"confirmed": false, "source": "", "note": "no catalyst confirmed in this run"},
+    "XENE": {"confirmed": false, "source": "", "note": "no catalyst confirmed in this run"}
+  },
+  "notes": [
+    "SOURCE DEGRADATION - the Nasdaq trade-level tape (api.nasdaq.com/api/quote/{SYM}/extended-trading) was UNREACHABLE from this sandbox egress for the whole run: every request to every hostname and every symbol timed out at the stream level (HTTP/2 INTERNAL_ERROR, then connection failure), on api.nasdaq.com and www.nasdaq.com alike. The reference implementation (premarket_pull.py) prices a Focus name from that tape and returned 0 of 12 priced. The Focus scan below is priced from the TradingView america scanner's pre-market snapshot instead.",
+    "exec_shares is published as 0 = UNVERIFIED on every Focus row: the size of the print behind the published gap could not be read. It is not a claim that nothing printed. tape_lag_min is 'n/a' for the same reason - there is no tape to age.",
+    "pm_volume is the TradingView scanner's premarket_volume, which is known to UNDERCOUNT the consolidated tape (measured 2026-12-02: GTLB 285,932 on the scanner against 819,315 on the Nasdaq tape). It is published as a descriptor and is NOT the basis of any gate decision in this run.",
+    "The flag decision itself is NOT degraded by the missing tape: every one of the 12 Focus names is inside the +/-4% band on the live pre-market print, so no name clears the first leg of the gate (|gap| >= 4.0%) on any source, and the print-size leg was never reached.",
+    "THE MEMORY COMPLEX MOVED AS ONE STORY, not name by name: Micron's own Q1 FY27 print (revenue $63.61B vs $62.12B consensus, Q2 guide about $68B, slower smartphone/laptop shipments flagged) drove MU -6.2%, SNDK -6.1% and SMH -2.1% together. The engine's proxy rule still classes MU as IDIOSYNCRATIC because the semiconductor ETF sits 4.1pp away from the name; the structural driver is the memory read, and the catalyst is appended to it.",
+    "The pre-open catalyst tape (cron #92, preopen-feed/2026-12-18-0830.jsonl, 139 records, 15 published movers, 23 named catalysts) was read for catalysts. Its movers are micro-cap names that fall outside this ladder's filters (market cap above $200M), so the two books are disjoint by construction.",
+    "Market backdrop on the wire this morning: Micron's miss on the outlook, Nike's Q2 revenue miss, and a $9 trillion US triple-witching expiry dated Friday 2026-12-18."
+  ],
+  "source_health": [
+    {"source": "tradingview america scanner", "status": "ok", "role": "the Focus scan prices, the market ladder, the proxies and the driver classes"},
+    {"source": "shibui (MCP bridge) via premarket_universe.py", "status": "ok", "role": "the session calendar and the universe/close assertions (H1-H5 all passed, no conflicts)"},
+    {"source": "nasdaq extended-trading tape", "status": "degraded - unreachable from this egress all run", "role": "the executed pre-market prints (unavailable: the Focus scan fell back to the scanner quote)"},
+    {"source": "cboe delayed-quote CDN", "status": "degraded - the CDN served a 2026-12-17 20:04 ET snapshot all run", "role": "the reference-close cross-check (the close was confirmed by focus.csv and TradingView instead)"},
+    {"source": "yahoo chart API", "status": "degraded - HTTP 429 on every request from this egress", "role": "not used"},
+    {"source": "web_search", "status": "ok", "role": "the catalysts (CNBC, the issuer release) and the market backdrop"},
+    {"source": "preopen catalyst tape (cron #92)", "status": "ok", "role": "the overnight catalyst ground truth"}
+  ]
+}
