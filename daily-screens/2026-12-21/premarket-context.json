@@ -1,0 +1,48 @@
+{
+  "catalysts": {
+    "CARS": {"confirmed": true, "source": "Capital One / Cars.com merger agreement, Dec 21 pre-market (StockTitan, Seeking Alpha)", "note": "Capital One agreed to acquire Cars.com for $17.00 per share in cash, ~$993M equity value; the pre-market print of $16.97 sits just under the cash price"},
+    "XE": {"confirmed": true, "source": "X-energy + Amazon + Vistra 960MW nuclear project in Pennsylvania, Dec 21 (Yahoo Finance)", "note": "X-energy partnered with Amazon and Vistra on a 960MW nuclear project in Pennsylvania"},
+    "SANA": {"confirmed": true, "source": "Sana Biotechnology: $100M equity offering priced and FDA clearance for the SC451 Phase 1/2 trial, Dec 21 (StockTitan)", "note": "priced a $100 million equity financing and received FDA clearance to begin a Phase 1/2 trial of SC451"},
+    "MLYS": {"confirmed": true, "source": "FDA approval of Lohypto (lorundrostat) for hypertension, issuer 8-K, Dec 21 (SEPT/StockTitan)", "note": "the FDA approved Lohypto (lorundrostat) for adults whose hypertension is not adequately controlled on other antihypertensives; wholesale price $900 a bottle"},
+    "DH": {"confirmed": true, "source": "Definitive Healthcare agrees to be acquired by Advent; $1.15 per share in cash, Dec 21 6:55 AM (company release)", "note": "Definitive stockholders receive $1.15 per share in cash; the pre-market print sits at the cash price"},
+    "VKTX": {"confirmed": true, "source": "wire report: Eli Lilly's next weight-loss drug beat its current best seller, Dec 21 (SEPT)", "note": "sector read-through from Lilly's obesity data - not a Viking announcement; the stock had run 48.2% over the prior month"},
+    "AGLT": {"confirmed": true, "source": "Agility Robotics investor update, Dec 16 (issuer press release; Citi keeps Buy, $12 PT)", "note": "committed Digit 5 orders exceed $300M with deliveries targeted from H1 2027, on an eight-deployment pipeline"},
+    "LPTH": {"confirmed": true, "source": "LightPath $9.8M infrared camera order for border surveillance towers, Dec 21 (SEPT)", "note": "received a $9.8 million order for infrared cameras for border surveillance towers, deliveries expected in summer"},
+    "ZJYL": {"confirmed": false, "source": "no catalyst confirmed in this run", "note": "no catalyst confirmed in this run"},
+    "KNOP": {"confirmed": false, "source": "no catalyst confirmed in this run", "note": "no catalyst confirmed in this run"},
+    "ALT": {"confirmed": false, "source": "no catalyst confirmed in this run", "note": "no catalyst confirmed in this run"},
+    "RZLV": {"confirmed": false, "source": "no catalyst confirmed in this run", "note": "no catalyst confirmed in this run"},
+    "RCAT": {"confirmed": false, "source": "no catalyst confirmed in this run", "note": "no catalyst confirmed in this run"},
+    "ONDS": {"confirmed": false, "source": "no catalyst confirmed in this run", "note": "no catalyst confirmed in this run"},
+    "DNA": {"confirmed": false, "source": "no catalyst confirmed in this run", "note": "no catalyst confirmed in this run"},
+    "LIS": {"confirmed": false, "source": "no catalyst confirmed in this run", "note": "no catalyst confirmed in this run"},
+    "TWST": {"confirmed": false, "source": "no catalyst confirmed in this run", "note": "no catalyst confirmed in this run"},
+    "ALAB": {"confirmed": false, "source": "no catalyst confirmed in this run", "note": "no catalyst confirmed in this run - the AI-optical complex is weak (Credo -22% over the past week) after Marvell claimed the industry's longest copper reach"},
+    "BGIN": {"confirmed": false, "source": "no catalyst confirmed in this run", "note": "no catalyst confirmed in this run"},
+    "BRUN": {"confirmed": false, "source": "no catalyst confirmed in this run", "note": "no catalyst confirmed in this run"},
+    "CMPS": {"confirmed": false, "source": "no catalyst confirmed in this run", "note": "no catalyst confirmed in this run"},
+    "CRDO": {"confirmed": false, "source": "no catalyst confirmed in this run", "note": "no catalyst confirmed in this run"},
+    "GLXY": {"confirmed": false, "source": "no catalyst confirmed in this run", "note": "no catalyst confirmed in this run"},
+    "PENG": {"confirmed": false, "source": "no catalyst confirmed in this run", "note": "no catalyst confirmed in this run"},
+    "QMCO": {"confirmed": false, "source": "no catalyst confirmed in this run", "note": "no catalyst confirmed in this run"},
+    "UNIT": {"confirmed": false, "source": "no catalyst confirmed in this run", "note": "no catalyst confirmed in this run"},
+    "WOLF": {"confirmed": false, "source": "no catalyst confirmed in this run", "note": "no catalyst confirmed in this run"},
+    "XXI": {"confirmed": false, "source": "no catalyst confirmed in this run", "note": "no catalyst confirmed in this run"}
+  },
+  "notes": [
+    "**THE TAPE SOURCE OF RECORD WAS UNREACHABLE TODAY.** api.nasdaq.com failed on every path from every egress: curl HTTP/2 exit 92 (INTERNAL_ERROR, 0 bytes), curl --http1.1 exit 28 (40s timeout), Python urllib read timeout, web_fetch 'file load failed', and the bare host root failed identically - a host-wide outage, the second consecutive day. The pull engine (premarket_pull.py) therefore priced 0 of 12 Focus names; its output is kept beside this file as _premarket-pull-engine-tape-unavailable.json. The published Focus gaps come from CNBC's extended-hours quote (Last NASDAQ LS, VOL From CTA) - the executed pre-market print, its timestamp and the cumulative pre-market volume - cross-checked against Cboe and TradingView. The artifact's banner still names the Nasdaq tape: that sentence is renderer boilerplate and it is WRONG for this fire.",
+    "**exec_shares CARRIES THE PRE-MARKET TAPE VOLUME, NOT A SINGLE PRINT.** No reachable source publishes the size of the print behind the last pre-market sale today, so the size gate could not be measured per print. exec_shares therefore holds the CNBC/CTA pre-market cumulative volume behind the published print, and the row's pm_volume_source says so. A name can only be flagged when the gap clears the bar AND the pre-market volume clears 50,000 AND that volume clears 25 - so nothing thin is certified, but the flag no longer proves the LAST print carried size.",
+    "**Cboe's price field is STALE and is not used as a price.** Its last_trade_time is 2026-12-18T15:59:59 for every name - the Friday after-hours print - so the live quote column is built from Cboe's bid/ask mid instead, and its close field is used only as a reference-close cross-check.",
+    "**Denominator.** Every gap is measured against the 2026-12-18 settled close taken from the prior sweep's own focus.csv (close column chosen BY DATE), and confirmed independently by TradingView, Cboe and CNBC - all three agree on all 12 names.",
+    "**The market ladder is the market's gap leaders with the filter applied** (type=stock, market cap above $200M, pre-market volume above 20,000, gap at or above 4%). Without those filters the list is led by sub-$200M shells and single-stock leveraged ETFs; MYND (+89%), CSBR (+81%), CLDI (+46%) and BOLD (-29%) sit outside the filter, not outside the tape."
+  ],
+  "source_health": [
+    {"source": "Nasdaq extended-trading tape", "query": "api.nasdaq.com/api/quote/<SYM>/extended-trading?assetclass=stocks", "status": "failed: unreachable - HTTP/2 exit 92 INTERNAL_ERROR, HTTP/1.1 exit 28 timeout, web_fetch file load failed (host-wide, 2nd day)", "role": "the contract's source of record for the executed print and the per-print size - NOT reachable today"},
+    {"source": "CNBC extended-hours quote", "query": "quote.cnbc.com/quote-html-webservice/restQuote/symbolType/symbol?symbols=<SYM>&exthrs=1", "status": "ok - 12/12 names, two pulls each, newest internal timestamp kept", "role": "source of record for today's published gap: the executed pre-market print (Last NASDAQ LS, VOL From CTA), its timestamp and the cumulative pre-market volume"},
+    {"source": "Cboe delayed-quote CDN", "query": "cdn.cboe.com/api/global/delayed_quotes/quotes/<SYM>.json", "status": "ok, but the price field is stale (last_trade_time 2026-12-18T15:59:59 for every name)", "role": "independent reference-close cross-check and the live bid/ask (the quote column); its price field is not used"},
+    {"source": "TradingView america scanner", "query": "scanner.tradingview.com/america/scan - one batched call for the 12 names + the index/sector proxies", "status": "ok", "role": "second reference close, pre-market high/low, 30-day average volume, sector, earnings dates, the driver proxies and the market-wide gap ladder"},
+    {"source": "Yahoo Finance chart API", "query": "query1/query2.finance.yahoo.com/v1/test/getcrumb + /v8/finance/chart", "status": "failed: 429 on the crumb handshake from both hosts", "role": "not used - the pre-market tape is not reachable from this egress"},
+    {"source": "Polygon/Massive via the MCP bridge", "query": "polygon-io aggregates / polygon-io daily_open_close", "status": "failed: 403 plan_required (the gateway key sits below the endpoint plan)", "role": "not used - it was the last candidate for a per-print size"},
+    {"source": "MCP bridge catalog", "query": "gateway.pipeworx.io - discover_tools / ask_pipeworx", "status": "ok - catalog healthy, 0 finance tools registered, no listed tool exposes a pre-market trade print with size", "role": "probed for a per-print size; none exists"}
+  ]
+}
