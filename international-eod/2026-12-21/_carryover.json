@@ -1,0 +1,402 @@
+{
+ "au": [
+  {
+   "ticker": "ASX:PPC",
+   "name": "Peet Limited",
+   "close": "1.85",
+   "volume": "12328119",
+   "change_pct": "-1.5957446808510536",
+   "last_trade_date": "2026-12-18"
+  }
+ ],
+ "jp": [],
+ "tw": [
+  {
+   "ticker": "TWSE:2348A",
+   "name": "Hiyes International Co., Ltd. Pfd Class A",
+   "close": "36.4",
+   "volume": "5000",
+   "change_pct": "0.552486187845292",
+   "last_trade_date": "2026-12-18"
+  },
+  {
+   "ticker": "TWSE:2891B",
+   "name": "CTBC Financial Holding Company Ltd. Pfd B Non Vtg",
+   "close": "61.8",
+   "volume": "1392",
+   "change_pct": "-0.16155088852988922",
+   "last_trade_date": "2026-12-18"
+  },
+  {
+   "ticker": "TPEX:6870",
+   "name": "Turn Cloud Technology Service Inc.",
+   "close": "531",
+   "volume": "656356",
+   "change_pct": "-10",
+   "last_trade_date": "2026-12-18"
+  },
+  {
+   "ticker": "TPEX:8349A",
+   "name": "QST International Corp. Pfd Registered Shs",
+   "close": "44.1",
+   "volume": "2992",
+   "change_pct": "-0.4514672686230152",
+   "last_trade_date": "2026-12-18"
+  }
+ ],
+ "ca": [
+  {
+   "ticker": "TSX:BCE.PR.D",
+   "name": "BCE Inc. Pfd Registered Series AD",
+   "close": "20.43",
+   "volume": "0",
+   "change_pct": "0",
+   "last_trade_date": "2026-12-18"
+  },
+  {
+   "ticker": "TSX:BCE.PR.H",
+   "name": "BCE Inc. Floating Rate Cum Red 1st Pfd Registered Series AH",
+   "close": "20.38",
+   "volume": "0",
+   "change_pct": "0",
+   "last_trade_date": "2026-12-17"
+  },
+  {
+   "ticker": "TSX:BCE.PR.S",
+   "name": "BCE Inc. Cum Red 1st Pfd Series S",
+   "close": "20.87",
+   "volume": "0",
+   "change_pct": "0",
+   "last_trade_date": "2026-12-11"
+  },
+  {
+   "ticker": "TSX:CU.PR.D",
+   "name": "Canadian Utilities Ltd Cum Red Second Pfd Shs Series -AA-",
+   "close": "22.98",
+   "volume": "0",
+   "change_pct": "0",
+   "last_trade_date": "2026-12-18"
+  },
+  {
+   "ticker": "TSX:ELF.PR.G",
+   "name": "E-L Financial Corp Ltd 4.75 % Non Cum Red First Pfd Registered Shs Series 2",
+   "close": "20.22",
+   "volume": "0",
+   "change_pct": "0",
+   "last_trade_date": "2026-12-18"
+  },
+  {
+   "ticker": "TSX:ENB.PR.G",
+   "name": "Enbridge Inc. Cum Red Floating Rate Pref Registered Shs Series G",
+   "close": "23.2",
+   "volume": "0",
+   "change_pct": "0",
+   "last_trade_date": "2026-12-15"
+  },
+  {
+   "ticker": "TSX:ENB.PR.I",
+   "name": "Enbridge Inc. Cum Red Floating Rate Pref Registered Shs Series I",
+   "close": "21.72",
+   "volume": "0",
+   "change_pct": "0",
+   "last_trade_date": "2026-12-17"
+  },
+  {
+   "ticker": "TSX:FFH.U",
+   "name": "Fairfax Financial Holdings Limited",
+   "close": "1930",
+   "volume": "0",
+   "change_pct": "0",
+   "last_trade_date": "2026-12-14"
+  },
+  {
+   "ticker": "TSX:FTS.PR.J",
+   "name": "Fortis Inc. Cum Red First Pfd Shs Series J",
+   "close": "21.74",
+   "volume": "0",
+   "change_pct": "0",
+   "last_trade_date": "2026-12-18"
+  },
+  {
+   "ticker": "TSX:GWO.PR.M",
+   "name": "Great-West Lifeco Inc. 5.8 % Non-Cum 1st Pfd Shs Series M",
+   "close": "24.55",
+   "volume": "0",
+   "change_pct": "0",
+   "last_trade_date": "2026-12-18"
+  },
+  {
+   "ticker": "TSX:POW.PR.E",
+   "name": "Power Corporation of Canada Part.Pfd Shs",
+   "close": "97.62",
+   "volume": "0",
+   "change_pct": "0",
+   "last_trade_date": "2026-12-08"
+  },
+  {
+   "ticker": "TSXV:PVF.A",
+   "name": "Partners Value Investments L.P.",
+   "close": "12.5",
+   "volume": "6001",
+   "change_pct": "4.166666666666666",
+   "last_trade_date": "2026-12-18"
+  },
+  {
+   "ticker": "TSX:RFA.PR.E",
+   "name": "RFA Financial Inc. Pfd Shares Series E",
+   "close": "23.07",
+   "volume": "0",
+   "change_pct": "0",
+   "last_trade_date": "2026-12-18"
+  },
+  {
+   "ticker": "TSX:SEC",
+   "name": "Senvest Capital Inc.",
+   "close": "460",
+   "volume": "0",
+   "change_pct": "0",
+   "last_trade_date": "2026-12-16"
+  },
+  {
+   "ticker": "TSX:TA.PR.E",
+   "name": "TransAlta Corporation Cum First Pfd Shs Series B",
+   "close": "20.26",
+   "volume": "0",
+   "change_pct": "0",
+   "last_trade_date": "2026-12-18"
+  },
+  {
+   "ticker": "TSX:TD.PF.A",
+   "name": "Toronto-Dominion Bank Non Cum Pfd Registered Shs -A- Series -1-",
+   "close": "25.15",
+   "volume": "0",
+   "change_pct": "0",
+   "last_trade_date": "2026-12-18"
+  },
+  {
+   "ticker": "TSX:TRI.PR.B",
+   "name": "Thomson Reuters Corporation Floating Rate Pfd Shs Series -II-",
+   "close": "15.07",
+   "volume": "0",
+   "change_pct": "0",
+   "last_trade_date": "2026-12-18"
+  }
+ ],
+ "eu-de": [],
+ "eu-fr": [
+  {
+   "ticker": "EURONEXT:BLEE",
+   "name": "Bleecker S.A.",
+   "close": "97",
+   "volume": "1",
+   "change_pct": "6.593406593406594",
+   "last_trade_date": "2026-12-18"
+  },
+  {
+   "ticker": "EURONEXT:MALT",
+   "name": "Malteries Franco-Belges",
+   "close": "705",
+   "volume": "21",
+   "change_pct": "-0.7042253521126761",
+   "last_trade_date": "2026-12-18"
+  },
+  {
+   "ticker": "EURONEXT:MLCHE",
+   "name": "Cheops Technology SA",
+   "close": "53.5",
+   "volume": "2",
+   "change_pct": "7.862903225806448",
+   "last_trade_date": "2026-12-18"
+  }
+ ],
+ "eu-it": [
+  {
+   "ticker": "MIL:INDB",
+   "name": "Indel B S.p.A.",
+   "close": "19.9",
+   "volume": "0",
+   "change_pct": "0",
+   "last_trade_date": "2026-12-18"
+  },
+  {
+   "ticker": "MIL:YRM",
+   "name": "Rosetti Marino S.p.A.",
+   "close": "244",
+   "volume": "0",
+   "change_pct": "0",
+   "last_trade_date": "before 2026-12-08"
+  }
+ ],
+ "eu-es": [
+  {
+   "ticker": "BME:ARM",
+   "name": "Arima Real Estate SOCIMI SA",
+   "close": "11.9",
+   "volume": "0",
+   "change_pct": "0",
+   "last_trade_date": "2026-12-18"
+  },
+  {
+   "ticker": "BME:CEV",
+   "name": "Compania Espanola de Viviendas en Alquiler, S.A.",
+   "close": "9.2",
+   "volume": "0",
+   "change_pct": "0",
+   "last_trade_date": "2026-12-17"
+  },
+  {
+   "ticker": "BME:YADR",
+   "name": "Adriano Care SOCIMI SA",
+   "close": "10",
+   "volume": "0",
+   "change_pct": "0",
+   "last_trade_date": "2026-12-14"
+  },
+  {
+   "ticker": "BME:YCPS",
+   "name": "Castellana Properties Socimi SA",
+   "close": "9.5",
+   "volume": "0",
+   "change_pct": "0",
+   "last_trade_date": "2026-12-10"
+  },
+  {
+   "ticker": "BME:YDOA",
+   "name": "Inversiones Doalca SOCIMI SA",
+   "close": "26.4",
+   "volume": "0",
+   "change_pct": "0",
+   "last_trade_date": "before 2026-12-08"
+  },
+  {
+   "ticker": "BME:YFID",
+   "name": "Fidere Patrimonio Socimi SAU",
+   "close": "37.4",
+   "volume": "0",
+   "change_pct": "0",
+   "last_trade_date": "before 2026-12-08"
+  },
+  {
+   "ticker": "BME:YGMP",
+   "name": "Gmp Property SOCIMI SA",
+   "close": "62",
+   "volume": "0",
+   "change_pct": "0",
+   "last_trade_date": "2026-12-18"
+  },
+  {
+   "ticker": "BME:YHTI",
+   "name": "Hotei Properties Group SOCIMI SA",
+   "close": "1.83",
+   "volume": "0",
+   "change_pct": "0",
+   "last_trade_date": "2026-12-18"
+  },
+  {
+   "ticker": "BME:YIBI",
+   "name": "IBI LION Socimi S.A.",
+   "close": "1.31",
+   "volume": "0",
+   "change_pct": "0",
+   "last_trade_date": "before 2026-12-08"
+  },
+  {
+   "ticker": "BME:YLFG",
+   "name": "LAFINCA GLOBAL ASSETS SOCIMI, S.A.",
+   "close": "4.32",
+   "volume": "0",
+   "change_pct": "0",
+   "last_trade_date": "2026-12-18"
+  },
+  {
+   "ticker": "BME:YORE",
+   "name": "Olimpo Real Estate SOCIMI, S.A.",
+   "close": "0.83",
+   "volume": "0",
+   "change_pct": "0",
+   "last_trade_date": "2026-12-10"
+  },
+  {
+   "ticker": "BME:YTRI",
+   "name": "Trivium Real Estate Socimi SA",
+   "close": "37.8",
+   "volume": "0",
+   "change_pct": "0",
+   "last_trade_date": "before 2026-12-08"
+  },
+  {
+   "ticker": "BME:YTRM",
+   "name": "Torimbia SOCIMI SA",
+   "close": "26.6",
+   "volume": "0",
+   "change_pct": "0",
+   "last_trade_date": "before 2026-12-08"
+  },
+  {
+   "ticker": "BME:YTST",
+   "name": "Testa Residencial Socimi SA",
+   "close": "3.3",
+   "volume": "0",
+   "change_pct": "0",
+   "last_trade_date": "2026-12-16"
+  },
+  {
+   "ticker": "BME:YVCP",
+   "name": "Veracruz Properties Socimi SA",
+   "close": "30.8",
+   "volume": "0",
+   "change_pct": "0",
+   "last_trade_date": "2026-12-16"
+  },
+  {
+   "ticker": "BME:YVIV",
+   "name": "Vivenio Residencial SOCIMI SA",
+   "close": "1.39",
+   "volume": "0",
+   "change_pct": "0",
+   "last_trade_date": "2026-12-14"
+  },
+  {
+   "ticker": "BME:YZBL",
+   "name": "Zambal Spain SOCIMI SA",
+   "close": "0.935",
+   "volume": "0",
+   "change_pct": "0",
+   "last_trade_date": "2026-12-18"
+  }
+ ],
+ "eu-nl": [],
+ "eu-be": [
+  {
+   "ticker": "EURONEXT:COBH",
+   "name": "Societe commerciale de brasserie",
+   "close": "2020",
+   "volume": "6",
+   "change_pct": "-0.9803921568627451",
+   "last_trade_date": "2026-12-18"
+  },
+  {
+   "ticker": "EURONEXT:ROCK",
+   "name": "WHITESTONE GROUP",
+   "close": "17.2",
+   "volume": "117",
+   "change_pct": "6.17283950617284",
+   "last_trade_date": "2026-12-18"
+  }
+ ],
+ "eu-at": [],
+ "eu-pt": [],
+ "eu-ie": [],
+ "eu-fi": [],
+ "eu-dk": [],
+ "eu-gr": [
+  {
+   "ticker": "ATHEX:FLEXO",
+   "name": "Flexopack SA Plastics",
+   "close": "7.6",
+   "volume": "1393",
+   "change_pct": "2.0134228187919394",
+   "last_trade_date": "2026-12-18"
+  }
+ ]
+}
