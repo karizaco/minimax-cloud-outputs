@@ -108,9 +108,11 @@ this list" from "did not report".
 
 - **The empty roster is a result, not a gap.** Two independent calendars agree that the
   in-scope US roster is empty, so the run stopped there instead of pulling a third, fourth and
-  fifth source. Calendar fetches used: **2** (EarningsWhispers server-rendered calendar, and the
-  TradingView scanner's earnings-date board); scanner calls: **7** (4 population counts, 1 US
-  earnings-date pull, 1 global earnings-date pull, 1 band pull).
+  fifth source. Calendar-source fetches: **4 attempts** — 2 worked (EarningsWhispers
+  server-rendered calendar, TradingView scanner earnings-date board) and 2 were blocked (Yahoo
+  Finance, Nasdaq). TradingView scanner POSTs: **24** — 7 productive pulls (4 population-count
+  queries, 1 US earnings-date pull, 1 global earnings-date pull, 1 band pull) plus 17
+  filter-shape diagnostics spent establishing the request shape this endpoint accepts.
 - **Calendar row counts differ by design.** The TradingView US board carries **24** rows for
   2026-12-21 (scheduled dates for micro-caps and OTC shells included); EarningsWhispers counts
   **1** company (RFIL, after the close). Both agree on the thing that matters: no S&P 500
@@ -146,7 +148,7 @@ this list" from "did not report".
 | Source | URL / query | Status | Notes |
 |---|---|---|---|
 | EarningsWhispers earnings calendar | `https://www.earningswhispers.com/calendar/20261221` | ok | server-rendered; page metadata states 1 company on 2026-12-21 (0 before the open, 1 after the close, including RFIL) |
-| TradingView scanner - earnings-date board | `scanner.tradingview.com/america/scan` (`earnings_release_next_date` = 2026-12-21) and `.../global/scan` | ok | 24 US rows for the fire date, 81 rows globally, largest global name ~$1.1B; the global board is what clears the Pass B standing list |
+| TradingView scanner - earnings-date board | `scanner.tradingview.com/america/scan` (`earnings_release_next_date` = 2026-12-21) and `.../global/scan` | ok | 24 US rows for the fire date, 81 rows globally, largest global name ~$1.1B; the global board is what clears the Pass B standing list. 24 scanner POSTs this run (7 productive pulls + 17 filter-shape diagnostics) |
 | S&P 500 constituent list | MediaWiki API, `List_of_S&P_500_companies` wikitext | ok | 503 symbols from all three symbol templates; control set BRK.B / GOOGL / GOOG / FOX / CBOE complete |
 | Yahoo Finance earnings calendar | `finance.yahoo.com/calendar/earnings?day=2026-12-21`, `query1/query2.finance.yahoo.com` | degraded | page carries no server-rendered rows and the quote/crumb endpoints answered HTTP 429 from this egress; not needed for the roster, no cross-check possible |
 | Nasdaq earnings calendar API | `api.nasdaq.com/api/calendar/earnings?date=2026-12-21` | degraded | HTTP/2 stream error, then a 45s timeout with no bytes received; not needed for the roster |
