@@ -1,0 +1,121 @@
+{
+  "us": [],
+  "eu": [
+    {
+      "name": "ALLEI",
+      "company": "Alleima AB",
+      "market": "sweden",
+      "chg": 5.99
+    },
+    {
+      "name": "MBK",
+      "company": "mBank SA",
+      "market": "poland",
+      "chg": 4.66
+    },
+    {
+      "name": "VOE",
+      "company": "voestalpine AG",
+      "market": "austria",
+      "chg": 4.96
+    },
+    {
+      "name": "HNSA",
+      "company": "Hansa Biopharma AB",
+      "market": "sweden",
+      "chg": -9.68
+    },
+    {
+      "name": "KWS",
+      "company": "KWS SAAT SE & Co KGaA",
+      "market": "germany",
+      "chg": -11.55
+    },
+    {
+      "name": "BONEX",
+      "company": "BONESUPPORT HOLDING AB",
+      "market": "sweden",
+      "chg": -13.74
+    },
+    {
+      "name": "BGEO",
+      "company": "Lion Finance Group PLC",
+      "market": "uk",
+      "chg": 6.2
+    },
+    {
+      "name": "MTX",
+      "company": "MTU Aero Engines AG",
+      "market": "germany",
+      "chg": 6.79
+    },
+    {
+      "name": "BICO",
+      "company": "BICO Group AB Class B",
+      "market": "sweden",
+      "chg": 6.19
+    },
+    {
+      "name": "XPLRA",
+      "company": "Xplora Technologies AS",
+      "market": "norway",
+      "chg": -5.67
+    },
+    {
+      "name": "ENG",
+      "company": "Enagas SA",
+      "market": "spain",
+      "chg": -7.21
+    }
+  ],
+  "au": [
+    {
+      "name": "PME",
+      "company": "Pro Medicus, Ltd.",
+      "market": "australia",
+      "chg": 13.0
+    },
+    {
+      "name": "DRO",
+      "company": "DroneShield Limited",
+      "market": "australia",
+      "chg": 9.96
+    }
+  ],
+  "apac": [
+    {
+      "name": "VSL",
+      "market": "newzealand",
+      "company": "Vulcan Steel Ltd.",
+      "chg": 2.94
+    },
+    {
+      "name": "FBU",
+      "market": "newzealand",
+      "company": "Fletcher Building Limited",
+      "chg": 2.87
+    },
+    {
+      "name": "BBIK",
+      "market": "thailand",
+      "company": "Bluebik Group Public Co., Ltd.",
+      "chg": 6.77
+    }
+  ],
+  "budget": {
+    "US": 0,
+    "EU": 11,
+    "AU": 2,
+    "APAC": 3
+  },
+  "budget_total": 16,
+  "budget_cap": 16,
+  "budget_rule": "the US slice covers the rows whose earnings event can still explain today's move (fresh = the report is dated on the scan date), the EU/AU/APAC floors are never squeezed, and the leftover goes to the region with the most unexplained rows",
+  "earnings_calendar_rows": 0,
+  "asx_announcement_rows": 1,
+  "asx_fresh": [
+    "MA2"
+  ],
+  "earnings_field_stale_rows": 0,
+  "catalyst_file": "/workspace/catalog/catalysts/2026-12-21.md"
+}
