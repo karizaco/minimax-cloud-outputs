@@ -1,5 +1,7 @@
 # Earnings reaction scanner — 2026-12-22
 
+**DEGRADED 1 · US chip export-control selloff · EU rows are live mid-session, not settled**
+
 - Cron: `0 8 * * 1-5` America/New_York (weekdays, 08:00 ET)
 - Fire time (ET): 2026-12-22 08:07:15 Tue
 - Run type: `scheduled_scan`
