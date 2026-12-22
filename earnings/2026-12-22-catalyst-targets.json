@@ -1,0 +1,121 @@
+{
+  "us": [],
+  "eu": [
+    {
+      "name": "ASML",
+      "company": "ASML Holding NV",
+      "market": "netherlands",
+      "chg": -3.4
+    },
+    {
+      "name": "ATS",
+      "company": "AT & S Austria Technologie & Systemtechnik Aktiengesellschaft",
+      "market": "austria",
+      "chg": -5.57
+    },
+    {
+      "name": "WAF",
+      "company": "Siltronic AG",
+      "market": "germany",
+      "chg": -3.86
+    },
+    {
+      "name": "BOOZT_DKK",
+      "company": "Boozt AB",
+      "market": "denmark",
+      "chg": 8.39
+    },
+    {
+      "name": "CE",
+      "company": "Credito Emiliano S.p.A.",
+      "market": "italy",
+      "chg": 3.74
+    },
+    {
+      "name": "BAMI",
+      "company": "Banco BPM SpA",
+      "market": "italy",
+      "chg": 3.31
+    },
+    {
+      "name": "CYNCA",
+      "company": "Cynca Nordic AB (publ)",
+      "market": "sweden",
+      "chg": 5.64
+    },
+    {
+      "name": "YUBICO",
+      "company": "Yubico AB",
+      "market": "sweden",
+      "chg": 5.46
+    },
+    {
+      "name": "PCELL",
+      "company": "PowerCell Sweden AB",
+      "market": "sweden",
+      "chg": 11.08
+    },
+    {
+      "name": "GENO",
+      "company": "General Oceans ASA",
+      "market": "norway",
+      "chg": 7.11
+    },
+    {
+      "name": "BONEX",
+      "company": "BONESUPPORT HOLDING AB",
+      "market": "sweden",
+      "chg": 5.15
+    }
+  ],
+  "au": [
+    {
+      "name": "WBT",
+      "company": "Weebit Nano Ltd.",
+      "market": "australia",
+      "chg": 4.74
+    },
+    {
+      "name": "GLF",
+      "company": "Gemlife Communities Group",
+      "market": "australia",
+      "chg": -13.76
+    }
+  ],
+  "apac": [
+    {
+      "name": "SUN",
+      "market": "thailand",
+      "company": "Sunsweet Public Company Ltd",
+      "chg": 5.94
+    },
+    {
+      "name": "AWX",
+      "market": "singapore",
+      "company": "AEM Holdings Ltd.",
+      "chg": -4.41
+    },
+    {
+      "name": "SA",
+      "market": "thailand",
+      "company": "Siamese Asset Public Company Limited",
+      "chg": -12.28
+    }
+  ],
+  "budget": {
+    "US": 0,
+    "EU": 11,
+    "AU": 2,
+    "APAC": 3
+  },
+  "budget_total": 16,
+  "budget_cap": 16,
+  "budget_rule": "the US slice covers the rows whose earnings event can still explain today's move (fresh = the report is dated on the scan date), the EU/AU/APAC floors are never squeezed, and the leftover goes to the region with the most unexplained rows",
+  "earnings_calendar_rows": 0,
+  "asx_announcement_rows": 1,
+  "asx_fresh": [
+    "GTK"
+  ],
+  "earnings_field_stale_rows": 0,
+  "catalyst_file": "/workspace/catalog/catalysts/2026-12-22.md"
+}
