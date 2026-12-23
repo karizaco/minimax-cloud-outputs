@@ -267,7 +267,7 @@ def guidance_ratio_cell(name, region, move):
 
 # Bump this on every behavioural change. The self-heal guard below compares it
 # against the copy in the shared repo.
-SCRIPT_VERSION = "2026-12-09.1"
+SCRIPT_VERSION = "2026-12-23.1"
 # CAPABILITY MARKER. The fetch ladder must demand it: a stale CDN blob can
 # carry an older SCRIPT_VERSION and still parse, so SCRIPT_VERSION alone is
 # not a sufficient test for "this copy has the v2 contract".
@@ -442,6 +442,7 @@ health = {"scanner_calls": 0, "scanner_errors": 0, "yahoo_calls": 0, "yahoo_erro
           "cross_check_fallback_symbols": 0,
           "us_line_index_ok": True}
 DEGRADED = []          # list of (source, detail) - each degraded source counted once
+EXCLUDED_SYMBOLS = []  # list of (symbol, reason) - structural gaps, NOT source outages
 
 
 def degrade(source, detail):
@@ -450,6 +451,51 @@ def degrade(source, detail):
         if s == source:
             return
     DEGRADED.append((source, detail))
+
+
+def exclude(symbol, reason):
+    """Record a symbol that CANNOT be published - and keep it OUT of the degraded count.
+
+    WHY (2026-12-23). A symbol whose base cannot EXIST is a structural fact about
+    that symbol, not an outage of the source:
+
+      * XTB-C.WA - Yahoo has no such symbol (404) and the parent line XTB.WA is a
+        DIFFERENT share class at a different price, so it cannot be the base.
+      * SERN.L - Yahoo's daily feed carries exactly ONE bar for this symbol at
+        every window length (3mo, 6mo, 1y, 2y AND 5y all return one bar), so no
+        prior session exists to measure against, while the line itself trades.
+
+    Both are permanent, and both used to be counted as degraded SOURCES. The
+    2026-12-22 settlement published `errors: 3` of which TWO were one-off symbols
+    and only ONE (the dead Nasdaq calendar) was a source problem - the count
+    buried the real failures.
+
+    An exclusion is still DROPPED and still counted in rows_dropped_unresolved_ref
+    - it is never published unverified - but it is published in source health as
+    an exclusion, so `degraded_sources` counts what actually degraded the OUTPUT.
+    """
+    for s, _r in EXCLUDED_SYMBOLS:
+        if s == symbol:
+            return
+    EXCLUDED_SYMBOLS.append((symbol, reason))
+
+
+def excluded_symbols_line():
+    """The source-health lines for the excluded symbols.
+
+    NOT a numbered list on purpose: the artifact checker counts the degraded
+    sources by reading the numbered list, so a numbered list here would inflate
+    `degraded_sources` and break the equality with the reply's `errors:`.
+    """
+    if not EXCLUDED_SYMBOLS:
+        return []
+    out = [f"- excluded_symbols: {len(EXCLUDED_SYMBOLS)} (rows that cannot be published "
+           f"and are NOT source outages - structural gaps in the data itself. Each is "
+           f"dropped and counted in rows_dropped_unresolved_ref; none is published "
+           f"unverified):"]
+    for s, r in EXCLUDED_SYMBOLS:
+        out.append(f"  - {s}: {r}")
+    return out
 
 
 # ------------------------------------------------------- the bulk earnings calendar
@@ -1079,6 +1125,8 @@ yahoo_breaker = {
 }
 YAHOO_LAST_STATUS = 0                # HTTP status of the last Yahoo call (0 = none made)
 YAHOO_LAST_NAMES = []                # Yahoo's own name(s) for the symbol of the last call
+YAHOO_LAST_BARS = -1                # daily bars the last answer carried (-1 = the fetch failed)
+YAHOO_LAST_REASON = "unknown"        # "ok" | "missing" | "insufficient_history" | "unresolved"
 COMPANY_SYMBOLS = {}                 # (market, company_key) -> {ticker spellings}
 
 
@@ -1269,9 +1317,11 @@ def yahoo_daily_bars(symbol):
     Every normal path - a session in progress, a session closed and finalized,
     a halted name with no prints - is byte-identical to before.
     """
+    global YAHOO_LAST_BARS
     body = _yahoo_get(f"https://query1.finance.yahoo.com/v8/finance/chart/{symbol}"
                       "?interval=1d&range=3mo", timeout=25)
     if body is None:
+        YAHOO_LAST_BARS = -1
         return None
     YAHOO_LAST_NAMES.clear()
     try:
@@ -1293,9 +1343,11 @@ def yahoo_daily_bars(symbol):
             if price is not None and rmt is not None \
                     and et_date(rmt) == et_date(last_t):
                 bars.append((rmt, float(price)))
+        YAHOO_LAST_BARS = len(bars)
         return bars
     except Exception:
         health["yahoo_errors"] += 1
+        YAHOO_LAST_BARS = -1
         return None
 
 
@@ -1409,17 +1461,22 @@ def cross_check(name, tv_pct, tv_close, suffix, region, live_session=False, venu
         # in the function that decides, so every pass counts it - the US headline,
         # US QUIET, EU and AU passes all drop a row whose cross_check returns None.
         health["rows_dropped_unresolved_ref"] += 1
-        if missing:
-            # A symbol Yahoo does not HAVE is a PERMANENT mapping gap. It used to be
-            # reported as "429 or a bad body", which sent a reader hunting for a
-            # transient outage that never happened (measured 2026-12-01: SHA.DE).
-            degrade("yahoo_chart_api.symbol_missing",
-                    f"{sym}: Yahoo has no such symbol (HTTP 404) and no other spelling "
-                    f"of this company resolved ({', '.join(missing)}) - a PERMANENT "
-                    f"mapping gap, not a transient failure")
+        # The row is dropped either way - never published unverified - but a
+        # STRUCTURAL gap (no symbol at all, or no prior session to measure
+        # against) is an EXCLUSION, not a degraded source. Only a real fetch
+        # failure counts as a degraded source.
+        if YAHOO_LAST_REASON == "missing":
+            exclude(sym, f"Yahoo has no such symbol and no other spelling of this "
+                         f"company resolved ({', '.join(missing)}) - a PERMANENT "
+                         f"mapping gap, not a source outage")
+        elif YAHOO_LAST_REASON == "insufficient_history":
+            exclude(sym, f"Yahoo carries no prior session for this symbol "
+                         f"({YAHOO_LAST_BARS} daily bar(s) in the requested window) - "
+                         f"there is no base to measure the move against")
         else:
             degrade("yahoo_chart_api.reference_close_unresolved",
-                    f"{sym}: the reference close could not be resolved (429 or a bad body)")
+                    f"{sym}: the reference close could not be resolved "
+                    f"(Yahoo answered HTTP {YAHOO_LAST_STATUS})")
         return None
     if used_sym and used_sym != sym:
         health["cross_check_fallback_symbols"] += 1
@@ -1790,11 +1847,22 @@ def resolve_reference_close(name, tv_close, sym, suffix, region, description,
     failure is not retried under another spelling, because that would multiply
     the very calls that are already failing.
     """
+    global YAHOO_LAST_REASON
     y = yahoo_pct(sym, live_session=live_session, now_et=NOW_ET)
     if y is not None:
+        YAHOO_LAST_REASON = "ok"
         return y, sym, []
+    bars_seen = YAHOO_LAST_BARS
     missing = [sym] if YAHOO_LAST_STATUS == 404 else []
     if not missing:
+        # Not a 404: the symbol may exist but its BASE could not be derived. A
+        # 200 that carried fewer than two daily bars is a STRUCTURAL gap - there
+        # is no prior session on this feed to measure against - so it is an
+        # EXCLUSION, not an outage. (SERN.L returns exactly one bar at 3mo, 6mo,
+        # 1y, 2y AND 5y: a gap in Yahoo's history for that symbol, not a
+        # transient failure a retry would fix.)
+        YAHOO_LAST_REASON = ("insufficient_history" if 0 <= bars_seen < 2
+                             else "unresolved")
         return None, None, []
     for alt in company_symbol_alternatives(name, region, description, tv_close):
         cand = f"{alt.replace(' ', '-').replace('_', '-')}{suffix}"
@@ -1816,6 +1884,7 @@ def resolve_reference_close(name, tv_close, sym, suffix, region, description,
                 missing.append(cand)
                 continue
         return y2, cand, missing
+    YAHOO_LAST_REASON = "missing"
     return None, None, missing
 
 
@@ -3429,6 +3498,8 @@ if SETTLE_MODE:
             B(f"  {i}. {s} — {d}")
     else:
         B("  (none - every source answered for every published row)")
+    for _l in excluded_symbols_line():
+        B(_l)
     B("")
     B("## Audit line")
     B("")
@@ -3810,6 +3881,8 @@ if DEGRADED:
         A(f"  {i}. {s} — {d}")
 else:
     A("  (none - every source answered for every published row)")
+for _l in excluded_symbols_line():
+    A(_l)
 A("")
 A("## Audit line")
 A("")
