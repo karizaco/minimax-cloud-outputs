@@ -17,7 +17,7 @@ degraded_sources: 2
 
 # Pre-market brief - Wednesday 23 December 2026
 
-**DEGRADED 2 - US pre-market brief - rare earths lead, semis digesting**
+**DEGRADED 2 · US pre-market brief · rare earths lead, semis digesting**
 
 ## Bottom line
 
