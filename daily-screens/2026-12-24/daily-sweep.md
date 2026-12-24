@@ -13,7 +13,7 @@ coverage: "12/12 branches complete (rows_kept == rows_passing on every branch)"
 
 # Daily Screener Sweep — Thursday 24 December 2026 (end-of-day, cron #09)
 
-
+**DEGRADED 2 · US end-of-day screener sweep · Cboe 403 and bridge quota, Nasdaq/Yahoo fallbacks served**
 
 This run uses the **dual book**: the TRIGGER screens (4% breakout, EP9M, 10% gap, volume breakout) run on **2026-12-24's own settled bar**, while the multi-session CONTEXT screens (5-day gainers/losers, 14-day velocity, the coil, the 252-session RS window) stay on shibui's newest ingested session, **2026-12-23**. Every row publishes which session it describes (`data_as_of` + `source`), and the two are never blended.
 

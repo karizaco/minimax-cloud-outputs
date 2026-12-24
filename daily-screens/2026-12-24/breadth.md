@@ -15,7 +15,7 @@ late_cycle: false
 
 # Breadth & Regime — End-of-Day — Thursday 24 December 2026 (cron #09, 18:30 ET)
 
-
+**DEGRADED 2 · US end-of-day screener sweep · Cboe 403 and bridge quota, Nasdaq/Yahoo fallbacks served**
 
 Settled close of 2026-12-24. Numbers below are computed from the **cron day's** settled tape (TradingView scanner post-close, `close` = the official 16:00 ET print). The screen metrics in `daily-sweep.md` describe the **previous** session (shibui is T+1 = 2026-12-23) and are not blended into this file.
 
