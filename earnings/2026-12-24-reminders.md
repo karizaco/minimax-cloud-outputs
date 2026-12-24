@@ -18,6 +18,8 @@ coverage_floor: floor_usd=50000000000 band_low_usd=40000000000 us_population=544
 
 # Earnings - Thu 2026-12-24
 
+**OK · 19-earnings-reminder-daily · empty roster, Christmas Eve**
+
 ## TL;DR
 
 - **Coverage floor - a scope limit, not a missing company.** This reminder covers S&P 500
