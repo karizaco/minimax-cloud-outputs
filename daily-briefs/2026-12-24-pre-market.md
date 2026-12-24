@@ -297,7 +297,7 @@ Front-month futures and the overnight markets, as of the timestamps shown. Cash 
 | Source | Endpoint or file | Result |
 |---|---|---|
 | TradingView america scanner | scanner.tradingview.com/america/scan (one pull, 08:32 ET) | ok - 679 names merged: 199 gainers and 180 decliners in the +/-3% band read in full, a 400-row tail slice, 11 targeted names; band complete = true |
-| Cap reconciliation | Nasdaq /summary, shibui valuation, stockanalysis share counts | ok - 671 of 676 Nasdaq caps resolved, shibui 66 of 73 flagged names, stockanalysis 57 of 73; the published cap is shares x close and each row carries its cap_source |
+| Cap reconciliation | Nasdaq /summary, shibui valuation, stockanalysis share counts | ok - 671 of 676 Nasdaq caps resolved, shibui 66 of 73 flagged names, stockanalysis 57 of 73; the published cap is shares x close and each row carries its cap_source. Note: the shared runtime contract lists the Nasdaq origin as unreachable from this egress since 2026-12-18, but /summary answered on every request this morning, so the cap sweep ran rather than falling back to the scanner |
 | MCP bridge market-recap | market_snapshot, get_quotes (ES=F, NQ=F, YM=F, RTY=F, SPY, QQQ, IWM) | ok - overnight levels and futures as of 08:23-08:33 ET |
 | MCP bridge stocktwits | trending_symbols, limit 15 | ok - 15 trending names; 13 US-listed, of which 11 printed a pre-market quote |
 | Cron #19 earnings roster | earnings/2026-12-24-reminders.md | ok - published 06:08 ET; the roster is empty |
@@ -319,4 +319,5 @@ The machine-readable screen behind every table in this brief is `daily-briefs/20
 - **The Haveli buyout for Commerce.com needs its closing conditions**; the pre-market print of 4.11 against the $4.15 cash price is a 1% spread that depends on them.
 - **Jobless claims were not pulled** in this run, so the labour data is a gap rather than a number.
 - **1,667 rows of the tail screen were never read** by the scanner's page cap, and the tail cohort above is a floor.
+- **The Nasdaq block note in the shared contract did not hold this morning.** /summary answered normally, which is why the cap reconciliation ran in full; if that origin goes dark again, the published cap falls back to the scanner plus the direct share-count sources, and the cap sweep becomes a floor rather than a reconciliation.
 
