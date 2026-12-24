@@ -1,0 +1,148 @@
+{
+  "catalysts": {
+    "XIFR": {
+      "confirmed": true,
+      "source": "CNBC, 24 Dec 2026 (pre-market movers live blog)",
+      "note": "XPLR Infrastructure agreed to be acquired by Ares Management for $11 per unit; the deal is expected to close in Q2 2027, pending regulatory approvals"
+    },
+    "CMRC": {
+      "confirmed": true,
+      "source": "Benzinga, 24 Dec 2026 06:30 ET (issuer release 23 Dec 2026 17:15 ET)",
+      "note": "Commerce.com agreed to be acquired by Haveli Investments for $4.15 per share in cash - a $380 million cash deal"
+    },
+    "WYFI": {
+      "confirmed": true,
+      "source": "Investing.com 24 Dec 2026 03:20 ET / Benzinga 24 Dec 2026 08:02 ET",
+      "note": "WhiteFiber filed a $500 million shelf registration (Form S-3) and updated its cloud-services strategy; Bit Digital registered WhiteFiber shares and said it has no plan to sell"
+    },
+    "RLMD": {
+      "confirmed": true,
+      "source": "Seeking Alpha 24 Dec 2026 07:25 ET / Investing.com 24 Dec 2026 03:36 ET",
+      "note": "Relmada Therapeutics filed an IND for a bladder-cancer program and seeks FDA clearance to begin a late-stage trial"
+    },
+    "MP": {
+      "confirmed": true,
+      "source": "Investing.com / Benzinga, 24 Dec 2026 (US-China trade truce extension)",
+      "note": "critical-minerals complex sold off after Washington and Beijing announced a six-month extension of their trade truce; the Critical Metals CEO said the truce will not fix supply chains"
+    },
+    "USAR": {
+      "confirmed": true,
+      "source": "Investing.com / Benzinga, 24 Dec 2026 (US-China trade truce extension)",
+      "note": "critical-minerals complex sold off after Washington and Beijing announced a six-month extension of their trade truce, unwinding the rare-earth export-curb rally"
+    },
+    "CRML": {
+      "confirmed": true,
+      "source": "Investing.com / Benzinga, 24 Dec 2026 (US-China trade truce extension)",
+      "note": "critical-minerals complex sold off after Washington and Beijing announced a six-month extension of their trade truce"
+    },
+    "UAMY": {
+      "confirmed": true,
+      "source": "Investing.com / Benzinga, 24 Dec 2026 (US-China trade truce extension)",
+      "note": "critical-minerals complex sold off after Washington and Beijing announced a six-month extension of their trade truce"
+    },
+    "ALOY": {
+      "confirmed": true,
+      "source": "Investing.com / Benzinga, 24 Dec 2026 (US-China trade truce extension)",
+      "note": "critical-minerals complex sold off after Washington and Beijing announced a six-month extension of their trade truce"
+    },
+    "UUUU": {
+      "confirmed": true,
+      "source": "Investing.com / Benzinga, 24 Dec 2026 (US-China trade truce extension)",
+      "note": "critical-minerals complex sold off after Washington and Beijing announced a six-month extension of their trade truce - a reversal of yesterday's +7.6% move"
+    },
+    "MSTR": {
+      "confirmed": true,
+      "source": "CNBC / Yahoo Finance, 24 Dec 2026",
+      "note": "bitcoin +2%+ above $48,000 lifted the crypto-treasury complex; Strategy disclosed another bitcoin purchase ($68.3 million in the seven days to Sunday, the eighth consecutive weekly buy)"
+    },
+    "ASST": {
+      "confirmed": true,
+      "source": "CryptoSynk, 24 Dec 2026 / CNBC, 24 Dec 2026",
+      "note": "Strive acquired 40 bitcoin for $1.8 million, taking reserves to 44,350 BTC; the name trades as a bitcoin-treasury vehicle and moved with bitcoin's +2% overnight move"
+    },
+    "HOOD": {
+      "confirmed": true,
+      "source": "CNBC, 24 Dec 2026",
+      "note": "crypto exposure - bitcoin rose more than 2% to cross $48,000"
+    },
+    "ANT": {
+      "confirmed": true,
+      "source": "CNBC, 24 Dec 2026",
+      "note": "investors returned to the AI trade at year-end after the October-to-early-December sell-off; Anthropic traded near last week's highs"
+    },
+    "AGLT": {
+      "confirmed": false,
+      "source": "no company-specific catalyst confirmed in this run",
+      "note": "no issuer release or wire story confirmed for this name in this run - the move is attributed structurally"
+    },
+    "TRON": {
+      "confirmed": false,
+      "source": "no company-specific catalyst confirmed in this run",
+      "note": "no issuer release or wire story confirmed for this name in this run - the move is attributed structurally"
+    },
+    "PMT": {
+      "confirmed": false,
+      "source": "no company-specific catalyst confirmed in this run",
+      "note": "no issuer release or wire story confirmed for this name in this run - the move is attributed structurally"
+    },
+    "PEPG": {
+      "confirmed": false,
+      "source": "no company-specific catalyst confirmed in this run",
+      "note": "no issuer release or wire story confirmed for this name in this run"
+    },
+    "NVDA": {
+      "confirmed": false,
+      "source": "no company-specific catalyst confirmed in this run",
+      "note": "no issuer release or wire story confirmed for this name in this run"
+    },
+    "BAND": {
+      "confirmed": false,
+      "source": "no company-specific catalyst confirmed in this run",
+      "note": "no issuer release or wire story confirmed for this name in this run"
+    },
+    "DHT": {
+      "confirmed": false,
+      "source": "no company-specific catalyst confirmed in this run",
+      "note": "no issuer release or wire story confirmed for this name in this run"
+    },
+    "FLO": {
+      "confirmed": false,
+      "source": "no company-specific catalyst confirmed in this run",
+      "note": "no issuer release or wire story confirmed for this name in this run"
+    },
+    "VSNT": {
+      "confirmed": false,
+      "source": "no company-specific catalyst confirmed in this run",
+      "note": "no issuer release or wire story confirmed in this name's scan - no issuer release or wire story confirmed in this run"
+    }
+  },
+  "notes": [
+    "**degraded_sources: 3.** (1) The Nasdaq origin - both `api/quote/<SYM>/extended-trading` and `/info` - is UNREACHABLE from this egress (the TLS/HTTP2 handshake completes and the response never arrives; curl exit 92). (2) The Cboe delayed-quote CDN answers HTTP 403 (Cloudflare WAF). (3) Yahoo's chart API serves no 2026-12-24 pre-market bars (its intraday chart still ends 2026-12-23 19:59 ET), so the pre-market price path could not be recovered from there either.",
+    "**The size leg of the gate is UNEVIDENCED, so no name can be FLAGGED.** The published gaps are TradingView's live pre-market aggregate (`premarket_change` against the same reference close, with `premarket_high`/`premarket_low` for the range); the executed-print sizes behind them are unrecoverable while the tape origin is unreachable, so `exec_shares` is published as 0 = unevidenced (NOT 'no trade') and the 25-share leg cannot be met. `pm_volume` is TradingView's pre-market volume, which UNDERCOUNTS the consolidated tape (a documented defect), and every row's `pm_volume_pct_30d` is computed against the same name's 30-day average.",
+    "**`tape_lag_min` on this fire is the age of the READING, not of a print.** TradingView publishes no internal timestamp for its pre-market aggregate, so the field records how old the pull is (a live pull), not how old the underlying prints are. The staleness of the prints themselves is NOT observable on this fire.",
+    "**Today is a HALF SESSION - the regular close is 13:00 ET**, so every 'after today's close' reference in the forward calendar is a 13:00 ET close.",
+    "**The Focus book is the 2026-12-23 18:30 ET sweep's list (12 names)**; the market ladder is the market's own pre-market gap leaders (TradingView `type=stock`, market cap > $200M, pre-market volume > 20,000, |gap| >= 4%) and is the artifact's primary table - the Focus book is built on the PREVIOUS session and structurally cannot contain a name whose move has not happened yet.",
+    "**The critical-minerals complex moved together on ONE story** - the six-month US-China trade-truce extension cooled the rare-earth export-curb rally - and the crypto-treasury names moved together on bitcoin's +2% overnight move. Both groups are structural moves, not company events.",
+    "**Nothing in this artifact is a forward return.** The gaps describe the pre-market of 2026-12-24 measured against the 2026-12-23 settled close."
+  ],
+  "source_health": [
+    {
+      "source": "Yahoo Finance chart API",
+      "query": "query1.finance.yahoo.com/v8/finance/chart/<SYM>?interval=1m&includePrePost=true",
+      "status": "failed: serves no 2026-12-24 pre-market bars (chart still ends 2026-12-23 19:59 ET)",
+      "role": "the pre-market price path - not available on this fire"
+    },
+    {
+      "source": "CoinGecko",
+      "query": "api.coingecko.com/api/v3/coins/bitcoin/market_chart?days=2",
+      "status": "ok",
+      "role": "bitcoin's overnight move for the crypto-beta driver classification"
+    },
+    {
+      "source": "web_search / news wires",
+      "query": "issuer releases, CNBC pre-market blog, Benzinga, Investing.com, Seeking Alpha",
+      "status": "ok",
+      "role": "the catalysts in this file (a catalyst is confirmed only where the issuer or the wire says so)"
+    }
+  ]
+}
