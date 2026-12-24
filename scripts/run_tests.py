@@ -17,6 +17,7 @@ Exit: 0 = every suite passed, 1 = something failed.
 """
 import glob
 import os
+import re
 import subprocess
 import sys
 
@@ -56,6 +57,20 @@ def main(argv):
             print(out.rstrip())
         if err and r.returncode != 0:
             print(err.rstrip())
+        # A suite that reports FEWER tests than the file defines is a
+        # suite that silently DROPPED a test class (2026-12-24: a class
+        # appended after unittest.main() never ran, and the suite still
+        # reported "OK"). The count is the proof, so it is checked here.
+        ran = re.search(r"Ran (\d+) tests?", out)
+        if ran:
+            ran_n = int(ran.group(1))
+            with open(path, encoding="utf-8") as fh:
+                defined_n = len(re.findall(r"^\s*def test_", fh.read(), re.M))
+            if defined_n and ran_n < defined_n:
+                failed.append(name)
+                print("--- %s FAILED: %d test method(s) defined but only %d ran "
+                      "(a class after the runner never executes)" % (name, defined_n, ran_n))
+                continue
         if r.returncode != 0:
             failed.append(name)
             print("--- %s FAILED (exit %d)" % (name, r.returncode))

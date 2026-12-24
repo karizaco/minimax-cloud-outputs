@@ -267,7 +267,7 @@ def guidance_ratio_cell(name, region, move):
 
 # Bump this on every behavioural change. The self-heal guard below compares it
 # against the copy in the shared repo.
-SCRIPT_VERSION = "2026-12-23.1"
+SCRIPT_VERSION = "2026-12-24.1"
 # CAPABILITY MARKER. The fetch ladder must demand it: a stale CDN blob can
 # carry an older SCRIPT_VERSION and still parse, so SCRIPT_VERSION alone is
 # not a sufficient test for "this copy has the v2 contract".
@@ -432,10 +432,14 @@ health = {"scanner_calls": 0, "scanner_errors": 0, "yahoo_calls": 0, "yahoo_erro
                               "outliers": [], "unavailable": 0},
           "rows_dropped_stale_ref": 0, "rows_dropped_unresolved_ref": 0,
           "calendar_calls": 0, "calendar_errors": 0, "calendar_symbols": 0,
+          "calendar_dates_skipped": 0,   # dates not called after the origin was proven down
           "asx_ann_calls": 0, "asx_ann_errors": 0, "asx_ann_rows": 0,
           "earnings_date_sources": {"catalog": 0, "calendar": 0, "asx": 0,
                                     "screener": 0},
           "earnings_field_stale_rows": 0,
+          "calendar_fallback_rows": 0,   # US rows tiered from the screener own fields
+          "calendar_fallback_fresh": 0,  # ... of which tiered FRESH (report due/done today)
+          "suspect_stale_field_rows": 0, # rows whose published date lags the next-date signal
           "pass_b2": {"candidates": 0, "up": 0, "down": 0, "deduped": 0, "published": 0},
           "eu_venue_duplicates_dropped": 0,
           "eu_backfilled_rows": 0,
@@ -526,28 +530,105 @@ CATALYST_TOTAL_CAP = 16          # hard ceiling on the agent's search targets pe
 FOREIGN_FLOORS = 8               # EU 3 + AU 2 + APAC 3 - never squeezed
 
 
+def _calendar_body(date_str):
+    """One calendar date's body, or (None, SYMPTOM, TRANSPORT) when it fails.
+
+    WHY THE SYMPTOM IS NAMED (2026-12-24). "the earnings calendar did not answer"
+    is true but unreadable: it reads like a market with no reporters. From
+    2026-12-18 api.nasdaq.com stopped answering from this egress - the TLS
+    handshake COMPLETES (the cert verifies, CN=api.nasdaq.com) and then the
+    response never arrives: curl exit 92 under HTTP/2 ("stream not closed
+    cleanly"), curl exit 28 (timeout) under HTTP/1.1. A reader must be able to
+    tell a BLOCKED ORIGIN from an empty market, so the transport error is
+    published, and the second attempt negotiates HTTP/1.1 in case the ALPN
+    choice is what the edge drops.
+
+    TRANSPORT is True only when NO body arrived and curl reported a connection
+    error - that is the evidence that the ORIGIN is gone. A body that arrived
+    but could not be parsed is a PER-DATE failure: the origin answered, so the
+    next date is still worth calling (measured: one truncated body must not
+    cost the other six dates their reports).
+
+    THE FIRST FAILURE'S CLASSIFICATION IS THE ONE PUBLISHED (2026-12-24, review).
+    The HTTP/2 signature (curl exit 92) is the diagnostic; the HTTP/1.1 retry's
+    outcome must never OVERWRITE it, or the published symptom degrades to the
+    generic timeout and the reader loses the reason.
+    """
+    url = EARNINGS_CALENDAR_URL.format(d=date_str)
+    first = None
+    for extra, timeout in (([], 25), (["--http1.1"], 12)):
+        r = _curl(["-A", "Mozilla/5.0"] + extra + [url], timeout=timeout)
+        body = (r.stdout or "").strip()
+        rc = getattr(r, "returncode", None)
+        if body and body[0] in "[{":
+            return body, None, False
+        if first is None:
+            if body:
+                first = (f"answered with a non-JSON body ({body[:60]!r})", False)
+            elif rc == 28:
+                first = ("TLS ok, no response (timed out)", True)
+            elif rc == 92:
+                first = ("TLS ok, HTTP/2 stream closed with INTERNAL_ERROR", True)
+            elif rc in (6, 7):
+                first = (f"the host did not resolve (curl exit {rc})", True)
+            else:
+                first = (f"TLS ok, no response (curl exit {rc})", True)
+        elif first[1] and rc is not None:
+            first = (first[0] + ("; the HTTP/1.1 retry also failed "
+                                "(timed out)" if rc == 28 else
+                                f"; the HTTP/1.1 retry also failed (curl exit {rc})"),
+                     True)
+    return None, first[0], first[1]
+
+
 def fetch_earnings_calendar(dates):
     """{SYMBOL: {date, time, eps, fiscal, name}} - the most recent report per symbol.
 
     Only the most recent report at or before the scan date is kept, so the map
     answers "when did this name LAST report", which is what the artifact's
     `Last earnings` column publishes.
+
+    THE OUTAGE BEHAVIOUR (2026-12-24, reviewed). The origin can be unreachable
+    for DAYS (measured: every fire from 2026-12-18 to 2026-12-23 had zero
+    calendar symbols). Three rules, each of which the review caught the first
+    version getting wrong:
+
+    1. **A blocked origin is proven, not assumed.** The remaining dates are
+       skipped only after TWO consecutive TRANSPORT failures - a single slow
+       date must not cost the other six their reports (the first version
+       latched after one, and a single 25 s hiccup destroyed the calendar).
+    2. **A content-level failure never latches.** A body that arrived but could
+       not be parsed is that date's failure alone; the origin answered, so the
+       next date is still called.
+    3. **The failure is ONE degraded source with the SYMPTOM attached**,
+       because the reply's `errors:` counts sources, not dates - and the
+       counts published are the CALLS made, the calls that failed and the
+       dates skipped, not one number for all three.
     """
     out = {}
+    symptom = None
+    transport_failures = 0
+    skipped = 0
     for d in dates:
-        r = _curl(["-A", "Mozilla/5.0", EARNINGS_CALENDAR_URL.format(d=d)], timeout=25)
+        if transport_failures >= 2:
+            health["calendar_dates_skipped"] += 1
+            skipped += 1
+            continue
+        body, sym, transport = _calendar_body(d)
         health["calendar_calls"] += 1
-        body = (r.stdout or "").strip()
-        if not body or body[0] not in "[{":
+        if body is None:
             health["calendar_errors"] += 1
-            degrade("nasdaq_earnings_calendar",
-                    f"{d}: the earnings calendar did not answer")
+            if symptom is None:
+                symptom = sym
+            if transport:
+                transport_failures += 1
             continue
         try:
             rows = ((json.loads(body).get("data") or {}).get("rows")) or []
         except Exception:
             health["calendar_errors"] += 1
-            degrade("nasdaq_earnings_calendar", f"{d}: unparsable calendar body")
+            if symptom is None:
+                symptom = "unparsable calendar body"
             continue
         for row in rows:
             sym = str(row.get("symbol") or "").strip().upper()
@@ -561,6 +642,14 @@ def fetch_earnings_calendar(dates):
             if prev is None or d > prev["date"]:
                 out[sym] = rec
     health["calendar_symbols"] = len(out)
+    if symptom is not None:
+        _notmade = (f"; {skipped} further date(s) were not called after the origin "
+                    f"was proven unreachable") if skipped else ""
+        degrade("nasdaq_earnings_calendar",
+                f"{health['calendar_errors']} of {health['calendar_calls']} called "
+                f"date(s) did not answer ({symptom}{_notmade}); the US earnings dates "
+                f"fell back to the screener's own fields, whose LAST-report date can "
+                f"lag a quarter and whose NEXT-report date is only a SCREEN")
     return out
 
 
@@ -2200,6 +2289,32 @@ def cal_last_date(name):
     return rec["date"] if rec else None
 
 
+# The screener's own earnings fields, one entry per US row, for the fallback
+# that runs when the bulk calendar does not answer. Populated by the US merge.
+US_ER_FALLBACK = {}
+
+
+def screener_earn_dates(c):
+    """The screener's OWN earnings fields for a row: (last_report, next_report).
+
+    Both are YYYY-MM-DD strings, or None when the field is empty. The
+    LAST-report field lags badly - the fleet's own note has it reading
+    2025-02-13 for a name that reported the previous day - so it is a SCREEN,
+    never a verdict. The NEXT-report field is the reliable half of the same
+    pair, and it is what the US catalyst budget falls back on when the bulk
+    calendar is unreachable.
+    """
+    if not isinstance(c, dict):
+        return None, None
+    try:
+        return epoch_date(c.get("er")), epoch_date(c.get("ern"))
+    except (TypeError, ValueError, OSError, OverflowError):
+        # A malformed epoch (a string, a nonsense number) must degrade ONE
+        # row, not kill the run: this is called for every US row before a
+        # single table is built.
+        return None, None
+
+
 def event_freshness(c):
     """How fresh this row's earnings event is.
 
@@ -2209,6 +2324,12 @@ def event_freshness(c):
        be in yesterday's close;
     2  no report inside the window.
 
+    THE SAME POPULATION THE CALENDAR LISTS. Tier 0 means "an earnings event is
+    DATED on the scan date", which is what the bulk calendar's rows say - and
+    that roster includes the names due to report AFTER the close, which have
+    not reported yet. The screener's fallback below reproduces exactly that
+    population, so the two paths rank the same rows.
+
     FRESHNESS RANKS THE SEARCH BUDGET, not the move size alone. On 2026-11-12
     the biggest movers were ALL earnings names, so ranking by |gap| could not
     tell them apart - and it left NBIS, which had reported THAT MORNING,
@@ -2217,11 +2338,29 @@ def event_freshness(c):
     yesterday has had a whole session.
     """
     rec = cal_rec(c["name"])
-    if not rec:
+    if rec:
+        if rec["date"] == RUN_DATE:
+            return 0
+        if PREV_SESSION and rec["date"] == PREV_SESSION:
+            return 1
         return 2
-    if rec["date"] == RUN_DATE:
+    # THE FALLBACK (2026-12-24). The bulk calendar is the source of record, but
+    # it can be UNREACHABLE: api.nasdaq.com stopped answering from this egress
+    # on 2026-12-18 and every fire since had zero calendar symbols. With an
+    # empty calendar every US row scored 2, so the US slice of the catalyst
+    # budget collapsed to ZERO and the biggest US movers were published with no
+    # catalyst and no verdict (2026-12-22: PEPG +17.58%, UAMY +14.68%,
+    # CGEM -10.61%). A budget must never be starved by an outage, so when the
+    # calendar is silent the screener's own fields decide the tier:
+    #   * the NEXT-report date == the scan date -> the name is DUE to report
+    #     today, or reported and the field has not rolled over;
+    #   * the LAST-report date == the scan date -> the field says it reported.
+    # Both are SCREENS, so the tier only decides WHO gets looked up; the
+    # research publishes the verdict.
+    last_d, next_d = screener_earn_dates(c)
+    if next_d == RUN_DATE or last_d == RUN_DATE:
         return 0
-    if PREV_SESSION and rec["date"] == PREV_SESSION:
+    if PREV_SESSION and (next_d == PREV_SESSION or last_d == PREV_SESSION):
         return 1
     return 2
 
@@ -2236,6 +2375,27 @@ def cal_event_cell(name):
     """
     rec = cal_rec(name)
     if not rec:
+        # THE FALLBACK (2026-12-24): the screener's own fields carry the event
+        # line for a US row the calendar has no record for. The wording names
+        # the FIELD it came from, so no reader mistakes a screen for the source
+        # of record - and it says WHY the calendar has no record, which is not
+        # always "it did not answer": a calendar that answered can still have
+        # no row for a symbol.
+        _why = ("the bulk earnings calendar did not answer"
+                if not health.get("calendar_symbols")
+                else "the bulk earnings calendar has no record for this symbol")
+        fb = US_ER_FALLBACK.get((name or "").strip().upper())
+        if fb:
+            _last, _next = fb
+            # The REPORT comes first: a company that already reported today and
+            # whose next-report field has not rolled over must not be published
+            # as "results due today".
+            if _last == RUN_DATE:
+                return ("results, report date today (screener's last-report field - "
+                        + _why + "; no headline lookup)")
+            if _next == RUN_DATE:
+                return ("results due today (screener's next-report field - "
+                        + _why + "; no headline lookup)")
         return None
     when = "today" if rec["date"] == RUN_DATE else rec["date"]
     cell = (f"{cal_quarter_label(rec)} results, report date {when} "
@@ -2565,6 +2725,13 @@ for d in b2_up + b2_dn:
                    ("pmc", "premarket_close")):
         if us[sym][k] is None and g(d, key) is not None:
             us[sym][k] = g(d, key)
+
+# The screener's own earnings fields, kept per US row: they are the
+# fallback for the tier and for the event cell when the bulk calendar does not
+# answer (the calendar is the source of record when it does).
+for _us_sym, _us_row in us.items():
+    _us_last, _us_next = screener_earn_dates(_us_row)
+    US_ER_FALLBACK[_us_sym.upper()] = (_us_last, _us_next)
 
 tagged, quiet, bod = [], [], []
 for sym, c in us.items():
@@ -3092,6 +3259,34 @@ health["earnings_field_stale_rows"] = len(STALE_FIELD_ROWS)
 # most unexplained rows.
 FRESH_US = [c for _, c in tagged if event_freshness(c) == 0]
 NEAR_US = [c for _, c in tagged if event_freshness(c) == 1]
+# The US rows the calendar could not cover, tiered from the screener's own
+# fields. Counted and PUBLISHED: a reader must be able to see how much of the
+# US tier rests on a screen rather than on the source of record.
+CAL_FALLBACK_ROWS = []
+SUSPECT_STALE_ROWS = []
+for _fb_sym, _fb_row in tagged + quiet:
+    if cal_rec(_fb_row["name"]):
+        continue
+    _fb_last, _fb_next = screener_earn_dates(_fb_row)
+    if _fb_next == RUN_DATE or _fb_last == RUN_DATE:
+        CAL_FALLBACK_ROWS.append({"ticker": _fb_row["name"], "tier": 0,
+                                  "screener_next": _fb_next,
+                                  "screener_last": _fb_last})
+        if _fb_last != RUN_DATE:
+            # The published date is the field's value (a quarter old at worst);
+            # it is NOT replaced by an inferred date - a date you cannot confirm
+            # is a date you must not assert - but the reader is told.
+            SUSPECT_STALE_ROWS.append({"ticker": _fb_row["name"],
+                                       "screener_last_report": _fb_last,
+                                       "next_report": _fb_next})
+    elif PREV_SESSION and (_fb_next == PREV_SESSION or _fb_last == PREV_SESSION):
+        CAL_FALLBACK_ROWS.append({"ticker": _fb_row["name"], "tier": 1,
+                                  "screener_next": _fb_next,
+                                  "screener_last": _fb_last})
+health["calendar_fallback_rows"] = len(CAL_FALLBACK_ROWS)
+health["calendar_fallback_fresh"] = len([r for r in CAL_FALLBACK_ROWS
+                                         if r["tier"] == 0])
+health["suspect_stale_field_rows"] = len(SUSPECT_STALE_ROWS)
 US_CEIL = max(0, CATALYST_TOTAL_CAP - FOREIGN_FLOORS)
 CAT_ALLOC = {"US": min(US_CEIL, len(FRESH_US) + len(NEAR_US)),
              "EU": CATALYST_BUDGET["EU"], "AU": CATALYST_BUDGET["AU"],
@@ -3810,13 +4005,22 @@ A(f"- catalyst_budget: {CAT_ALLOC['US']} US + {CAT_ALLOC['EU']} EU + "
   f"US slice does not need goes to the region with the most unexplained rows")
 A(f"- earnings_calendar: Nasdaq public earnings calendar "
   f"(calls={health['calendar_calls']} errors={health['calendar_errors']} "
-  f"symbols={health['calendar_symbols']}) - the source of record for the US "
+  f"symbols={health['calendar_symbols']}"
+  + (f", {health['calendar_dates_skipped']} date(s) not called after the origin "
+     f"was proven unreachable" if health["calendar_dates_skipped"] else "")
+  + f") - the source of record for the US "
   f"earnings date, and the ranking key for the search budget")
-A(f"- earnings_field_stale_rows: {health['earnings_field_stale_rows']} "
-  f"(the screener's earnings_release_date disagreed with the calendar; the "
-  f"calendar's date is published)")
-if STALE_FIELD_ROWS:
-    A(f"- earnings_field_stale_detail: {json.dumps(STALE_FIELD_ROWS[:20])}")
+if health["calendar_symbols"]:
+    A(f"- earnings_field_stale_rows: {health['earnings_field_stale_rows']} "
+      f"(the screener's earnings_release_date disagreed with the calendar; the "
+      f"calendar's date is published)")
+    if STALE_FIELD_ROWS:
+        A(f"- earnings_field_stale_detail: {json.dumps(STALE_FIELD_ROWS[:20])}")
+else:
+    A(f"- earnings_field_stale_rows: {health['earnings_field_stale_rows']} "
+      f"(the bulk earnings calendar did not answer, so the screener's field "
+      f"COULD NOT be cross-checked against it - a stale date in the US table is "
+      f"POSSIBLE and is not detected)")
 A(f"- earnings_dates: the published `Last earnings` date by source - "
   f"catalog (researched) {health['earnings_date_sources']['catalog']}, "
   f"calendar {health['earnings_date_sources']['calendar']}, "
@@ -3826,6 +4030,20 @@ A(f"- earnings_dates: the published `Last earnings` date by source - "
   f"which is the FALLBACK and the one that lags (2026-11-12: NBIS carried the "
   f"previous quarter's date on the morning it reported, and MEKO, NORBT and FG "
   f"carried July and August dates on the morning they all reported).")
+A(f"- earnings_calendar_fallback: "
+  f"{'screener_next_date' if health['calendar_fallback_rows'] else 'none'} "
+  f"({health['calendar_fallback_rows']} US row(s) got their earnings event from the "
+  f"screener's own fields because the bulk calendar had no record for them, of which "
+  f"{health['calendar_fallback_fresh']} are FRESH - the calendar is the source of "
+  f"record when it answers and this screen stands in when it does not; the tier "
+  f"only decides who gets looked up, the research publishes the verdict)")
+if SUSPECT_STALE_ROWS:
+    A(f"- suspect_stale_field_rows: {health['suspect_stale_field_rows']} (rows whose "
+      f"screener last-report field is OLDER than the scan date while their "
+      f"next-report field says the report is due today - the field lags, so the "
+      f"published date for these rows may be a quarter old; the published date is "
+      f"the field's value, never an inferred one, and a researched row's date is "
+      f"the researched one: {json.dumps(SUSPECT_STALE_ROWS[:20])})")
 A(f"- asx_announcements: {health['asx_ann_rows']} results-classified "
   f"announcement(s) for the last ASX session (calls={health['asx_ann_calls']} "
   f"errors={health['asx_ann_errors']}); the announcement date IS the report date, "
@@ -3896,6 +4114,9 @@ A(f"`earnings-reaction target=earnings-reactions:{RUN_DATE} candidates={len(us)}
   f"earnings_calendar_rows={health['calendar_symbols']} "
   f"earnings_tiers_fresh={len(FRESH_US)} earnings_tiers_near={len(NEAR_US)} "
   f"earnings_field_stale_rows={health['earnings_field_stale_rows']} "
+  f"calendar_fallback_rows={health['calendar_fallback_rows']} "
+  f"calendar_fallback_fresh={health['calendar_fallback_fresh']} "
+  f"suspect_stale_field_rows={health['suspect_stale_field_rows']} "
   f"earnings_dates_catalog={health['earnings_date_sources']['catalog']} "
   f"earnings_dates_asx={health['earnings_date_sources']['asx']} "
   f"asx_ann_rows={health['asx_ann_rows']} "
@@ -3950,6 +4171,9 @@ targets = {"us": [{"name": c["name"], "tag": c["tag"],
                            "on the scan date), the EU/AU/APAC floors are never "
                            "squeezed, and the leftover goes to the region with the "
                            "most unexplained rows"),
+           "calendar_fallback": ("screener_next_date" if health["calendar_fallback_rows"]
+                                 else "none"),
+           "calendar_fallback_rows": health["calendar_fallback_rows"],
            "earnings_calendar_rows": health["calendar_symbols"],
            "asx_announcement_rows": health["asx_ann_rows"],
            "asx_fresh": sorted(c.upper() for c in ASX_ANN),

@@ -725,6 +725,231 @@ class ShiftedTables(ScannerCase):
             self.ns["refuse_shifted_tables"](text)
         self.assertIn("foreign venue", str(caught.exception))
 
+
+# --------------------------------------------- the bulk-calendar outage path
+
+
+class CalendarOutage(ScannerCase):
+    """The bulk calendar is unreachable (measured from 2026-12-18).
+
+    api.nasdaq.com stopped answering from this egress: the TLS handshake
+    completes and the response never arrives (curl exit 92 under HTTP/2, exit
+    28 under HTTP/1.1). Two things must hold. The failure must be NAMED - a
+    reader has to be able to tell a BLOCKED ORIGIN from a market with no
+    reporters - and the catalyst budget must NOT be starved by it: with an
+    empty calendar every US row scored tier 2, the US slice of the 16-lookup
+    budget collapsed to zero, and the biggest US movers were published with no
+    catalyst and no verdict (2026-12-22: PEPG +17.58%, UAMY +14.68%,
+    CGEM -10.61%).
+
+    THE THIRD THING (the review, 2026-12-24): the outage path must not damage
+    the HEALTHY path. The first version latched after ONE failed date, so a
+    single slow date cost the other six their reports, and the retry's
+    outcome overwrote the HTTP/2 diagnostic.
+    """
+
+    class _DeadCurl:
+        """Fails the way the origin fails: no body and a transport error code.
+
+        `fail_first_only` makes the FIRST date fail and every later date
+        answer - the transient-hiccup case. `body` makes the origin ANSWER
+        with something that is not JSON - a content-level failure, which is
+        that date's failure alone.
+        """
+
+        def __init__(self, code=92, fail_first_only=False, body=None):
+            self.code = code
+            self.fail_first_only = fail_first_only
+            self.body = body
+            self.calls = []
+            self.dates = []
+
+        def __call__(self, args, timeout=45):
+            self.calls.append(list(args))
+            urls = [a for a in args if a.startswith("https://")]
+            date = urls[0].split("date=")[-1] if urls else ""
+            self.dates.append(date)
+            if self.fail_first_only and date != self.dates[0]:
+                return self._ok()
+            if self.body is not None:
+                return self._body()
+            code = 28 if "--http1.1" in args else self.code
+            return self._fail(code)
+
+        def _fail(self, code):
+            class R:
+                stdout = ""
+                stderr = ""
+            r = R()
+            r.returncode = code
+            return r
+
+        def _body(self):
+            class R:
+                stdout = self.body
+                stderr = ""
+                returncode = 0
+            return R()
+
+        def _ok(self):
+            class R:
+                stdout = json.dumps({"data": {"rows": [{"symbol": "AAA"}]}})
+                stderr = ""
+                returncode = 0
+            return R()
+
+    def test_the_symptom_names_the_blocked_origin(self):
+        """The HTTP/2 signature is the diagnostic and must SURVIVE the retry.
+
+        The first attempt fails with curl exit 92 (the HTTP/2 stream closes
+        with INTERNAL_ERROR) and the HTTP/1.1 retry times out. The published
+        symptom must still name the HTTP/2 failure - the retry's outcome is
+        APPENDED, never a replacement.
+        """
+        self.ns["_curl"] = self._DeadCurl()
+        body, symptom, transport = self.ns["_calendar_body"]("2026-12-24")
+        self.assertIsNone(body)
+        self.assertIn("INTERNAL_ERROR", symptom)
+        self.assertIn("TLS ok", symptom)
+        self.assertTrue(transport, "a transport failure must be flagged as one")
+
+    def test_the_second_attempt_negotiates_http11(self):
+        curl = self._DeadCurl()
+        self.ns["_curl"] = curl
+        self.ns["_calendar_body"]("2026-12-24")
+        self.assertEqual(len(curl.calls), 2)
+        self.assertIn("--http1.1", curl.calls[1])
+
+    def test_a_dead_origin_is_proven_once_not_called_eight_times(self):
+        curl = self._DeadCurl()
+        self.ns["_curl"] = curl
+        self.ns["DEGRADED"] = []
+        cal = self.ns["fetch_earnings_calendar"](
+            ["2026-12-%02d" % d for d in range(17, 25)])
+        self.assertEqual(cal, {})
+        self.assertLessEqual(len(curl.calls), 8,
+                             "a blocked origin must not be called eight times")
+        self.assertEqual(len(self.ns["DEGRADED"]), 1,
+                         "the outage must be ONE degraded source")
+        self.assertIn("nasdaq_earnings_calendar", self.ns["DEGRADED"][0][0])
+        self.assertIn("INTERNAL_ERROR", self.ns["DEGRADED"][0][1])
+
+    def test_one_slow_date_does_not_destroy_the_calendar(self):
+        """A single transport failure must NOT skip the remaining dates.
+
+        The first version latched after ONE failure, so a single 25 s hiccup
+        cost the other six dates their reports and the run published an empty
+        calendar. Two CONSECUTIVE transport failures are the evidence that the
+        origin is gone.
+        """
+        curl = self._DeadCurl(code=28, fail_first_only=True)
+        self.ns["_curl"] = curl
+        self.ns["DEGRADED"] = []
+        cal = self.ns["fetch_earnings_calendar"](
+            ["2026-12-%02d" % d for d in range(17, 25)])
+        self.assertTrue(cal, "a single slow date must not empty the calendar")
+        self.assertEqual(self.ns["health"]["calendar_dates_skipped"], 0,
+                         "one slow date must not skip the other dates")
+
+    def test_a_content_level_failure_never_skips_the_other_dates(self):
+        """A body that arrived but could not be parsed is THAT date's failure.
+
+        The origin answered, so the next date is still worth calling.
+        """
+        curl = self._DeadCurl(code=28, body="<html>challenge</html>")
+        self.ns["_curl"] = curl
+        self.ns["DEGRADED"] = []
+        self.ns["fetch_earnings_calendar"](
+            ["2026-12-%02d" % d for d in range(17, 25)])
+        self.assertEqual(self.ns["health"]["calendar_dates_skipped"], 0,
+                         "a content-level failure must not skip the other dates")
+
+    def test_the_tier_falls_back_to_the_screener_fields(self):
+        self.ns["CAL"] = {}
+        self.ns["RUN_DATE"] = "2026-12-24"
+        self.ns["PREV_SESSION"] = "2026-12-23"
+        fresh = self.ns["event_freshness"]
+
+        def epoch(dstr):
+            return datetime.datetime.fromisoformat(dstr + "T12:00:00").replace(
+                tzinfo=datetime.timezone.utc).timestamp()
+
+        self.assertEqual(fresh({"name": "DUE", "er": epoch("2026-08-01"),
+                                 "ern": epoch("2026-12-24")}), 0,
+                         "a name due to report today must be tier FRESH")
+        self.assertEqual(fresh({"name": "DONE", "er": epoch("2026-12-24"),
+                                 "ern": epoch("2027-02-01")}), 0,
+                         "a name whose last-report field is today must be FRESH")
+        self.assertEqual(fresh({"name": "YDAY", "er": epoch("2026-08-01"),
+                                 "ern": epoch("2026-12-23")}), 1)
+        self.assertEqual(fresh({"name": "OLD", "er": epoch("2026-08-01"),
+                                 "ern": epoch("2026-09-01")}), 2)
+        self.assertEqual(fresh({"name": "BARE"}), 2,
+                         "a row with no earnings fields must not crash the tier")
+
+    def test_a_malformed_epoch_degrades_the_row_not_the_run(self):
+        """The fallback reads the screener's fields for EVERY US row before a
+        single table is built, so a string epoch must not raise."""
+        last, nxt = self.ns["screener_earn_dates"](
+            {"name": "X", "er": None, "ern": "1764547200"})
+        self.assertIsNone(last)
+        self.assertIsNone(nxt)
+
+    def test_the_event_cell_names_the_field_it_came_from(self):
+        self.ns["CAL"] = {}
+        self.ns["RUN_DATE"] = "2026-12-24"
+        self.ns["health"]["calendar_symbols"] = 0
+        self.ns["US_ER_FALLBACK"] = {"DUE": ("2026-08-01", "2026-12-24")}
+        cell = self.ns["cal_event_cell"]("DUE")
+        self.assertIsNotNone(cell)
+        self.assertIn("next-report field", cell)
+        self.assertIn("no headline lookup", cell)
+        self.assertIn("did not answer", cell)
+        self.assertIsNone(self.ns["cal_event_cell"]("UNKNOWN"))
+
+    def test_a_calendar_that_answered_is_not_accused_of_failing(self):
+        """The cell says WHY the calendar has no record - which is not always
+        "it did not answer"."""
+        self.ns["CAL"] = {"AAA": {"date": "2026-12-24"}}
+        self.ns["RUN_DATE"] = "2026-12-24"
+        self.ns["health"]["calendar_symbols"] = 12
+        self.ns["US_ER_FALLBACK"] = {"ZZZ": ("2026-08-01", "2026-12-24")}
+        cell = self.ns["cal_event_cell"]("ZZZ")
+        self.assertIsNotNone(cell)
+        self.assertIn("no record for this symbol", cell)
+        self.assertNotIn("did not answer", cell)
+
+    def test_a_company_that_already_reported_is_not_published_as_due(self):
+        """TradingView rolls the next-report field forward only after the
+        report, so a company that reported this morning can carry BOTH dates
+        equal to today - and it must not read as "results due today"."""
+        self.ns["CAL"] = {}
+        self.ns["RUN_DATE"] = "2026-12-24"
+        self.ns["health"]["calendar_symbols"] = 0
+        self.ns["US_ER_FALLBACK"] = {"DONE": ("2026-12-24", "2026-12-24")}
+        cell = self.ns["cal_event_cell"]("DONE")
+        self.assertIn("report date today", cell)
+        self.assertNotIn("due today", cell)
+
+    def test_the_us_budget_is_computed_from_the_tier(self):
+        """Structural: the allocation must read the tier, or the fallback
+        cannot refill the US slice."""
+        with open(SCANNER, encoding="utf-8") as fh:
+            src = fh.read()
+        self.assertIn("FRESH_US = [c for _, c in tagged if event_freshness(c) == 0]",
+                      src)
+        self.assertIn('CAT_ALLOC = {"US": min(US_CEIL, len(FRESH_US) + len(NEAR_US))',
+                      src)
+        self.assertIn("def screener_earn_dates(", src)
+        self.assertIn("US_ER_FALLBACK", src)
+
+# THE RUNNER LIVES AT THE END OF THE FILE (2026-12-24). It used to sit in the
+# middle, and a test class appended after it NEVER RAN: unittest.main() is
+# called at import time, so every class defined below it was dead code that
+# still reported "OK". run_tests.py now also compares the number of tests the
+# suite reports with the number of "def test_" methods in the file, so a class
+# defined after the runner cannot vanish quietly again.
+
 if __name__ == "__main__":
     unittest.main(verbosity=2 if "-v" in sys.argv else 1,
                   argv=[a for a in sys.argv if a != "-v"])
