@@ -19,10 +19,10 @@ This run uses the **dual book**: the TRIGGER screens (4% breakout, EP9M, 10% gap
 
 ## TL;DR
 
-- **Tier-A is 5 names and not one of them is fresh.** ALM, ERAS, NUAI, SHAZ and UUUU all carry the EXTENDED label (ATR% 5.9-11.9, three of them above their 20-DMA by 15%+); the book is a state detector, not an entry list.
-- **The tape was broad AND the tape was narrow at the same time.** 896 advancing against 178 declining (ratio 5.03, the strongest session in the visible series), yet only 60.37% of 1,090 large caps closed above their 20-DMA and the divergence is -19.6 pp, band NARROW.
+- **Tier-A is 5 names and not one of them is fresh.** ALM, ERAS, NUAI, SHAZ and UUUU all carry the EXTENDED label (ATR% 5.9-11.9; three of them more than 15% above their own 20-DMA); the book is a state detector, not an entry list.
+- **The tape was broad AND the tape was narrow at the same time.** 896 advancing against 178 declining (ratio 5.03, net +718) on 1,090 large caps, yet only 60.37% closed above their 20-DMA and the divergence is -19.6 pp, band NARROW.
 - **The FRESH book is 72 names on 2026-12-24's own settled bar**; the T+1 cross-check is 704 names on 2026-12-23. 69 names sit in both books, 3 are trigger-only (BEP, GNRC, HSAI), 635 are context-only.
-- **The short book is the suite's strongest measured signal** - 7 parabolic names, each with its reversal day already in today's close. AGLT (+22.83% today, +41.4% over five sessions) is the live reversal print; USAR, ONDS and ASST are the rest of the book.
+- **The short book's setup is already in the tape, and today's close broke part of it.** 7 parabolic names on a 25-41% five-session move; five of them closed HIGHER today (AGLT +22.83%, ONDS +10.00%, ASST +7.33%, USAR +4.73%, UUUU +3.05%) and only WOLF closed lower (-0.99%). A parabolic name that re-accelerates is the short book's invalidation, not its trigger.
 - **Caveat:** all five Tier-A names fail the valuation overlay, and 383 of 569 overlay names carry a red flag - the growth screens say nothing about what the price already assumes.
 
 ## Regime at the close
@@ -102,7 +102,7 @@ Total screened rows **850** across the 12 branches → **707 distinct candidates
 
 All five Tier-A names are EXTENDED, and the extension is the story: **Tier-A is 0 fresh / 5 extended**. Three of them (ALM +19.2%, SHAZ +21.8%, UUUU +15.8%) sit more than 15% above their own 20-DMA, and every one of the five has ATR% above 5% - ALM 7.47, ERAS 5.87, NUAI 11.86, SHAZ 10.83, UUUU 7.92 - against a $10B+ percentile of 94.8 to 100.0. Read the book as a statement about what has already happened, not about what is about to.
 
-- **UUUU** - the only name in both books (it is in the FRESH EP9M screen as well as five T+1 branches) and the only Tier-A name with a parabolic 5-session move (+27.4%) already on the tape. It is also in the short book, so the same name is both a momentum candidate and a reversal candidate: that is the collision to watch, not a signal.
+- **UUUU** - the only Tier-A name in both books (it is in the FRESH EP9M screen as well as five T+1 branches) and the only Tier-A name with a parabolic 5-session move (+27.4%) already on the tape. It is also in the short book, so the same name is both a momentum candidate and a reversal candidate: that is the collision to watch, not a signal.
 - **ERAS** - the broadest agreement in the book (4 distinct stylists, 5 origins), but the only Tier-A name with no confirmed earnings data (`earnings_data_missing: true`, disclosed, not a red flag) and a negative FCF yield.
 - **ALM** - 4 up-day streak, trailing P/E 23.6 but operating P/E 239.7 and a `LARGE_NON_OPERATING` earnings-quality flag: the headline multiple hides the operating one.
 - **NUAI** - the highest ATR% in Tier-A (11.86, a 100.0 percentile in the $10B+ set) and a 5-session move of +18.2%; price/sales 685 and profit margin -72.8% say what the screen does not.
@@ -141,9 +141,9 @@ Every row in `tier-a.csv`, `focus.csv` and `master.csv` carries the extension la
 
 The Focus list is 12 names - Tier-A's five plus seven two-stylist names. The seven additions are where the book's character is: **BRUN** (+5.53% today, +26.1% above its 20-DMA, ATR% 14.69, debt/equity 3.48) is the most extended name in the list and is carrying the most balance-sheet risk; **MDXG** (-3.71% today) is the only Focus name whose quality gate is `unknown` rather than `fail`, with positive FCF and zero debt - a disclosure, not a clearance; **CRWV** and **ALOY** also sit in the small-cap EP tier (`D_qullamaggie_ep_smallmid`).
 
-Two of the seven are in both books (**CRWV** via the FRESH EP9M screen, **BRUN** via the shoryuken branch). RVOL is low across the whole list - the highest Focus name is ALOY at 1.09x, and most sit at or below 0.55x - so this is a low-participation book on a strong session, not a chase. The 14-day velocity column is negative or flat for several (BHF -37.4, USAR -27.3, VKTX -18.4), which is the clearest signal in the table that the money has already left these names.
+Only **CRWV** is in both books (via the FRESH EP9M screen); the other six are T+1-only, so their screen metrics describe 2026-12-23 and their `data_as_of` says so. RVOL is low across the whole list - the highest Focus name is ALOY at 1.09x, and eight of the twelve sit at or below 0.55x - so this is a low-participation book on a strong session, not a chase. The clearest tell that the money has already left is **BHF's 14-day velocity at -37.4**, the only negative reading among the Focus names that publish one (USAR -27.3 and VKTX -18.4 in the parabolic books are the other two).
 
-The parabolic candidates overlap the Focus list at **UUUU** and **CRWV**; read them once, in the short book, with the entry and the stop published per row.
+The parabolic books overlap the Focus list at **UUUU** alone - CRWV was in yesterday's short book and is not in today's. Read UUUU once, in the short book, with the entry and the stop published per row.
 
 ## The valuation / quality overlay
 
@@ -239,7 +239,7 @@ This is a **short** book, and it is the strongest signal the suite publishes: ov
 | Ariel Hernandez | `ariel-hernandez.md` |
 | peoplewish — Alec Riffle | `peoplewish.md` |
 
-The Hernandez theme branch published **75 names**, and the three leading sector ETFs on the tape were **IBB, XLC and XLV** - the theme pool resolved to Health Care (IBB, XLV) and Communication Services (XLC). The strongest names in the theme book on a 3-month basis are XERS (+131.3%), LFTO (+111.3%), VRDN (+96.1%), ARDT (+72.6%), DMRA (+68.2%) and LYCA (+64.0%), with APP (+61.8%) and RBLX (+61.1%) in Communication Services. Note these are theme-book members on their own 3-month relative strength, and most are small or mid-cap: the theme branch is a discovery screen, and its members are not automatically Focus or Tier-A names.
+The Hernandez theme branch published **75 names**, and the three leading sector ETFs on the tape were **IBB, XLC and XLV** - the theme pool of 263 names resolved to Health Care (IBB, XLV) and Communication Services (XLC). The strongest names in the theme book on a 3-month basis are XERS (+131.3%), LFTO (+111.3%), VRDN (+96.1%), ARDT (+72.6%), DMRA (+68.2%) and LYCA (+64.0%), with APP (+61.8%) and RBLX (+61.1%) in Communication Services. Note these are theme-book members on their own 3-month relative strength, and most are small or mid-cap: the theme branch is a discovery screen, and its members are not automatically Focus or Tier-A names.
 
 ## Method, source health & caveats
 
@@ -261,7 +261,7 @@ The Hernandez theme branch published **75 names**, and the three leading sector 
 
 - **Universe:** NYSE/NASDAQ/AMEX, `type` in {stock, dr}, `market_cap_basic` > $10B - **1,090 names**, `totalCount 1090` = rows fetched, no truncation.
 - **Data:** TradingView scanner post-close; `close` = the official 16:00 ET print. This read is the cron day's settled close - it is **not** T+1. The screen metrics in `daily-sweep.md` are shibui T+1 = 2026-12-23 and are not blended in.
-- **Volatility:** one VIX/VIX3M pair, both symbols read from the **same** session bar, pulled once and identical across pulls (`vix_stable: true`), ratio 0.7921 -> `uncertainty: false` (the flag fires above 1.0).
+- **Volatility:** one VIX/VIX3M pair, both symbols read from the **same** session bar. The Cboe double-pull did not run (403), so the Yahoo fallback served the pair from a single bar rather than two independent pulls - the pair is internally consistent but carries no second-pull confirmation. Ratio 0.7921 -> `uncertainty: false` (the flag fires above 1.0).
 - **Regime:** `atr_extensions` carries all five index ETFs and is non-empty, so `late_cycle` was genuinely computed - no index is more than 6% above its 50-DMA (extreme RSP +0.64%). `size_cut_pct: 0` (breadth 60.37% is not under the 40% trigger). Payload: `daily-screens/2026-12-24/_regime.json`, flat schema v2, all eight keys present.
 - **Not in the breadth read:** the 1-year breadth percentile, the ADL level and the 5-session divergence history belong to cron #10's intraday contract (`breadth-snapshot.md` in this same directory) and are not duplicated here.
 
@@ -271,7 +271,7 @@ The Hernandez theme branch published **75 names**, and the three leading sector 
 - **Coverage.** 12 branches, 850 screened rows, and **rows_kept == rows_passing on every branch** with no per-branch LIMIT, so no book is capped. No branch count lands on a cap value (30 / 50 / 60 / 200) that its own SQL could have produced.
 - **Fresh-book gates** (published, not copied): `A_tv_breakout_4pct` = change >= 4%, close >= $3, session volume > the prior-nine-session mean, avg volume >= 100k; `B_tv_ep9m` = session volume >= 8.9M shares, close >= $3, avg volume >= 100k; `D_tv_gap_10pct` = open/prev_close >= +10%, prior-nine-session mean dollar volume >= $50M, close >= $3; `TV_volume_breakout` = change >= 3%, relative volume >= 1.5.
 - **Tiering.** `n_stylists` counts distinct stylists, not screen hits: Focus >= 2 (cap 12), Tier-A >= 3 (cap 8). Tier-A is **0 fresh / 5 extended**; the extension label is published on every row and never removes a name.
-- **Parabolic books.** The 5-session move is shibui's `m1` column and stays T+1 - it is deliberately NOT re-expressed on TradingView's `Perf.W`, which tracks a six-session move (r=0.997) and would silently shift the +25% / -50% gates. Entry is the next session's open; the stop is the reversal day's close, published per row as `stop_level`.
+- **Parabolic books.** The 5-session move is shibui's `m1` column and stays T+1 - it is deliberately NOT re-expressed on TradingView's `Perf.W`, which tracks a six-session move (r=0.997) and would silently shift the +25% / -50% gates. Entry is the next session's open; `stop_level` and `signal_date` are published per row and the rows carry mixed vintages.
 - **Overlay.** `shibui.fundamentals_derived_daily`, one call per 200 symbols. A missing trailing P/E is published as `earnings_data_missing` with `valuation_gate: unknown` - a disclosure, never a red flag.
 - **Market data.** TradingView scanner and the shibui bridge for the books; the **Nasdaq public quote API** for today's official close after the bridge's `market-recap` pack hit its daily limit; the Yahoo chart API for the volatility pair after the Cboe 403. The per-source status table is in the source-health block above.
 - **Not verified here:** no news or catalyst was sourced for any name in this document - the tier notes describe what the screens measured, not why a name moved. A catalyst claim needs its own source.
