@@ -1,0 +1,197 @@
+{
+ "data_date": "2026-12-24",
+ "source": "Nasdaq public quote API /info (official 16:00 ET close; marketStatus Closed) with the TradingView settled close as fallback",
+ "quotes": {
+  "ABVX": {
+   "symbol": "ABVX",
+   "price": 79.495,
+   "change_pct": -2.88,
+   "volume": 335020,
+   "previous_close": null,
+   "as_of": "Dec 24, 2026",
+   "market_state": "Closed",
+   "source": "nasdaq_api_info"
+  },
+  "AGLT": {
+   "symbol": "AGLT",
+   "price": 17.86,
+   "change_pct": 22.83,
+   "volume": 12982400,
+   "previous_close": null,
+   "as_of": "Dec 24, 2026",
+   "market_state": "Closed",
+   "source": "nasdaq_api_info"
+  },
+  "ALM": {
+   "symbol": "ALM",
+   "price": 9.36,
+   "change_pct": 1.63,
+   "volume": 5101847,
+   "previous_close": null,
+   "as_of": "Dec 24, 2026",
+   "market_state": "Closed",
+   "source": "nasdaq_api_info"
+  },
+  "ALOY": {
+   "symbol": "ALOY",
+   "price": 4.62,
+   "change_pct": -1.28,
+   "volume": 2798884,
+   "previous_close": null,
+   "as_of": "Dec 24, 2026",
+   "market_state": "Closed",
+   "source": "nasdaq_api_info"
+  },
+  "ASST": {
+   "symbol": "ASST",
+   "price": 12.135,
+   "change_pct": 7.2,
+   "volume": 11812090,
+   "previous_close": null,
+   "as_of": "Dec 24, 2026",
+   "market_state": "Closed",
+   "source": "nasdaq_api_info"
+  },
+  "BHF": {
+   "symbol": "BHF",
+   "price": 28.4,
+   "change_pct": 1.1,
+   "volume": 829874,
+   "previous_close": null,
+   "as_of": "Dec 24, 2026",
+   "market_state": "Closed",
+   "source": "nasdaq_api_info"
+  },
+  "BRUN": {
+   "symbol": "BRUN",
+   "price": 4.945,
+   "change_pct": 5.21,
+   "volume": 1975640,
+   "previous_close": null,
+   "as_of": "Dec 24, 2026",
+   "market_state": "Closed",
+   "source": "nasdaq_api_info"
+  },
+  "CLF": {
+   "symbol": "CLF",
+   "price": 13.6399,
+   "change_pct": 1.11,
+   "volume": 7345437,
+   "previous_close": null,
+   "as_of": "Dec 24, 2026",
+   "market_state": "Closed",
+   "source": "nasdaq_api_info"
+  },
+  "CRWV": {
+   "symbol": "CRWV",
+   "price": 57.11,
+   "change_pct": 2.46,
+   "volume": 26466094,
+   "previous_close": null,
+   "as_of": "Dec 24, 2026",
+   "market_state": "Closed",
+   "source": "nasdaq_api_info"
+  },
+  "ERAS": {
+   "symbol": "ERAS",
+   "price": 19.61,
+   "change_pct": -0.15,
+   "volume": 1894581,
+   "previous_close": null,
+   "as_of": "Dec 24, 2026",
+   "market_state": "Closed",
+   "source": "nasdaq_api_info"
+  },
+  "HYMC": {
+   "symbol": "HYMC",
+   "price": 17.11,
+   "change_pct": -0.75,
+   "volume": 845743,
+   "previous_close": null,
+   "as_of": "Dec 24, 2026",
+   "market_state": "Closed",
+   "source": "nasdaq_api_info"
+  },
+  "MDXG": {
+   "symbol": "MDXG",
+   "price": 3.375,
+   "change_pct": -3.57,
+   "volume": 1963653,
+   "previous_close": null,
+   "as_of": "Dec 24, 2026",
+   "market_state": "Closed",
+   "source": "nasdaq_api_info"
+  },
+  "NUAI": {
+   "symbol": "NUAI",
+   "price": 5.63,
+   "change_pct": -1.57,
+   "volume": 8030181,
+   "previous_close": null,
+   "as_of": "Dec 24, 2026",
+   "market_state": "Closed",
+   "source": "nasdaq_api_info"
+  },
+  "ONDS": {
+   "symbol": "ONDS",
+   "price": 5.165,
+   "change_pct": 9.89,
+   "volume": 39793809,
+   "previous_close": null,
+   "as_of": "Dec 24, 2026",
+   "market_state": "Closed",
+   "source": "nasdaq_api_info"
+  },
+  "SHAZ": {
+   "symbol": "SHAZ",
+   "price": 31.73,
+   "change_pct": 2.06,
+   "volume": 909948,
+   "previous_close": null,
+   "as_of": "Dec 24, 2026",
+   "market_state": "Closed",
+   "source": "nasdaq_api_info"
+  },
+  "USAR": {
+   "symbol": "USAR",
+   "price": 6.095,
+   "change_pct": 4.73,
+   "volume": 53229691,
+   "previous_close": null,
+   "as_of": "Dec 24, 2026",
+   "market_state": "Closed",
+   "source": "nasdaq_api_info"
+  },
+  "UUUU": {
+   "symbol": "UUUU",
+   "price": 6.76,
+   "change_pct": 3.21,
+   "volume": 13543897,
+   "previous_close": null,
+   "as_of": "Dec 24, 2026",
+   "market_state": "Closed",
+   "source": "nasdaq_api_info"
+  },
+  "VKTX": {
+   "symbol": "VKTX",
+   "price": 28.77,
+   "change_pct": 2.28,
+   "volume": 2303368,
+   "previous_close": null,
+   "as_of": "Dec 24, 2026",
+   "market_state": "Closed",
+   "source": "nasdaq_api_info"
+  },
+  "WOLF": {
+   "symbol": "WOLF",
+   "price": 26.905,
+   "change_pct": -0.94,
+   "volume": 868988,
+   "previous_close": null,
+   "as_of": "Dec 24, 2026",
+   "market_state": "Closed",
+   "source": "nasdaq_api_info"
+  }
+ },
+ "bridge_market_recap": "quota exhausted (200 tool calls/day BYO tier)"
+}
