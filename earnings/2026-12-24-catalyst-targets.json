@@ -1,0 +1,121 @@
+{
+  "us": [],
+  "eu": [
+    {
+      "name": "ENEA",
+      "company": "Enea AB",
+      "market": "sweden",
+      "chg": 10.07
+    },
+    {
+      "name": "BTRW",
+      "company": "Barratt Redrow plc",
+      "market": "uk",
+      "chg": 2.55
+    },
+    {
+      "name": "SOLAR_B",
+      "company": "Solar A/S Class B",
+      "market": "denmark",
+      "chg": 3.59
+    },
+    {
+      "name": "ENR",
+      "company": "Siemens Energy AG",
+      "market": "germany",
+      "chg": 3.12
+    },
+    {
+      "name": "VISC",
+      "company": "Gruvaktiebolaget Viscaria",
+      "market": "sweden",
+      "chg": 6.96
+    },
+    {
+      "name": "KFAST_B",
+      "company": "K-Fast Holding AB Class B",
+      "market": "sweden",
+      "chg": 7.26
+    },
+    {
+      "name": "REACH",
+      "company": "Reach Subsea ASA",
+      "market": "norway",
+      "chg": 7.0
+    },
+    {
+      "name": "NDX1",
+      "company": "Nordex SE",
+      "market": "germany",
+      "chg": 3.08
+    },
+    {
+      "name": "ENDUR",
+      "company": "Endur ASA",
+      "market": "norway",
+      "chg": 5.61
+    },
+    {
+      "name": "ELPE",
+      "company": "HELLENiQ ENERGY Holdings S.A.",
+      "market": "greece",
+      "chg": -3.49
+    },
+    {
+      "name": "MRB",
+      "company": "Mirbud S.A.",
+      "market": "poland",
+      "chg": 6.36
+    }
+  ],
+  "au": [
+    {
+      "name": "FMG",
+      "company": "Fortescue Ltd",
+      "market": "australia",
+      "chg": 6.51
+    },
+    {
+      "name": "SRL",
+      "company": "Sunrise Energy Metals Limited",
+      "market": "australia",
+      "chg": -5.54
+    }
+  ],
+  "apac": [
+    {
+      "name": "AWX",
+      "market": "singapore",
+      "company": "AEM Holdings Ltd.",
+      "chg": -2.75
+    },
+    {
+      "name": "EA",
+      "market": "thailand",
+      "company": "Energy Absolute Public Co. Ltd.",
+      "chg": 19.82
+    },
+    {
+      "name": "APCS",
+      "market": "thailand",
+      "company": "Asia Precision PCL",
+      "chg": -11.38
+    }
+  ],
+  "budget": {
+    "US": 0,
+    "EU": 11,
+    "AU": 2,
+    "APAC": 3
+  },
+  "budget_total": 16,
+  "budget_cap": 16,
+  "budget_rule": "the US slice covers the rows whose earnings event can still explain today's move (fresh = the report is dated on the scan date), the EU/AU/APAC floors are never squeezed, and the leftover goes to the region with the most unexplained rows",
+  "calendar_fallback": "none",
+  "calendar_fallback_rows": 0,
+  "earnings_calendar_rows": 0,
+  "asx_announcement_rows": 0,
+  "asx_fresh": [],
+  "earnings_field_stale_rows": 0,
+  "catalyst_file": "/workspace/catalog/catalysts/2026-12-24.md"
+}
