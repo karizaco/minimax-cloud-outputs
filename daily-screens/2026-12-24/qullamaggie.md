@@ -1,6 +1,6 @@
 # Qullamàgi — Kristjan Kullamägi
 
-Generated 2026-12-24
+Generated 2026-12-25
 
 Screen data_date: 2026-12-23 (shibui T+1)
 Screen fresh_data_date: 2026-12-24 (cron-day settled bar)

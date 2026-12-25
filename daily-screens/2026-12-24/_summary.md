@@ -1,6 +1,6 @@
 # Daily sweep summary
 
-Generated 2026-12-24
+Generated 2026-12-25
 
 > **shibui T+1**: the T+1 book is for **2026-12-23** (shibui's newest ingested session).
 > **Fresh book**: the cron-day settled bar is **2026-12-24** — the primary book. Every row in `_results.json` carries `data_as_of` and `source`.
