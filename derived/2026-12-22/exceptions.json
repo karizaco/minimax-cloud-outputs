@@ -1,0 +1,1285 @@
+{
+ "date": "2026-12-22",
+ "trading_day": true,
+ "fleet": {
+  "missing": [
+   {
+    "routine": "08-stock-screener-pre-market-gapper",
+    "label": "Pre-market gapper",
+    "nn": "08",
+    "slot": "08:34",
+    "days": "Mon-Fri",
+    "artifact": null,
+    "state": "missing",
+    "scan": null,
+    "scan_n": null,
+    "caveat": null,
+    "consistent": null,
+    "run_status": null,
+    "lag_min": null,
+    "reason": null
+   }
+  ],
+  "disagrees": [
+   {
+    "routine": "19-earnings-reminder-daily",
+    "label": "Earnings reminders",
+    "nn": "19",
+    "slot": "06:00",
+    "days": "Mon-Fri",
+    "artifact": "earnings/2026-12-22-reminders.md",
+    "state": "published",
+    "scan": "ok",
+    "scan_n": 0,
+    "caveat": "Earnings reminder \u00b7 one in-scope US name reports today",
+    "consistent": false,
+    "run_status": null,
+    "lag_min": null,
+    "reason": null
+   },
+   {
+    "routine": "02-asia-pre-market-reactions",
+    "label": "Asia pre-market",
+    "nn": "02",
+    "slot": "06:30",
+    "days": "Mon-Fri",
+    "artifact": "asia-pre-market/2026-12-22.md",
+    "state": "published",
+    "scan": "ok",
+    "scan_n": 0,
+    "caveat": "Asia pre-market reactions \u00b7 chip-export-control shock hit the AI complex; autos and property bid",
+    "consistent": false,
+    "run_status": null,
+    "lag_min": null,
+    "reason": null
+   },
+   {
+    "routine": "15-earnings-reaction-scanner",
+    "label": "Earnings reactions",
+    "nn": "15",
+    "slot": "08:00",
+    "days": "Mon-Fri",
+    "artifact": "earnings/2026-12-22-reactions.md",
+    "state": "published",
+    "scan": "degraded",
+    "scan_n": 1,
+    "caveat": "US chip export-control selloff \u00b7 EU rows are live mid-session, not settled",
+    "consistent": false,
+    "run_status": null,
+    "lag_min": null,
+    "reason": null
+   },
+   {
+    "routine": "26-agentic-pre-market-brief",
+    "label": "Pre-market brief",
+    "nn": "26",
+    "slot": "08:30",
+    "days": "Mon-Fri",
+    "artifact": "daily-briefs/2026-12-22-pre-market.md",
+    "state": "published",
+    "scan": "degraded",
+    "scan_n": 1,
+    "caveat": "the chip complex is repriced by a vote - cron #19's option-chain leg is stale upstream",
+    "consistent": false,
+    "run_status": null,
+    "lag_min": null,
+    "reason": null
+   },
+   {
+    "routine": "23-agentic-post-market-brief",
+    "label": "Post-market brief",
+    "nn": "23",
+    "slot": "22:30",
+    "days": "Mon-Fri",
+    "artifact": "daily-briefs/2026-12-22-post-market.md",
+    "state": "published",
+    "scan": "degraded",
+    "scan_n": 3,
+    "caveat": "chip-export bill split the tape \u00b7 index down but equal-weight up",
+    "consistent": false,
+    "run_status": null,
+    "lag_min": null,
+    "reason": null
+   }
+  ],
+  "late": [],
+  "skip_contradicts_calendar": [],
+  "degraded": [
+   {
+    "routine": "15-earnings-reaction-scanner",
+    "label": "Earnings reactions",
+    "nn": "15",
+    "slot": "08:00",
+    "days": "Mon-Fri",
+    "artifact": "earnings/2026-12-22-reactions.md",
+    "state": "published",
+    "scan": "degraded",
+    "scan_n": 1,
+    "caveat": "US chip export-control selloff \u00b7 EU rows are live mid-session, not settled",
+    "consistent": false,
+    "run_status": null,
+    "lag_min": null,
+    "reason": null
+   },
+   {
+    "routine": "26-agentic-pre-market-brief",
+    "label": "Pre-market brief",
+    "nn": "26",
+    "slot": "08:30",
+    "days": "Mon-Fri",
+    "artifact": "daily-briefs/2026-12-22-pre-market.md",
+    "state": "published",
+    "scan": "degraded",
+    "scan_n": 1,
+    "caveat": "the chip complex is repriced by a vote - cron #19's option-chain leg is stale upstream",
+    "consistent": false,
+    "run_status": null,
+    "lag_min": null,
+    "reason": null
+   },
+   {
+    "routine": "17-us-stocks-in-play-open",
+    "label": "Stocks in play (open)",
+    "nn": "17",
+    "slot": "09:50",
+    "days": "Mon-Fri",
+    "artifact": "us-stocks-in-play/2026-12-22-open.md",
+    "state": "published",
+    "scan": "degraded",
+    "scan_n": 3,
+    "caveat": "US stocks in play (open) - the House passes the chip-export package 331-0 and the semiconductor complex is repriced in twenty minutes",
+    "consistent": true,
+    "run_status": null,
+    "lag_min": null,
+    "reason": null
+   },
+   {
+    "routine": "10-stock-screener-breadth-snapshot",
+    "label": "Breadth",
+    "nn": "10",
+    "slot": "14:00",
+    "days": "Mon-Fri",
+    "artifact": "daily-screens/2026-12-22/breadth-snapshot.md",
+    "state": "published",
+    "scan": "degraded",
+    "scan_n": 2,
+    "caveat": "intraday breadth & regime snapshot - Cboe volatility feed blocked and the fallback pair could not be confirmed by two agreeing feeds",
+    "consistent": true,
+    "run_status": null,
+    "lag_min": null,
+    "reason": null
+   },
+   {
+    "routine": "17-us-stocks-in-play",
+    "label": "Stocks in play (pre-close)",
+    "nn": "17",
+    "slot": "15:50",
+    "days": "Mon-Fri",
+    "artifact": "us-stocks-in-play/2026-12-22.md",
+    "state": "published",
+    "scan": "degraded",
+    "scan_n": 4,
+    "caveat": "US stocks in play (preclose) \u00b7 the session volume is a floor, not a settled figure",
+    "consistent": true,
+    "run_status": null,
+    "lag_min": null,
+    "reason": null
+   },
+   {
+    "routine": "17b-us-stocks-in-play-settlement",
+    "label": "Stocks in play (settled)",
+    "nn": "17b",
+    "slot": "17:10",
+    "days": "Mon-Fri",
+    "artifact": "us-stocks-in-play/2026-12-22-settled.md",
+    "state": "published",
+    "scan": "degraded",
+    "scan_n": 4,
+    "caveat": "US stocks in play settlement \u00b7 settled volume read from Yahoo's post-bell bar",
+    "consistent": true,
+    "run_status": null,
+    "lag_min": null,
+    "reason": null
+   },
+   {
+    "routine": "09-stock-screener-daily-sweep-18:30",
+    "label": "Daily sweep",
+    "nn": "09",
+    "slot": "18:30",
+    "days": "Mon-Fri",
+    "artifact": "daily-screens/2026-12-22/daily-sweep.md",
+    "state": "published",
+    "scan": "degraded",
+    "scan_n": 1,
+    "caveat": "US end-of-day screener sweep \u00b7 VIX pair from the Yahoo fallback",
+    "consistent": true,
+    "run_status": null,
+    "lag_min": null,
+    "reason": null
+   },
+   {
+    "routine": "23-agentic-post-market-brief",
+    "label": "Post-market brief",
+    "nn": "23",
+    "slot": "22:30",
+    "days": "Mon-Fri",
+    "artifact": "daily-briefs/2026-12-22-post-market.md",
+    "state": "published",
+    "scan": "degraded",
+    "scan_n": 3,
+    "caveat": "chip-export bill split the tape \u00b7 index down but equal-weight up",
+    "consistent": false,
+    "run_status": null,
+    "lag_min": null,
+    "reason": null
+   }
+  ]
+ },
+ "confirmed": [
+  {
+   "ticker": "ANT",
+   "n": 3,
+   "families": "gap_brief|options_flow|reactions"
+  },
+  {
+   "ticker": "MP",
+   "n": 3,
+   "families": "gap_brief|options_flow|reactions"
+  },
+  {
+   "ticker": "NVDA",
+   "n": 3,
+   "families": "options_flow|reminders|reactions"
+  },
+  {
+   "ticker": "ONDS",
+   "n": 3,
+   "families": "screen|options_flow|reactions"
+  },
+  {
+   "ticker": "RIVN",
+   "n": 3,
+   "families": "screen|options_flow|reactions"
+  },
+  {
+   "ticker": "UAMY",
+   "n": 3,
+   "families": "gap_brief|options_flow|reactions"
+  }
+ ],
+ "unexplained_movers": [
+  {
+   "ticker": "LIS",
+   "change_pct": -26.73,
+   "market_cap_usd": 577993979.0,
+   "name": "LIS Technologies Inc"
+  },
+  {
+   "ticker": "NB",
+   "change_pct": 17.05,
+   "market_cap_usd": 370458055.0,
+   "name": "NioCorp Developments Ltd"
+  },
+  {
+   "ticker": "KOS",
+   "change_pct": 15.54,
+   "market_cap_usd": 1018283906.0,
+   "name": "Kosmos Energy Ltd"
+  }
+ ],
+ "not_looked_up": [
+  {
+   "ticker": "PEPG",
+   "pre_mkt_pct": 17.58
+  }
+ ],
+ "gap_conflicts": [
+  {
+   "ticker": "CIGL",
+   "spread_pp": 9.54,
+   "sign_flip": true,
+   "values": {
+    "NTRT #25": 8.09,
+    "brief #26": -1.45,
+    "pre-open #92a": 5.2
+   }
+  },
+  {
+   "ticker": "EOSE",
+   "spread_pp": 9.35,
+   "sign_flip": true,
+   "values": {
+    "NTRT #25": 6.47,
+    "brief #26": -2.88,
+    "pre-open #92a": -2.88
+   }
+  },
+  {
+   "ticker": "NWTG",
+   "spread_pp": 8.04,
+   "sign_flip": true,
+   "values": {
+    "NTRT #25": -4.45,
+    "brief #26": 3.59
+   }
+  },
+  {
+   "ticker": "BFRI",
+   "spread_pp": 7.36,
+   "sign_flip": true,
+   "values": {
+    "NTRT #25": -3.95,
+    "brief #26": 3.41
+   }
+  },
+  {
+   "ticker": "LUCY",
+   "spread_pp": 6.22,
+   "sign_flip": true,
+   "values": {
+    "NTRT #25": 3.19,
+    "brief #26": -3.03
+   }
+  },
+  {
+   "ticker": "SRFM",
+   "spread_pp": 16.52,
+   "sign_flip": false,
+   "values": {
+    "NTRT #25": 38.82,
+    "brief #26": 22.3,
+    "pre-open #92a": 31.28
+   }
+  },
+  {
+   "ticker": "FLD",
+   "spread_pp": 12.69,
+   "sign_flip": false,
+   "values": {
+    "NTRT #25": 23.83,
+    "brief #26": 13.73,
+    "pre-open #92a": 11.14
+   }
+  },
+  {
+   "ticker": "CPHI",
+   "spread_pp": 12.05,
+   "sign_flip": false,
+   "values": {
+    "NTRT #25": 4.95,
+    "brief #26": 10.49,
+    "pre-open #92a": 17.0
+   }
+  },
+  {
+   "ticker": "BGLC",
+   "spread_pp": 11.56,
+   "sign_flip": false,
+   "values": {
+    "NTRT #25": 6.4,
+    "brief #26": 16.88,
+    "pre-open #92a": 17.96
+   }
+  },
+  {
+   "ticker": "HIT",
+   "spread_pp": 10.22,
+   "sign_flip": false,
+   "values": {
+    "NTRT #25": -14.36,
+    "brief #26": -4.14
+   }
+  },
+  {
+   "ticker": "ZDAI",
+   "spread_pp": 9.77,
+   "sign_flip": false,
+   "values": {
+    "NTRT #25": 4.45,
+    "brief #26": 14.22
+   }
+  },
+  {
+   "ticker": "NIVF",
+   "spread_pp": 9.22,
+   "sign_flip": false,
+   "values": {
+    "NTRT #25": -24.11,
+    "brief #26": -17.73,
+    "pre-open #92a": -14.89
+   }
+  },
+  {
+   "ticker": "HAIN",
+   "spread_pp": 9.09,
+   "sign_flip": false,
+   "values": {
+    "NTRT #25": 9.24,
+    "brief #26": 0.15,
+    "pre-open #92a": 3.96
+   }
+  },
+  {
+   "ticker": "OLOX",
+   "spread_pp": 8.93,
+   "sign_flip": false,
+   "values": {
+    "NTRT #25": 10.15,
+    "brief #26": 1.22
+   }
+  },
+  {
+   "ticker": "NXL",
+   "spread_pp": 7.79,
+   "sign_flip": false,
+   "values": {
+    "NTRT #25": -11.58,
+    "brief #26": -3.79
+   }
+  },
+  {
+   "ticker": "FFTT",
+   "spread_pp": 6.03,
+   "sign_flip": false,
+   "values": {
+    "NTRT #25": -16.99,
+    "brief #26": -11.14,
+    "pre-open #92a": -10.96
+   }
+  },
+  {
+   "ticker": "CSTE",
+   "spread_pp": 5.84,
+   "sign_flip": false,
+   "values": {
+    "NTRT #25": -21.05,
+    "brief #26": -26.89,
+    "pre-open #92a": -24.59
+   }
+  },
+  {
+   "ticker": "UAMY",
+   "spread_pp": 5.48,
+   "sign_flip": false,
+   "values": {
+    "NTRT #25": 10.55,
+    "brief #26": 9.2,
+    "earnings #15": 14.68,
+    "pre-open #92a": 10.09
+   }
+  },
+  {
+   "ticker": "BSEM",
+   "spread_pp": 5.31,
+   "sign_flip": false,
+   "values": {
+    "NTRT #25": 4.19,
+    "brief #26": 9.5
+   }
+  },
+  {
+   "ticker": "HUBC",
+   "spread_pp": 5.23,
+   "sign_flip": false,
+   "values": {
+    "NTRT #25": 19.17,
+    "brief #26": 19.45,
+    "pre-open #92a": 24.4
+   }
+  },
+  {
+   "ticker": "AIMD",
+   "spread_pp": 4.86,
+   "sign_flip": false,
+   "values": {
+    "NTRT #25": 4.69,
+    "brief #26": -0.17
+   }
+  },
+  {
+   "ticker": "BYSI",
+   "spread_pp": 4.58,
+   "sign_flip": false,
+   "values": {
+    "NTRT #25": -7.77,
+    "brief #26": -3.19
+   }
+  },
+  {
+   "ticker": "ENSC",
+   "spread_pp": 4.33,
+   "sign_flip": false,
+   "values": {
+    "NTRT #25": -15.16,
+    "brief #26": -10.83,
+    "pre-open #92a": -11.68
+   }
+  },
+  {
+   "ticker": "JLHL",
+   "spread_pp": 4.22,
+   "sign_flip": false,
+   "values": {
+    "NTRT #25": 3.3,
+    "brief #26": 7.52
+   }
+  },
+  {
+   "ticker": "DOGZ",
+   "spread_pp": 4.02,
+   "sign_flip": false,
+   "values": {
+    "NTRT #25": -9.17,
+    "brief #26": -13.19,
+    "pre-open #92a": -12.28
+   }
+  },
+  {
+   "ticker": "JEM",
+   "spread_pp": 3.87,
+   "sign_flip": false,
+   "values": {
+    "NTRT #25": -6.62,
+    "brief #26": -10.49,
+    "pre-open #92a": -10.49
+   }
+  },
+  {
+   "ticker": "CGEM",
+   "spread_pp": 3.84,
+   "sign_flip": false,
+   "values": {
+    "NTRT #25": -14.45,
+    "brief #26": -13.66,
+    "earnings #15": -10.61,
+    "pre-open #92a": -12.67
+   }
+  },
+  {
+   "ticker": "LVWR",
+   "spread_pp": 3.76,
+   "sign_flip": false,
+   "values": {
+    "NTRT #25": -12.96,
+    "brief #26": -9.2,
+    "pre-open #92a": -11.08
+   }
+  },
+  {
+   "ticker": "RIME",
+   "spread_pp": 3.68,
+   "sign_flip": false,
+   "values": {
+    "NTRT #25": -3.5,
+    "brief #26": -7.18,
+    "pre-open #92a": -7.18
+   }
+  },
+  {
+   "ticker": "Q",
+   "spread_pp": 3.65,
+   "sign_flip": false,
+   "values": {
+    "NTRT #25": -6.76,
+    "brief #26": -3.11
+   }
+  },
+  {
+   "ticker": "LIS",
+   "spread_pp": 3.63,
+   "sign_flip": false,
+   "values": {
+    "NTRT #25": -8.18,
+    "brief #26": -4.55
+   }
+  },
+  {
+   "ticker": "DCOY",
+   "spread_pp": 3.56,
+   "sign_flip": false,
+   "values": {
+    "brief #26": 3.5,
+    "pre-open #92a": 7.06
+   }
+  },
+  {
+   "ticker": "YFOR",
+   "spread_pp": 3.49,
+   "sign_flip": false,
+   "values": {
+    "NTRT #25": -4.52,
+    "brief #26": -8.01
+   }
+  },
+  {
+   "ticker": "SDOT",
+   "spread_pp": 3.31,
+   "sign_flip": false,
+   "values": {
+    "NTRT #25": -7.44,
+    "brief #26": -4.13,
+    "pre-open #92a": -4.96
+   }
+  },
+  {
+   "ticker": "MDAI",
+   "spread_pp": 3.23,
+   "sign_flip": false,
+   "values": {
+    "NTRT #25": 7.72,
+    "brief #26": 4.49
+   }
+  },
+  {
+   "ticker": "CURX",
+   "spread_pp": 3.22,
+   "sign_flip": false,
+   "values": {
+    "NTRT #25": -14.17,
+    "brief #26": -17.39
+   }
+  },
+  {
+   "ticker": "DTST",
+   "spread_pp": 3.14,
+   "sign_flip": false,
+   "values": {
+    "NTRT #25": -8.9,
+    "brief #26": -5.76
+   }
+  },
+  {
+   "ticker": "VIVK",
+   "spread_pp": 3.02,
+   "sign_flip": false,
+   "values": {
+    "NTRT #25": 8.62,
+    "brief #26": 5.6
+   }
+  },
+  {
+   "ticker": "APVO",
+   "spread_pp": 3.01,
+   "sign_flip": false,
+   "values": {
+    "NTRT #25": -4.37,
+    "brief #26": -7.38
+   }
+  },
+  {
+   "ticker": "AIDX",
+   "spread_pp": 2.87,
+   "sign_flip": false,
+   "values": {
+    "NTRT #25": -11.49,
+    "brief #26": -8.62,
+    "pre-open #92a": -8.62
+   }
+  },
+  {
+   "ticker": "CTM",
+   "spread_pp": 2.86,
+   "sign_flip": false,
+   "values": {
+    "NTRT #25": -4.06,
+    "brief #26": -3.24,
+    "pre-open #92a": -6.1
+   }
+  },
+  {
+   "ticker": "ONFO",
+   "spread_pp": 2.81,
+   "sign_flip": false,
+   "values": {
+    "NTRT #25": -9.06,
+    "brief #26": -6.25
+   }
+  },
+  {
+   "ticker": "ZCMD",
+   "spread_pp": 2.76,
+   "sign_flip": false,
+   "values": {
+    "NTRT #25": -4.83,
+    "brief #26": -2.07
+   }
+  },
+  {
+   "ticker": "EVRL",
+   "spread_pp": 2.67,
+   "sign_flip": false,
+   "values": {
+    "NTRT #25": -5.9,
+    "brief #26": -3.23
+   }
+  },
+  {
+   "ticker": "AGLT",
+   "spread_pp": 2.6,
+   "sign_flip": false,
+   "values": {
+    "NTRT #25": -6.74,
+    "brief #26": -9.34,
+    "earnings #15": -8.41,
+    "pre-open #92a": -8.84
+   }
+  },
+  {
+   "ticker": "RBNE",
+   "spread_pp": 2.58,
+   "sign_flip": false,
+   "values": {
+    "NTRT #25": -3.23,
+    "brief #26": -5.81
+   }
+  },
+  {
+   "ticker": "BAOS",
+   "spread_pp": 2.56,
+   "sign_flip": false,
+   "values": {
+    "NTRT #25": -3.75,
+    "brief #26": -1.19
+   }
+  },
+  {
+   "ticker": "IAM",
+   "spread_pp": 2.55,
+   "sign_flip": false,
+   "values": {
+    "NTRT #25": 4.41,
+    "brief #26": 5.69,
+    "earnings #15": 3.14
+   }
+  },
+  {
+   "ticker": "SSII",
+   "spread_pp": 2.55,
+   "sign_flip": false,
+   "values": {
+    "NTRT #25": -4.83,
+    "brief #26": -7.38
+   }
+  },
+  {
+   "ticker": "GSUN",
+   "spread_pp": 2.53,
+   "sign_flip": false,
+   "values": {
+    "NTRT #25": -7.24,
+    "brief #26": -7.24,
+    "pre-open #92a": -4.71
+   }
+  },
+  {
+   "ticker": "MGNX",
+   "spread_pp": 2.34,
+   "sign_flip": false,
+   "values": {
+    "NTRT #25": -3.55,
+    "brief #26": -5.89
+   }
+  },
+  {
+   "ticker": "ATPC",
+   "spread_pp": 2.33,
+   "sign_flip": false,
+   "values": {
+    "NTRT #25": -6.98,
+    "brief #26": -5.81,
+    "pre-open #92a": -4.65
+   }
+  },
+  {
+   "ticker": "MODD",
+   "spread_pp": 2.23,
+   "sign_flip": false,
+   "values": {
+    "NTRT #25": -13.84,
+    "brief #26": -11.61
+   }
+  },
+  {
+   "ticker": "KITT",
+   "spread_pp": 2.14,
+   "sign_flip": false,
+   "values": {
+    "NTRT #25": -12.43,
+    "brief #26": -12.43,
+    "pre-open #92a": -10.29
+   }
+  },
+  {
+   "ticker": "WFF",
+   "spread_pp": 2.14,
+   "sign_flip": false,
+   "values": {
+    "NTRT #25": -11.41,
+    "brief #26": -10.09,
+    "pre-open #92a": -9.27
+   }
+  },
+  {
+   "ticker": "MTVA",
+   "spread_pp": 2.13,
+   "sign_flip": false,
+   "values": {
+    "NTRT #25": 5.5,
+    "brief #26": 3.37
+   }
+  },
+  {
+   "ticker": "RZLV",
+   "spread_pp": 2.11,
+   "sign_flip": false,
+   "values": {
+    "NTRT #25": -3.52,
+    "brief #26": -5.08,
+    "pre-open #92a": -5.63
+   }
+  },
+  {
+   "ticker": "TOON",
+   "spread_pp": 2.05,
+   "sign_flip": false,
+   "values": {
+    "NTRT #25": 5.46,
+    "brief #26": 3.41
+   }
+  },
+  {
+   "ticker": "HRTX",
+   "spread_pp": 2.04,
+   "sign_flip": false,
+   "values": {
+    "NTRT #25": 4.33,
+    "brief #26": 6.37,
+    "pre-open #92a": 6.37
+   }
+  },
+  {
+   "ticker": "KDK",
+   "spread_pp": 1.96,
+   "sign_flip": false,
+   "values": {
+    "NTRT #25": -3.07,
+    "brief #26": -5.03,
+    "pre-open #92a": -5.03
+   }
+  },
+  {
+   "ticker": "RETO",
+   "spread_pp": 1.95,
+   "sign_flip": false,
+   "values": {
+    "NTRT #25": -10.21,
+    "brief #26": -12.16
+   }
+  },
+  {
+   "ticker": "WHLR",
+   "spread_pp": 1.94,
+   "sign_flip": false,
+   "values": {
+    "NTRT #25": -4.82,
+    "brief #26": -2.88,
+    "pre-open #92a": -2.88
+   }
+  },
+  {
+   "ticker": "BIOA",
+   "spread_pp": 1.93,
+   "sign_flip": false,
+   "values": {
+    "brief #26": -5.05,
+    "pre-open #92a": -3.12
+   }
+  },
+  {
+   "ticker": "WYFI",
+   "spread_pp": 1.92,
+   "sign_flip": false,
+   "values": {
+    "NTRT #25": -7.18,
+    "brief #26": -5.26
+   }
+  },
+  {
+   "ticker": "ESYN",
+   "spread_pp": 1.92,
+   "sign_flip": false,
+   "values": {
+    "NTRT #25": -6.5,
+    "brief #26": -8.42
+   }
+  },
+  {
+   "ticker": "EROC",
+   "spread_pp": 1.84,
+   "sign_flip": false,
+   "values": {
+    "NTRT #25": -5.06,
+    "brief #26": -6.28,
+    "earnings #15": -4.44
+   }
+  },
+  {
+   "ticker": "JAGX",
+   "spread_pp": 1.84,
+   "sign_flip": false,
+   "values": {
+    "NTRT #25": -6.22,
+    "brief #26": -8.06
+   }
+  },
+  {
+   "ticker": "SSM",
+   "spread_pp": 1.83,
+   "sign_flip": false,
+   "values": {
+    "NTRT #25": -5.1,
+    "brief #26": -6.93
+   }
+  },
+  {
+   "ticker": "NSTR",
+   "spread_pp": 1.82,
+   "sign_flip": false,
+   "values": {
+    "NTRT #25": -10.3,
+    "brief #26": -12.09,
+    "pre-open #92a": -12.12
+   }
+  },
+  {
+   "ticker": "WGS",
+   "spread_pp": 1.7,
+   "sign_flip": false,
+   "values": {
+    "NTRT #25": -4.03,
+    "brief #26": -3.18,
+    "earnings #15": -2.33
+   }
+  },
+  {
+   "ticker": "JUNS",
+   "spread_pp": 1.67,
+   "sign_flip": false,
+   "values": {
+    "NTRT #25": -8.65,
+    "brief #26": -6.98,
+    "pre-open #92a": -6.98
+   }
+  },
+  {
+   "ticker": "MU",
+   "spread_pp": 1.64,
+   "sign_flip": false,
+   "values": {
+    "NTRT #25": -6.02,
+    "brief #26": -5.28,
+    "earnings #15": -4.38,
+    "pre-open #92a": -5.22
+   }
+  },
+  {
+   "ticker": "FFAI",
+   "spread_pp": 1.62,
+   "sign_flip": false,
+   "values": {
+    "NTRT #25": -6.68,
+    "brief #26": -5.13,
+    "pre-open #92a": -5.06
+   }
+  },
+  {
+   "ticker": "CSBR",
+   "spread_pp": 1.61,
+   "sign_flip": false,
+   "values": {
+    "NTRT #25": -9.24,
+    "brief #26": -7.63,
+    "pre-open #92a": -7.63
+   }
+  },
+  {
+   "ticker": "MIRA",
+   "spread_pp": 1.58,
+   "sign_flip": false,
+   "values": {
+    "NTRT #25": -5.16,
+    "brief #26": -3.58,
+    "pre-open #92a": -3.69
+   }
+  },
+  {
+   "ticker": "SMTC",
+   "spread_pp": 1.57,
+   "sign_flip": false,
+   "values": {
+    "NTRT #25": -7.45,
+    "brief #26": -9.02
+   }
+  },
+  {
+   "ticker": "CWD",
+   "spread_pp": 1.57,
+   "sign_flip": false,
+   "values": {
+    "NTRT #25": -5.86,
+    "brief #26": -4.29
+   }
+  },
+  {
+   "ticker": "ONDS",
+   "spread_pp": 1.55,
+   "sign_flip": false,
+   "values": {
+    "NTRT #25": -3.27,
+    "brief #26": -4.47,
+    "earnings #15": -4.07,
+    "pre-open #92a": -4.82
+   }
+  },
+  {
+   "ticker": "CNSY",
+   "spread_pp": 1.52,
+   "sign_flip": false,
+   "values": {
+    "NTRT #25": 4.09,
+    "brief #26": 2.57
+   }
+  },
+  {
+   "ticker": "SNDK",
+   "spread_pp": 1.5,
+   "sign_flip": false,
+   "values": {
+    "NTRT #25": -7.32,
+    "brief #26": -6.62,
+    "earnings #15": -5.82,
+    "pre-open #92a": -6.56
+   }
+  }
+ ],
+ "catalyst_conflicts": [
+  {
+   "ticker": "NIVF",
+   "move": 24.11,
+   "explained_by": {
+    "NTRT #25": "watchlist (not checked)"
+   },
+   "unexplained_in": [
+    "pre-open #92a"
+   ]
+  },
+  {
+   "ticker": "UAMY",
+   "move": 14.68,
+   "explained_by": {
+    "NTRT #25": "China critical-minerals retaliation risk after the House chip-export vote; antimony is one of the three minerals China restricts for the US (22 Dec)"
+   },
+   "unexplained_in": [
+    "earnings #15",
+    "pre-open #92a"
+   ]
+  },
+  {
+   "ticker": "CGEM",
+   "move": 14.45,
+   "explained_by": {
+    "NTRT #25": "Phase 1 CLN-978 autoimmune data (8-K, 07:03 ET) disclosed one Grade 3 ICANS event; the +18% pre-market print reversed to -14.5% by the published pull"
+   },
+   "unexplained_in": [
+    "earnings #15",
+    "pre-open #92a"
+   ]
+  },
+  {
+   "ticker": "AGLT",
+   "move": 9.34,
+   "explained_by": {
+    "NTRT #25": "Gives back part of a 57% three-day rally after the $300M-plus Digit 5 order update (22 Dec)"
+   },
+   "unexplained_in": [
+    "earnings #15",
+    "pre-open #92a"
+   ]
+  },
+  {
+   "ticker": "AEHR",
+   "move": 9.2,
+   "explained_by": {
+    "NTRT #25": "Chip-export-control selloff: the House passed the package 331-0 (22 Dec); Nvidia -4.7% pre-market"
+   },
+   "unexplained_in": [
+    "earnings #15",
+    "pre-open #92a"
+   ]
+  },
+  {
+   "ticker": "AXTI",
+   "move": 9.01,
+   "explained_by": {
+    "NTRT #25": "Chip-export-control selloff (House 331-0, 22 Dec) plus a research note on Chinese indium-phosphide rivals (21 Dec)"
+   },
+   "unexplained_in": [
+    "earnings #15",
+    "pre-open #92a"
+   ]
+  },
+  {
+   "ticker": "BTGO",
+   "move": 8.62,
+   "explained_by": {
+    "NTRT #25": "Delaware court awards BitGo $100M from Galaxy Digital on the called-off merger (22 Dec)"
+   },
+   "unexplained_in": [
+    "earnings #15",
+    "pre-open #92a"
+   ]
+  },
+  {
+   "ticker": "MXL",
+   "move": 8.59,
+   "explained_by": {
+    "NTRT #25": "Chip-export-control selloff: the House passed the package 331-0 (22 Dec); Nvidia -4.7% pre-market"
+   },
+   "unexplained_in": [
+    "earnings #15"
+   ]
+  },
+  {
+   "ticker": "ALAB",
+   "move": 8.58,
+   "explained_by": {
+    "NTRT #25": "Chip-export-control selloff: the House passed the package 331-0 (22 Dec); Nvidia -4.7% pre-market"
+   },
+   "unexplained_in": [
+    "earnings #15",
+    "pre-open #92a"
+   ]
+  },
+  {
+   "ticker": "COHR",
+   "move": 8.45,
+   "explained_by": {
+    "NTRT #25": "Chip-export-control selloff: the House passed the package 331-0 (22 Dec); Nvidia -4.7% pre-market"
+   },
+   "unexplained_in": [
+    "earnings #15",
+    "pre-open #92a"
+   ]
+  },
+  {
+   "ticker": "ICHR",
+   "move": 7.98,
+   "explained_by": {
+    "NTRT #25": "Chip-export-control selloff: the House passed the package 331-0 (22 Dec); Nvidia -4.7% pre-market"
+   },
+   "unexplained_in": [
+    "earnings #15"
+   ]
+  },
+  {
+   "ticker": "UCTT",
+   "move": 7.89,
+   "explained_by": {
+    "NTRT #25": "Chip-export-control selloff: the House passed the package 331-0 (22 Dec); Nvidia -4.7% pre-market"
+   },
+   "unexplained_in": [
+    "earnings #15"
+   ]
+  },
+  {
+   "ticker": "CAMT",
+   "move": 7.85,
+   "explained_by": {
+    "NTRT #25": "Chip-export-control selloff: the House passed the package 331-0 (22 Dec); Nvidia -4.7% pre-market"
+   },
+   "unexplained_in": [
+    "earnings #15"
+   ]
+  },
+  {
+   "ticker": "EOSE",
+   "move": 6.47,
+   "explained_by": {
+    "NTRT #25": "Sells up to $165M of Section 45X production tax credits for up to $148.5M of net proceeds (22 Dec, 08:43 ET)"
+   },
+   "unexplained_in": [
+    "pre-open #92a"
+   ]
+  },
+  {
+   "ticker": "FLO",
+   "move": 6.14,
+   "explained_by": {
+    "NTRT #25": "Hestia Capital discloses a 7.2% stake and urges board changes in an open letter (22 Dec)"
+   },
+   "unexplained_in": [
+    "pre-open #92a"
+   ]
+  },
+  {
+   "ticker": "AMRZ",
+   "move": 6.07,
+   "explained_by": {
+    "NTRT #25": "Elliott discloses a 3.26% stake and calls the shares undervalued (22 Dec, 01:30 ET)"
+   },
+   "unexplained_in": [
+    "earnings #15",
+    "pre-open #92a"
+   ]
+  },
+  {
+   "ticker": "MU",
+   "move": 6.02,
+   "explained_by": {
+    "pre-open #92a": "A U.S. chip-export control bill has triggered a broad semiconductor selloff, with traders debating whether it will hurt Micron through policy uncertainty or ultimately help by limiting Chinese memory competitors. Some see the pullback as temporary given AI demand and tight supply, while others point to analyst downgrades and concerns that memory growth may be near a cyclical peak."
+   },
+   "unexplained_in": [
+    "earnings #15"
+   ]
+  },
+  {
+   "ticker": "AMD",
+   "move": 6.01,
+   "explained_by": {
+    "pre-open #92a": "Bipartisan U.S. legislation tightening controls on advanced AI-chip exports to China is weighing on AMD and other semiconductor stocks. Traders debate whether the restrictions and potential retaliation pose a material risk to AMD's outlook or whether the selloff is an overreaction given the company's claimed limited China exposure and continued AI demand."
+   },
+   "unexplained_in": [
+    "earnings #15"
+   ]
+  },
+  {
+   "ticker": "LAES",
+   "move": 5.42,
+   "explained_by": {
+    "NTRT #25": "Completes a $150M registered direct offering and reprices its Class D warrants (6-K, 22 Dec)"
+   },
+   "unexplained_in": [
+    "pre-open #92a"
+   ]
+  },
+  {
+   "ticker": "MP",
+   "move": 5.36,
+   "explained_by": {
+    "NTRT #25": "China critical-minerals curbs and the Pentagon 1 Jan rare-earth magnet ban lift US supply-chain names (22 Dec)",
+    "pre-open #92a": "Speculation that China could retaliate against U.S. chip-export restrictions by tightening rare-earth exports is drawing attention to MP and other domestic suppliers. Traders see potential support for U.S. supply-chain producers, while others emphasize that retaliation is unconfirmed and MP's price action remains volatile."
+   },
+   "unexplained_in": [
+    "earnings #15"
+   ]
+  }
+ ],
+ "families_read": [
+  "NTRT #25",
+  "brief #26",
+  "earnings #15",
+  "pre-open #92a"
+ ],
+ "count": 10,
+ "conflicts": 100
+}

@@ -1,0 +1,99 @@
+{
+ "date": "2026-10-26",
+ "trading_day": true,
+ "fleet": {
+  "missing": [
+   {
+    "routine": "17-us-stocks-in-play-open",
+    "label": "Stocks in play (open)",
+    "nn": "17",
+    "slot": "09:50",
+    "days": "Mon-Fri",
+    "artifact": null,
+    "state": "missing",
+    "scan": null,
+    "scan_n": null,
+    "caveat": null,
+    "consistent": null,
+    "run_status": null,
+    "lag_min": null,
+    "reason": null
+   }
+  ],
+  "disagrees": [],
+  "late": [],
+  "skip_contradicts_calendar": [],
+  "degraded": []
+ },
+ "confirmed": [],
+ "unexplained_movers": [
+  {
+   "ticker": "NASDAQ:XP",
+   "change_pct": -47.68,
+   "market_cap_usd": 15722442204.0,
+   "name": "XP Inc."
+  },
+  {
+   "ticker": "NASDAQ:SGRY",
+   "change_pct": 47.65,
+   "market_cap_usd": 3044504105.2933,
+   "name": "Surgery Partners, Inc."
+  },
+  {
+   "ticker": "NYSE:AGBK",
+   "change_pct": -38.19,
+   "market_cap_usd": 749272367.0719,
+   "name": "AGI Inc"
+  },
+  {
+   "ticker": "NASDAQ:PICS",
+   "change_pct": -36.34,
+   "market_cap_usd": 1138426569.4565,
+   "name": "PicS N.V."
+  },
+  {
+   "ticker": "NASDAQ:BRAI",
+   "change_pct": -35.82,
+   "market_cap_usd": 469530834.6249,
+   "name": "Braiin Limited"
+  },
+  {
+   "ticker": "NASDAQ:INTR",
+   "change_pct": -35.33,
+   "market_cap_usd": 2046024435.459,
+   "name": "Inter & Co. Inc."
+  },
+  {
+   "ticker": "NASDAQ:ORIC",
+   "change_pct": -31.47,
+   "market_cap_usd": 935465231.008,
+   "name": "Oric Pharmaceuticals, Inc."
+  },
+  {
+   "ticker": "NASDAQ:AFYA",
+   "change_pct": -30.48,
+   "market_cap_usd": 959337999.9278,
+   "name": "Afya Limited"
+  },
+  {
+   "ticker": "NASDAQ:AVBP",
+   "change_pct": -28.07,
+   "market_cap_usd": 744793286.1057,
+   "name": "ArriVent BioPharma, Inc."
+  },
+  {
+   "ticker": "NASDAQ:STNE",
+   "change_pct": -27.22,
+   "market_cap_usd": 2032171755.1019,
+   "name": "StoneCo Ltd."
+  }
+ ],
+ "not_looked_up": [],
+ "gap_conflicts": [],
+ "catalyst_conflicts": [],
+ "families_read": [
+  "earnings #15"
+ ],
+ "count": 11,
+ "conflicts": 0
+}

@@ -15,6 +15,23 @@
     "earnings/<date>-{reminders,reactions}.md"
    ]
   },
+  "exceptions": {
+   "files": [
+    "exceptions.json",
+    "exceptions.md"
+   ],
+   "joined_from": [
+    "derived/<date>/{confirmation.csv,ledger.jsonl}",
+    "earnings/<date>-reactions.md",
+    "ntrt/<date>.csv",
+    "daily-briefs/<date>-pre-market.csv",
+    "daily-screens/<date>/pre-market-gapper.csv",
+    "preopen-feed/<date>-0830.jsonl",
+    "us-eod/<date>.csv",
+    "refs/skipped-markers/",
+    "runs/"
+   ]
+  },
   "ledger": {
    "files": [
     "ledger.jsonl",
@@ -48,6 +65,18 @@
     "earnings/<date>-reactions.md",
     "us-eod/<date>.csv"
    ]
+  },
+  "today": {
+   "files": [
+    "today.md"
+   ],
+   "joined_from": [
+    "derived/<date>/{confirmation.csv,ledger.jsonl,exceptions.json}",
+    "daily-screens/<date>/{tier-a,focus}.csv",
+    "every scheduled artifact's scan line",
+    "refs/skipped-markers/",
+    "runs/"
+   ]
   }
  },
  "files": [
@@ -60,6 +89,16 @@
    "name": "confirmation.md",
    "bytes": 6223,
    "role": "brief - how many routines saw each name, and where they agree"
+  },
+  {
+   "name": "exceptions.json",
+   "bytes": 2274,
+   "role": "machine - the same lists"
+  },
+  {
+   "name": "exceptions.md",
+   "bytes": 3279,
+   "role": "brief - what is not routine today: misses, contradictions, unexplained moves, routine conflicts"
   },
   {
    "name": "ledger.jsonl",
@@ -90,6 +129,11 @@
    "name": "setup-card.md",
    "bytes": 5283,
    "role": "brief - published Stalk and Tier-A, session-stamped, with unchecked gaps"
+  },
+  {
+   "name": "today.md",
+   "bytes": 5443,
+   "role": "brief - the one page to open first: fleet strip, names, board diff, exceptions, reading order"
   }
  ],
  "notes": [

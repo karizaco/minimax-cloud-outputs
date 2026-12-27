@@ -1,0 +1,85 @@
+{
+ "date": "2026-10-22",
+ "trading_day": true,
+ "fleet": {
+  "missing": [
+   {
+    "routine": "17-us-stocks-in-play-open",
+    "label": "Stocks in play (open)",
+    "nn": "17",
+    "slot": "09:50",
+    "days": "Mon-Fri",
+    "artifact": null,
+    "state": "missing",
+    "scan": null,
+    "scan_n": null,
+    "caveat": null,
+    "consistent": null,
+    "run_status": null,
+    "lag_min": null,
+    "reason": null
+   }
+  ],
+  "disagrees": [],
+  "late": [],
+  "skip_contradicts_calendar": [],
+  "degraded": []
+ },
+ "confirmed": [],
+ "unexplained_movers": [
+  {
+   "ticker": "NASDAQ:AVTX",
+   "change_pct": -41.56,
+   "market_cap_usd": 384258882.7916,
+   "name": "Avalo Therapeutics, Inc."
+  },
+  {
+   "ticker": "NASDAQ:NVEC",
+   "change_pct": -29.63,
+   "market_cap_usd": 350839636.8772,
+   "name": "NVE Corporation"
+  },
+  {
+   "ticker": "NYSE:BHVN",
+   "change_pct": 29.32,
+   "market_cap_usd": 2295200824.5707,
+   "name": "Biohaven Ltd."
+  },
+  {
+   "ticker": "NASDAQ:TTMI",
+   "change_pct": -19.31,
+   "market_cap_usd": 8683380683.5815,
+   "name": "TTM Technologies, Inc."
+  },
+  {
+   "ticker": "NYSE:FPS",
+   "change_pct": -18.95,
+   "market_cap_usd": 7835999803.3338,
+   "name": "Forgent Power Solutions, Inc."
+  },
+  {
+   "ticker": "NASDAQ:KALU",
+   "change_pct": -18.03,
+   "market_cap_usd": 2063255430.5658,
+   "name": "Kaiser Aluminum Corporation"
+  },
+  {
+   "ticker": "NYSE:CRS",
+   "change_pct": -17.39,
+   "market_cap_usd": 15072990524.8445,
+   "name": "Carpenter Technology Corporation"
+  },
+  {
+   "ticker": "NASDAQ:KELYB",
+   "change_pct": 16.07,
+   "market_cap_usd": 600931475.0,
+   "name": "Kelly Services, Inc."
+  }
+ ],
+ "not_looked_up": [],
+ "gap_conflicts": [],
+ "catalyst_conflicts": [],
+ "families_read": [],
+ "count": 9,
+ "conflicts": 0
+}

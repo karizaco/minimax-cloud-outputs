@@ -1,0 +1,142 @@
+{
+ "date": "2026-10-29",
+ "trading_day": true,
+ "fleet": {
+  "missing": [
+   {
+    "routine": "08-stock-screener-pre-market-gapper",
+    "label": "Pre-market gapper",
+    "nn": "08",
+    "slot": "08:34",
+    "days": "Mon-Fri",
+    "artifact": null,
+    "state": "missing",
+    "scan": null,
+    "scan_n": null,
+    "caveat": null,
+    "consistent": null,
+    "run_status": null,
+    "lag_min": null,
+    "reason": null
+   },
+   {
+    "routine": "07-stock-screener-focus-rvol-09:45",
+    "label": "Focus RVOL",
+    "nn": "07",
+    "slot": "09:45",
+    "days": "Mon-Fri",
+    "artifact": null,
+    "state": "missing",
+    "scan": null,
+    "scan_n": null,
+    "caveat": null,
+    "consistent": null,
+    "run_status": null,
+    "lag_min": null,
+    "reason": null
+   },
+   {
+    "routine": "12-cross-asset-correlation-snapshot",
+    "label": "Cross-asset",
+    "nn": "12",
+    "slot": "10:00",
+    "days": "Mon-Fri",
+    "artifact": null,
+    "state": "missing",
+    "scan": null,
+    "scan_n": null,
+    "caveat": null,
+    "consistent": null,
+    "run_status": null,
+    "lag_min": null,
+    "reason": null
+   }
+  ],
+  "disagrees": [],
+  "late": [],
+  "skip_contradicts_calendar": [],
+  "degraded": []
+ },
+ "confirmed": [
+  {
+   "ticker": "AMZN",
+   "n": 3,
+   "families": "options_flow|reminders|reactions"
+  },
+  {
+   "ticker": "GOOGL",
+   "n": 3,
+   "families": "gap_brief|options_flow|reactions"
+  }
+ ],
+ "unexplained_movers": [
+  {
+   "ticker": "IOVA",
+   "change_pct": -35.45,
+   "market_cap_usd": 4269000000.0,
+   "name": "Iovance Biotherapeutics Inc"
+  },
+  {
+   "ticker": "GKOS",
+   "change_pct": 33.43,
+   "market_cap_usd": 14220000000.0,
+   "name": "Glaukos Corporation"
+  },
+  {
+   "ticker": "ADT",
+   "change_pct": 33.27,
+   "market_cap_usd": 7816000000.0,
+   "name": "ADT Inc"
+  },
+  {
+   "ticker": "PRCH",
+   "change_pct": 28.16,
+   "market_cap_usd": 2668000000.0,
+   "name": "Porch Group Inc - Class A"
+  },
+  {
+   "ticker": "NOW",
+   "change_pct": -26.97,
+   "market_cap_usd": 113000000000.0,
+   "name": "ServiceNow Inc"
+  },
+  {
+   "ticker": "TDOC",
+   "change_pct": 26.82,
+   "market_cap_usd": 1575000000.0,
+   "name": "Teladoc Health Inc"
+  },
+  {
+   "ticker": "CLMB",
+   "change_pct": 26.29,
+   "market_cap_usd": 778100000.0,
+   "name": "Climb Global Solutions Inc"
+  },
+  {
+   "ticker": "TWI",
+   "change_pct": -26.28,
+   "market_cap_usd": 314100000.0,
+   "name": "Titan International Inc"
+  },
+  {
+   "ticker": "CROX",
+   "change_pct": 25.54,
+   "market_cap_usd": 7466000000.0,
+   "name": "Crocs Inc"
+  },
+  {
+   "ticker": "ALNY",
+   "change_pct": -25.13,
+   "market_cap_usd": 23230000000.0,
+   "name": "Alnylam Pharmaceuticals Inc"
+  }
+ ],
+ "not_looked_up": [],
+ "gap_conflicts": [],
+ "catalyst_conflicts": [],
+ "families_read": [
+  "earnings #15"
+ ],
+ "count": 13,
+ "conflicts": 0
+}

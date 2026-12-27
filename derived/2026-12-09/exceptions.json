@@ -1,0 +1,1599 @@
+{
+ "date": "2026-12-09",
+ "trading_day": true,
+ "fleet": {
+  "missing": [],
+  "disagrees": [
+   {
+    "routine": "02-asia-pre-market-reactions",
+    "label": "Asia pre-market",
+    "nn": "02",
+    "slot": "06:30",
+    "days": "Mon-Fri",
+    "artifact": "asia-pre-market/2026-12-09.md",
+    "state": "published",
+    "scan": "ok",
+    "scan_n": 0,
+    "caveat": "Asia pre-market reactions - chip-equipment rout, Taiwan AI-hardware limit-ups",
+    "consistent": false,
+    "run_status": null,
+    "lag_min": null,
+    "reason": null
+   },
+   {
+    "routine": "26-agentic-pre-market-brief",
+    "label": "Pre-market brief",
+    "nn": "26",
+    "slot": "08:30",
+    "days": "Mon-Fri",
+    "artifact": "daily-briefs/2026-12-09-pre-market.md",
+    "state": "published",
+    "scan": "degraded",
+    "scan_n": 4,
+    "caveat": "US pre-market brief 2026-12-09 \u00b7 the 3% band is complete, the tail is a floor",
+    "consistent": false,
+    "run_status": null,
+    "lag_min": null,
+    "reason": null
+   },
+   {
+    "routine": "13-macro-calendar-midweek",
+    "label": "Macro midweek",
+    "nn": "13",
+    "slot": "14:00",
+    "days": "Wed",
+    "artifact": "macro-calendar/2026-12-09-midweek.md",
+    "state": "published",
+    "scan": "ok",
+    "scan_n": 0,
+    "caveat": "macro calendar midweek \u00b7 FOMC hiked 25bp at 2:00 PM ET today, CPI tomorrow",
+    "consistent": false,
+    "run_status": null,
+    "lag_min": null,
+    "reason": null
+   }
+  ],
+  "late": [],
+  "skip_contradicts_calendar": [],
+  "degraded": [
+   {
+    "routine": "26-agentic-pre-market-brief",
+    "label": "Pre-market brief",
+    "nn": "26",
+    "slot": "08:30",
+    "days": "Mon-Fri",
+    "artifact": "daily-briefs/2026-12-09-pre-market.md",
+    "state": "published",
+    "scan": "degraded",
+    "scan_n": 4,
+    "caveat": "US pre-market brief 2026-12-09 \u00b7 the 3% band is complete, the tail is a floor",
+    "consistent": false,
+    "run_status": null,
+    "lag_min": null,
+    "reason": null
+   },
+   {
+    "routine": "25-ntrt-gap-brief-daily",
+    "label": "NTRT gap brief",
+    "nn": "25",
+    "slot": "08:45",
+    "days": "Mon-Fri",
+    "artifact": "ntrt/2026-12-09.md",
+    "state": "published",
+    "scan": "degraded",
+    "scan_n": 2,
+    "caveat": "NTRT gap brief 2026-12-09 \u00b7 13 of 411 names are tradeable",
+    "consistent": true,
+    "run_status": null,
+    "lag_min": null,
+    "reason": null
+   },
+   {
+    "routine": "10-stock-screener-breadth-snapshot",
+    "label": "Breadth",
+    "nn": "10",
+    "slot": "14:00",
+    "days": "Mon-Fri",
+    "artifact": "daily-screens/2026-12-09/breadth-snapshot.md",
+    "state": "published",
+    "scan": "degraded",
+    "scan_n": 1,
+    "caveat": "US large-cap breadth snapshot \u00b7 Cboe volatility CDN blocked; pair recovered from Yahoo",
+    "consistent": true,
+    "run_status": null,
+    "lag_min": null,
+    "reason": null
+   },
+   {
+    "routine": "17b-us-stocks-in-play-settlement",
+    "label": "Stocks in play (settled)",
+    "nn": "17b",
+    "slot": "17:10",
+    "days": "Mon-Fri",
+    "artifact": "us-stocks-in-play/2026-12-09-settled.md",
+    "state": "published",
+    "scan": "degraded",
+    "scan_n": 4,
+    "caveat": "US stocks in play settlement \u00b7 four degraded sources; volume settled from Yahoo",
+    "consistent": true,
+    "run_status": null,
+    "lag_min": null,
+    "reason": null
+   },
+   {
+    "routine": "23-agentic-post-market-brief",
+    "label": "Post-market brief",
+    "nn": "23",
+    "slot": "22:30",
+    "days": "Mon-Fri",
+    "artifact": "daily-briefs/2026-12-09-post-market.md",
+    "state": "published",
+    "scan": "degraded",
+    "scan_n": 1,
+    "caveat": "9 Dec post-market brief \u00b7 one stale prior close in the volatility quote row",
+    "consistent": true,
+    "run_status": null,
+    "lag_min": null,
+    "reason": null
+   }
+  ]
+ },
+ "confirmed": [
+  {
+   "ticker": "CHWY",
+   "n": 3,
+   "families": "gap_brief|options_flow|reactions"
+  },
+  {
+   "ticker": "MOD",
+   "n": 3,
+   "families": "gap_brief|options_flow|reactions"
+  },
+  {
+   "ticker": "SAIL",
+   "n": 3,
+   "families": "screen|gap_brief|reactions"
+  }
+ ],
+ "unexplained_movers": [
+  {
+   "ticker": "CHRN",
+   "change_pct": -18.25,
+   "market_cap_usd": 1339471118.0,
+   "name": "ChronoScale Holdings Corp"
+  },
+  {
+   "ticker": "PCT",
+   "change_pct": 17.2,
+   "market_cap_usd": 442662027.0,
+   "name": "PureCycle Technologies Inc"
+  },
+  {
+   "ticker": "MPLT",
+   "change_pct": 16.3,
+   "market_cap_usd": 319314539.0,
+   "name": "MapLight Therapeutics Inc"
+  },
+  {
+   "ticker": "MARA",
+   "change_pct": 16.26,
+   "market_cap_usd": 2126577630.0,
+   "name": "MARA Holdings Inc"
+  }
+ ],
+ "not_looked_up": [
+  {
+   "ticker": "MBX",
+   "pre_mkt_pct": 30.67
+  },
+  {
+   "ticker": "MOD",
+   "pre_mkt_pct": 24.0
+  },
+  {
+   "ticker": "DNTH",
+   "pre_mkt_pct": 20.66
+  }
+ ],
+ "gap_conflicts": [
+  {
+   "ticker": "FRTT",
+   "spread_pp": 10.6,
+   "sign_flip": true,
+   "values": {
+    "NTRT #25": -3.95,
+    "brief #26": 6.65
+   }
+  },
+  {
+   "ticker": "INTZ",
+   "spread_pp": 9.25,
+   "sign_flip": true,
+   "values": {
+    "NTRT #25": 7.89,
+    "brief #26": -1.36
+   }
+  },
+  {
+   "ticker": "ZBAO",
+   "spread_pp": 5.85,
+   "sign_flip": true,
+   "values": {
+    "NTRT #25": -3.63,
+    "brief #26": 2.22
+   }
+  },
+  {
+   "ticker": "EMAT",
+   "spread_pp": 5.71,
+   "sign_flip": true,
+   "values": {
+    "NTRT #25": 4.53,
+    "brief #26": -1.18
+   }
+  },
+  {
+   "ticker": "MOBX",
+   "spread_pp": 27.77,
+   "sign_flip": false,
+   "values": {
+    "NTRT #25": 90.27,
+    "brief #26": 62.5,
+    "pre-open #92a": 63.67
+   }
+  },
+  {
+   "ticker": "PPIH",
+   "spread_pp": 17.25,
+   "sign_flip": false,
+   "values": {
+    "NTRT #25": 22.34,
+    "brief #26": 5.09
+   }
+  },
+  {
+   "ticker": "XCUR",
+   "spread_pp": 10.17,
+   "sign_flip": false,
+   "values": {
+    "NTRT #25": 14.41,
+    "brief #26": 4.24
+   }
+  },
+  {
+   "ticker": "LANV",
+   "spread_pp": 9.89,
+   "sign_flip": false,
+   "values": {
+    "NTRT #25": -18.57,
+    "brief #26": -8.68
+   }
+  },
+  {
+   "ticker": "VTIX",
+   "spread_pp": 8.72,
+   "sign_flip": false,
+   "values": {
+    "NTRT #25": 4.68,
+    "brief #26": 13.4
+   }
+  },
+  {
+   "ticker": "RKTO",
+   "spread_pp": 8.65,
+   "sign_flip": false,
+   "values": {
+    "NTRT #25": 23.51,
+    "brief #26": 16.3,
+    "pre-open #92a": 14.86
+   }
+  },
+  {
+   "ticker": "NIVF",
+   "spread_pp": 7.97,
+   "sign_flip": false,
+   "values": {
+    "NTRT #25": 5.06,
+    "brief #26": 13.03,
+    "pre-open #92a": 12.8
+   }
+  },
+  {
+   "ticker": "UAVS",
+   "spread_pp": 7.93,
+   "sign_flip": false,
+   "values": {
+    "NTRT #25": 9.0,
+    "brief #26": 1.07
+   }
+  },
+  {
+   "ticker": "CHWY",
+   "spread_pp": 6.7,
+   "sign_flip": false,
+   "values": {
+    "NTRT #25": 17.4,
+    "brief #26": 15.42,
+    "earnings #15": 10.7,
+    "pre-open #92a": 14.69
+   }
+  },
+  {
+   "ticker": "GLOO",
+   "spread_pp": 6.5,
+   "sign_flip": false,
+   "values": {
+    "NTRT #25": 8.13,
+    "brief #26": 14.63,
+    "earnings #15": 12.73,
+    "pre-open #92a": 14.63
+   }
+  },
+  {
+   "ticker": "JYD",
+   "spread_pp": 6.41,
+   "sign_flip": false,
+   "values": {
+    "NTRT #25": -20.67,
+    "brief #26": -26.03,
+    "pre-open #92a": -27.08
+   }
+  },
+  {
+   "ticker": "GIPR",
+   "spread_pp": 6.12,
+   "sign_flip": false,
+   "values": {
+    "NTRT #25": -6.3,
+    "brief #26": -0.18
+   }
+  },
+  {
+   "ticker": "SPWR",
+   "spread_pp": 6.06,
+   "sign_flip": false,
+   "values": {
+    "NTRT #25": 11.36,
+    "brief #26": 5.3,
+    "pre-open #92a": 5.68
+   }
+  },
+  {
+   "ticker": "MYSZ",
+   "spread_pp": 5.95,
+   "sign_flip": false,
+   "values": {
+    "NTRT #25": -12.7,
+    "brief #26": -18.65,
+    "pre-open #92a": -18.65
+   }
+  },
+  {
+   "ticker": "PMAX",
+   "spread_pp": 5.83,
+   "sign_flip": false,
+   "values": {
+    "NTRT #25": 9.6,
+    "brief #26": 3.77,
+    "pre-open #92a": 3.77
+   }
+  },
+  {
+   "ticker": "MBX",
+   "spread_pp": 5.59,
+   "sign_flip": false,
+   "values": {
+    "NTRT #25": 36.26,
+    "brief #26": 32.66,
+    "earnings #15": 30.67,
+    "pre-open #92a": 32.68
+   }
+  },
+  {
+   "ticker": "STI",
+   "spread_pp": 5.58,
+   "sign_flip": false,
+   "values": {
+    "NTRT #25": 9.56,
+    "brief #26": 3.98
+   }
+  },
+  {
+   "ticker": "RIME",
+   "spread_pp": 5.29,
+   "sign_flip": false,
+   "values": {
+    "NTRT #25": -16.28,
+    "brief #26": -10.99,
+    "pre-open #92a": -10.99
+   }
+  },
+  {
+   "ticker": "DNTH",
+   "spread_pp": 4.86,
+   "sign_flip": false,
+   "values": {
+    "NTRT #25": 18.39,
+    "brief #26": 23.25,
+    "earnings #15": 20.66,
+    "pre-open #92a": 22.97
+   }
+  },
+  {
+   "ticker": "SMX",
+   "spread_pp": 4.85,
+   "sign_flip": false,
+   "values": {
+    "NTRT #25": 19.09,
+    "brief #26": 23.33,
+    "pre-open #92a": 23.94
+   }
+  },
+  {
+   "ticker": "CLYD",
+   "spread_pp": 4.83,
+   "sign_flip": false,
+   "values": {
+    "NTRT #25": 16.9,
+    "brief #26": 12.07
+   }
+  },
+  {
+   "ticker": "SXTC",
+   "spread_pp": 4.81,
+   "sign_flip": false,
+   "values": {
+    "NTRT #25": -30.28,
+    "brief #26": -25.47,
+    "pre-open #92a": -26.63
+   }
+  },
+  {
+   "ticker": "ZOAR",
+   "spread_pp": 4.8,
+   "sign_flip": false,
+   "values": {
+    "NTRT #25": 8.4,
+    "brief #26": 3.6
+   }
+  },
+  {
+   "ticker": "CHSN",
+   "spread_pp": 4.77,
+   "sign_flip": false,
+   "values": {
+    "NTRT #25": 3.45,
+    "brief #26": 8.22,
+    "pre-open #92a": 8.22
+   }
+  },
+  {
+   "ticker": "PDSB",
+   "spread_pp": 4.56,
+   "sign_flip": false,
+   "values": {
+    "NTRT #25": 11.29,
+    "brief #26": 6.73
+   }
+  },
+  {
+   "ticker": "INHD",
+   "spread_pp": 4.46,
+   "sign_flip": false,
+   "values": {
+    "NTRT #25": 8.28,
+    "brief #26": 3.82
+   }
+  },
+  {
+   "ticker": "IGC",
+   "spread_pp": 4.19,
+   "sign_flip": false,
+   "values": {
+    "NTRT #25": 4.19,
+    "brief #26": 0.0
+   }
+  },
+  {
+   "ticker": "SENS",
+   "spread_pp": 3.89,
+   "sign_flip": false,
+   "values": {
+    "NTRT #25": -6.21,
+    "brief #26": -3.66,
+    "gapper #08": -2.32
+   }
+  },
+  {
+   "ticker": "AEON",
+   "spread_pp": 3.78,
+   "sign_flip": false,
+   "values": {
+    "NTRT #25": 8.39,
+    "brief #26": 4.61
+   }
+  },
+  {
+   "ticker": "UPXI",
+   "spread_pp": 3.66,
+   "sign_flip": false,
+   "values": {
+    "NTRT #25": 7.04,
+    "brief #26": 3.38,
+    "pre-open #92a": 3.38
+   }
+  },
+  {
+   "ticker": "CHGA",
+   "spread_pp": 3.64,
+   "sign_flip": false,
+   "values": {
+    "NTRT #25": -4.04,
+    "brief #26": -7.68,
+    "pre-open #92a": -7.68
+   }
+  },
+  {
+   "ticker": "VUZI",
+   "spread_pp": 3.49,
+   "sign_flip": false,
+   "values": {
+    "NTRT #25": 6.77,
+    "brief #26": 3.28
+   }
+  },
+  {
+   "ticker": "IMCC",
+   "spread_pp": 3.35,
+   "sign_flip": false,
+   "values": {
+    "NTRT #25": 3.28,
+    "brief #26": -0.07
+   }
+  },
+  {
+   "ticker": "AKAN",
+   "spread_pp": 3.33,
+   "sign_flip": false,
+   "values": {
+    "NTRT #25": -5.85,
+    "brief #26": -3.9,
+    "pre-open #92a": -2.52
+   }
+  },
+  {
+   "ticker": "LOOP",
+   "spread_pp": 3.32,
+   "sign_flip": false,
+   "values": {
+    "NTRT #25": -3.73,
+    "brief #26": -0.41
+   }
+  },
+  {
+   "ticker": "SOAR",
+   "spread_pp": 3.2,
+   "sign_flip": false,
+   "values": {
+    "NTRT #25": -5.15,
+    "brief #26": -8.35,
+    "pre-open #92a": -8.35
+   }
+  },
+  {
+   "ticker": "PARA",
+   "spread_pp": 3.06,
+   "sign_flip": false,
+   "values": {
+    "NTRT #25": -6.9,
+    "brief #26": -9.96
+   }
+  },
+  {
+   "ticker": "JEM",
+   "spread_pp": 2.85,
+   "sign_flip": false,
+   "values": {
+    "NTRT #25": 16.05,
+    "brief #26": 18.9,
+    "pre-open #92a": 18.9
+   }
+  },
+  {
+   "ticker": "LULU",
+   "spread_pp": 2.82,
+   "sign_flip": false,
+   "values": {
+    "NTRT #25": -5.47,
+    "brief #26": -4.84,
+    "earnings #15": -7.41,
+    "pre-open #92a": -4.59
+   }
+  },
+  {
+   "ticker": "CNTN",
+   "spread_pp": 2.68,
+   "sign_flip": false,
+   "values": {
+    "NTRT #25": 3.57,
+    "brief #26": 6.25,
+    "pre-open #92a": 6.25
+   }
+  },
+  {
+   "ticker": "RBRK",
+   "spread_pp": 2.64,
+   "sign_flip": false,
+   "values": {
+    "NTRT #25": -5.14,
+    "brief #26": -3.27,
+    "earnings #15": -2.5
+   }
+  },
+  {
+   "ticker": "ANNX",
+   "spread_pp": 2.54,
+   "sign_flip": false,
+   "values": {
+    "brief #26": 3.39,
+    "earnings #15": 5.93,
+    "pre-open #92a": 3.39
+   }
+  },
+  {
+   "ticker": "PMEC",
+   "spread_pp": 2.51,
+   "sign_flip": false,
+   "values": {
+    "NTRT #25": -5.93,
+    "brief #26": -3.42
+   }
+  },
+  {
+   "ticker": "MDAI",
+   "spread_pp": 2.5,
+   "sign_flip": false,
+   "values": {
+    "NTRT #25": 12.62,
+    "brief #26": 10.12
+   }
+  },
+  {
+   "ticker": "OLOX",
+   "spread_pp": 2.5,
+   "sign_flip": false,
+   "values": {
+    "NTRT #25": -7.87,
+    "brief #26": -6.94,
+    "pre-open #92a": -5.37
+   }
+  },
+  {
+   "ticker": "PSIG",
+   "spread_pp": 2.38,
+   "sign_flip": false,
+   "values": {
+    "NTRT #25": -5.48,
+    "brief #26": -3.1
+   }
+  },
+  {
+   "ticker": "ASTI",
+   "spread_pp": 2.2,
+   "sign_flip": false,
+   "values": {
+    "NTRT #25": 5.45,
+    "brief #26": 3.25
+   }
+  },
+  {
+   "ticker": "RANI",
+   "spread_pp": 2.18,
+   "sign_flip": false,
+   "values": {
+    "NTRT #25": 7.94,
+    "brief #26": 10.12
+   }
+  },
+  {
+   "ticker": "NXL",
+   "spread_pp": 2.16,
+   "sign_flip": false,
+   "values": {
+    "NTRT #25": -10.79,
+    "brief #26": -12.95
+   }
+  },
+  {
+   "ticker": "MVST",
+   "spread_pp": 2.1,
+   "sign_flip": false,
+   "values": {
+    "NTRT #25": 6.63,
+    "brief #26": 8.73
+   }
+  },
+  {
+   "ticker": "CNTX",
+   "spread_pp": 2.09,
+   "sign_flip": false,
+   "values": {
+    "NTRT #25": 4.72,
+    "brief #26": 6.81
+   }
+  },
+  {
+   "ticker": "RETO",
+   "spread_pp": 2.06,
+   "sign_flip": false,
+   "values": {
+    "NTRT #25": -10.47,
+    "brief #26": -9.89,
+    "pre-open #92a": -11.95
+   }
+  },
+  {
+   "ticker": "BKKT",
+   "spread_pp": 2.06,
+   "sign_flip": false,
+   "values": {
+    "NTRT #25": 5.89,
+    "brief #26": 3.83
+   }
+  },
+  {
+   "ticker": "MBIO",
+   "spread_pp": 2.03,
+   "sign_flip": false,
+   "values": {
+    "NTRT #25": 5.32,
+    "brief #26": 3.29,
+    "pre-open #92a": 3.29
+   }
+  },
+  {
+   "ticker": "AIM",
+   "spread_pp": 1.97,
+   "sign_flip": false,
+   "values": {
+    "brief #26": 1.62,
+    "pre-open #92a": 3.59
+   }
+  },
+  {
+   "ticker": "WETO",
+   "spread_pp": 1.93,
+   "sign_flip": false,
+   "values": {
+    "NTRT #25": 3.88,
+    "brief #26": 1.95
+   }
+  },
+  {
+   "ticker": "FAMI",
+   "spread_pp": 1.9,
+   "sign_flip": false,
+   "values": {
+    "NTRT #25": -7.2,
+    "brief #26": -7.91,
+    "pre-open #92a": -9.1
+   }
+  },
+  {
+   "ticker": "CVM",
+   "spread_pp": 1.89,
+   "sign_flip": false,
+   "values": {
+    "NTRT #25": 6.6,
+    "brief #26": 8.49
+   }
+  },
+  {
+   "ticker": "OGEN",
+   "spread_pp": 1.88,
+   "sign_flip": false,
+   "values": {
+    "NTRT #25": -4.64,
+    "brief #26": -6.52
+   }
+  },
+  {
+   "ticker": "POM",
+   "spread_pp": 1.85,
+   "sign_flip": false,
+   "values": {
+    "NTRT #25": -6.17,
+    "brief #26": -4.32
+   }
+  },
+  {
+   "ticker": "DAIC",
+   "spread_pp": 1.84,
+   "sign_flip": false,
+   "values": {
+    "NTRT #25": -5.08,
+    "brief #26": -6.78,
+    "pre-open #92a": -6.92
+   }
+  },
+  {
+   "ticker": "QNME",
+   "spread_pp": 1.79,
+   "sign_flip": false,
+   "values": {
+    "brief #26": -1.26,
+    "pre-open #92a": -3.05
+   }
+  },
+  {
+   "ticker": "ICCM",
+   "spread_pp": 1.72,
+   "sign_flip": false,
+   "values": {
+    "NTRT #25": -6.14,
+    "brief #26": -7.86,
+    "pre-open #92a": -7.86
+   }
+  },
+  {
+   "ticker": "OFAL",
+   "spread_pp": 1.72,
+   "sign_flip": false,
+   "values": {
+    "NTRT #25": -5.17,
+    "brief #26": -3.45
+   }
+  },
+  {
+   "ticker": "BGL",
+   "spread_pp": 1.67,
+   "sign_flip": false,
+   "values": {
+    "NTRT #25": -6.0,
+    "brief #26": -4.33,
+    "pre-open #92a": -4.33
+   }
+  },
+  {
+   "ticker": "SUNE",
+   "spread_pp": 1.67,
+   "sign_flip": false,
+   "values": {
+    "NTRT #25": -5.0,
+    "brief #26": -6.67
+   }
+  },
+  {
+   "ticker": "QNTM",
+   "spread_pp": 1.64,
+   "sign_flip": false,
+   "values": {
+    "NTRT #25": 8.98,
+    "brief #26": 10.62
+   }
+  },
+  {
+   "ticker": "DFDV",
+   "spread_pp": 1.54,
+   "sign_flip": false,
+   "values": {
+    "NTRT #25": 4.12,
+    "brief #26": 2.58,
+    "pre-open #92a": 2.58
+   }
+  },
+  {
+   "ticker": "CSIQ",
+   "spread_pp": 1.51,
+   "sign_flip": false,
+   "values": {
+    "NTRT #25": 3.32,
+    "brief #26": 1.81
+   }
+  }
+ ],
+ "catalyst_conflicts": [
+  {
+   "ticker": "MOBX",
+   "move": 90.27,
+   "explained_by": {
+    "NTRT #25": "Back-to-back six-figure connector orders - defence then commercial transportation (Business Wire, Dec 9)"
+   },
+   "unexplained_in": [
+    "pre-open #92a"
+   ]
+  },
+  {
+   "ticker": "AUID",
+   "move": 49.18,
+   "explained_by": {
+    "NTRT #25": "Closed about $2.8M Series A preferred private placement plus about $4.8M of debentures exchanged into preferred"
+   },
+   "unexplained_in": [
+    "pre-open #92a"
+   ]
+  },
+  {
+   "ticker": "UPLD",
+   "move": 47.14,
+   "explained_by": {
+    "NTRT #25": "Notified Nasdaq of a voluntary delisting and will move to the OTCQB Venture Market"
+   },
+   "unexplained_in": [
+    "pre-open #92a"
+   ]
+  },
+  {
+   "ticker": "MBX",
+   "move": 36.26,
+   "explained_by": {
+    "NTRT #25": "Phase 1 topline: up to 10.6% mean weight loss at 12 weeks vs 0.3% pooled placebo; no serious adverse events; supports once-monthly dosing",
+    "pre-open #92a": "The company reported strong preliminary weight loss of up to 10.6% at 12 weeks, a clean safety profile with no serious adverse events, and favorable tolerability with the 15 mg starting regimen. These results support advancing MBX 4291 to a Phase 2b trial. Risks remain because the data are preliminary, come from a small sample (54 participants), and are company-reported, and the obesity market is competitive."
+   },
+   "unexplained_in": [
+    "earnings #15"
+   ]
+  },
+  {
+   "ticker": "SXTC",
+   "move": 30.28,
+   "explained_by": {
+    "NTRT #25": "About $5M registered direct offering of roughly 3.33M shares at $1.50 plus warrants, at a record-low price"
+   },
+   "unexplained_in": [
+    "pre-open #92a"
+   ]
+  },
+  {
+   "ticker": "JTAI",
+   "move": 29.0,
+   "explained_by": {
+    "NTRT #25": "no dated driver found (looked up; pre-market momentum only, no company release found)"
+   },
+   "unexplained_in": [
+    "pre-open #92a"
+   ]
+  },
+  {
+   "ticker": "JYD",
+   "move": 27.08,
+   "explained_by": {
+    "NTRT #25": "not published (not checked)"
+   },
+   "unexplained_in": [
+    "pre-open #92a"
+   ]
+  },
+  {
+   "ticker": "TWG",
+   "move": 24.74,
+   "explained_by": {
+    "NTRT #25": "not published (not checked)"
+   },
+   "unexplained_in": [
+    "pre-open #92a"
+   ]
+  },
+  {
+   "ticker": "MOD",
+   "move": 24.0,
+   "explained_by": {
+    "NTRT #25": "Samsung to acquire for $267.35 per share in cash, about $14.5B equity value - the largest overseas takeover by a South Korean company",
+    "pre-open #92a": "Samsung announced a definitive agreement to acquire Modexus Solutions for $14.5 billion in an all-cash transaction at $267.35 per share to expand AI data center cooling capabilities (announced Tuesday, 08 Dec 2026, with pre-market stock movement on Wednesday, 09 Dec 2026)."
+   },
+   "unexplained_in": [
+    "earnings #15"
+   ]
+  },
+  {
+   "ticker": "SMX",
+   "move": 23.94,
+   "explained_by": {
+    "NTRT #25": "not published (not checked)"
+   },
+   "unexplained_in": [
+    "pre-open #92a"
+   ]
+  },
+  {
+   "ticker": "RKTO",
+   "move": 23.51,
+   "explained_by": {
+    "NTRT #25": "not published (not checked)"
+   },
+   "unexplained_in": [
+    "pre-open #92a"
+   ]
+  },
+  {
+   "ticker": "DNTH",
+   "move": 23.25,
+   "explained_by": {
+    "NTRT #25": "Phase 2 MoMeNtum: claseprubart 300mg +20.7 kPa and 600mg +27.1 kPa grip strength vs placebo (p<0.0001), 67-75% of patients improving 8 kPa+",
+    "pre-open #92a": "DIANTHUS THERAPEUTICS ANNOUNCES POSITIVE DATA FOR CLASEPRUBART FROM THE PHASE 2 MOMENTUM TRIAL IN MULTIFOCAL MOTOR NEUROPATHY, WITH STATISTICALLY SIGNIFICANT IMPROVEMENTS IN GRIP STRENGTH AND PREVENTION OF CLINICAL DETER"
+   },
+   "unexplained_in": [
+    "earnings #15"
+   ]
+  },
+  {
+   "ticker": "JEM",
+   "move": 18.9,
+   "explained_by": {
+    "NTRT #25": "not published (not checked)"
+   },
+   "unexplained_in": [
+    "pre-open #92a"
+   ]
+  },
+  {
+   "ticker": "MYSZ",
+   "move": 18.65,
+   "explained_by": {
+    "NTRT #25": "not published (not checked)"
+   },
+   "unexplained_in": [
+    "pre-open #92a"
+   ]
+  },
+  {
+   "ticker": "WOOF",
+   "move": 18.57,
+   "explained_by": {
+    "earnings #15": "Q3 2026 results (reported 2026-12-08): net sales $1.5B, -0.3%, comps +0.2%, net loss $1.0M vs +$9.3M a year ago; FY26 net-sales outlook cut to -0.5% to +0.3% and adjusted EBITDA trimmed to $415-419M",
+    "NTRT #25": "2026 sales outlook cut to -0.5% to +0.3% from flat to +1.5%; Q3 net sales -0.3% and services growth slowed to 0.4%"
+   },
+   "unexplained_in": [
+    "pre-open #92a"
+   ]
+  },
+  {
+   "ticker": "ZCMD",
+   "move": 18.34,
+   "explained_by": {
+    "NTRT #25": "not published (not checked)"
+   },
+   "unexplained_in": [
+    "pre-open #92a"
+   ]
+  },
+  {
+   "ticker": "CDT",
+   "move": 16.86,
+   "explained_by": {
+    "NTRT #25": "not published (not checked)"
+   },
+   "unexplained_in": [
+    "pre-open #92a"
+   ]
+  },
+  {
+   "ticker": "RIME",
+   "move": 16.28,
+   "explained_by": {
+    "NTRT #25": "not published (not checked)"
+   },
+   "unexplained_in": [
+    "pre-open #92a"
+   ]
+  },
+  {
+   "ticker": "PLAB",
+   "move": 16.21,
+   "explained_by": {
+    "earnings #15": "Q4 FY2026 results (reported 2026-12-09): revenue $220.3M, +2.1% y/y, GAAP diluted EPS $0.33 vs $0.47 consensus; gross margin contracted and expansion capex rose",
+    "NTRT #25": "FY26 Q4 results and Q1 FY27 guidance of $203-223M revenue and $0.26-0.39 EPS, weighed down by the memory-market crunch"
+   },
+   "unexplained_in": [
+    "pre-open #92a"
+   ]
+  },
+  {
+   "ticker": "JDZG",
+   "move": 15.5,
+   "explained_by": {
+    "NTRT #25": "not published (not checked)"
+   },
+   "unexplained_in": [
+    "pre-open #92a"
+   ]
+  },
+  {
+   "ticker": "GLOO",
+   "move": 14.63,
+   "explained_by": {
+    "earnings #15": "Q3 FY2026 results (reported 2026-12-08): revenue $60.7M beat, diluted EPS -$0.14, operating loss $10.6M",
+    "NTRT #25": "Q3 revenue $60.7M +87% y/y vs $55.1M est; FY26 revenue guide raised to $206M from $200M; CEO commits $30M personal capital"
+   },
+   "unexplained_in": [
+    "pre-open #92a"
+   ]
+  },
+  {
+   "ticker": "ASPN",
+   "move": 14.14,
+   "explained_by": {
+    "NTRT #25": "$45.1M public offering priced at $4.10 (11.0M shares plus a 1.65M option) to repay the senior secured credit facility"
+   },
+   "unexplained_in": [
+    "earnings #15",
+    "pre-open #92a"
+   ]
+  },
+  {
+   "ticker": "NAVN",
+   "move": 13.7,
+   "explained_by": {
+    "earnings #15": "Q3 FY2027 results (reported 2026-12-08): revenue $273M, +40% y/y, on the 8-K filed the same day",
+    "NTRT #25": "Q3 revenue $273.5M vs $254.4M est and adj EPS -$0.04 vs -$0.06; FY26 revenue guide raised to $963-965M; first positive GAAP operating income"
+   },
+   "unexplained_in": [
+    "pre-open #92a"
+   ]
+  },
+  {
+   "ticker": "OMSW",
+   "move": 13.64,
+   "explained_by": {
+    "NTRT #25": "not published (not checked)"
+   },
+   "unexplained_in": [
+    "pre-open #92a"
+   ]
+  },
+  {
+   "ticker": "RUBI",
+   "move": 13.47,
+   "explained_by": {
+    "NTRT #25": "not published (not checked)"
+   },
+   "unexplained_in": [
+    "pre-open #92a"
+   ]
+  },
+  {
+   "ticker": "FFAI",
+   "move": 13.33,
+   "explained_by": {
+    "NTRT #25": "not published (not checked)"
+   },
+   "unexplained_in": [
+    "pre-open #92a"
+   ]
+  },
+  {
+   "ticker": "NIVF",
+   "move": 13.03,
+   "explained_by": {
+    "NTRT #25": "not published (not checked)"
+   },
+   "unexplained_in": [
+    "pre-open #92a"
+   ]
+  },
+  {
+   "ticker": "RETO",
+   "move": 11.95,
+   "explained_by": {
+    "NTRT #25": "not published (not checked)"
+   },
+   "unexplained_in": [
+    "pre-open #92a"
+   ]
+  },
+  {
+   "ticker": "SPWR",
+   "move": 11.36,
+   "explained_by": {
+    "NTRT #25": "not published (not checked)"
+   },
+   "unexplained_in": [
+    "pre-open #92a"
+   ]
+  },
+  {
+   "ticker": "NRIX",
+   "move": 11.08,
+   "explained_by": {
+    "NTRT #25": "STAT6 drug and target rights revert to Nurix after Sanofi terminates the collaboration"
+   },
+   "unexplained_in": [
+    "earnings #15"
+   ]
+  },
+  {
+   "ticker": "ATEN",
+   "move": 9.77,
+   "explained_by": {
+    "NTRT #25": "$100M registered direct offering priced at $35.00 (2,857,143 shares), a 13.0% discount to the $40.22 close"
+   },
+   "unexplained_in": [
+    "earnings #15",
+    "pre-open #92a"
+   ]
+  },
+  {
+   "ticker": "PMAX",
+   "move": 9.6,
+   "explained_by": {
+    "NTRT #25": "not published (not checked)"
+   },
+   "unexplained_in": [
+    "pre-open #92a"
+   ]
+  },
+  {
+   "ticker": "POAS",
+   "move": 9.54,
+   "explained_by": {
+    "NTRT #25": "not published (not checked)"
+   },
+   "unexplained_in": [
+    "pre-open #92a"
+   ]
+  },
+  {
+   "ticker": "ZNB",
+   "move": 9.49,
+   "explained_by": {
+    "NTRT #25": "not published (not checked)"
+   },
+   "unexplained_in": [
+    "pre-open #92a"
+   ]
+  },
+  {
+   "ticker": "IMUX",
+   "move": 9.28,
+   "explained_by": {
+    "NTRT #25": "not published (not checked)"
+   },
+   "unexplained_in": [
+    "pre-open #92a"
+   ]
+  },
+  {
+   "ticker": "ABTS",
+   "move": 9.24,
+   "explained_by": {
+    "NTRT #25": "not published (not checked)"
+   },
+   "unexplained_in": [
+    "pre-open #92a"
+   ]
+  },
+  {
+   "ticker": "FAMI",
+   "move": 9.1,
+   "explained_by": {
+    "NTRT #25": "not published (not checked)"
+   },
+   "unexplained_in": [
+    "pre-open #92a"
+   ]
+  },
+  {
+   "ticker": "SOAR",
+   "move": 8.35,
+   "explained_by": {
+    "NTRT #25": "not published (not checked)"
+   },
+   "unexplained_in": [
+    "pre-open #92a"
+   ]
+  },
+  {
+   "ticker": "GMEX",
+   "move": 8.22,
+   "explained_by": {
+    "NTRT #25": "not published (not checked)"
+   },
+   "unexplained_in": [
+    "pre-open #92a"
+   ]
+  },
+  {
+   "ticker": "CHSN",
+   "move": 8.22,
+   "explained_by": {
+    "NTRT #25": "not published (not checked)"
+   },
+   "unexplained_in": [
+    "pre-open #92a"
+   ]
+  },
+  {
+   "ticker": "GYGY",
+   "move": 8.15,
+   "explained_by": {
+    "NTRT #25": "not published (not checked)"
+   },
+   "unexplained_in": [
+    "pre-open #92a"
+   ]
+  },
+  {
+   "ticker": "BDMD",
+   "move": 7.97,
+   "explained_by": {
+    "NTRT #25": "not published (not checked)"
+   },
+   "unexplained_in": [
+    "pre-open #92a"
+   ]
+  },
+  {
+   "ticker": "OLOX",
+   "move": 7.87,
+   "explained_by": {
+    "NTRT #25": "not published (not checked)"
+   },
+   "unexplained_in": [
+    "pre-open #92a"
+   ]
+  },
+  {
+   "ticker": "ICCM",
+   "move": 7.86,
+   "explained_by": {
+    "NTRT #25": "not published (not checked)"
+   },
+   "unexplained_in": [
+    "pre-open #92a"
+   ]
+  },
+  {
+   "ticker": "ZYN",
+   "move": 7.75,
+   "explained_by": {
+    "NTRT #25": "not published (not checked)"
+   },
+   "unexplained_in": [
+    "pre-open #92a"
+   ]
+  },
+  {
+   "ticker": "CHGA",
+   "move": 7.68,
+   "explained_by": {
+    "NTRT #25": "not published (not checked)"
+   },
+   "unexplained_in": [
+    "pre-open #92a"
+   ]
+  },
+  {
+   "ticker": "MYSE",
+   "move": 7.46,
+   "explained_by": {
+    "NTRT #25": "not published (not checked)"
+   },
+   "unexplained_in": [
+    "pre-open #92a"
+   ]
+  },
+  {
+   "ticker": "ASST",
+   "move": 7.36,
+   "explained_by": {
+    "NTRT #25": "758 BTC purchase disclosed Dec 7 lifts holdings to 44,210 BTC, second-largest corporate treasury; moves with the crypto bid"
+   },
+   "unexplained_in": [
+    "earnings #15",
+    "pre-open #92a"
+   ]
+  },
+  {
+   "ticker": "UPXI",
+   "move": 7.04,
+   "explained_by": {
+    "NTRT #25": "not published (not checked)"
+   },
+   "unexplained_in": [
+    "pre-open #92a"
+   ]
+  },
+  {
+   "ticker": "DAIC",
+   "move": 6.92,
+   "explained_by": {
+    "NTRT #25": "not published (not checked)"
+   },
+   "unexplained_in": [
+    "pre-open #92a"
+   ]
+  },
+  {
+   "ticker": "VWAV",
+   "move": 6.87,
+   "explained_by": {
+    "NTRT #25": "not published (not checked)"
+   },
+   "unexplained_in": [
+    "pre-open #92a"
+   ]
+  },
+  {
+   "ticker": "CISO",
+   "move": 6.87,
+   "explained_by": {
+    "NTRT #25": "not published (not checked)"
+   },
+   "unexplained_in": [
+    "pre-open #92a"
+   ]
+  },
+  {
+   "ticker": "CTM",
+   "move": 6.63,
+   "explained_by": {
+    "NTRT #25": "not published (not checked)"
+   },
+   "unexplained_in": [
+    "pre-open #92a"
+   ]
+  },
+  {
+   "ticker": "ORA",
+   "move": 6.54,
+   "explained_by": {
+    "NTRT #25": "Upsized $600M common-stock offering priced at $84.30 (7,117,438 shares), closing Dec 10, proceeds for 2027 capex and debt"
+   },
+   "unexplained_in": [
+    "earnings #15",
+    "pre-open #92a"
+   ]
+  },
+  {
+   "ticker": "CNTN",
+   "move": 6.25,
+   "explained_by": {
+    "NTRT #25": "not published (not checked)"
+   },
+   "unexplained_in": [
+    "pre-open #92a"
+   ]
+  },
+  {
+   "ticker": "SAIL",
+   "move": 6.11,
+   "explained_by": {
+    "earnings #15": "Q4 2026 results, report date 2026-12-08 (Nasdaq earnings calendar; no headline lookup), consensus EPS $0.08",
+    "NTRT #25": "Q3 ARR $1,299.5M +25% and $9.5M above the guide midpoint; FY27 ARR guide raised to $1,385-1,395M from $1,375-1,385M; EPS in line at $0.08"
+   },
+   "unexplained_in": [
+    "pre-open #92a"
+   ]
+  },
+  {
+   "ticker": "CRE",
+   "move": 6.02,
+   "explained_by": {
+    "NTRT #25": "not published (not checked)"
+   },
+   "unexplained_in": [
+    "pre-open #92a"
+   ]
+  },
+  {
+   "ticker": "BGL",
+   "move": 6.0,
+   "explained_by": {
+    "NTRT #25": "not published (not checked)"
+   },
+   "unexplained_in": [
+    "pre-open #92a"
+   ]
+  },
+  {
+   "ticker": "AKAN",
+   "move": 5.85,
+   "explained_by": {
+    "NTRT #25": "not published (not checked)"
+   },
+   "unexplained_in": [
+    "pre-open #92a"
+   ]
+  },
+  {
+   "ticker": "BNC",
+   "move": 5.84,
+   "explained_by": {
+    "NTRT #25": "not published (not checked)"
+   },
+   "unexplained_in": [
+    "pre-open #92a"
+   ]
+  },
+  {
+   "ticker": "PTIV",
+   "move": 5.78,
+   "explained_by": {
+    "NTRT #25": "not published (not checked)"
+   },
+   "unexplained_in": [
+    "pre-open #92a"
+   ]
+  },
+  {
+   "ticker": "AMOD",
+   "move": 5.7,
+   "explained_by": {
+    "NTRT #25": "not published (not checked)"
+   },
+   "unexplained_in": [
+    "pre-open #92a"
+   ]
+  },
+  {
+   "ticker": "SLNH",
+   "move": 5.54,
+   "explained_by": {
+    "NTRT #25": "not published (not checked)"
+   },
+   "unexplained_in": [
+    "pre-open #92a"
+   ]
+  },
+  {
+   "ticker": "MSTR",
+   "move": 5.36,
+   "explained_by": {
+    "NTRT #25": "not published (not checked)"
+   },
+   "unexplained_in": [
+    "pre-open #92a"
+   ]
+  },
+  {
+   "ticker": "NET",
+   "move": 5.32,
+   "explained_by": {
+    "NTRT #25": "not published (not checked)"
+   },
+   "unexplained_in": [
+    "earnings #15",
+    "pre-open #92a"
+   ]
+  },
+  {
+   "ticker": "MBIO",
+   "move": 5.32,
+   "explained_by": {
+    "NTRT #25": "not published (not checked)"
+   },
+   "unexplained_in": [
+    "pre-open #92a"
+   ]
+  },
+  {
+   "ticker": "RBRK",
+   "move": 5.14,
+   "explained_by": {
+    "NTRT #25": "not published (not checked)"
+   },
+   "unexplained_in": [
+    "earnings #15"
+   ]
+  },
+  {
+   "ticker": "TAOP",
+   "move": 5.04,
+   "explained_by": {
+    "NTRT #25": "not published (not checked)"
+   },
+   "unexplained_in": [
+    "pre-open #92a"
+   ]
+  }
+ ],
+ "families_read": [
+  "NTRT #25",
+  "brief #26",
+  "earnings #15",
+  "gapper #08",
+  "pre-open #92a"
+ ],
+ "count": 10,
+ "conflicts": 141
+}

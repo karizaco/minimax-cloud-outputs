@@ -1,0 +1,106 @@
+{
+ "date": "2026-11-03",
+ "trading_day": true,
+ "fleet": {
+  "missing": [
+   {
+    "routine": "17-us-stocks-in-play-open",
+    "label": "Stocks in play (open)",
+    "nn": "17",
+    "slot": "09:50",
+    "days": "Mon-Fri",
+    "artifact": null,
+    "state": "missing",
+    "scan": null,
+    "scan_n": null,
+    "caveat": null,
+    "consistent": null,
+    "run_status": null,
+    "lag_min": null,
+    "reason": null
+   }
+  ],
+  "disagrees": [],
+  "late": [],
+  "skip_contradicts_calendar": [],
+  "degraded": []
+ },
+ "confirmed": [
+  {
+   "ticker": "RACE",
+   "n": 3,
+   "families": "gap_brief|reminders|reactions"
+  }
+ ],
+ "unexplained_movers": [
+  {
+   "ticker": "EVER",
+   "change_pct": 19.94,
+   "market_cap_usd": 1029716123.0,
+   "name": "EverQuote Inc - Class A"
+  },
+  {
+   "ticker": "XPRO",
+   "change_pct": -15.97,
+   "market_cap_usd": 1517063756.0,
+   "name": "Expro Ltd"
+  },
+  {
+   "ticker": "KEEL",
+   "change_pct": 15.87,
+   "market_cap_usd": 1322384746.0,
+   "name": "Keel Infrastructure Corp"
+  },
+  {
+   "ticker": "IHRT",
+   "change_pct": 15.47,
+   "market_cap_usd": 315908510.0,
+   "name": "iHeartMedia Inc - Class A New"
+  },
+  {
+   "ticker": "GLXY",
+   "change_pct": 15.35,
+   "market_cap_usd": 6562018683.0,
+   "name": "Galaxy Digital"
+  },
+  {
+   "ticker": "XIFR",
+   "change_pct": -15.28,
+   "market_cap_usd": 770680099.0,
+   "name": "XPLR Infrastructure LP Common Units repr"
+  },
+  {
+   "ticker": "CMCO",
+   "change_pct": 15.16,
+   "market_cap_usd": 523226621.0,
+   "name": "Columbus Mckinnon Corp"
+  },
+  {
+   "ticker": "CCXI",
+   "change_pct": 15.07,
+   "market_cap_usd": 595433000.0,
+   "name": "Churchill Capital Corp XI"
+  }
+ ],
+ "not_looked_up": [],
+ "gap_conflicts": [
+  {
+   "ticker": "CVI",
+   "spread_pp": 2.32,
+   "sign_flip": false,
+   "values": {
+    "NTRT #25": -4.86,
+    "gapper #08": -2.54
+   }
+  }
+ ],
+ "catalyst_conflicts": [],
+ "families_read": [
+  "NTRT #25",
+  "brief #26",
+  "earnings #15",
+  "gapper #08"
+ ],
+ "count": 9,
+ "conflicts": 1
+}

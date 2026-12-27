@@ -1,0 +1,115 @@
+{
+ "date": "2026-10-27",
+ "trading_day": true,
+ "fleet": {
+  "missing": [
+   {
+    "routine": "15-earnings-reaction-scanner",
+    "label": "Earnings reactions",
+    "nn": "15",
+    "slot": "08:00",
+    "days": "Mon-Fri",
+    "artifact": null,
+    "state": "missing",
+    "scan": null,
+    "scan_n": null,
+    "caveat": null,
+    "consistent": null,
+    "run_status": null,
+    "lag_min": null,
+    "reason": null
+   },
+   {
+    "routine": "17-us-stocks-in-play-open",
+    "label": "Stocks in play (open)",
+    "nn": "17",
+    "slot": "09:50",
+    "days": "Mon-Fri",
+    "artifact": null,
+    "state": "missing",
+    "scan": null,
+    "scan_n": null,
+    "caveat": null,
+    "consistent": null,
+    "run_status": null,
+    "lag_min": null,
+    "reason": null
+   }
+  ],
+  "disagrees": [],
+  "late": [],
+  "skip_contradicts_calendar": [],
+  "degraded": []
+ },
+ "confirmed": [],
+ "unexplained_movers": [
+  {
+   "ticker": "BRAI",
+   "change_pct": 56.13,
+   "market_cap_usd": 682152043.0,
+   "name": "Braiin Limited"
+  },
+  {
+   "ticker": "CRML",
+   "change_pct": 27.43,
+   "market_cap_usd": 1195059159.0,
+   "name": "Critical Metals Corp."
+  },
+  {
+   "ticker": "INOD",
+   "change_pct": -25.32,
+   "market_cap_usd": 1538279859.0,
+   "name": "Innodata Inc."
+  },
+  {
+   "ticker": "ENVX",
+   "change_pct": 25.0,
+   "market_cap_usd": 735152601.0,
+   "name": "Enovix Corporation"
+  },
+  {
+   "ticker": "HRI",
+   "change_pct": 22.76,
+   "market_cap_usd": 5217311362.0,
+   "name": "Herc Holdings Inc."
+  },
+  {
+   "ticker": "MFIC",
+   "change_pct": 22.73,
+   "market_cap_usd": 845143121.0,
+   "name": "MidCap Financial Investment Corporation"
+  },
+  {
+   "ticker": "KNSA",
+   "change_pct": 22.23,
+   "market_cap_usd": 6959742218.0,
+   "name": "Kiniksa Pharmaceuticals International, p"
+  },
+  {
+   "ticker": "PRME",
+   "change_pct": 20.5,
+   "market_cap_usd": 788989325.0,
+   "name": "Prime Medicine, Inc."
+  },
+  {
+   "ticker": "ZURA",
+   "change_pct": 19.94,
+   "market_cap_usd": 409190420.0,
+   "name": "Zura Bio Limited"
+  },
+  {
+   "ticker": "CHRN",
+   "change_pct": 19.55,
+   "market_cap_usd": 2547199041.0,
+   "name": "ChronoScale Holdings Corporation"
+  }
+ ],
+ "not_looked_up": [],
+ "gap_conflicts": [],
+ "catalyst_conflicts": [],
+ "families_read": [
+  "gapper #08"
+ ],
+ "count": 12,
+ "conflicts": 0
+}

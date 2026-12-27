@@ -1,0 +1,538 @@
+{
+ "date": "2026-11-05",
+ "trading_day": true,
+ "fleet": {
+  "missing": [],
+  "disagrees": [],
+  "late": [],
+  "skip_contradicts_calendar": [],
+  "degraded": []
+ },
+ "confirmed": [
+  {
+   "ticker": "AMD",
+   "n": 3,
+   "families": "gap_brief|options_flow|reactions"
+  },
+  {
+   "ticker": "AMZN",
+   "n": 3,
+   "families": "options_flow|reminders|reactions"
+  },
+  {
+   "ticker": "ENOV",
+   "n": 3,
+   "families": "screen|gap_brief|reactions"
+  },
+  {
+   "ticker": "MU",
+   "n": 3,
+   "families": "gap_brief|options_flow|reactions"
+  },
+  {
+   "ticker": "ONDS",
+   "n": 3,
+   "families": "gap_brief|options_flow|reactions"
+  }
+ ],
+ "unexplained_movers": [
+  {
+   "ticker": "FISK",
+   "change_pct": 30.99,
+   "market_cap_usd": 1409372160.0,
+   "name": "Empire State Realty OP LP"
+  },
+  {
+   "ticker": "OXLC",
+   "change_pct": -24.85,
+   "market_cap_usd": 480348224.0,
+   "name": "Oxford Lane Capital Corp"
+  },
+  {
+   "ticker": "OGCP",
+   "change_pct": 23.78,
+   "market_cap_usd": 1421980672.0,
+   "name": "Empire State Realty OP LP"
+  },
+  {
+   "ticker": "ESBA",
+   "change_pct": 21.4,
+   "market_cap_usd": 1462608640.0,
+   "name": "Empire State Realty OP LP"
+  },
+  {
+   "ticker": "MOG-B",
+   "change_pct": -16.49,
+   "market_cap_usd": 10168978432.0,
+   "name": "Moog Inc - Class B"
+  },
+  {
+   "ticker": "CHRN",
+   "change_pct": -15.68,
+   "market_cap_usd": 1479676490.0,
+   "name": "ChronoScale Holdings Corp"
+  },
+  {
+   "ticker": "LUCK",
+   "change_pct": -15.16,
+   "market_cap_usd": 512333205.0,
+   "name": "Lucky Strike Entertainment Corp - Class "
+  }
+ ],
+ "not_looked_up": [],
+ "gap_conflicts": [
+  {
+   "ticker": "NVAX",
+   "spread_pp": 10.14,
+   "sign_flip": true,
+   "values": {
+    "NTRT #25": -3.1,
+    "brief #26": -3.1,
+    "earnings #15": 7.04,
+    "pre-open #92a": -3.1
+   }
+  },
+  {
+   "ticker": "GPGI",
+   "spread_pp": 10.17,
+   "sign_flip": false,
+   "values": {
+    "NTRT #25": -13.3,
+    "brief #26": -13.3,
+    "earnings #15": -3.13,
+    "pre-open #92a": -13.3
+   }
+  },
+  {
+   "ticker": "APP",
+   "spread_pp": 7.32,
+   "sign_flip": false,
+   "values": {
+    "NTRT #25": 28.79,
+    "brief #26": 28.79,
+    "earnings #15": 21.47,
+    "pre-open #92a": 28.79
+   }
+  },
+  {
+   "ticker": "AEIS",
+   "spread_pp": 4.07,
+   "sign_flip": false,
+   "values": {
+    "NTRT #25": -5.23,
+    "brief #26": -5.23,
+    "gapper #08": -1.16,
+    "pre-open #92a": -5.23
+   }
+  },
+  {
+   "ticker": "ENOV",
+   "spread_pp": 3.97,
+   "sign_flip": false,
+   "values": {
+    "NTRT #25": 12.49,
+    "brief #26": 12.49,
+    "earnings #15": 8.52,
+    "pre-open #92a": 12.49
+   }
+  },
+  {
+   "ticker": "ULCC",
+   "spread_pp": 3.95,
+   "sign_flip": false,
+   "values": {
+    "NTRT #25": 8.04,
+    "brief #26": 8.04,
+    "earnings #15": 4.09,
+    "pre-open #92a": 8.04
+   }
+  },
+  {
+   "ticker": "ARHS",
+   "spread_pp": 3.73,
+   "sign_flip": false,
+   "values": {
+    "NTRT #25": -3.57,
+    "brief #26": -3.57,
+    "earnings #15": -7.3,
+    "pre-open #92a": -3.57
+   }
+  },
+  {
+   "ticker": "LMAT",
+   "spread_pp": 3.68,
+   "sign_flip": false,
+   "values": {
+    "NTRT #25": -6.73,
+    "brief #26": -6.73,
+    "earnings #15": -10.41,
+    "pre-open #92a": -6.73
+   }
+  },
+  {
+   "ticker": "ZG",
+   "spread_pp": 3.44,
+   "sign_flip": false,
+   "values": {
+    "NTRT #25": -8.51,
+    "brief #26": -8.51,
+    "earnings #15": -11.95,
+    "pre-open #92a": -8.51
+   }
+  },
+  {
+   "ticker": "FOUR",
+   "spread_pp": 3.43,
+   "sign_flip": false,
+   "values": {
+    "NTRT #25": -11.76,
+    "brief #26": -11.76,
+    "earnings #15": -15.19,
+    "pre-open #92a": -11.76
+   }
+  },
+  {
+   "ticker": "VCEL",
+   "spread_pp": 3.03,
+   "sign_flip": false,
+   "values": {
+    "NTRT #25": 10.53,
+    "brief #26": 10.53,
+    "earnings #15": 7.5,
+    "pre-open #92a": 10.53
+   }
+  },
+  {
+   "ticker": "QCOM",
+   "spread_pp": 2.97,
+   "sign_flip": false,
+   "values": {
+    "NTRT #25": -13.36,
+    "brief #26": -13.36,
+    "earnings #15": -10.39,
+    "pre-open #92a": -13.36
+   }
+  },
+  {
+   "ticker": "AMD",
+   "spread_pp": 2.96,
+   "sign_flip": false,
+   "values": {
+    "NTRT #25": -7.52,
+    "brief #26": -7.52,
+    "earnings #15": -4.56,
+    "pre-open #92a": -7.52
+   }
+  },
+  {
+   "ticker": "EXPE",
+   "spread_pp": 2.53,
+   "sign_flip": false,
+   "values": {
+    "NTRT #25": -9.78,
+    "brief #26": -9.78,
+    "earnings #15": -7.25,
+    "pre-open #92a": -9.78
+   }
+  },
+  {
+   "ticker": "LIME",
+   "spread_pp": 2.45,
+   "sign_flip": false,
+   "values": {
+    "NTRT #25": 3.86,
+    "brief #26": 3.86,
+    "earnings #15": 6.31,
+    "pre-open #92a": 3.86
+   }
+  },
+  {
+   "ticker": "ONTO",
+   "spread_pp": 2.27,
+   "sign_flip": false,
+   "values": {
+    "NTRT #25": -5.82,
+    "brief #26": -5.82,
+    "earnings #15": -3.55,
+    "pre-open #92a": -5.82
+   }
+  },
+  {
+   "ticker": "ANET",
+   "spread_pp": 2.24,
+   "sign_flip": false,
+   "values": {
+    "NTRT #25": -5.87,
+    "brief #26": -5.87,
+    "earnings #15": -3.63,
+    "pre-open #92a": -5.87
+   }
+  },
+  {
+   "ticker": "PH",
+   "spread_pp": 2.2,
+   "sign_flip": false,
+   "values": {
+    "NTRT #25": 5.47,
+    "brief #26": 5.47,
+    "earnings #15": 7.67,
+    "pre-open #92a": 5.47
+   }
+  },
+  {
+   "ticker": "ENTG",
+   "spread_pp": 2.17,
+   "sign_flip": false,
+   "values": {
+    "NTRT #25": -4.35,
+    "brief #26": -4.35,
+    "earnings #15": -2.18,
+    "pre-open #92a": -4.35
+   }
+  },
+  {
+   "ticker": "CAMT",
+   "spread_pp": 2.15,
+   "sign_flip": false,
+   "values": {
+    "NTRT #25": -4.88,
+    "brief #26": -4.88,
+    "earnings #15": -2.73,
+    "pre-open #92a": -4.88
+   }
+  },
+  {
+   "ticker": "PENG",
+   "spread_pp": 2.07,
+   "sign_flip": false,
+   "values": {
+    "NTRT #25": -6.93,
+    "brief #26": -6.93,
+    "earnings #15": -4.86,
+    "pre-open #92a": -6.93
+   }
+  },
+  {
+   "ticker": "NET",
+   "spread_pp": 1.95,
+   "sign_flip": false,
+   "values": {
+    "NTRT #25": -5.87,
+    "brief #26": -5.87,
+    "earnings #15": -3.92,
+    "pre-open #92a": -5.87
+   }
+  },
+  {
+   "ticker": "TPL",
+   "spread_pp": 1.94,
+   "sign_flip": false,
+   "values": {
+    "NTRT #25": 6.01,
+    "brief #26": 6.01,
+    "earnings #15": 4.07,
+    "pre-open #92a": 6.01
+   }
+  },
+  {
+   "ticker": "ACCV",
+   "spread_pp": 1.88,
+   "sign_flip": false,
+   "values": {
+    "NTRT #25": -3.85,
+    "brief #26": -3.85,
+    "earnings #15": -5.73,
+    "pre-open #92a": -3.85
+   }
+  },
+  {
+   "ticker": "AVGO",
+   "spread_pp": 1.86,
+   "sign_flip": false,
+   "values": {
+    "NTRT #25": -4.42,
+    "brief #26": -4.42,
+    "earnings #15": -2.56,
+    "pre-open #92a": -4.42
+   }
+  },
+  {
+   "ticker": "STX",
+   "spread_pp": 1.68,
+   "sign_flip": false,
+   "values": {
+    "NTRT #25": -6.54,
+    "brief #26": -6.54,
+    "earnings #15": -4.86,
+    "pre-open #92a": -6.54
+   }
+  },
+  {
+   "ticker": "KLAC",
+   "spread_pp": 1.64,
+   "sign_flip": false,
+   "values": {
+    "NTRT #25": -5.48,
+    "brief #26": -5.48,
+    "earnings #15": -3.84,
+    "pre-open #92a": -5.48
+   }
+  },
+  {
+   "ticker": "POWL",
+   "spread_pp": 1.63,
+   "sign_flip": false,
+   "values": {
+    "NTRT #25": -4.96,
+    "brief #26": -4.96,
+    "earnings #15": -3.33,
+    "pre-open #92a": -4.96
+   }
+  },
+  {
+   "ticker": "AXTI",
+   "spread_pp": 1.62,
+   "sign_flip": false,
+   "values": {
+    "NTRT #25": -7.59,
+    "brief #26": -7.59,
+    "earnings #15": -5.97,
+    "pre-open #92a": -7.59
+   }
+  },
+  {
+   "ticker": "NVTS",
+   "spread_pp": 1.5,
+   "sign_flip": false,
+   "values": {
+    "NTRT #25": -6.32,
+    "brief #26": -6.32,
+    "earnings #15": -4.82,
+    "pre-open #92a": -6.32
+   }
+  },
+  {
+   "ticker": "TSEM",
+   "spread_pp": 1.5,
+   "sign_flip": false,
+   "values": {
+    "NTRT #25": -4.84,
+    "brief #26": -4.84,
+    "earnings #15": -3.34,
+    "pre-open #92a": -4.84
+   }
+  },
+  {
+   "ticker": "PL",
+   "spread_pp": 1.5,
+   "sign_flip": false,
+   "values": {
+    "NTRT #25": -3.56,
+    "brief #26": -3.56,
+    "earnings #15": -2.06,
+    "pre-open #92a": -3.56
+   }
+  }
+ ],
+ "catalyst_conflicts": [
+  {
+   "ticker": "QCOM",
+   "move": 13.36,
+   "explained_by": {
+    "NTRT #25": "Handset chip revenue -26% to $5.1B, below est; Q1 EPS midpoint $2.25 vs ~$2.35 expected; rising memory costs flagged"
+   },
+   "unexplained_in": [
+    "earnings #15"
+   ]
+  },
+  {
+   "ticker": "ZG",
+   "move": 11.95,
+   "explained_by": {
+    "NTRT #25": "Zillow Q3: adj EPS $0.55 vs $0.60 est, revenue $724M vs $754M est, GAAP loss $0.70/sh; for-sale housing traffic still contracting"
+   },
+   "unexplained_in": [
+    "earnings #15"
+   ]
+  },
+  {
+   "ticker": "MELI",
+   "move": 8.67,
+   "explained_by": {
+    "NTRT #25": "Q3 revenue $10.75B +45% beat, but non-GAAP EPS $8.83 vs ~$9.27-9.55 est; operating margin 6.3%, down 40bp q/q on shipping costs"
+   },
+   "unexplained_in": [
+    "earnings #15"
+   ]
+  },
+  {
+   "ticker": "Z",
+   "move": 8.55,
+   "explained_by": {
+    "NTRT #25": "Zillow Q3: adj EPS $0.55 vs $0.60 est, revenue $724M vs $754M est, GAAP loss $0.70/sh; for-sale housing traffic still contracting"
+   },
+   "unexplained_in": [
+    "earnings #15"
+   ]
+  },
+  {
+   "ticker": "AMD",
+   "move": 7.52,
+   "explained_by": {
+    "NTRT #25": "Q3 beat and Q4 guide above estimates, yet sold with the post-midterm chip selloff; PHLX Semiconductor index -3% pre-open on AI-spending doubts"
+   },
+   "unexplained_in": [
+    "earnings #15"
+   ]
+  },
+  {
+   "ticker": "SNDK",
+   "move": 7.17,
+   "explained_by": {
+    "NTRT #25": "NAND pricing and AI-fund unwind; consumer revenue -29% q/q; Kioxia's cautious December-quarter guide; 8-for-1 split effective Nov 20"
+   },
+   "unexplained_in": [
+    "earnings #15"
+   ]
+  },
+  {
+   "ticker": "BE",
+   "move": 6.18,
+   "explained_by": {
+    "NTRT #25": "Fell with the AI-power complex; Q3 free cash flow -$181M vs +$7M a year ago; Barclays cut its target to $289 from $316 even while upgrading"
+   },
+   "unexplained_in": [
+    "earnings #15"
+   ]
+  },
+  {
+   "ticker": "DELL",
+   "move": 6.0,
+   "explained_by": {
+    "NTRT #25": "AI-hardware unwind; the $95B AI server backlog is intact but memory cost, PC softness and margin pressure dominate the tape"
+   },
+   "unexplained_in": [
+    "earnings #15"
+   ]
+  },
+  {
+   "ticker": "MU",
+   "move": 5.37,
+   "explained_by": {
+    "NTRT #25": "Bloomberg reported Micron paused construction on its $4.5B Taiwan Fab 11E amid the Taoyuan union dispute, on top of the chip selloff"
+   },
+   "unexplained_in": [
+    "earnings #15"
+   ]
+  }
+ ],
+ "families_read": [
+  "NTRT #25",
+  "brief #26",
+  "earnings #15",
+  "gapper #08",
+  "pre-open #92a"
+ ],
+ "count": 7,
+ "conflicts": 41
+}

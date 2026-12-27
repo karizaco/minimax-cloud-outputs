@@ -1,0 +1,348 @@
+{
+ "date": "2026-12-11",
+ "trading_day": true,
+ "fleet": {
+  "missing": [
+   {
+    "routine": "19-earnings-reminder-daily",
+    "label": "Earnings reminders",
+    "nn": "19",
+    "slot": "06:00",
+    "days": "Mon-Fri",
+    "artifact": null,
+    "state": "missing",
+    "scan": null,
+    "scan_n": null,
+    "caveat": null,
+    "consistent": null,
+    "run_status": null,
+    "lag_min": null,
+    "reason": null
+   },
+   {
+    "routine": "25-ntrt-gap-brief-daily",
+    "label": "NTRT gap brief",
+    "nn": "25",
+    "slot": "08:45",
+    "days": "Mon-Fri",
+    "artifact": null,
+    "state": "missing",
+    "scan": null,
+    "scan_n": null,
+    "caveat": null,
+    "consistent": null,
+    "run_status": null,
+    "lag_min": null,
+    "reason": null
+   },
+   {
+    "routine": "17b-us-stocks-in-play-settlement",
+    "label": "Stocks in play (settled)",
+    "nn": "17b",
+    "slot": "17:10",
+    "days": "Mon-Fri",
+    "artifact": null,
+    "state": "missing",
+    "scan": null,
+    "scan_n": null,
+    "caveat": null,
+    "consistent": null,
+    "run_status": null,
+    "lag_min": null,
+    "reason": null
+   },
+   {
+    "routine": "09-stock-screener-daily-sweep-18:30",
+    "label": "Daily sweep",
+    "nn": "09",
+    "slot": "18:30",
+    "days": "Mon-Fri",
+    "artifact": null,
+    "state": "missing",
+    "scan": null,
+    "scan_n": null,
+    "caveat": null,
+    "consistent": null,
+    "run_status": null,
+    "lag_min": null,
+    "reason": null
+   }
+  ],
+  "disagrees": [
+   {
+    "routine": "02-asia-pre-market-reactions",
+    "label": "Asia pre-market",
+    "nn": "02",
+    "slot": "06:30",
+    "days": "Mon-Fri",
+    "artifact": "asia-pre-market/2026-12-11.md",
+    "state": "published",
+    "scan": "degraded",
+    "scan_n": 1,
+    "caveat": "Asia pre-market reactions \u00b7 AI-capex rout, chips limit-down",
+    "consistent": false,
+    "run_status": null,
+    "lag_min": null,
+    "reason": null
+   },
+   {
+    "routine": "26-agentic-pre-market-brief",
+    "label": "Pre-market brief",
+    "nn": "26",
+    "slot": "08:30",
+    "days": "Mon-Fri",
+    "artifact": "daily-briefs/2026-12-11-pre-market.md",
+    "state": "published",
+    "scan": "degraded",
+    "scan_n": 3,
+    "caveat": "US pre-market brief 2026-12-11 \u00b7 tail tier is a floor, no 08:30 macro print",
+    "consistent": false,
+    "run_status": null,
+    "lag_min": null,
+    "reason": null
+   },
+   {
+    "routine": "15b-earnings-reaction-settlement",
+    "label": "EU/UK settlement",
+    "nn": "15b",
+    "slot": "12:15",
+    "days": "Mon-Fri",
+    "artifact": "earnings/2026-12-11-reactions-settled.md",
+    "state": "published",
+    "scan": "degraded",
+    "scan_n": 1,
+    "caveat": "EU/UK earnings-reaction settlement, 30 rows \u00b7 US gap path is mid-session, not a settled close",
+    "consistent": false,
+    "run_status": null,
+    "lag_min": null,
+    "reason": null
+   }
+  ],
+  "late": [],
+  "skip_contradicts_calendar": [],
+  "degraded": [
+   {
+    "routine": "02-asia-pre-market-reactions",
+    "label": "Asia pre-market",
+    "nn": "02",
+    "slot": "06:30",
+    "days": "Mon-Fri",
+    "artifact": "asia-pre-market/2026-12-11.md",
+    "state": "published",
+    "scan": "degraded",
+    "scan_n": 1,
+    "caveat": "Asia pre-market reactions \u00b7 AI-capex rout, chips limit-down",
+    "consistent": false,
+    "run_status": null,
+    "lag_min": null,
+    "reason": null
+   },
+   {
+    "routine": "26-agentic-pre-market-brief",
+    "label": "Pre-market brief",
+    "nn": "26",
+    "slot": "08:30",
+    "days": "Mon-Fri",
+    "artifact": "daily-briefs/2026-12-11-pre-market.md",
+    "state": "published",
+    "scan": "degraded",
+    "scan_n": 3,
+    "caveat": "US pre-market brief 2026-12-11 \u00b7 tail tier is a floor, no 08:30 macro print",
+    "consistent": false,
+    "run_status": null,
+    "lag_min": null,
+    "reason": null
+   },
+   {
+    "routine": "17-us-stocks-in-play-open",
+    "label": "Stocks in play (open)",
+    "nn": "17",
+    "slot": "09:50",
+    "days": "Mon-Fri",
+    "artifact": "us-stocks-in-play/2026-12-11-open.md",
+    "state": "published",
+    "scan": "degraded",
+    "scan_n": 5,
+    "caveat": "US stocks in play (open) \u00b7 pace is a screen, not a measurement",
+    "consistent": true,
+    "run_status": null,
+    "lag_min": null,
+    "reason": null
+   },
+   {
+    "routine": "15b-earnings-reaction-settlement",
+    "label": "EU/UK settlement",
+    "nn": "15b",
+    "slot": "12:15",
+    "days": "Mon-Fri",
+    "artifact": "earnings/2026-12-11-reactions-settled.md",
+    "state": "published",
+    "scan": "degraded",
+    "scan_n": 1,
+    "caveat": "EU/UK earnings-reaction settlement, 30 rows \u00b7 US gap path is mid-session, not a settled close",
+    "consistent": false,
+    "run_status": null,
+    "lag_min": null,
+    "reason": null
+   },
+   {
+    "routine": "10-stock-screener-breadth-snapshot",
+    "label": "Breadth",
+    "nn": "10",
+    "slot": "14:00",
+    "days": "Mon-Fri",
+    "artifact": "daily-screens/2026-12-11/breadth-snapshot.md",
+    "state": "published",
+    "scan": "degraded",
+    "scan_n": 1,
+    "caveat": "US large-cap breadth snapshot \u00b7 Cboe volatility CDN blocked; pair from Yahoo",
+    "consistent": true,
+    "run_status": null,
+    "lag_min": null,
+    "reason": null
+   },
+   {
+    "routine": "17-us-stocks-in-play",
+    "label": "Stocks in play (pre-close)",
+    "nn": "17",
+    "slot": "15:50",
+    "days": "Mon-Fri",
+    "artifact": "us-stocks-in-play/2026-12-11.md",
+    "state": "published",
+    "scan": "degraded",
+    "scan_n": 5,
+    "caveat": "US stocks in play (preclose) - the session volume is a floor, not a settled figure",
+    "consistent": true,
+    "run_status": null,
+    "lag_min": null,
+    "reason": null
+   },
+   {
+    "routine": "05-eod-international-daily",
+    "label": "International EOD",
+    "nn": "05",
+    "slot": "16:30",
+    "days": "Mon-Fri",
+    "artifact": "international-eod/2026-12-11/summary.md",
+    "state": "published",
+    "scan": "degraded",
+    "scan_n": 1,
+    "caveat": "16 international markets - market_cap in USD, prices in the listing currency",
+    "consistent": true,
+    "run_status": null,
+    "lag_min": null,
+    "reason": null
+   },
+   {
+    "routine": "23-agentic-post-market-brief",
+    "label": "Post-market brief",
+    "nn": "23",
+    "slot": "22:30",
+    "days": "Mon-Fri",
+    "artifact": "daily-briefs/2026-12-11-post-market.md",
+    "state": "published",
+    "scan": "degraded",
+    "scan_n": 3,
+    "caveat": "US post-market tape \u00b7 no overnight print, substituted universe",
+    "consistent": true,
+    "run_status": null,
+    "lag_min": null,
+    "reason": null
+   }
+  ]
+ },
+ "confirmed": [],
+ "unexplained_movers": [
+  {
+   "ticker": "ALMS",
+   "change_pct": 27.16,
+   "market_cap_usd": 541510687.0,
+   "name": "Alumis Inc"
+  },
+  {
+   "ticker": "ANNX",
+   "change_pct": 17.15,
+   "market_cap_usd": 577431012.0,
+   "name": "Annexon Inc"
+  },
+  {
+   "ticker": "IEP",
+   "change_pct": 16.67,
+   "market_cap_usd": 2289146599.0,
+   "name": "Icahn Enterprises L P"
+  },
+  {
+   "ticker": "BHF",
+   "change_pct": -15.89,
+   "market_cap_usd": 1543322793.0,
+   "name": "Brighthouse Financial Inc"
+  },
+  {
+   "ticker": "JBLU",
+   "change_pct": 15.23,
+   "market_cap_usd": 1391257223.0,
+   "name": "Jetblue Airways Corp"
+  }
+ ],
+ "not_looked_up": [],
+ "gap_conflicts": [
+  {
+   "ticker": "RH",
+   "spread_pp": 3.58,
+   "sign_flip": false,
+   "values": {
+    "brief #26": -6.76,
+    "earnings #15": -10.34,
+    "pre-open #92a": -6.76
+   }
+  },
+  {
+   "ticker": "CDT",
+   "spread_pp": 2.72,
+   "sign_flip": false,
+   "values": {
+    "brief #26": -10.88,
+    "pre-open #92a": -8.16
+   }
+  },
+  {
+   "ticker": "PFG",
+   "spread_pp": 1.79,
+   "sign_flip": false,
+   "values": {
+    "brief #26": -7.76,
+    "earnings #15": -5.97
+   }
+  }
+ ],
+ "catalyst_conflicts": [
+  {
+   "ticker": "SFIX",
+   "move": 18.47,
+   "explained_by": {
+    "earnings #15": "Q1 FY2027 results (reported 2026-12-10): revenue $329.4M beat estimates and adjusted earnings came in above expectations even as sales fell year over year and active clients edged lower; Q2 guidance $340M-$345M of revenue and $12M-$15M of adjusted EBITDA; the shares rose over 15% after hours; calendar consensus EPS $0.07"
+   },
+   "unexplained_in": [
+    "pre-open #92a"
+   ]
+  },
+  {
+   "ticker": "TRLV",
+   "move": 6.29,
+   "explained_by": {
+    "pre-open #92a": "Trulieve's expected Russell 2000/3000 inclusion and the potential for passive-fund buying are major topics, alongside regulatory changes traders see as favorable to licensed cannabis operators, including hemp restrictions and improved banking access. Many are bullish on those catalysts, but others question whether they will translate into gains as the shares and broader cannabis sector remain weak."
+   },
+   "unexplained_in": [
+    "earnings #15"
+   ]
+  }
+ ],
+ "families_read": [
+  "brief #26",
+  "earnings #15",
+  "gapper #08",
+  "pre-open #92a"
+ ],
+ "count": 12,
+ "conflicts": 5
+}

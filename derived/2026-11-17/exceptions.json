@@ -1,0 +1,1980 @@
+{
+ "date": "2026-11-17",
+ "trading_day": true,
+ "fleet": {
+  "missing": [],
+  "disagrees": [],
+  "late": [],
+  "skip_contradicts_calendar": [],
+  "degraded": []
+ },
+ "confirmed": [
+  {
+   "ticker": "RCAT",
+   "n": 3,
+   "families": "gap_brief|options_flow|reactions"
+  },
+  {
+   "ticker": "SLS",
+   "n": 3,
+   "families": "gap_brief|options_flow|reactions"
+  }
+ ],
+ "unexplained_movers": [],
+ "not_looked_up": [],
+ "gap_conflicts": [
+  {
+   "ticker": "YFOR",
+   "spread_pp": 50.26,
+   "sign_flip": true,
+   "values": {
+    "NTRT #25": -35.97,
+    "brief #26": 14.29,
+    "pre-open #92a": 12.99
+   }
+  },
+  {
+   "ticker": "AMSS",
+   "spread_pp": 16.98,
+   "sign_flip": true,
+   "values": {
+    "NTRT #25": -6.12,
+    "brief #26": 10.86
+   }
+  },
+  {
+   "ticker": "YAAS",
+   "spread_pp": 16.5,
+   "sign_flip": true,
+   "values": {
+    "NTRT #25": 5.08,
+    "brief #26": -11.42
+   }
+  },
+  {
+   "ticker": "GIPR",
+   "spread_pp": 14.82,
+   "sign_flip": true,
+   "values": {
+    "NTRT #25": 9.74,
+    "brief #26": -5.08,
+    "pre-open #92a": -5.08
+   }
+  },
+  {
+   "ticker": "BQ",
+   "spread_pp": 14.39,
+   "sign_flip": true,
+   "values": {
+    "NTRT #25": -6.37,
+    "brief #26": 8.02
+   }
+  },
+  {
+   "ticker": "PWCM",
+   "spread_pp": 13.9,
+   "sign_flip": true,
+   "values": {
+    "NTRT #25": 8.42,
+    "brief #26": -5.48
+   }
+  },
+  {
+   "ticker": "TRAW",
+   "spread_pp": 13.23,
+   "sign_flip": true,
+   "values": {
+    "NTRT #25": 7.23,
+    "brief #26": -6.0
+   }
+  },
+  {
+   "ticker": "REED",
+   "spread_pp": 12.86,
+   "sign_flip": true,
+   "values": {
+    "NTRT #25": 7.6,
+    "brief #26": -5.26,
+    "pre-open #92a": -5.26
+   }
+  },
+  {
+   "ticker": "PLYX",
+   "spread_pp": 11.08,
+   "sign_flip": true,
+   "values": {
+    "NTRT #25": 5.99,
+    "brief #26": -5.09
+   }
+  },
+  {
+   "ticker": "PMEC",
+   "spread_pp": 9.89,
+   "sign_flip": true,
+   "values": {
+    "NTRT #25": 4.83,
+    "brief #26": -5.06
+   }
+  },
+  {
+   "ticker": "NEXR",
+   "spread_pp": 9.63,
+   "sign_flip": true,
+   "values": {
+    "NTRT #25": 7.41,
+    "brief #26": -2.22
+   }
+  },
+  {
+   "ticker": "PMAX",
+   "spread_pp": 9.53,
+   "sign_flip": true,
+   "values": {
+    "NTRT #25": 8.48,
+    "brief #26": -1.05
+   }
+  },
+  {
+   "ticker": "CRIS",
+   "spread_pp": 9.18,
+   "sign_flip": true,
+   "values": {
+    "NTRT #25": 7.85,
+    "brief #26": -1.33
+   }
+  },
+  {
+   "ticker": "AZI",
+   "spread_pp": 7.85,
+   "sign_flip": true,
+   "values": {
+    "NTRT #25": 4.72,
+    "brief #26": -3.13,
+    "pre-open #92a": -3.13
+   }
+  },
+  {
+   "ticker": "ASTI",
+   "spread_pp": 7.74,
+   "sign_flip": true,
+   "values": {
+    "NTRT #25": -3.35,
+    "brief #26": 4.39
+   }
+  },
+  {
+   "ticker": "LGPS",
+   "spread_pp": 7.66,
+   "sign_flip": true,
+   "values": {
+    "NTRT #25": 3.83,
+    "brief #26": -3.83
+   }
+  },
+  {
+   "ticker": "CEPL",
+   "spread_pp": 7.6,
+   "sign_flip": true,
+   "values": {
+    "NTRT #25": -3.04,
+    "brief #26": 4.56
+   }
+  },
+  {
+   "ticker": "RFIL",
+   "spread_pp": 7.36,
+   "sign_flip": true,
+   "values": {
+    "NTRT #25": -4.27,
+    "brief #26": 3.09
+   }
+  },
+  {
+   "ticker": "SHFS",
+   "spread_pp": 5.65,
+   "sign_flip": true,
+   "values": {
+    "NTRT #25": -3.48,
+    "brief #26": 2.17
+   }
+  },
+  {
+   "ticker": "SLS",
+   "spread_pp": 214.19,
+   "sign_flip": false,
+   "values": {
+    "NTRT #25": 221.29,
+    "brief #26": 7.1,
+    "earnings #15": 7.1,
+    "pre-open #92a": 7.1
+   }
+  },
+  {
+   "ticker": "PAVS",
+   "spread_pp": 62.39,
+   "sign_flip": false,
+   "values": {
+    "NTRT #25": 67.26,
+    "brief #26": 4.87,
+    "pre-open #92a": 5.31
+   }
+  },
+  {
+   "ticker": "ILAG",
+   "spread_pp": 55.47,
+   "sign_flip": false,
+   "values": {
+    "NTRT #25": -4.68,
+    "brief #26": -60.15
+   }
+  },
+  {
+   "ticker": "LOCL",
+   "spread_pp": 30.08,
+   "sign_flip": false,
+   "values": {
+    "NTRT #25": 33.86,
+    "brief #26": 3.78
+   }
+  },
+  {
+   "ticker": "GP",
+   "spread_pp": 26.24,
+   "sign_flip": false,
+   "values": {
+    "NTRT #25": 91.49,
+    "brief #26": 117.09,
+    "pre-open #92a": 117.73
+   }
+  },
+  {
+   "ticker": "GDHG",
+   "spread_pp": 25.46,
+   "sign_flip": false,
+   "values": {
+    "NTRT #25": -48.3,
+    "brief #26": -23.42,
+    "pre-open #92a": -22.84
+   }
+  },
+  {
+   "ticker": "FRTT",
+   "spread_pp": 19.61,
+   "sign_flip": false,
+   "values": {
+    "NTRT #25": 50.53,
+    "brief #26": 37.74,
+    "pre-open #92a": 30.92
+   }
+  },
+  {
+   "ticker": "POLA",
+   "spread_pp": 16.21,
+   "sign_flip": false,
+   "values": {
+    "NTRT #25": 7.44,
+    "brief #26": 22.7,
+    "pre-open #92a": 23.65
+   }
+  },
+  {
+   "ticker": "KYNB",
+   "spread_pp": 14.69,
+   "sign_flip": false,
+   "values": {
+    "NTRT #25": -20.94,
+    "brief #26": -6.25
+   }
+  },
+  {
+   "ticker": "CING",
+   "spread_pp": 12.0,
+   "sign_flip": false,
+   "values": {
+    "NTRT #25": 14.67,
+    "brief #26": 2.67
+   }
+  },
+  {
+   "ticker": "VAI",
+   "spread_pp": 10.45,
+   "sign_flip": false,
+   "values": {
+    "NTRT #25": 4.55,
+    "brief #26": 15.0,
+    "pre-open #92a": 15.0
+   }
+  },
+  {
+   "ticker": "AKAN",
+   "spread_pp": 10.4,
+   "sign_flip": false,
+   "values": {
+    "NTRT #25": -14.03,
+    "brief #26": -4.07,
+    "pre-open #92a": -3.63
+   }
+  },
+  {
+   "ticker": "PARA",
+   "spread_pp": 9.87,
+   "sign_flip": false,
+   "values": {
+    "NTRT #25": -19.44,
+    "brief #26": -9.57,
+    "pre-open #92a": -9.57
+   }
+  },
+  {
+   "ticker": "WATR",
+   "spread_pp": 9.32,
+   "sign_flip": false,
+   "values": {
+    "NTRT #25": 8.84,
+    "brief #26": -0.48
+   }
+  },
+  {
+   "ticker": "FTHM",
+   "spread_pp": 9.21,
+   "sign_flip": false,
+   "values": {
+    "NTRT #25": 11.48,
+    "brief #26": 2.27
+   }
+  },
+  {
+   "ticker": "LTRN",
+   "spread_pp": 8.99,
+   "sign_flip": false,
+   "values": {
+    "NTRT #25": 12.85,
+    "brief #26": 3.86
+   }
+  },
+  {
+   "ticker": "RCAT",
+   "spread_pp": 8.49,
+   "sign_flip": false,
+   "values": {
+    "NTRT #25": -28.05,
+    "brief #26": -36.26,
+    "earnings #15": -36.26,
+    "pre-open #92a": -36.54
+   }
+  },
+  {
+   "ticker": "MTEK",
+   "spread_pp": 8.1,
+   "sign_flip": false,
+   "values": {
+    "NTRT #25": 12.77,
+    "brief #26": 4.67
+   }
+  },
+  {
+   "ticker": "NOMA",
+   "spread_pp": 7.63,
+   "sign_flip": false,
+   "values": {
+    "NTRT #25": -11.52,
+    "brief #26": -3.89,
+    "pre-open #92a": -3.89
+   }
+  },
+  {
+   "ticker": "FNUC",
+   "spread_pp": 7.48,
+   "sign_flip": false,
+   "values": {
+    "NTRT #25": -5.04,
+    "brief #26": -12.52
+   }
+  },
+  {
+   "ticker": "GMM",
+   "spread_pp": 7.47,
+   "sign_flip": false,
+   "values": {
+    "NTRT #25": -30.85,
+    "brief #26": -23.38,
+    "pre-open #92a": -23.38
+   }
+  },
+  {
+   "ticker": "GLSI",
+   "spread_pp": 7.36,
+   "sign_flip": false,
+   "values": {
+    "NTRT #25": 12.65,
+    "brief #26": 5.29
+   }
+  },
+  {
+   "ticker": "PCT",
+   "spread_pp": 7.14,
+   "sign_flip": false,
+   "values": {
+    "NTRT #25": 14.88,
+    "brief #26": 7.74,
+    "pre-open #92a": 7.74
+   }
+  },
+  {
+   "ticker": "SAFX",
+   "spread_pp": 7.08,
+   "sign_flip": false,
+   "values": {
+    "NTRT #25": -12.36,
+    "brief #26": -5.28,
+    "pre-open #92a": -5.28
+   }
+  },
+  {
+   "ticker": "ONFO",
+   "spread_pp": 6.9,
+   "sign_flip": false,
+   "values": {
+    "NTRT #25": -16.43,
+    "brief #26": -9.53,
+    "pre-open #92a": -9.77
+   }
+  },
+  {
+   "ticker": "ESLA",
+   "spread_pp": 6.71,
+   "sign_flip": false,
+   "values": {
+    "NTRT #25": 13.16,
+    "brief #26": 6.45
+   }
+  },
+  {
+   "ticker": "IGC",
+   "spread_pp": 6.69,
+   "sign_flip": false,
+   "values": {
+    "NTRT #25": 12.46,
+    "brief #26": 5.77
+   }
+  },
+  {
+   "ticker": "INLF",
+   "spread_pp": 6.64,
+   "sign_flip": false,
+   "values": {
+    "NTRT #25": -13.1,
+    "brief #26": -6.46,
+    "pre-open #92a": -6.46
+   }
+  },
+  {
+   "ticker": "UK",
+   "spread_pp": 6.6,
+   "sign_flip": false,
+   "values": {
+    "NTRT #25": -7.69,
+    "brief #26": -14.29
+   }
+  },
+  {
+   "ticker": "BRLT",
+   "spread_pp": 6.6,
+   "sign_flip": false,
+   "values": {
+    "NTRT #25": 5.47,
+    "brief #26": 12.07
+   }
+  },
+  {
+   "ticker": "SMTK",
+   "spread_pp": 6.59,
+   "sign_flip": false,
+   "values": {
+    "NTRT #25": 6.16,
+    "brief #26": -0.43
+   }
+  },
+  {
+   "ticker": "OMER",
+   "spread_pp": 6.48,
+   "sign_flip": false,
+   "values": {
+    "NTRT #25": -15.35,
+    "brief #26": -8.87
+   }
+  },
+  {
+   "ticker": "LUCK",
+   "spread_pp": 6.42,
+   "sign_flip": false,
+   "values": {
+    "NTRT #25": 20.58,
+    "brief #26": 14.76,
+    "earnings #15": 14.16,
+    "pre-open #92a": 14.56
+   }
+  },
+  {
+   "ticker": "NKE",
+   "spread_pp": 6.25,
+   "sign_flip": false,
+   "values": {
+    "NTRT #25": 5.28,
+    "brief #26": -0.97
+   }
+  },
+  {
+   "ticker": "SEV",
+   "spread_pp": 5.94,
+   "sign_flip": false,
+   "values": {
+    "NTRT #25": 3.7,
+    "brief #26": 9.64
+   }
+  },
+  {
+   "ticker": "FCUV",
+   "spread_pp": 5.72,
+   "sign_flip": false,
+   "values": {
+    "NTRT #25": 5.72,
+    "brief #26": 0.0
+   }
+  },
+  {
+   "ticker": "CRMN",
+   "spread_pp": 5.61,
+   "sign_flip": false,
+   "values": {
+    "NTRT #25": -8.86,
+    "brief #26": -3.25,
+    "pre-open #92a": -3.25
+   }
+  },
+  {
+   "ticker": "CAPR",
+   "spread_pp": 5.54,
+   "sign_flip": false,
+   "values": {
+    "NTRT #25": 5.42,
+    "brief #26": -0.12,
+    "pre-open #92a": -0.12
+   }
+  },
+  {
+   "ticker": "MIST",
+   "spread_pp": 5.48,
+   "sign_flip": false,
+   "values": {
+    "NTRT #25": 9.59,
+    "brief #26": 4.11,
+    "pre-open #92a": 4.11
+   }
+  },
+  {
+   "ticker": "BESS",
+   "spread_pp": 5.44,
+   "sign_flip": false,
+   "values": {
+    "NTRT #25": 11.96,
+    "brief #26": 6.52
+   }
+  },
+  {
+   "ticker": "SNTI",
+   "spread_pp": 5.23,
+   "sign_flip": false,
+   "values": {
+    "NTRT #25": -19.04,
+    "brief #26": -13.81,
+    "pre-open #92a": -13.81
+   }
+  },
+  {
+   "ticker": "CNTX",
+   "spread_pp": 5.06,
+   "sign_flip": false,
+   "values": {
+    "NTRT #25": 6.33,
+    "brief #26": 11.39
+   }
+  },
+  {
+   "ticker": "CDTG",
+   "spread_pp": 5.01,
+   "sign_flip": false,
+   "values": {
+    "NTRT #25": -3.85,
+    "brief #26": -8.86
+   }
+  },
+  {
+   "ticker": "BURU",
+   "spread_pp": 5.0,
+   "sign_flip": false,
+   "values": {
+    "NTRT #25": 19.05,
+    "brief #26": 14.05,
+    "pre-open #92a": 14.75
+   }
+  },
+  {
+   "ticker": "PYXS",
+   "spread_pp": 4.9,
+   "sign_flip": false,
+   "values": {
+    "NTRT #25": 7.15,
+    "brief #26": 12.05
+   }
+  },
+  {
+   "ticker": "SPAI",
+   "spread_pp": 4.86,
+   "sign_flip": false,
+   "values": {
+    "NTRT #25": 21.05,
+    "brief #26": 25.91,
+    "pre-open #92a": 25.91
+   }
+  },
+  {
+   "ticker": "TRUG",
+   "spread_pp": 4.72,
+   "sign_flip": false,
+   "values": {
+    "NTRT #25": -19.11,
+    "brief #26": -16.26,
+    "pre-open #92a": -14.39
+   }
+  },
+  {
+   "ticker": "APVO",
+   "spread_pp": 4.67,
+   "sign_flip": false,
+   "values": {
+    "NTRT #25": 4.68,
+    "brief #26": 9.35
+   }
+  },
+  {
+   "ticker": "ENR",
+   "spread_pp": 4.6,
+   "sign_flip": false,
+   "values": {
+    "NTRT #25": 8.87,
+    "brief #26": 4.27
+   }
+  },
+  {
+   "ticker": "RAIN",
+   "spread_pp": 4.6,
+   "sign_flip": false,
+   "values": {
+    "NTRT #25": -7.4,
+    "brief #26": -2.8,
+    "pre-open #92a": -2.8
+   }
+  },
+  {
+   "ticker": "HPAI",
+   "spread_pp": 4.31,
+   "sign_flip": false,
+   "values": {
+    "NTRT #25": -7.32,
+    "brief #26": -3.01
+   }
+  },
+  {
+   "ticker": "IMDX",
+   "spread_pp": 4.3,
+   "sign_flip": false,
+   "values": {
+    "NTRT #25": -6.99,
+    "brief #26": -11.29,
+    "pre-open #92a": -11.29
+   }
+  },
+  {
+   "ticker": "ACXP",
+   "spread_pp": 4.28,
+   "sign_flip": false,
+   "values": {
+    "NTRT #25": 6.95,
+    "brief #26": 11.23
+   }
+  },
+  {
+   "ticker": "XXII",
+   "spread_pp": 4.19,
+   "sign_flip": false,
+   "values": {
+    "NTRT #25": -12.1,
+    "brief #26": -7.91,
+    "pre-open #92a": -7.91
+   }
+  },
+  {
+   "ticker": "CHSN",
+   "spread_pp": 4.17,
+   "sign_flip": false,
+   "values": {
+    "NTRT #25": -5.84,
+    "brief #26": -1.67
+   }
+  },
+  {
+   "ticker": "COHR",
+   "spread_pp": 3.81,
+   "sign_flip": false,
+   "values": {
+    "NTRT #25": 5.69,
+    "brief #26": 9.16,
+    "earnings #15": 9.5,
+    "pre-open #92a": 9.16
+   }
+  },
+  {
+   "ticker": "USDE",
+   "spread_pp": 3.78,
+   "sign_flip": false,
+   "values": {
+    "NTRT #25": 13.9,
+    "brief #26": 10.42,
+    "pre-open #92a": 10.12
+   }
+  },
+  {
+   "ticker": "LICN",
+   "spread_pp": 3.7,
+   "sign_flip": false,
+   "values": {
+    "NTRT #25": -14.81,
+    "brief #26": -11.11,
+    "pre-open #92a": -11.11
+   }
+  },
+  {
+   "ticker": "RBNE",
+   "spread_pp": 3.7,
+   "sign_flip": false,
+   "values": {
+    "NTRT #25": -8.22,
+    "brief #26": -4.52,
+    "pre-open #92a": -4.52
+   }
+  },
+  {
+   "ticker": "CETX",
+   "spread_pp": 3.58,
+   "sign_flip": false,
+   "values": {
+    "NTRT #25": -6.98,
+    "brief #26": -3.4
+   }
+  },
+  {
+   "ticker": "FNGR",
+   "spread_pp": 3.5,
+   "sign_flip": false,
+   "values": {
+    "NTRT #25": -6.37,
+    "brief #26": -3.03,
+    "pre-open #92a": -2.87
+   }
+  },
+  {
+   "ticker": "VNRX",
+   "spread_pp": 3.5,
+   "sign_flip": false,
+   "values": {
+    "NTRT #25": -3.4,
+    "brief #26": 0.1
+   }
+  },
+  {
+   "ticker": "IPW",
+   "spread_pp": 3.36,
+   "sign_flip": false,
+   "values": {
+    "NTRT #25": 4.2,
+    "brief #26": 7.56,
+    "pre-open #92a": 7.56
+   }
+  },
+  {
+   "ticker": "OFAL",
+   "spread_pp": 3.26,
+   "sign_flip": false,
+   "values": {
+    "NTRT #25": -7.25,
+    "brief #26": -3.99
+   }
+  },
+  {
+   "ticker": "CODX",
+   "spread_pp": 3.2,
+   "sign_flip": false,
+   "values": {
+    "NTRT #25": -10.94,
+    "brief #26": -7.74,
+    "pre-open #92a": -7.74
+   }
+  },
+  {
+   "ticker": "MGRX",
+   "spread_pp": 3.18,
+   "sign_flip": false,
+   "values": {
+    "NTRT #25": 3.06,
+    "brief #26": -0.12
+   }
+  },
+  {
+   "ticker": "CSAI",
+   "spread_pp": 3.15,
+   "sign_flip": false,
+   "values": {
+    "NTRT #25": -15.38,
+    "brief #26": -12.23,
+    "pre-open #92a": -12.31
+   }
+  },
+  {
+   "ticker": "CRDF",
+   "spread_pp": 2.95,
+   "sign_flip": false,
+   "values": {
+    "NTRT #25": 4.99,
+    "brief #26": 2.04
+   }
+  },
+  {
+   "ticker": "UNFI",
+   "spread_pp": 2.73,
+   "sign_flip": false,
+   "values": {
+    "NTRT #25": 5.89,
+    "brief #26": 3.16
+   }
+  },
+  {
+   "ticker": "MRKR",
+   "spread_pp": 2.72,
+   "sign_flip": false,
+   "values": {
+    "NTRT #25": 12.23,
+    "brief #26": 9.51
+   }
+  },
+  {
+   "ticker": "CANG",
+   "spread_pp": 2.72,
+   "sign_flip": false,
+   "values": {
+    "NTRT #25": 6.12,
+    "brief #26": 3.4
+   }
+  },
+  {
+   "ticker": "HUBC",
+   "spread_pp": 2.68,
+   "sign_flip": false,
+   "values": {
+    "NTRT #25": -6.71,
+    "brief #26": -4.03,
+    "pre-open #92a": -4.03
+   }
+  },
+  {
+   "ticker": "EVGN",
+   "spread_pp": 2.68,
+   "sign_flip": false,
+   "values": {
+    "NTRT #25": -4.26,
+    "brief #26": -6.94
+   }
+  },
+  {
+   "ticker": "TPST",
+   "spread_pp": 2.64,
+   "sign_flip": false,
+   "values": {
+    "NTRT #25": 7.67,
+    "brief #26": 5.03
+   }
+  },
+  {
+   "ticker": "MBOT",
+   "spread_pp": 2.64,
+   "sign_flip": false,
+   "values": {
+    "NTRT #25": 5.06,
+    "brief #26": 2.42
+   }
+  },
+  {
+   "ticker": "CNSY",
+   "spread_pp": 2.56,
+   "sign_flip": false,
+   "values": {
+    "NTRT #25": -3.47,
+    "brief #26": -0.91
+   }
+  },
+  {
+   "ticker": "SOC",
+   "spread_pp": 2.52,
+   "sign_flip": false,
+   "values": {
+    "NTRT #25": 3.32,
+    "brief #26": 0.8
+   }
+  },
+  {
+   "ticker": "EZGO",
+   "spread_pp": 2.47,
+   "sign_flip": false,
+   "values": {
+    "NTRT #25": 6.17,
+    "brief #26": 3.7
+   }
+  },
+  {
+   "ticker": "AEON",
+   "spread_pp": 2.42,
+   "sign_flip": false,
+   "values": {
+    "NTRT #25": 8.1,
+    "brief #26": 10.52,
+    "pre-open #92a": 10.52
+   }
+  },
+  {
+   "ticker": "ELAB",
+   "spread_pp": 2.41,
+   "sign_flip": false,
+   "values": {
+    "NTRT #25": -6.02,
+    "brief #26": -3.61,
+    "pre-open #92a": -3.61
+   }
+  },
+  {
+   "ticker": "APMD",
+   "spread_pp": 2.27,
+   "sign_flip": false,
+   "values": {
+    "NTRT #25": 5.96,
+    "brief #26": 3.69
+   }
+  },
+  {
+   "ticker": "NUR",
+   "spread_pp": 2.23,
+   "sign_flip": false,
+   "values": {
+    "NTRT #25": -6.28,
+    "brief #26": -4.05
+   }
+  },
+  {
+   "ticker": "CNEY",
+   "spread_pp": 2.17,
+   "sign_flip": false,
+   "values": {
+    "NTRT #25": 6.19,
+    "brief #26": 8.36
+   }
+  },
+  {
+   "ticker": "XELB",
+   "spread_pp": 2.16,
+   "sign_flip": false,
+   "values": {
+    "NTRT #25": -6.44,
+    "brief #26": -4.28,
+    "pre-open #92a": -4.28
+   }
+  },
+  {
+   "ticker": "HD",
+   "spread_pp": 2.16,
+   "sign_flip": false,
+   "values": {
+    "NTRT #25": -4.03,
+    "brief #26": -1.87,
+    "pre-open #92a": -1.87
+   }
+  },
+  {
+   "ticker": "TOVX",
+   "spread_pp": 2.14,
+   "sign_flip": false,
+   "values": {
+    "NTRT #25": 3.5,
+    "brief #26": 5.64
+   }
+  },
+  {
+   "ticker": "LITE",
+   "spread_pp": 2.12,
+   "sign_flip": false,
+   "values": {
+    "NTRT #25": 3.54,
+    "brief #26": 5.13,
+    "earnings #15": 5.66,
+    "pre-open #92a": 5.13
+   }
+  },
+  {
+   "ticker": "EMAT",
+   "spread_pp": 2.11,
+   "sign_flip": false,
+   "values": {
+    "NTRT #25": 5.28,
+    "brief #26": 3.17
+   }
+  },
+  {
+   "ticker": "AAOI",
+   "spread_pp": 2.1,
+   "sign_flip": false,
+   "values": {
+    "NTRT #25": 6.31,
+    "brief #26": 7.67,
+    "earnings #15": 8.41,
+    "pre-open #92a": 7.88
+   }
+  },
+  {
+   "ticker": "ACM",
+   "spread_pp": 2.1,
+   "sign_flip": false,
+   "values": {
+    "NTRT #25": 8.46,
+    "brief #26": 6.36
+   }
+  },
+  {
+   "ticker": "IPWR",
+   "spread_pp": 2.1,
+   "sign_flip": false,
+   "values": {
+    "NTRT #25": 7.89,
+    "brief #26": 5.79
+   }
+  },
+  {
+   "ticker": "CLRO",
+   "spread_pp": 2.09,
+   "sign_flip": false,
+   "values": {
+    "NTRT #25": -5.86,
+    "brief #26": -3.77,
+    "pre-open #92a": -3.77
+   }
+  },
+  {
+   "ticker": "INVZ",
+   "spread_pp": 2.08,
+   "sign_flip": false,
+   "values": {
+    "NTRT #25": 7.25,
+    "brief #26": 5.17
+   }
+  },
+  {
+   "ticker": "FN",
+   "spread_pp": 2.06,
+   "sign_flip": false,
+   "values": {
+    "NTRT #25": 6.39,
+    "brief #26": 8.45
+   }
+  },
+  {
+   "ticker": "CIIT",
+   "spread_pp": 2.05,
+   "sign_flip": false,
+   "values": {
+    "NTRT #25": -5.52,
+    "brief #26": -7.57
+   }
+  },
+  {
+   "ticker": "OGEN",
+   "spread_pp": 2.02,
+   "sign_flip": false,
+   "values": {
+    "NTRT #25": -7.02,
+    "brief #26": -9.04,
+    "pre-open #92a": -9.04
+   }
+  },
+  {
+   "ticker": "GOW",
+   "spread_pp": 2.0,
+   "sign_flip": false,
+   "values": {
+    "NTRT #25": 4.8,
+    "brief #26": 6.8
+   }
+  },
+  {
+   "ticker": "WSHP",
+   "spread_pp": 1.98,
+   "sign_flip": false,
+   "values": {
+    "NTRT #25": -3.58,
+    "brief #26": -5.56
+   }
+  },
+  {
+   "ticker": "AEI",
+   "spread_pp": 1.97,
+   "sign_flip": false,
+   "values": {
+    "NTRT #25": -9.45,
+    "brief #26": -7.48
+   }
+  },
+  {
+   "ticker": "SCKT",
+   "spread_pp": 1.97,
+   "sign_flip": false,
+   "values": {
+    "NTRT #25": -8.93,
+    "brief #26": -10.9,
+    "pre-open #92a": -10.9
+   }
+  },
+  {
+   "ticker": "TEM",
+   "spread_pp": 1.96,
+   "sign_flip": false,
+   "values": {
+    "NTRT #25": 3.13,
+    "brief #26": 5.0,
+    "earnings #15": 5.09,
+    "pre-open #92a": 5.0
+   }
+  },
+  {
+   "ticker": "CAST",
+   "spread_pp": 1.92,
+   "sign_flip": false,
+   "values": {
+    "NTRT #25": 4.81,
+    "brief #26": 6.73,
+    "pre-open #92a": 6.73
+   }
+  },
+  {
+   "ticker": "MRVL",
+   "spread_pp": 1.91,
+   "sign_flip": false,
+   "values": {
+    "NTRT #25": 3.29,
+    "brief #26": 4.07,
+    "earnings #15": 5.2,
+    "pre-open #92a": 4.4
+   }
+  },
+  {
+   "ticker": "DWTX",
+   "spread_pp": 1.89,
+   "sign_flip": false,
+   "values": {
+    "NTRT #25": 3.77,
+    "brief #26": 5.66
+   }
+  },
+  {
+   "ticker": "WFF",
+   "spread_pp": 1.87,
+   "sign_flip": false,
+   "values": {
+    "NTRT #25": -4.67,
+    "brief #26": -2.8,
+    "pre-open #92a": -2.8
+   }
+  },
+  {
+   "ticker": "RWAY",
+   "spread_pp": 1.8,
+   "sign_flip": false,
+   "values": {
+    "NTRT #25": -6.91,
+    "brief #26": -5.11
+   }
+  },
+  {
+   "ticker": "JDZG",
+   "spread_pp": 1.8,
+   "sign_flip": false,
+   "values": {
+    "NTRT #25": -4.18,
+    "brief #26": -2.38
+   }
+  },
+  {
+   "ticker": "APRE",
+   "spread_pp": 1.75,
+   "sign_flip": false,
+   "values": {
+    "NTRT #25": -6.13,
+    "brief #26": -4.38,
+    "pre-open #92a": -4.38
+   }
+  },
+  {
+   "ticker": "CYPH",
+   "spread_pp": 1.71,
+   "sign_flip": false,
+   "values": {
+    "NTRT #25": 7.0,
+    "brief #26": 5.29,
+    "pre-open #92a": 5.29
+   }
+  },
+  {
+   "ticker": "XRTX",
+   "spread_pp": 1.68,
+   "sign_flip": false,
+   "values": {
+    "NTRT #25": -9.24,
+    "brief #26": -10.92
+   }
+  },
+  {
+   "ticker": "KURA",
+   "spread_pp": 1.67,
+   "sign_flip": false,
+   "values": {
+    "NTRT #25": 8.6,
+    "brief #26": 7.05,
+    "earnings #15": 6.93,
+    "pre-open #92a": 7.05
+   }
+  },
+  {
+   "ticker": "TELO",
+   "spread_pp": 1.67,
+   "sign_flip": false,
+   "values": {
+    "NTRT #25": -4.57,
+    "brief #26": -6.24
+   }
+  },
+  {
+   "ticker": "IBRX",
+   "spread_pp": 1.67,
+   "sign_flip": false,
+   "values": {
+    "NTRT #25": 3.01,
+    "brief #26": 1.34
+   }
+  },
+  {
+   "ticker": "SQFT",
+   "spread_pp": 1.6,
+   "sign_flip": false,
+   "values": {
+    "NTRT #25": -6.03,
+    "brief #26": -7.63
+   }
+  },
+  {
+   "ticker": "RMSG",
+   "spread_pp": 1.6,
+   "sign_flip": false,
+   "values": {
+    "NTRT #25": 4.29,
+    "brief #26": 5.89
+   }
+  },
+  {
+   "ticker": "ISPC",
+   "spread_pp": 1.6,
+   "sign_flip": false,
+   "values": {
+    "NTRT #25": -4.12,
+    "brief #26": -5.72
+   }
+  },
+  {
+   "ticker": "VWAV",
+   "spread_pp": 1.59,
+   "sign_flip": false,
+   "values": {
+    "NTRT #25": -4.16,
+    "brief #26": -5.75,
+    "pre-open #92a": -5.75
+   }
+  },
+  {
+   "ticker": "ADIG",
+   "spread_pp": 1.51,
+   "sign_flip": false,
+   "values": {
+    "NTRT #25": 5.81,
+    "brief #26": 4.3
+   }
+  },
+  {
+   "ticker": "ANVS",
+   "spread_pp": 1.5,
+   "sign_flip": false,
+   "values": {
+    "NTRT #25": 4.83,
+    "brief #26": 3.33
+   }
+  }
+ ],
+ "catalyst_conflicts": [
+  {
+   "ticker": "PAVS",
+   "move": 67.26,
+   "explained_by": {
+    "NTRT #25": "watchlist (not checked)"
+   },
+   "unexplained_in": [
+    "pre-open #92a"
+   ]
+  },
+  {
+   "ticker": "GDHG",
+   "move": 48.3,
+   "explained_by": {
+    "NTRT #25": "watchlist (not checked)"
+   },
+   "unexplained_in": [
+    "pre-open #92a"
+   ]
+  },
+  {
+   "ticker": "YFOR",
+   "move": 35.97,
+   "explained_by": {
+    "NTRT #25": "PR 17 Nov: 1-for-50 reverse split, split-adjusted trading from 19 Nov"
+   },
+   "unexplained_in": [
+    "pre-open #92a"
+   ]
+  },
+  {
+   "ticker": "GMM",
+   "move": 30.85,
+   "explained_by": {
+    "NTRT #25": "PR 16 Nov: its indirect Anthropic investment drove Monday's +124.8%; today is the give-back"
+   },
+   "unexplained_in": [
+    "pre-open #92a"
+   ]
+  },
+  {
+   "ticker": "VIVK",
+   "move": 27.33,
+   "explained_by": {
+    "NTRT #25": "watchlist (not checked)"
+   },
+   "unexplained_in": [
+    "pre-open #92a"
+   ]
+  },
+  {
+   "ticker": "POLA",
+   "move": 23.65,
+   "explained_by": {
+    "NTRT #25": "watchlist (not checked)"
+   },
+   "unexplained_in": [
+    "pre-open #92a"
+   ]
+  },
+  {
+   "ticker": "BMGL",
+   "move": 22.53,
+   "explained_by": {
+    "NTRT #25": "watchlist (not checked)"
+   },
+   "unexplained_in": [
+    "pre-open #92a"
+   ]
+  },
+  {
+   "ticker": "LUCK",
+   "move": 20.58,
+   "explained_by": {
+    "NTRT #25": "CEO/founder Thomas Shannon's non-binding going-private proposal at $4.35/sh, ~30% above Monday's close; special committee to review"
+   },
+   "unexplained_in": [
+    "earnings #15",
+    "pre-open #92a"
+   ]
+  },
+  {
+   "ticker": "PARA",
+   "move": 19.44,
+   "explained_by": {
+    "NTRT #25": "watchlist (not checked)"
+   },
+   "unexplained_in": [
+    "pre-open #92a"
+   ]
+  },
+  {
+   "ticker": "TRUG",
+   "move": 19.11,
+   "explained_by": {
+    "NTRT #25": "watchlist (not checked)"
+   },
+   "unexplained_in": [
+    "pre-open #92a"
+   ]
+  },
+  {
+   "ticker": "BURU",
+   "move": 19.05,
+   "explained_by": {
+    "NTRT #25": "watchlist (not checked)"
+   },
+   "unexplained_in": [
+    "pre-open #92a"
+   ]
+  },
+  {
+   "ticker": "SNTI",
+   "move": 19.04,
+   "explained_by": {
+    "NTRT #25": "watchlist (not checked)"
+   },
+   "unexplained_in": [
+    "pre-open #92a"
+   ]
+  },
+  {
+   "ticker": "ONFO",
+   "move": 16.43,
+   "explained_by": {
+    "NTRT #25": "watchlist (not checked)"
+   },
+   "unexplained_in": [
+    "pre-open #92a"
+   ]
+  },
+  {
+   "ticker": "OMH",
+   "move": 16.33,
+   "explained_by": {
+    "NTRT #25": "watchlist (not checked)"
+   },
+   "unexplained_in": [
+    "pre-open #92a"
+   ]
+  },
+  {
+   "ticker": "CSAI",
+   "move": 15.38,
+   "explained_by": {
+    "NTRT #25": "watchlist (not checked)"
+   },
+   "unexplained_in": [
+    "pre-open #92a"
+   ]
+  },
+  {
+   "ticker": "VAI",
+   "move": 15.0,
+   "explained_by": {
+    "NTRT #25": "watchlist (not checked)"
+   },
+   "unexplained_in": [
+    "pre-open #92a"
+   ]
+  },
+  {
+   "ticker": "PCT",
+   "move": 14.88,
+   "explained_by": {
+    "NTRT #25": "PepsiCo Sustainability Innovation Hub PR; no earnings news - a bounce off the 5 Nov Q3 collapse (revenue -48% q/q, exit-rate target deferred)"
+   },
+   "unexplained_in": [
+    "pre-open #92a"
+   ]
+  },
+  {
+   "ticker": "LICN",
+   "move": 14.81,
+   "explained_by": {
+    "NTRT #25": "watchlist (not checked)"
+   },
+   "unexplained_in": [
+    "pre-open #92a"
+   ]
+  },
+  {
+   "ticker": "BDMD",
+   "move": 14.08,
+   "explained_by": {
+    "NTRT #25": "watchlist (not checked)"
+   },
+   "unexplained_in": [
+    "pre-open #92a"
+   ]
+  },
+  {
+   "ticker": "AKAN",
+   "move": 14.03,
+   "explained_by": {
+    "NTRT #25": "watchlist (not checked)"
+   },
+   "unexplained_in": [
+    "pre-open #92a"
+   ]
+  },
+  {
+   "ticker": "USDE",
+   "move": 13.9,
+   "explained_by": {
+    "NTRT #25": "watchlist (not checked)"
+   },
+   "unexplained_in": [
+    "pre-open #92a"
+   ]
+  },
+  {
+   "ticker": "INLF",
+   "move": 13.1,
+   "explained_by": {
+    "NTRT #25": "watchlist (not checked)"
+   },
+   "unexplained_in": [
+    "pre-open #92a"
+   ]
+  },
+  {
+   "ticker": "CVM",
+   "move": 12.55,
+   "explained_by": {
+    "NTRT #25": "watchlist (not checked)"
+   },
+   "unexplained_in": [
+    "pre-open #92a"
+   ]
+  },
+  {
+   "ticker": "SAFX",
+   "move": 12.36,
+   "explained_by": {
+    "NTRT #25": "watchlist (not checked)"
+   },
+   "unexplained_in": [
+    "pre-open #92a"
+   ]
+  },
+  {
+   "ticker": "XXII",
+   "move": 12.1,
+   "explained_by": {
+    "NTRT #25": "watchlist (not checked)"
+   },
+   "unexplained_in": [
+    "pre-open #92a"
+   ]
+  },
+  {
+   "ticker": "NOMA",
+   "move": 11.52,
+   "explained_by": {
+    "NTRT #25": "watchlist (not checked)"
+   },
+   "unexplained_in": [
+    "pre-open #92a"
+   ]
+  },
+  {
+   "ticker": "CNTB",
+   "move": 11.35,
+   "explained_by": {
+    "NTRT #25": "watchlist (not checked)"
+   },
+   "unexplained_in": [
+    "pre-open #92a"
+   ]
+  },
+  {
+   "ticker": "IMDX",
+   "move": 11.29,
+   "explained_by": {
+    "NTRT #25": "watchlist (not checked)"
+   },
+   "unexplained_in": [
+    "pre-open #92a"
+   ]
+  },
+  {
+   "ticker": "GFAI",
+   "move": 11.02,
+   "explained_by": {
+    "NTRT #25": "watchlist (not checked)"
+   },
+   "unexplained_in": [
+    "pre-open #92a"
+   ]
+  },
+  {
+   "ticker": "CODX",
+   "move": 10.94,
+   "explained_by": {
+    "NTRT #25": "watchlist (not checked)"
+   },
+   "unexplained_in": [
+    "pre-open #92a"
+   ]
+  },
+  {
+   "ticker": "SCKT",
+   "move": 10.9,
+   "explained_by": {
+    "NTRT #25": "watchlist (not checked)"
+   },
+   "unexplained_in": [
+    "pre-open #92a"
+   ]
+  },
+  {
+   "ticker": "AEON",
+   "move": 10.52,
+   "explained_by": {
+    "NTRT #25": "watchlist (not checked)"
+   },
+   "unexplained_in": [
+    "pre-open #92a"
+   ]
+  },
+  {
+   "ticker": "HXHX",
+   "move": 10.47,
+   "explained_by": {
+    "NTRT #25": "watchlist (not checked)"
+   },
+   "unexplained_in": [
+    "pre-open #92a"
+   ]
+  },
+  {
+   "ticker": "GIPR",
+   "move": 9.74,
+   "explained_by": {
+    "NTRT #25": "watchlist (not checked)"
+   },
+   "unexplained_in": [
+    "pre-open #92a"
+   ]
+  },
+  {
+   "ticker": "MIST",
+   "move": 9.59,
+   "explained_by": {
+    "NTRT #25": "watchlist (not checked)"
+   },
+   "unexplained_in": [
+    "pre-open #92a"
+   ]
+  },
+  {
+   "ticker": "COHR",
+   "move": 9.5,
+   "explained_by": {
+    "NTRT #25": "The same China data-centre import plan lifted photonics; the CEO bought $1.0M and the chairman $223K of stock on 9-10 Nov"
+   },
+   "unexplained_in": [
+    "earnings #15",
+    "pre-open #92a"
+   ]
+  },
+  {
+   "ticker": "BYAH",
+   "move": 9.46,
+   "explained_by": {
+    "NTRT #25": "watchlist (not checked)"
+   },
+   "unexplained_in": [
+    "pre-open #92a"
+   ]
+  },
+  {
+   "ticker": "OGEN",
+   "move": 9.04,
+   "explained_by": {
+    "NTRT #25": "watchlist (not checked)"
+   },
+   "unexplained_in": [
+    "pre-open #92a"
+   ]
+  },
+  {
+   "ticker": "CRMN",
+   "move": 8.86,
+   "explained_by": {
+    "NTRT #25": "watchlist (not checked)"
+   },
+   "unexplained_in": [
+    "pre-open #92a"
+   ]
+  },
+  {
+   "ticker": "KURA",
+   "move": 8.6,
+   "explained_by": {
+    "earnings #15": "Q3 2026 results, report date 2026-11-10 (Nasdaq earnings calendar; no headline lookup), consensus EPS ($0.83)",
+    "NTRT #25": "UBS Global Biopharma: KOMZIFTI Q3 net revenue $13.9M (+53% q/q), 150 new patient starts; FDA alignment on a 40-patient darlifarnib trial"
+   },
+   "unexplained_in": [
+    "pre-open #92a"
+   ]
+  },
+  {
+   "ticker": "AAOI",
+   "move": 8.41,
+   "explained_by": {
+    "NTRT #25": "Reuters report that the administration will restrict Chinese data-centre equipment lifted optical names; record Q3 revenue $269.9M (+128%)"
+   },
+   "unexplained_in": [
+    "earnings #15",
+    "pre-open #92a"
+   ]
+  },
+  {
+   "ticker": "RBNE",
+   "move": 8.22,
+   "explained_by": {
+    "NTRT #25": "watchlist (not checked)"
+   },
+   "unexplained_in": [
+    "pre-open #92a"
+   ]
+  },
+  {
+   "ticker": "ZBAO",
+   "move": 8.2,
+   "explained_by": {
+    "NTRT #25": "watchlist (not checked)"
+   },
+   "unexplained_in": [
+    "pre-open #92a"
+   ]
+  },
+  {
+   "ticker": "MRNO",
+   "move": 7.67,
+   "explained_by": {
+    "NTRT #25": "watchlist (not checked)"
+   },
+   "unexplained_in": [
+    "pre-open #92a"
+   ]
+  },
+  {
+   "ticker": "REED",
+   "move": 7.6,
+   "explained_by": {
+    "NTRT #25": "watchlist (not checked)"
+   },
+   "unexplained_in": [
+    "pre-open #92a"
+   ]
+  },
+  {
+   "ticker": "IPW",
+   "move": 7.56,
+   "explained_by": {
+    "NTRT #25": "watchlist (not checked)"
+   },
+   "unexplained_in": [
+    "pre-open #92a"
+   ]
+  },
+  {
+   "ticker": "RAIN",
+   "move": 7.4,
+   "explained_by": {
+    "NTRT #25": "watchlist (not checked)"
+   },
+   "unexplained_in": [
+    "pre-open #92a"
+   ]
+  },
+  {
+   "ticker": "REKR",
+   "move": 7.33,
+   "explained_by": {
+    "NTRT #25": "watchlist (not checked)"
+   },
+   "unexplained_in": [
+    "pre-open #92a"
+   ]
+  },
+  {
+   "ticker": "CIGL",
+   "move": 7.09,
+   "explained_by": {
+    "NTRT #25": "watchlist (not checked)"
+   },
+   "unexplained_in": [
+    "pre-open #92a"
+   ]
+  },
+  {
+   "ticker": "CYPH",
+   "move": 7.0,
+   "explained_by": {
+    "NTRT #25": "Cantor Fitzgerald raised its target to $5.00 on fleet expansion; Q3 delivered its first operating profit as Zcash mining ramped"
+   },
+   "unexplained_in": [
+    "pre-open #92a"
+   ]
+  },
+  {
+   "ticker": "CAST",
+   "move": 6.73,
+   "explained_by": {
+    "NTRT #25": "watchlist (not checked)"
+   },
+   "unexplained_in": [
+    "pre-open #92a"
+   ]
+  },
+  {
+   "ticker": "HUBC",
+   "move": 6.71,
+   "explained_by": {
+    "NTRT #25": "watchlist (not checked)"
+   },
+   "unexplained_in": [
+    "pre-open #92a"
+   ]
+  },
+  {
+   "ticker": "XELB",
+   "move": 6.44,
+   "explained_by": {
+    "NTRT #25": "watchlist (not checked)"
+   },
+   "unexplained_in": [
+    "pre-open #92a"
+   ]
+  },
+  {
+   "ticker": "FNGR",
+   "move": 6.37,
+   "explained_by": {
+    "NTRT #25": "watchlist (not checked)"
+   },
+   "unexplained_in": [
+    "pre-open #92a"
+   ]
+  },
+  {
+   "ticker": "FFAI",
+   "move": 6.26,
+   "explained_by": {
+    "NTRT #25": "watchlist (not checked)"
+   },
+   "unexplained_in": [
+    "pre-open #92a"
+   ]
+  },
+  {
+   "ticker": "APRE",
+   "move": 6.13,
+   "explained_by": {
+    "NTRT #25": "watchlist (not checked)"
+   },
+   "unexplained_in": [
+    "pre-open #92a"
+   ]
+  },
+  {
+   "ticker": "ELAB",
+   "move": 6.02,
+   "explained_by": {
+    "NTRT #25": "watchlist (not checked)"
+   },
+   "unexplained_in": [
+    "pre-open #92a"
+   ]
+  },
+  {
+   "ticker": "LABT",
+   "move": 5.88,
+   "explained_by": {
+    "NTRT #25": "watchlist (not checked)"
+   },
+   "unexplained_in": [
+    "pre-open #92a"
+   ]
+  },
+  {
+   "ticker": "CLRO",
+   "move": 5.86,
+   "explained_by": {
+    "NTRT #25": "watchlist (not checked)"
+   },
+   "unexplained_in": [
+    "pre-open #92a"
+   ]
+  },
+  {
+   "ticker": "MEDS",
+   "move": 5.78,
+   "explained_by": {
+    "NTRT #25": "watchlist (not checked)"
+   },
+   "unexplained_in": [
+    "pre-open #92a"
+   ]
+  },
+  {
+   "ticker": "VWAV",
+   "move": 5.75,
+   "explained_by": {
+    "NTRT #25": "watchlist (not checked)"
+   },
+   "unexplained_in": [
+    "pre-open #92a"
+   ]
+  },
+  {
+   "ticker": "AREC",
+   "move": 5.56,
+   "explained_by": {
+    "NTRT #25": "watchlist (not checked)"
+   },
+   "unexplained_in": [
+    "pre-open #92a"
+   ]
+  },
+  {
+   "ticker": "STAK",
+   "move": 5.29,
+   "explained_by": {
+    "NTRT #25": "watchlist (not checked)"
+   },
+   "unexplained_in": [
+    "pre-open #92a"
+   ]
+  }
+ ],
+ "families_read": [
+  "NTRT #25",
+  "brief #26",
+  "earnings #15",
+  "gapper #08",
+  "pre-open #92a"
+ ],
+ "count": 0,
+ "conflicts": 201
+}

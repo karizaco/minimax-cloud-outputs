@@ -1,0 +1,177 @@
+{
+ "date": "2026-10-30",
+ "trading_day": true,
+ "fleet": {
+  "missing": [
+   {
+    "routine": "15-earnings-reaction-scanner",
+    "label": "Earnings reactions",
+    "nn": "15",
+    "slot": "08:00",
+    "days": "Mon-Fri",
+    "artifact": null,
+    "state": "missing",
+    "scan": null,
+    "scan_n": null,
+    "caveat": null,
+    "consistent": null,
+    "run_status": null,
+    "lag_min": null,
+    "reason": null
+   },
+   {
+    "routine": "26-agentic-pre-market-brief",
+    "label": "Pre-market brief",
+    "nn": "26",
+    "slot": "08:30",
+    "days": "Mon-Fri",
+    "artifact": null,
+    "state": "missing",
+    "scan": null,
+    "scan_n": null,
+    "caveat": null,
+    "consistent": null,
+    "run_status": null,
+    "lag_min": null,
+    "reason": null
+   },
+   {
+    "routine": "08-stock-screener-pre-market-gapper",
+    "label": "Pre-market gapper",
+    "nn": "08",
+    "slot": "08:34",
+    "days": "Mon-Fri",
+    "artifact": null,
+    "state": "missing",
+    "scan": null,
+    "scan_n": null,
+    "caveat": null,
+    "consistent": null,
+    "run_status": null,
+    "lag_min": null,
+    "reason": null
+   },
+   {
+    "routine": "07-stock-screener-focus-rvol-09:45",
+    "label": "Focus RVOL",
+    "nn": "07",
+    "slot": "09:45",
+    "days": "Mon-Fri",
+    "artifact": null,
+    "state": "missing",
+    "scan": null,
+    "scan_n": null,
+    "caveat": null,
+    "consistent": null,
+    "run_status": null,
+    "lag_min": null,
+    "reason": null
+   },
+   {
+    "routine": "17-us-stocks-in-play-open",
+    "label": "Stocks in play (open)",
+    "nn": "17",
+    "slot": "09:50",
+    "days": "Mon-Fri",
+    "artifact": null,
+    "state": "missing",
+    "scan": null,
+    "scan_n": null,
+    "caveat": null,
+    "consistent": null,
+    "run_status": null,
+    "lag_min": null,
+    "reason": null
+   },
+   {
+    "routine": "12-cross-asset-correlation-snapshot",
+    "label": "Cross-asset",
+    "nn": "12",
+    "slot": "10:00",
+    "days": "Mon-Fri",
+    "artifact": null,
+    "state": "missing",
+    "scan": null,
+    "scan_n": null,
+    "caveat": null,
+    "consistent": null,
+    "run_status": null,
+    "lag_min": null,
+    "reason": null
+   }
+  ],
+  "disagrees": [],
+  "late": [],
+  "skip_contradicts_calendar": [],
+  "degraded": []
+ },
+ "confirmed": [],
+ "unexplained_movers": [
+  {
+   "ticker": "GDYN",
+   "change_pct": 40.78,
+   "market_cap_usd": 1084000000.0,
+   "name": "Grid Dynamics Holdings Inc - Class A"
+  },
+  {
+   "ticker": "ATEC",
+   "change_pct": -38.08,
+   "market_cap_usd": 1087000000.0,
+   "name": "Alphatec Holdings Inc"
+  },
+  {
+   "ticker": "ZONE",
+   "change_pct": -32.28,
+   "market_cap_usd": 1964000000.0,
+   "name": "Zone Frontier Inc - Class B"
+  },
+  {
+   "ticker": "FMC",
+   "change_pct": 30.42,
+   "market_cap_usd": 963600000.0,
+   "name": "FMC Corp"
+  },
+  {
+   "ticker": "ULH",
+   "change_pct": 29.68,
+   "market_cap_usd": 595600000.0,
+   "name": "Universal Logistics Holdings Inc"
+  },
+  {
+   "ticker": "RDDT",
+   "change_pct": -29.27,
+   "market_cap_usd": 17640000000.0,
+   "name": "Reddit Inc - Class A"
+  },
+  {
+   "ticker": "GYRE",
+   "change_pct": -28.94,
+   "market_cap_usd": 507900000.0,
+   "name": "Gyre Therapeutics Inc"
+  },
+  {
+   "ticker": "INTC",
+   "change_pct": -28.58,
+   "market_cap_usd": 347500000000.0,
+   "name": "Intel Corp"
+  },
+  {
+   "ticker": "OSPN",
+   "change_pct": 27.34,
+   "market_cap_usd": 945600000.0,
+   "name": "OneSpan Inc"
+  },
+  {
+   "ticker": "ABR",
+   "change_pct": -27.32,
+   "market_cap_usd": 409500000.0,
+   "name": "Arbor Realty Trust Inc"
+  }
+ ],
+ "not_looked_up": [],
+ "gap_conflicts": [],
+ "catalyst_conflicts": [],
+ "families_read": [],
+ "count": 16,
+ "conflicts": 0
+}

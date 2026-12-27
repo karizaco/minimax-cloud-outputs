@@ -1,0 +1,67 @@
+{
+ "date": "2026-10-23",
+ "trading_day": true,
+ "fleet": {
+  "missing": [
+   {
+    "routine": "17-us-stocks-in-play-open",
+    "label": "Stocks in play (open)",
+    "nn": "17",
+    "slot": "09:50",
+    "days": "Mon-Fri",
+    "artifact": null,
+    "state": "missing",
+    "scan": null,
+    "scan_n": null,
+    "caveat": null,
+    "consistent": null,
+    "run_status": null,
+    "lag_min": null,
+    "reason": null
+   }
+  ],
+  "disagrees": [],
+  "late": [],
+  "skip_contradicts_calendar": [],
+  "degraded": []
+ },
+ "confirmed": [],
+ "unexplained_movers": [
+  {
+   "ticker": "NASDAQ:DAVI",
+   "change_pct": -37.68,
+   "market_cap_usd": 326692212.5,
+   "name": "Davion Healthcare Plc"
+  },
+  {
+   "ticker": "NASDAQ:LKQ",
+   "change_pct": -21.52,
+   "market_cap_usd": 4461691728.9882,
+   "name": "LKQ Corporation"
+  },
+  {
+   "ticker": "NASDAQ:PHAT",
+   "change_pct": -18.54,
+   "market_cap_usd": 461944382.5506,
+   "name": "Phathom Pharmaceuticals, Inc."
+  },
+  {
+   "ticker": "NASDAQ:TNGX",
+   "change_pct": -16.1,
+   "market_cap_usd": 3951316545.6733,
+   "name": "Tango Therapeutics, Inc."
+  },
+  {
+   "ticker": "NASDAQ:KELYB",
+   "change_pct": 16.07,
+   "market_cap_usd": 609055162.9144,
+   "name": "Kelly Services, Inc."
+  }
+ ],
+ "not_looked_up": [],
+ "gap_conflicts": [],
+ "catalyst_conflicts": [],
+ "families_read": [],
+ "count": 6,
+ "conflicts": 0
+}

@@ -1,0 +1,107 @@
+{
+ "date": "2026-11-02",
+ "trading_day": true,
+ "fleet": {
+  "missing": [
+   {
+    "routine": "17-us-stocks-in-play-open",
+    "label": "Stocks in play (open)",
+    "nn": "17",
+    "slot": "09:50",
+    "days": "Mon-Fri",
+    "artifact": null,
+    "state": "missing",
+    "scan": null,
+    "scan_n": null,
+    "caveat": null,
+    "consistent": null,
+    "run_status": null,
+    "lag_min": null,
+    "reason": null
+   }
+  ],
+  "disagrees": [],
+  "late": [],
+  "skip_contradicts_calendar": [],
+  "degraded": []
+ },
+ "confirmed": [
+  {
+   "ticker": "MAR",
+   "n": 3,
+   "families": "gap_brief|reminders|reactions"
+  }
+ ],
+ "unexplained_movers": [
+  {
+   "ticker": "EVGO",
+   "change_pct": 46.83,
+   "market_cap_usd": 580639825.0,
+   "name": "EVgo Inc - Class A"
+  },
+  {
+   "ticker": "OFRM",
+   "change_pct": -37.15,
+   "market_cap_usd": 395555173.0,
+   "name": "Once Upon a Farm"
+  },
+  {
+   "ticker": "ULH",
+   "change_pct": 26.34,
+   "market_cap_usd": 752590981.0,
+   "name": "Universal Logistics Holdings Inc"
+  },
+  {
+   "ticker": "PGEN",
+   "change_pct": -25.94,
+   "market_cap_usd": 1832466437.0,
+   "name": "Precigen Inc"
+  },
+  {
+   "ticker": "IDXX",
+   "change_pct": 21.85,
+   "market_cap_usd": 52980976105.0,
+   "name": "Idexx Laboratories Inc"
+  },
+  {
+   "ticker": "LITE",
+   "change_pct": -18.59,
+   "market_cap_usd": 53246320000.0,
+   "name": "Lumentum Holdings Inc"
+  },
+  {
+   "ticker": "NSSC",
+   "change_pct": -18.41,
+   "market_cap_usd": 1147026154.0,
+   "name": "NAPCO Security Technologies Inc"
+  },
+  {
+   "ticker": "XRPN",
+   "change_pct": -17.61,
+   "market_cap_usd": 369603000.0,
+   "name": "Evernorth Holdings Inc - Class A"
+  },
+  {
+   "ticker": "NN",
+   "change_pct": -16.49,
+   "market_cap_usd": 1312523353.0,
+   "name": "NextNav Inc"
+  },
+  {
+   "ticker": "TWST",
+   "change_pct": -15.54,
+   "market_cap_usd": 8035490359.0,
+   "name": "Twist Bioscience Corp"
+  }
+ ],
+ "not_looked_up": [],
+ "gap_conflicts": [],
+ "catalyst_conflicts": [],
+ "families_read": [
+  "brief #26",
+  "earnings #15",
+  "gapper #08"
+ ],
+ "count": 11,
+ "conflicts": 0
+}

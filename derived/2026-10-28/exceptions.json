@@ -1,0 +1,115 @@
+{
+ "date": "2026-10-28",
+ "trading_day": true,
+ "fleet": {
+  "missing": [
+   {
+    "routine": "15-earnings-reaction-scanner",
+    "label": "Earnings reactions",
+    "nn": "15",
+    "slot": "08:00",
+    "days": "Mon-Fri",
+    "artifact": null,
+    "state": "missing",
+    "scan": null,
+    "scan_n": null,
+    "caveat": null,
+    "consistent": null,
+    "run_status": null,
+    "lag_min": null,
+    "reason": null
+   },
+   {
+    "routine": "17-us-stocks-in-play-open",
+    "label": "Stocks in play (open)",
+    "nn": "17",
+    "slot": "09:50",
+    "days": "Mon-Fri",
+    "artifact": null,
+    "state": "missing",
+    "scan": null,
+    "scan_n": null,
+    "caveat": null,
+    "consistent": null,
+    "run_status": null,
+    "lag_min": null,
+    "reason": null
+   }
+  ],
+  "disagrees": [],
+  "late": [],
+  "skip_contradicts_calendar": [],
+  "degraded": []
+ },
+ "confirmed": [],
+ "unexplained_movers": [
+  {
+   "ticker": "BCAX",
+   "change_pct": -44.16,
+   "market_cap_usd": 641300000.0,
+   "name": "Bicara Therapeutics Inc"
+  },
+  {
+   "ticker": "AXGN",
+   "change_pct": 31.47,
+   "market_cap_usd": 2619000000.0,
+   "name": "Axogen Inc"
+  },
+  {
+   "ticker": "KIDS",
+   "change_pct": 29.3,
+   "market_cap_usd": 791100000.0,
+   "name": "OrthoPediatrics Corp"
+  },
+  {
+   "ticker": "INBX",
+   "change_pct": -23.38,
+   "market_cap_usd": 1075000000.0,
+   "name": "Inhibrx Biosciences Inc"
+  },
+  {
+   "ticker": "PRME",
+   "change_pct": 23.22,
+   "market_cap_usd": 968100000.0,
+   "name": "Prime Medicine Inc"
+  },
+  {
+   "ticker": "REPL",
+   "change_pct": 23.07,
+   "market_cap_usd": 1348000000.0,
+   "name": "Replimune Group Inc"
+  },
+  {
+   "ticker": "FFIV",
+   "change_pct": -20.43,
+   "market_cap_usd": 20620000000.0,
+   "name": "F5 Inc"
+  },
+  {
+   "ticker": "DNA",
+   "change_pct": 18.37,
+   "market_cap_usd": 871400000.0,
+   "name": "Ginkgo Bioworks Holdings Inc - Class A"
+  },
+  {
+   "ticker": "RAPP",
+   "change_pct": -18.3,
+   "market_cap_usd": 1076000000.0,
+   "name": "Rapport Therapeutics Inc"
+  },
+  {
+   "ticker": "LSTR",
+   "change_pct": -17.76,
+   "market_cap_usd": 4709000000.0,
+   "name": "Landstar System Inc"
+  }
+ ],
+ "not_looked_up": [],
+ "gap_conflicts": [],
+ "catalyst_conflicts": [],
+ "families_read": [
+  "gapper #08"
+ ],
+ "count": 12,
+ "conflicts": 0
+}

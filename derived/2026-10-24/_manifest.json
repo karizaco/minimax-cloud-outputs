@@ -3,6 +3,23 @@
  "date": "2026-10-24",
  "generated_by": "scripts/build_derived.py",
  "views": {
+  "exceptions": {
+   "files": [
+    "exceptions.json",
+    "exceptions.md"
+   ],
+   "joined_from": [
+    "derived/<date>/{confirmation.csv,ledger.jsonl}",
+    "earnings/<date>-reactions.md",
+    "ntrt/<date>.csv",
+    "daily-briefs/<date>-pre-market.csv",
+    "daily-screens/<date>/pre-market-gapper.csv",
+    "preopen-feed/<date>-0830.jsonl",
+    "us-eod/<date>.csv",
+    "refs/skipped-markers/",
+    "runs/"
+   ]
+  },
   "gap-reconciliation": {
    "files": [
     "gap-reconciliation.csv",
@@ -25,9 +42,31 @@
     "us-stocks-in-play/<date>-candidates.csv",
     "options-flow/<date>.md"
    ]
+  },
+  "today": {
+   "files": [
+    "today.md"
+   ],
+   "joined_from": [
+    "derived/<date>/{confirmation.csv,ledger.jsonl,exceptions.json}",
+    "daily-screens/<date>/{tier-a,focus}.csv",
+    "every scheduled artifact's scan line",
+    "refs/skipped-markers/",
+    "runs/"
+   ]
   }
  },
  "files": [
+  {
+   "name": "exceptions.json",
+   "bytes": 354,
+   "role": "machine - the same lists"
+  },
+  {
+   "name": "exceptions.md",
+   "bytes": 2307,
+   "role": "brief - what is not routine today: misses, contradictions, unexplained moves, routine conflicts"
+  },
   {
    "name": "gap-reconciliation.csv",
    "bytes": 3241,
@@ -47,6 +86,11 @@
    "name": "ledger.md",
    "bytes": 3595,
    "role": "brief - coverage, and the names several routines saw"
+  },
+  {
+   "name": "today.md",
+   "bytes": 1552,
+   "role": "brief - the one page to open first: fleet strip, names, board diff, exceptions, reading order"
   }
  ],
  "notes": [
