@@ -224,7 +224,7 @@
   },
   {
    "name": "ariel-hernandez.csv",
-   "bytes": 19536,
+   "bytes": 19436,
    "role": "Hernandez theme funnel"
   },
   {
@@ -234,7 +234,7 @@
   },
   {
    "name": "breadth-snapshot.csv",
-   "bytes": 2602,
+   "bytes": 2571,
    "role": "intraday breadth snapshot (cron #10)"
   },
   {
@@ -259,7 +259,7 @@
   },
   {
    "name": "focus-rvol-snapshot.csv",
-   "bytes": 4609,
+   "bytes": 4596,
    "role": "intraday RVOL re-rank (cron #07)"
   },
   {
@@ -269,7 +269,7 @@
   },
   {
    "name": "focus.csv",
-   "bytes": 3803,
+   "bytes": 3790,
    "role": "convergence tier - >=2 stylists"
   },
   {
@@ -279,7 +279,7 @@
   },
   {
    "name": "jeff-sun.csv",
-   "bytes": 8665,
+   "bytes": 8623,
    "role": "Sun CANSLIM screen"
   },
   {
@@ -289,7 +289,7 @@
   },
   {
    "name": "long-reversal-candidates.csv",
-   "bytes": 4621,
+   "bytes": 4528,
    "role": "parabolic long candidates"
   },
   {
@@ -299,7 +299,7 @@
   },
   {
    "name": "master.csv",
-   "bytes": 47250,
+   "bytes": 47049,
    "role": "deduped union of all branches, capped"
   },
   {
@@ -309,7 +309,7 @@
   },
   {
    "name": "peoplewish.csv",
-   "bytes": 67323,
+   "bytes": 67007,
    "role": "peoplewish ADR/velocity screen"
   },
   {
@@ -319,7 +319,7 @@
   },
   {
    "name": "pre-market-gapper.csv",
-   "bytes": 4920,
+   "bytes": 4907,
    "role": "pre-market gapper (cron #08)"
   },
   {
@@ -329,7 +329,7 @@
   },
   {
    "name": "qullamaggie.csv",
-   "bytes": 38150,
+   "bytes": 37989,
    "role": "Qullamaggie stylist screen"
   },
   {
@@ -339,7 +339,7 @@
   },
   {
    "name": "reversal-bullish-3_55.csv",
-   "bytes": 1396,
+   "bytes": 1393,
    "role": "Bonde reversal-bullish scan (cron #04)"
   },
   {
@@ -349,7 +349,7 @@
   },
   {
    "name": "short-candidates.csv",
-   "bytes": 395,
+   "bytes": 387,
    "role": "parabolic short candidates"
   },
   {
@@ -359,7 +359,7 @@
   },
   {
    "name": "stalk.csv",
-   "bytes": 798,
+   "bytes": 795,
    "role": "master intersect near 20/50-DMA"
   },
   {
@@ -369,7 +369,7 @@
   },
   {
    "name": "stockbee.csv",
-   "bytes": 106458,
+   "bytes": 105862,
    "role": "Bonde stylist screen"
   },
   {
@@ -379,7 +379,7 @@
   },
   {
    "name": "tier-a.csv",
-   "bytes": 2755,
+   "bytes": 2746,
    "role": "convergence tier - >=3 stylists"
   },
   {

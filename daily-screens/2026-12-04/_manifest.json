@@ -176,6 +176,11 @@
    "role": "unclassified"
   },
   {
+   "name": "_decisions.json",
+   "bytes": 2441,
+   "role": "unclassified"
+  },
+  {
    "name": "_premarket-pull.json",
    "bytes": 86828,
    "role": "raw pre-market pull"
@@ -222,7 +227,7 @@
   },
   {
    "name": "breadth-snapshot.csv",
-   "bytes": 2551,
+   "bytes": 2520,
    "role": "intraday breadth snapshot (cron #10)"
   },
   {
@@ -247,7 +252,7 @@
   },
   {
    "name": "focus-rvol-snapshot.csv",
-   "bytes": 29457,
+   "bytes": 29332,
    "role": "intraday RVOL re-rank (cron #07)"
   },
   {
@@ -257,7 +262,7 @@
   },
   {
    "name": "focus.csv",
-   "bytes": 4952,
+   "bytes": 4939,
    "role": "convergence tier - >=2 stylists"
   },
   {
@@ -272,12 +277,12 @@
   },
   {
    "name": "long-reversal-candidates.csv",
-   "bytes": 480,
+   "bytes": 478,
    "role": "parabolic long candidates"
   },
   {
    "name": "master.csv",
-   "bytes": 236103,
+   "bytes": 235196,
    "role": "deduped union of all branches, capped"
   },
   {
@@ -292,7 +297,7 @@
   },
   {
    "name": "pre-market-gapper.csv",
-   "bytes": 7948,
+   "bytes": 7935,
    "role": "pre-market gapper (cron #08)"
   },
   {
@@ -317,7 +322,7 @@
   },
   {
    "name": "reversal-bullish-3_55.csv",
-   "bytes": 1194,
+   "bytes": 1192,
    "role": "Bonde reversal-bullish scan (cron #04)"
   },
   {
@@ -332,7 +337,7 @@
   },
   {
    "name": "short-candidates.csv",
-   "bytes": 12345,
+   "bytes": 12289,
    "role": "parabolic short candidates"
   },
   {
@@ -352,7 +357,7 @@
   },
   {
    "name": "tier-a.csv",
-   "bytes": 3712,
+   "bytes": 3703,
    "role": "convergence tier - >=3 stylists"
   },
   {

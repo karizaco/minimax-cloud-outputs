@@ -297,7 +297,7 @@ def build(date_dir, date):
                     break
         files.append({
             "name": n,
-            "bytes": os.path.getsize(os.path.join(date_dir, n)),
+            "bytes": J.content_bytes(os.path.join(date_dir, n)),
             "role": role or artifacts.get(n),
         })
 

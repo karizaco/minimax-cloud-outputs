@@ -122,7 +122,7 @@ def build_manifest(date_dir, date):
         stem = n.rsplit(".", 1)[0]
         files.append({
             "name": n,
-            "bytes": os.path.getsize(os.path.join(date_dir, n)),
+            "bytes": J.content_bytes(os.path.join(date_dir, n)),
             "role": ROLES.get(n, "unclassified"),
         })
         if stem in SOURCES:

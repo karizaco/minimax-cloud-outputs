@@ -46,8 +46,15 @@ jobs:
         with:
           python-version: "3.11"
 
-      - name: Run the test suite (a failing builder must not publish)
-        run: python3 scripts/run_tests.py builders joinlib render
+      # run_tests.py takes ONE name filter, so each code suite runs by name. The
+      # check_artifacts suite is left out on purpose: it tests the repo's CONTENT (link
+      # rot a cron can introduce at any minute), and a cron's broken link must not stop
+      # derived/ from being rebuilt.
+      - name: Run the code test suites (a failing builder must not publish)
+        run: |
+          for suite in builders joinlib render journal_view earnings_scanner; do
+            python3 scripts/run_tests.py "$suite" || exit 1
+          done
 
       - name: Rebuild derived/ and the daily-screens manifests
         run: |

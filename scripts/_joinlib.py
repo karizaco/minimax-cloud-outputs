@@ -395,6 +395,18 @@ def provenance(source, covers, extra=None):
     return " · ".join(parts)
 
 
+def content_bytes(path):
+    """A file's size with CRLF counted as LF - the same number on a Windows checkout
+    and on the Linux runner. `os.path.getsize` is not: on 2026-12-27 the GitHub rebuild
+    and a Windows post-merge hook rewrote each other's `bytes` columns (10174 vs 10059
+    for the same artifact) and would have committed that flip on every rebuild."""
+    try:
+        with open(path, "rb") as fh:
+            return len(fh.read().replace(b"\r\n", b"\n"))
+    except OSError:
+        return None
+
+
 def write_if_changed(path, text):
     """Write text to path; return 'written', 'unchanged' or 'error'."""
     try:

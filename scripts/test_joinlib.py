@@ -252,6 +252,27 @@ class StripMd(unittest.TestCase):
             self.assertEqual(J.strip_md(cell), "", "cell %r should read as empty" % cell)
 
 
+class ContentBytes(unittest.TestCase):
+    """2026-12-27: `os.path.getsize` differs between a CRLF Windows checkout and the LF
+    Linux runner, so the GitHub rebuild and a Windows post-merge hook rewrote each
+    other's `bytes` columns. The size a view publishes must not depend on the checkout."""
+
+    def test_crlf_and_lf_copies_have_the_same_size(self):
+        import tempfile
+        d = tempfile.mkdtemp()
+        a, b = os.path.join(d, "a.md"), os.path.join(d, "b.md")
+        with open(a, "wb") as fh:
+            fh.write(b"# T\r\n\r\nrow\r\n")
+        with open(b, "wb") as fh:
+            fh.write(b"# T\n\nrow\n")
+        self.assertEqual(J.content_bytes(a), J.content_bytes(b))
+        self.assertNotEqual(os.path.getsize(a), os.path.getsize(b),
+                            "the fixture must actually differ on disk, or this test is vacuous")
+
+    def test_a_missing_file_is_none_not_zero(self):
+        self.assertIsNone(J.content_bytes(os.path.join(os.sep, "no", "such", "file")))
+
+
 class TickerVariants(unittest.TestCase):
     def test_dash_and_dot_forms(self):
         variants = J.ticker_variants("BRK.B")

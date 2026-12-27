@@ -213,7 +213,7 @@
   },
   {
    "name": "breadth-snapshot.csv",
-   "bytes": 2608,
+   "bytes": 2577,
    "role": "intraday breadth snapshot (cron #10)"
   },
   {
@@ -238,7 +238,7 @@
   },
   {
    "name": "focus-rvol-snapshot.csv",
-   "bytes": 5385,
+   "bytes": 5372,
    "role": "intraday RVOL re-rank (cron #07)"
   },
   {
@@ -258,7 +258,7 @@
   },
   {
    "name": "long-reversal-candidates.csv",
-   "bytes": 3817,
+   "bytes": 3787,
    "role": "parabolic long candidates"
   },
   {
@@ -273,7 +273,7 @@
   },
   {
    "name": "pre-market-gapper.csv",
-   "bytes": 5860,
+   "bytes": 5847,
    "role": "pre-market gapper (cron #08)"
   },
   {
@@ -293,7 +293,7 @@
   },
   {
    "name": "reversal-bullish-3_55.csv",
-   "bytes": 1792,
+   "bytes": 1788,
    "role": "Bonde reversal-bullish scan (cron #04)"
   },
   {
@@ -308,7 +308,7 @@
   },
   {
    "name": "short-candidates.csv",
-   "bytes": 2016,
+   "bytes": 2001,
    "role": "parabolic short candidates"
   },
   {

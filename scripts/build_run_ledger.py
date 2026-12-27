@@ -172,7 +172,7 @@ def artifacts_for(pattern):
             "path": rel,
             "date": date,
             "iso_week": iso_week,
-            "bytes": os.path.getsize(path),
+            "bytes": J.content_bytes(path),
             "mtime": datetime.datetime.fromtimestamp(os.path.getmtime(path)).strftime("%Y-%m-%d"),
         })
     return out
