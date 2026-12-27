@@ -1,0 +1,99 @@
+{
+ "_schema": "daily-screens-decisions-v1",
+ "date": "2026-11-13",
+ "data_as_of": "2026-11-12",
+ "session_lag_days": 1,
+ "derived_from": "daily-screens/2026-11-13/_results.json",
+ "rules": {
+  "stylists": [
+   "stockbee",
+   "qullamaggie",
+   "jeff_sun",
+   "hernandez",
+   "peoplewish"
+  ],
+  "focus": {
+   "min_stylists": 2,
+   "max_names": 12
+  },
+  "tier_a": {
+   "min_stylists": 3,
+   "max_names": 8
+  }
+ },
+ "counts": {
+  "candidates": 1188,
+  "focus": 12,
+  "tier_a": 5,
+  "short_candidates": 49,
+  "long_reversal_candidates": 4
+ },
+ "dropped": {
+  "tier_a_truncated": false,
+  "tier_a_pool_size": 5,
+  "tier_a_published": 5,
+  "tier_a": []
+ },
+ "screen_coverage": {
+  "A_stockbee_4pct": {
+   "rows_passing": 33,
+   "rows_kept": 33,
+   "complete": true
+  },
+  "B_stockbee_ep9m": {
+   "rows_passing": 181,
+   "rows_kept": 181,
+   "complete": true
+  },
+  "C_qullamaggie_rs": {
+   "rows_passing": 81,
+   "rows_kept": 81,
+   "complete": true
+  },
+  "D_qullamaggie_ep": {
+   "rows_passing": 2,
+   "rows_kept": 2,
+   "complete": true
+  },
+  "E_qullamaggie_5d_gainers": {
+   "rows_passing": 49,
+   "rows_kept": 49,
+   "complete": true
+  },
+  "F_qullamaggie_5d_losers": {
+   "rows_passing": 4,
+   "rows_kept": 4,
+   "complete": true
+  },
+  "G_peoplewish": {
+   "rows_passing": 344,
+   "rows_kept": 344,
+   "complete": true
+  },
+  "H_hernandez_theme": {
+   "rows_passing": 145,
+   "rows_kept": 145,
+   "complete": true
+  },
+  "K_stockbee_anticipation": {
+   "rows_passing": 462,
+   "rows_kept": 462,
+   "complete": true
+  }
+ },
+ "regime": {
+  "size_cut_pct": 0,
+  "uncertainty": false,
+  "late_cycle": false,
+  "breadth_pct_spx": 52.81818181818182
+ },
+ "source_health": {
+  "machine_file": null,
+  "prose_only": true
+ },
+ "notes": [
+  "session lag 1 day(s): the screen metrics describe the 2026-11-12 session, the 'today' columns are the 2026-11-13 settled close",
+  "source health for this run exists only in the prose table in daily-sweep.md; there is no _source-health.json",
+  "the focus thresholds above are the stylist rule; the screen states the rule it ran in its own title - 'Focus (appears in \u22652 stylists OR top-5 velocity)' (focus.md)"
+ ]
+}

@@ -193,17 +193,17 @@
  "files": [
   {
    "name": "_regime-screener.json",
-   "bytes": 421,
+   "bytes": 412,
    "role": "regime flags, screener source"
   },
   {
    "name": "_regime.json",
-   "bytes": 2276,
+   "bytes": 2173,
    "role": "regime flags and their inputs"
   },
   {
    "name": "_summary.md",
-   "bytes": 2103,
+   "bytes": 2070,
    "role": "machine digest of the brief"
   },
   {
@@ -213,7 +213,7 @@
   },
   {
    "name": "ariel-hernandez.md",
-   "bytes": 3570,
+   "bytes": 3529,
    "role": "Hernandez theme funnel"
   },
   {
@@ -223,7 +223,7 @@
   },
   {
    "name": "bonde_anticipation_coil.md",
-   "bytes": 821,
+   "bytes": 807,
    "role": "unclassified"
   },
   {
@@ -233,17 +233,17 @@
   },
   {
    "name": "breadth-snapshot.json",
-   "bytes": 11234,
+   "bytes": 10826,
    "role": "intraday breadth snapshot (cron #10)"
   },
   {
    "name": "breadth-snapshot.md",
-   "bytes": 10825,
+   "bytes": 10742,
    "role": "intraday breadth snapshot (cron #10)"
   },
   {
    "name": "breadth.md",
-   "bytes": 2801,
+   "bytes": 2737,
    "role": "breadth + regime detail (cron #09)"
   },
   {
@@ -253,7 +253,7 @@
   },
   {
    "name": "focus-rvol-snapshot.md",
-   "bytes": 10245,
+   "bytes": 10091,
    "role": "intraday RVOL re-rank (cron #07)"
   },
   {
@@ -263,7 +263,7 @@
   },
   {
    "name": "focus.md",
-   "bytes": 2028,
+   "bytes": 2009,
    "role": "convergence tier - >=2 stylists"
   },
   {
@@ -273,7 +273,7 @@
   },
   {
    "name": "hernandez_compression_vcp.md",
-   "bytes": 969,
+   "bytes": 954,
    "role": "unclassified"
   },
   {
@@ -283,7 +283,7 @@
   },
   {
    "name": "hernandez_theme_group.md",
-   "bytes": 3518,
+   "bytes": 3477,
    "role": "unclassified"
   },
   {
@@ -293,7 +293,7 @@
   },
   {
    "name": "jeff-sun.md",
-   "bytes": 10245,
+   "bytes": 10116,
    "role": "Sun CANSLIM screen"
   },
   {
@@ -303,12 +303,12 @@
   },
   {
    "name": "jeff_sun_canslim.md",
-   "bytes": 12565,
+   "bytes": 12432,
    "role": "unclassified"
   },
   {
    "name": "long-reversal-candidates.md",
-   "bytes": 567,
+   "bytes": 556,
    "role": "parabolic long candidates"
   },
   {
@@ -318,7 +318,7 @@
   },
   {
    "name": "master.md",
-   "bytes": 25139,
+   "bytes": 24932,
    "role": "deduped union of all branches, capped"
   },
   {
@@ -328,7 +328,7 @@
   },
   {
    "name": "peoplewish.md",
-   "bytes": 11940,
+   "bytes": 11811,
    "role": "peoplewish ADR/velocity screen"
   },
   {
@@ -338,7 +338,7 @@
   },
   {
    "name": "peoplewish_adr_velocity.md",
-   "bytes": 12905,
+   "bytes": 12772,
    "role": "peoplewish ADR/velocity screen component"
   },
   {
@@ -348,7 +348,7 @@
   },
   {
    "name": "pre-market-gapper.md",
-   "bytes": 6950,
+   "bytes": 6870,
    "role": "pre-market gapper (cron #08)"
   },
   {
@@ -358,7 +358,7 @@
   },
   {
    "name": "qullamaggie.md",
-   "bytes": 3657,
+   "bytes": 3620,
    "role": "Qullamaggie stylist screen"
   },
   {
@@ -368,7 +368,7 @@
   },
   {
    "name": "qullamaggie_ep_gap.md",
-   "bytes": 379,
+   "bytes": 369,
    "role": "Qullamaggie stylist screen component"
   },
   {
@@ -378,7 +378,7 @@
   },
   {
    "name": "qullamaggie_parabolic_long.md",
-   "bytes": 623,
+   "bytes": 611,
    "role": "Qullamaggie stylist screen component"
   },
   {
@@ -388,7 +388,7 @@
   },
   {
    "name": "qullamaggie_parabolic_short.md",
-   "bytes": 623,
+   "bytes": 611,
    "role": "Qullamaggie stylist screen component"
   },
   {
@@ -398,7 +398,7 @@
   },
   {
    "name": "qullamaggie_rs_leaders.md",
-   "bytes": 4337,
+   "bytes": 4289,
    "role": "Qullamaggie stylist screen component"
   },
   {
@@ -418,7 +418,7 @@
   },
   {
    "name": "short-candidates.md",
-   "bytes": 552,
+   "bytes": 541,
    "role": "parabolic short candidates"
   },
   {
@@ -428,7 +428,7 @@
   },
   {
    "name": "stalk.md",
-   "bytes": 1454,
+   "bytes": 1438,
    "role": "master intersect near 20/50-DMA"
   },
   {
@@ -438,7 +438,7 @@
   },
   {
    "name": "stockbee.md",
-   "bytes": 13352,
+   "bytes": 13223,
    "role": "Bonde stylist screen"
   },
   {
@@ -448,7 +448,7 @@
   },
   {
    "name": "stockbee_4pct_breakout.md",
-   "bytes": 12723,
+   "bytes": 12590,
    "role": "Bonde stylist screen component"
   },
   {
@@ -458,7 +458,7 @@
   },
   {
    "name": "stockbee_ep9m.md",
-   "bytes": 13387,
+   "bytes": 13254,
    "role": "Bonde stylist screen component"
   },
   {
@@ -468,7 +468,7 @@
   },
   {
    "name": "tier-a.md",
-   "bytes": 1446,
+   "bytes": 1431,
    "role": "convergence tier - >=3 stylists"
   }
  ],

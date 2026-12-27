@@ -1,0 +1,147 @@
+{
+ "_schema": "daily-screens-manifest-v1",
+ "date": "2026-12-11",
+ "data_as_of": "2026-12-10",
+ "session_lag_days": 1,
+ "session_lag_sessions": 1,
+ "session_lag_source": "the last settled session in us-eod/ before this date (inferred, not read)",
+ "canonical": {
+  "brief": null,
+  "summary": null,
+  "machine": [
+   "_regime-intraday.json"
+  ],
+  "raw": [
+   "_premarket-pull.json"
+  ]
+ },
+ "screens": {
+  "breadth-snapshot": {
+   "role": "intraday breadth snapshot (cron #10)",
+   "files": [
+    "breadth-snapshot.csv",
+    "breadth-snapshot.json",
+    "breadth-snapshot.md"
+   ],
+   "components": [],
+   "paired": true,
+   "note": null
+  },
+  "focus-rvol-snapshot": {
+   "role": "intraday RVOL re-rank (cron #07)",
+   "files": [
+    "focus-rvol-snapshot.csv",
+    "focus-rvol-snapshot.md"
+   ],
+   "components": [],
+   "paired": true,
+   "note": null
+  },
+  "pre-market-gapper": {
+   "role": "pre-market gapper (cron #08)",
+   "files": [
+    "pre-market-gapper.csv",
+    "pre-market-gapper.md"
+   ],
+   "components": [],
+   "paired": true,
+   "note": null
+  },
+  "reversal-bullish-3_55": {
+   "role": "Bonde reversal-bullish scan (cron #04)",
+   "files": [
+    "reversal-bullish-3_55.csv",
+    "reversal-bullish-3_55.md"
+   ],
+   "components": [],
+   "paired": true,
+   "note": null
+  }
+ },
+ "files": [
+  {
+   "name": "_premarket-pull.json",
+   "bytes": 62508,
+   "role": "raw pre-market pull"
+  },
+  {
+   "name": "_regime-intraday.json",
+   "bytes": 1001,
+   "role": "regime flags, intraday source"
+  },
+  {
+   "name": "_universe.json",
+   "bytes": 9143,
+   "role": "unclassified"
+  },
+  {
+   "name": "breadth-snapshot.csv",
+   "bytes": 2561,
+   "role": "intraday breadth snapshot (cron #10)"
+  },
+  {
+   "name": "breadth-snapshot.json",
+   "bytes": 5324,
+   "role": "intraday breadth snapshot (cron #10)"
+  },
+  {
+   "name": "breadth-snapshot.md",
+   "bytes": 21835,
+   "role": "intraday breadth snapshot (cron #10)"
+  },
+  {
+   "name": "focus-rvol-snapshot.csv",
+   "bytes": 20272,
+   "role": "intraday RVOL re-rank (cron #07)"
+  },
+  {
+   "name": "focus-rvol-snapshot.md",
+   "bytes": 29147,
+   "role": "intraday RVOL re-rank (cron #07)"
+  },
+  {
+   "name": "pre-market-gapper.csv",
+   "bytes": 8519,
+   "role": "pre-market gapper (cron #08)"
+  },
+  {
+   "name": "pre-market-gapper.md",
+   "bytes": 19264,
+   "role": "pre-market gapper (cron #08)"
+  },
+  {
+   "name": "premarket-context.json",
+   "bytes": 6971,
+   "role": "unclassified"
+  },
+  {
+   "name": "premarket-pull.md",
+   "bytes": 3092,
+   "role": "unclassified"
+  },
+  {
+   "name": "reversal-bullish-3_55.csv",
+   "bytes": 728,
+   "role": "Bonde reversal-bullish scan (cron #04)"
+  },
+  {
+   "name": "reversal-bullish-3_55.md",
+   "bytes": 12286,
+   "role": "Bonde reversal-bullish scan (cron #04)"
+  },
+  {
+   "name": "reversal-bullish-settled.csv",
+   "bytes": 728,
+   "role": "unclassified"
+  },
+  {
+   "name": "reversal-bullish-settled.md",
+   "bytes": 18971,
+   "role": "unclassified"
+  }
+ ],
+ "notes": [
+  "screen metrics describe the 2026-12-10 session (1 day(s) before this directory's date); the 'today' columns are the 2026-12-11 settled close",
+  "no _source-health.json - source health for this run exists only in the prose table in daily-sweep.md"
+ ]
+}

@@ -176,12 +176,12 @@
  "files": [
   {
    "name": "_regime.json",
-   "bytes": 369,
+   "bytes": 355,
    "role": "regime flags and their inputs"
   },
   {
    "name": "_summary.md",
-   "bytes": 581,
+   "bytes": 573,
    "role": "machine digest of the brief"
   },
   {
@@ -191,17 +191,17 @@
   },
   {
    "name": "ariel-hernandez.md",
-   "bytes": 5836,
+   "bytes": 5785,
    "role": "Hernandez theme funnel"
   },
   {
    "name": "breadth-snapshot.md",
-   "bytes": 14384,
+   "bytes": 14238,
    "role": "intraday breadth snapshot (cron #10)"
   },
   {
    "name": "breadth.md",
-   "bytes": 3203,
+   "bytes": 3134,
    "role": "breadth + regime detail (cron #09)"
   },
   {
@@ -211,7 +211,7 @@
   },
   {
    "name": "daily-sweep.md",
-   "bytes": 12508,
+   "bytes": 12339,
    "role": "the narrative brief"
   },
   {
@@ -221,7 +221,7 @@
   },
   {
    "name": "focus-rvol-snapshot.md",
-   "bytes": 9366,
+   "bytes": 9255,
    "role": "intraday RVOL re-rank (cron #07)"
   },
   {
@@ -231,7 +231,7 @@
   },
   {
    "name": "focus.md",
-   "bytes": 1996,
+   "bytes": 1978,
    "role": "convergence tier - >=2 stylists"
   },
   {
@@ -241,7 +241,7 @@
   },
   {
    "name": "jeff-sun.md",
-   "bytes": 17200,
+   "bytes": 17024,
    "role": "Sun CANSLIM screen"
   },
   {
@@ -251,7 +251,7 @@
   },
   {
    "name": "long-reversal-candidates.md",
-   "bytes": 850,
+   "bytes": 839,
    "role": "parabolic long candidates"
   },
   {
@@ -261,7 +261,7 @@
   },
   {
    "name": "master.md",
-   "bytes": 21514,
+   "bytes": 21308,
    "role": "deduped union of all branches, capped"
   },
   {
@@ -271,17 +271,17 @@
   },
   {
    "name": "peoplewish.md",
-   "bytes": 18991,
+   "bytes": 18807,
    "role": "peoplewish ADR/velocity screen"
   },
   {
    "name": "pre-market-gapper.csv",
-   "bytes": 2497,
+   "bytes": 2484,
    "role": "pre-market gapper (cron #08)"
   },
   {
    "name": "pre-market-gapper.md",
-   "bytes": 10432,
+   "bytes": 10310,
    "role": "pre-market gapper (cron #08)"
   },
   {
@@ -291,7 +291,7 @@
   },
   {
    "name": "qullamaggie.md",
-   "bytes": 6411,
+   "bytes": 6349,
    "role": "Qullamaggie stylist screen"
   },
   {
@@ -311,7 +311,7 @@
   },
   {
    "name": "short-candidates.md",
-   "bytes": 907,
+   "bytes": 897,
    "role": "parabolic short candidates"
   },
   {
@@ -321,7 +321,7 @@
   },
   {
    "name": "stalk.md",
-   "bytes": 2036,
+   "bytes": 2017,
    "role": "master intersect near 20/50-DMA"
   },
   {
@@ -331,7 +331,7 @@
   },
   {
    "name": "stockbee.md",
-   "bytes": 7101,
+   "bytes": 7032,
    "role": "Bonde stylist screen"
   },
   {
@@ -341,7 +341,7 @@
   },
   {
    "name": "tier-a.md",
-   "bytes": 1401,
+   "bytes": 1387,
    "role": "convergence tier - >=3 stylists"
   }
  ],

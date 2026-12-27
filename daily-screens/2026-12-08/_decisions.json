@@ -1,0 +1,114 @@
+{
+ "_schema": "daily-screens-decisions-v1",
+ "date": "2026-12-08",
+ "data_as_of": "2026-12-07",
+ "session_lag_days": 1,
+ "derived_from": "daily-screens/2026-12-08/_results.json",
+ "rules": {
+  "stylists": [
+   "stockbee",
+   "qullamaggie",
+   "jeff_sun",
+   "hernandez",
+   "peoplewish"
+  ],
+  "focus": {
+   "min_stylists": 2,
+   "max_names": 12
+  },
+  "tier_a": {
+   "min_stylists": 3,
+   "max_names": 8
+  }
+ },
+ "counts": {
+  "candidates": 902,
+  "focus": 12,
+  "tier_a": 6,
+  "short_candidates": 4,
+  "long_reversal_candidates": 2
+ },
+ "dropped": {
+  "tier_a_truncated": false,
+  "tier_a_pool_size": 6,
+  "tier_a_published": 6,
+  "tier_a": []
+ },
+ "screen_coverage": {
+  "A_stockbee_4pct": {
+   "rows_passing": 48,
+   "rows_kept": 48,
+   "complete": true
+  },
+  "B_stockbee_ep9m": {
+   "rows_passing": 181,
+   "rows_kept": 181,
+   "complete": true
+  },
+  "C_qullamaggie_rs": {
+   "rows_passing": 78,
+   "rows_kept": 78,
+   "complete": true
+  },
+  "D_qullamaggie_ep": {
+   "rows_passing": 2,
+   "rows_kept": 2,
+   "complete": true
+  },
+  "D_qullamaggie_ep_smallmid": {
+   "rows_passing": 1,
+   "rows_kept": 1,
+   "complete": true
+  },
+  "E_qullamaggie_5d_gainers": {
+   "rows_passing": 4,
+   "rows_kept": 4,
+   "complete": true
+  },
+  "F_qullamaggie_5d_losers": {
+   "rows_passing": 2,
+   "rows_kept": 2,
+   "complete": true
+  },
+  "G_peoplewish": {
+   "rows_passing": 318,
+   "rows_kept": 318,
+   "complete": true
+  },
+  "H_hernandez_theme": {
+   "rows_passing": 51,
+   "rows_kept": 51,
+   "complete": true
+  },
+  "K_stockbee_anticipation": {
+   "rows_passing": 19,
+   "rows_kept": 19,
+   "complete": true
+  },
+  "U_stockbee_dep": {
+   "rows_passing": 43,
+   "rows_kept": 43,
+   "complete": true
+  },
+  "V_peoplewish_shoryuken": {
+   "rows_passing": 234,
+   "rows_kept": 234,
+   "complete": true
+  }
+ },
+ "regime": {
+  "size_cut_pct": 0,
+  "uncertainty": false,
+  "late_cycle": false,
+  "breadth_pct_spx": 48.6586493987049
+ },
+ "source_health": {
+  "machine_file": null,
+  "prose_only": true
+ },
+ "notes": [
+  "session lag 1 day(s): the screen metrics describe the 2026-12-07 session, the 'today' columns are the 2026-12-08 settled close",
+  "source health for this run exists only in the prose table in daily-sweep.md; there is no _source-health.json",
+  "the focus thresholds above are the stylist rule; the screen states the rule it ran in its own title - 'Focus (appears in \u22652 stylists OR top-5 velocity)' (focus.md)"
+ ]
+}

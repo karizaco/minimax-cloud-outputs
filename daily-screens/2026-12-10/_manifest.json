@@ -1,0 +1,370 @@
+{
+ "_schema": "daily-screens-manifest-v1",
+ "date": "2026-12-10",
+ "data_as_of": "2026-12-09",
+ "session_lag_days": 1,
+ "session_lag_sessions": 1,
+ "session_lag_source": "_results.json.data_as_of",
+ "canonical": {
+  "brief": "daily-sweep.md",
+  "summary": "_summary.md",
+  "machine": [
+   "_results.json",
+   "_regime.json",
+   "_regime-intraday.json"
+  ],
+  "raw": [
+   "_cache.json",
+   "_premarket-pull.json"
+  ]
+ },
+ "screens": {
+  "ariel-hernandez": {
+   "role": "Hernandez theme funnel",
+   "files": [
+    "ariel-hernandez.md"
+   ],
+   "components": [],
+   "paired": false,
+   "note": "no .csv for this screen"
+  },
+  "breadth": {
+   "role": "breadth + regime detail (cron #09)",
+   "files": [
+    "breadth.md"
+   ],
+   "components": [],
+   "paired": false,
+   "note": "no .csv for this screen"
+  },
+  "breadth-snapshot": {
+   "role": "intraday breadth snapshot (cron #10)",
+   "files": [
+    "breadth-snapshot.csv",
+    "breadth-snapshot.json",
+    "breadth-snapshot.md"
+   ],
+   "components": [],
+   "paired": true,
+   "note": null
+  },
+  "focus": {
+   "role": "convergence tier - >=2 stylists",
+   "files": [
+    "focus.csv",
+    "focus.md"
+   ],
+   "components": [],
+   "paired": true,
+   "note": null
+  },
+  "focus-rvol-snapshot": {
+   "role": "intraday RVOL re-rank (cron #07)",
+   "files": [
+    "focus-rvol-snapshot.csv",
+    "focus-rvol-snapshot.md"
+   ],
+   "components": [],
+   "paired": true,
+   "note": null
+  },
+  "jeff-sun": {
+   "role": "Sun CANSLIM screen",
+   "files": [
+    "jeff-sun.md"
+   ],
+   "components": [],
+   "paired": false,
+   "note": "no .csv for this screen"
+  },
+  "long-reversal-candidates": {
+   "role": "parabolic long candidates",
+   "files": [
+    "long-reversal-candidates.csv"
+   ],
+   "components": [],
+   "paired": false,
+   "note": "no .md for this screen"
+  },
+  "master": {
+   "role": "deduped union of all branches, capped",
+   "files": [
+    "master.csv",
+    "master.md"
+   ],
+   "components": [],
+   "paired": true,
+   "note": null
+  },
+  "peoplewish": {
+   "role": "peoplewish ADR/velocity screen",
+   "files": [
+    "peoplewish.md"
+   ],
+   "components": [],
+   "paired": false,
+   "note": "no .csv for this screen"
+  },
+  "pre-market-gapper": {
+   "role": "pre-market gapper (cron #08)",
+   "files": [
+    "pre-market-gapper.csv",
+    "pre-market-gapper.md"
+   ],
+   "components": [],
+   "paired": true,
+   "note": null
+  },
+  "qullamaggie": {
+   "role": "Qullamaggie stylist screen",
+   "files": [
+    "qullamaggie.md"
+   ],
+   "components": [],
+   "paired": false,
+   "note": "no .csv for this screen"
+  },
+  "reversal-bullish-3_55": {
+   "role": "Bonde reversal-bullish scan (cron #04)",
+   "files": [
+    "reversal-bullish-3_55.csv",
+    "reversal-bullish-3_55.md"
+   ],
+   "components": [],
+   "paired": true,
+   "note": null
+  },
+  "short-candidates": {
+   "role": "parabolic short candidates",
+   "files": [
+    "short-candidates.csv"
+   ],
+   "components": [],
+   "paired": false,
+   "note": "no .md for this screen"
+  },
+  "stockbee": {
+   "role": "Bonde stylist screen",
+   "files": [
+    "stockbee.md"
+   ],
+   "components": [],
+   "paired": false,
+   "note": "no .csv for this screen"
+  },
+  "tier-a": {
+   "role": "convergence tier - >=3 stylists",
+   "files": [
+    "tier-a.csv",
+    "tier-a.md"
+   ],
+   "components": [],
+   "paired": true,
+   "note": null
+  }
+ },
+ "files": [
+  {
+   "name": "_cache.json",
+   "bytes": 290,
+   "role": "upstream cache"
+  },
+  {
+   "name": "_cron10_baseline.json",
+   "bytes": 792,
+   "role": "unclassified"
+  },
+  {
+   "name": "_premarket-pull.json",
+   "bytes": 58765,
+   "role": "raw pre-market pull"
+  },
+  {
+   "name": "_regime-intraday.json",
+   "bytes": 1000,
+   "role": "regime flags, intraday source"
+  },
+  {
+   "name": "_regime.json",
+   "bytes": 525,
+   "role": "regime flags and their inputs"
+  },
+  {
+   "name": "_results.json",
+   "bytes": 1876755,
+   "role": "full candidate pool + screen coverage"
+  },
+  {
+   "name": "_same-day-prints.json",
+   "bytes": 10708,
+   "role": "unclassified"
+  },
+  {
+   "name": "_summary.md",
+   "bytes": 4613,
+   "role": "machine digest of the brief"
+  },
+  {
+   "name": "_universe.json",
+   "bytes": 12072,
+   "role": "unclassified"
+  },
+  {
+   "name": "ariel-hernandez.md",
+   "bytes": 3249,
+   "role": "Hernandez theme funnel"
+  },
+  {
+   "name": "breadth-snapshot.csv",
+   "bytes": 2546,
+   "role": "intraday breadth snapshot (cron #10)"
+  },
+  {
+   "name": "breadth-snapshot.json",
+   "bytes": 5312,
+   "role": "intraday breadth snapshot (cron #10)"
+  },
+  {
+   "name": "breadth-snapshot.md",
+   "bytes": 20586,
+   "role": "intraday breadth snapshot (cron #10)"
+  },
+  {
+   "name": "breadth.md",
+   "bytes": 17961,
+   "role": "breadth + regime detail (cron #09)"
+  },
+  {
+   "name": "daily-sweep.md",
+   "bytes": 34863,
+   "role": "the narrative brief"
+  },
+  {
+   "name": "focus-rvol-snapshot.csv",
+   "bytes": 22960,
+   "role": "intraday RVOL re-rank (cron #07)"
+  },
+  {
+   "name": "focus-rvol-snapshot.md",
+   "bytes": 29891,
+   "role": "intraday RVOL re-rank (cron #07)"
+  },
+  {
+   "name": "focus.csv",
+   "bytes": 4938,
+   "role": "convergence tier - >=2 stylists"
+  },
+  {
+   "name": "focus.md",
+   "bytes": 2747,
+   "role": "convergence tier - >=2 stylists"
+  },
+  {
+   "name": "jeff-sun.md",
+   "bytes": 5305,
+   "role": "Sun CANSLIM screen"
+  },
+  {
+   "name": "long-reversal-candidates.csv",
+   "bytes": 918,
+   "role": "parabolic long candidates"
+  },
+  {
+   "name": "master.csv",
+   "bytes": 195936,
+   "role": "deduped union of all branches, capped"
+  },
+  {
+   "name": "master.md",
+   "bytes": 84660,
+   "role": "deduped union of all branches, capped"
+  },
+  {
+   "name": "peoplewish.md",
+   "bytes": 40187,
+   "role": "peoplewish ADR/velocity screen"
+  },
+  {
+   "name": "pre-market-gapper.csv",
+   "bytes": 7445,
+   "role": "pre-market gapper (cron #08)"
+  },
+  {
+   "name": "pre-market-gapper.md",
+   "bytes": 24031,
+   "role": "pre-market gapper (cron #08)"
+  },
+  {
+   "name": "premarket-context.json",
+   "bytes": 6914,
+   "role": "unclassified"
+  },
+  {
+   "name": "premarket-pull.md",
+   "bytes": 2934,
+   "role": "unclassified"
+  },
+  {
+   "name": "qullamaggie.md",
+   "bytes": 8109,
+   "role": "Qullamaggie stylist screen"
+  },
+  {
+   "name": "reversal-bullish-3_55.csv",
+   "bytes": 2172,
+   "role": "Bonde reversal-bullish scan (cron #04)"
+  },
+  {
+   "name": "reversal-bullish-3_55.md",
+   "bytes": 14270,
+   "role": "Bonde reversal-bullish scan (cron #04)"
+  },
+  {
+   "name": "same-day-prints.md",
+   "bytes": 1419,
+   "role": "unclassified"
+  },
+  {
+   "name": "short-candidates.csv",
+   "bytes": 1362,
+   "role": "parabolic short candidates"
+  },
+  {
+   "name": "stockbee.md",
+   "bytes": 52679,
+   "role": "Bonde stylist screen"
+  },
+  {
+   "name": "tier-a-extended.md",
+   "bytes": 1677,
+   "role": "unclassified"
+  },
+  {
+   "name": "tier-a-fresh.md",
+   "bytes": 432,
+   "role": "unclassified"
+  },
+  {
+   "name": "tier-a.csv",
+   "bytes": 2892,
+   "role": "convergence tier - >=3 stylists"
+  },
+  {
+   "name": "tier-a.md",
+   "bytes": 1665,
+   "role": "convergence tier - >=3 stylists"
+  }
+ ],
+ "notes": [
+  "screen metrics describe the 2026-12-09 session (1 day(s) before this directory's date); the 'today' columns are the 2026-12-10 settled close",
+  "ariel-hernandez has no matching .csv in this directory",
+  "breadth has no matching .csv in this directory",
+  "jeff-sun has no matching .csv in this directory",
+  "long-reversal-candidates has no matching .csv in this directory",
+  "peoplewish has no matching .csv in this directory",
+  "qullamaggie has no matching .csv in this directory",
+  "short-candidates has no matching .csv in this directory",
+  "stockbee has no matching .csv in this directory",
+  "no _source-health.json - source health for this run exists only in the prose table in daily-sweep.md"
+ ]
+}
