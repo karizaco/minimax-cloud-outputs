@@ -33,7 +33,10 @@ INDEX = os.path.join(REPO, "ARTIFACT-INDEX.md")
 SKIP_DIRS = {".git", ".vscode", "__pycache__", ".idea", ".claude",
              # `_work` is machine-local scratch (never tracked: `git ls-files _work` is
              # empty). Its prompt drafts cite paths of another repo and read as rot.
-             "_work"}
+             "_work",
+             # `.playwright-mcp` is the Playwright MCP server's machine-local scratch
+             # (page snapshots, screenshots). Untracked; it blocked a commit on 2026-12-27.
+             ".playwright-mcp"}
 
 # Top-level directories that are deliberately not listed in the index.
 INDEX_EXEMPT = set()

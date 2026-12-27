@@ -51,7 +51,9 @@ OUT_ROOT = "derived"
 #   weekend routine is expected on every calendar Saturday/Sunday in that range.
 SCHEDULE = (
     ("01-weekly-mcp-health-check", "02:00", "Sun", "mcp-health/2026-W*.md", "weekly"),
-    ("19-earnings-reminder-daily", "06:00", "Mon-Fri", "earnings/*-reminders.md", "daily"),
+    # #19 moved 06:00 -> 03:30 ET on 2026-12-28 (out of the 05:00-10:00 ET Token Plan window;
+    # maxhermes-migration docs/IMPROVEMENTS-2026-12-27-run-budget-and-cron19-0330.md).
+    ("19-earnings-reminder-daily", "03:30", "Mon-Fri", "earnings/*-reminders.md", "daily"),
     ("02-asia-pre-market-reactions", "06:30", "Mon-Fri", "asia-pre-market/2026-*.md", "daily"),
     ("15-earnings-reaction-scanner", "08:00", "Mon-Fri", "earnings/*-reactions.md", "daily"),
     ("26-agentic-pre-market-brief", "08:30", "Mon-Fri", "daily-briefs/*-pre-market.md", "daily"),
