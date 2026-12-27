@@ -30,6 +30,8 @@ repo cannot tell those apart. The ledger says "not present here" rather than
   python3 scripts/build_run_ledger.py --check
 """
 import datetime
+import fnmatch
+import json
 import os
 import re
 import sys
@@ -39,42 +41,55 @@ import _joinlib as J  # noqa: E402
 
 OUT_ROOT = "derived"
 
-# The schedule, copied from the migration repo's ROSTER.md (read 2026-11-09).
-# (routine, fire ET, days, artifact glob relative to the repo root)
-#   days: Mon-Fri / Sat / Sun / every day. A weekday routine is expected on a
-#   trading day; the trading-day calendar is the one us-eod/ itself records.
+# The schedule, copied from the migration repo's cron-prompts/roster.json (as of
+# 2026-12-12) plus the routines added since (#15c, 2026-12-24). Re-read 2026-12-27:
+# the 2026-11-09 copy had #08 at 08:30 (it is 08:34), #25 at 09:00 (08:45) and #04 at
+# 15:55 (15:40), and it had no row at all for #04b, #15b, #15c, #17b, #92a or #92b.
+# (routine, fire ET, days, artifact glob relative to the repo root, cadence)
+#   days: Mon-Fri / Wed / Sat / Sun / every day. A weekday routine is expected on a
+#   trading day; the trading-day calendar is the one us-eod/ itself records. A
+#   weekend routine is expected on every calendar Saturday/Sunday in that range.
 SCHEDULE = (
     ("01-weekly-mcp-health-check", "02:00", "Sun", "mcp-health/2026-W*.md", "weekly"),
     ("19-earnings-reminder-daily", "06:00", "Mon-Fri", "earnings/*-reminders.md", "daily"),
     ("02-asia-pre-market-reactions", "06:30", "Mon-Fri", "asia-pre-market/2026-*.md", "daily"),
     ("15-earnings-reaction-scanner", "08:00", "Mon-Fri", "earnings/*-reactions.md", "daily"),
-    ("08-stock-screener-pre-market-gapper", "08:30", "Mon-Fri",
-     "daily-screens/*/pre-market-gapper.md", "daily"),
     ("26-agentic-pre-market-brief", "08:30", "Mon-Fri", "daily-briefs/*-pre-market.md", "daily"),
-    ("25-ntrt-gap-brief-daily", "09:00", "Mon-Fri", "ntrt/2026-*.md", "daily"),
+    ("92a-preopen-catalyst-capture-0830", "08:30", "Mon-Fri", "preopen-feed/*-0830.md", "daily"),
+    ("08-stock-screener-pre-market-gapper", "08:34", "Mon-Fri",
+     "daily-screens/*/pre-market-gapper.md", "daily"),
+    ("25-ntrt-gap-brief-daily", "08:45", "Mon-Fri", "ntrt/2026-*.md", "daily"),
     ("26b-agentic-pre-market-brief-refresh-0920", "09:20", "Mon-Fri",
      "daily-briefs/*-pre-market-refresh.md", "daily"),
     ("07-stock-screener-focus-rvol-09:45", "09:45", "Mon-Fri",
      "daily-screens/*/focus-rvol-snapshot.md", "daily"),
     ("17-us-stocks-in-play-open", "09:50", "Mon-Fri", "us-stocks-in-play/*-open.md", "daily"),
+    ("92b-preopen-catalyst-capture-0950", "09:50", "Mon-Fri", "preopen-feed/*-0950.md", "daily"),
     ("12-cross-asset-correlation-snapshot", "10:00", "Mon-Fri", "cross-asset/2026-*.md", "daily"),
+    ("15b-earnings-reaction-settlement", "12:15", "Mon-Fri",
+     "earnings/*-reactions-settled.md", "daily"),
     ("10-stock-screener-breadth-snapshot", "14:00", "Mon-Fri",
      "daily-screens/*/breadth-snapshot.md", "daily"),
     ("13-macro-calendar-midweek", "14:00", "Wed", "macro-calendar/*-midweek.md", "weekly"),
     ("06-stock-screener-pattern-study-backlog", "15:00", "Sat",
      "daily-screens/*/weekly-ipo.md", "weekly"),
     ("14-macro-calendar-week-ahead", "15:00", "Sun", "macro-calendar/*-week-ahead.md", "weekly"),
+    ("04-reversal-bullish-3:55", "15:40", "Mon-Fri",
+     "daily-screens/*/reversal-bullish-3_55.md", "daily"),
     # The 15:50 fire publishes the close digest, and only that. A wide
     # `2026-*.md` also matched the open, pre-open and midday digests, so the
     # ledger credited this routine with artifacts other slots published.
     ("17-us-stocks-in-play", "15:50", "Mon-Fri",
      "us-stocks-in-play/2026-[0-9][0-9]-[0-9][0-9].md", "daily"),
-    ("04-reversal-bullish-3:55", "15:55", "Mon-Fri",
-     "daily-screens/*/reversal-bullish-3_55.md", "daily"),
     ("20-eod-watchlist-csv-snapshot", "16:00", "Mon-Fri", "us-eod/2026-*.csv", "daily"),
+    ("15c-earnings-reaction-bell", "16:05", "Mon-Fri", "earnings/*-reactions-bell.md", "daily"),
+    ("04b-reversal-bullish-settled", "16:25", "Mon-Fri",
+     "daily-screens/*/reversal-bullish-settled.md", "daily"),
     ("05-eod-international-daily", "16:30", "Mon-Fri", "international-eod/2026-*/summary.md", "daily"),
     ("16-unusual-options-flow-daily", "16:35", "Mon-Fri", "options-flow/2026-*.md", "daily"),
-    ("22-weekly-market-recap-preview", "17:47", "Sun", "weekly/2026-*.md", "weekly"),
+    ("17b-us-stocks-in-play-settlement", "17:10", "Mon-Fri",
+     "us-stocks-in-play/*-settled.md", "daily"),
+    ("22-weekly-market-recap-preview", "17:47", "Sun", "weekly/2026-*-preview.md", "weekly"),
     ("09-stock-screener-daily-sweep-18:30", "18:30", "Mon-Fri",
      "daily-screens/*/daily-sweep.md", "daily"),
     ("23-agentic-post-market-brief", "22:30", "Mon-Fri", "daily-briefs/*-post-market.md", "daily"),
@@ -109,6 +124,24 @@ def scheduled_days(routine, days, sessions):
     if target is None:
         return []
     out = []
+    if target >= 5:
+        # A WEEKEND routine (2026-12-27). It can never fire on a trading session, so
+        # matching it against `us-eod/` dates found no expected day at all and every
+        # Saturday/Sunday delivery was classed "off schedule" (#01, #06, #14 and #22
+        # read "0 published" for the whole archive). It is expected on every calendar
+        # Saturday/Sunday inside the range the trading calendar covers.
+        if not sessions:
+            return []
+        try:
+            day = datetime.date.fromisoformat(sessions[0])
+            last = datetime.date.fromisoformat(sessions[-1])
+        except ValueError:
+            return []
+        while day <= last:
+            if day.weekday() == target:
+                out.append(day.isoformat())
+            day += datetime.timedelta(days=1)
+        return out
     for d in sessions:
         try:
             if datetime.date.fromisoformat(d).weekday() == target:
@@ -159,6 +192,41 @@ def week_sessions(iso_week, sessions):
     return out
 
 
+def load_run_records():
+    """The run records `push_artifact.sh` commits beside every delivery (2026-12-27+).
+
+    `runs/<YYYY-MM>/<date>__<NN>__<slot>.json`, schema run-record/1. They answer what the
+    artifacts alone cannot: WHEN a slot delivered against its schedule, whether the run
+    was late, and whether its scan line and front matter told the same status. A record
+    that does not parse is counted, not fatal.
+    """
+    out, bad = [], 0
+    root = os.path.join(J.REPO, "runs")
+    if not os.path.isdir(root):
+        return out, bad
+    for dirpath, _dirs, files in os.walk(root):
+        for f in sorted(files):
+            if not f.endswith(".json"):
+                continue
+            try:
+                with open(os.path.join(dirpath, f), encoding="utf-8") as fh:
+                    rec = json.load(fh)
+            except (OSError, ValueError):
+                bad += 1
+                continue
+            if rec.get("schema") == "run-record/1" and rec.get("artifact"):
+                out.append(rec)
+    return out, bad
+
+
+def record_for(records, pattern, date):
+    """The run record whose artifact matches this routine's glob on this date."""
+    for rec in records:
+        if rec.get("artifact_date") == date and fnmatch.fnmatch(rec["artifact"], pattern):
+            return rec
+    return None
+
+
 def count_names(path):
     """How many names an artifact published, where it says."""
     if path.endswith(".csv"):
@@ -182,7 +250,19 @@ def build():
     for routine, fire, days, pattern, cadence in SCHEDULE:
         arts = artifacts_for(pattern)
         expected = set(scheduled_days(routine, days, sessions))
+        target = WEEKDAY.get(days)
         for a in arts:
+            if a["iso_week"] and target is not None and not a["date"]:
+                # A weekly artifact named by its ISO week (`mcp-health/2026-W51.md`) is
+                # the delivery of the routine's fire day inside that week (2026-12-27:
+                # the old branch compared it with the week's TRADING sessions, which a
+                # Sunday routine never fires on).
+                y, w = a["iso_week"].split("-W")
+                try:
+                    a["date"] = datetime.date.fromisocalendar(int(y), int(w), target + 1).isoformat()
+                    a["iso_week"] = None
+                except ValueError:
+                    pass
             if a["iso_week"]:
                 # A weekly artifact covers the sessions of its week. It counts
                 # as published if any session in that week was a session its
@@ -250,6 +330,16 @@ def build():
                     "names": None,
                 })
 
+    # Join the run records: timing and status consistency, where a record exists.
+    records, _bad = load_run_records()
+    patterns = {routine: pattern for routine, _f, _d, pattern, _c in SCHEDULE}
+    for r in rows:
+        rec = record_for(records, patterns[r["routine"]], r["date"]) if r["artifact"] else None
+        r["run_status"] = rec.get("run_status") if rec else None
+        r["delivery_lag_min"] = rec.get("delivery_lag_min") if rec else None
+        r["status_consistent"] = rec.get("status_consistent") if rec else None
+        r["scan_state"] = rec.get("scan_state") if rec else None
+
     # The earliest sessions are not misses: the fleet was still starting up, so
     # a routine that published nothing then was not yet running. A routine's
     # FIRST publication in this repo sets the point from which its absence is
@@ -272,7 +362,8 @@ def render(rows, sessions):
     lines.append("")
     lines.append(J.provenance(
         "derived read of the published artifacts, against the schedule in the "
-        "migration repo's ROSTER.md (read 2026-11-09); no source file is modified",
+        "migration repo's roster.json (as of 2026-12-12, re-read 2026-12-27), and the "
+        "run records in `runs/`; no source file is modified",
         "%d artifact-date rows across %d routines and %d trading sessions"
         % (len(rows), len({r["routine"] for r in rows}), len(sessions)),
         "read-only",
@@ -337,6 +428,42 @@ def render(rows, sessions):
     lines.append("this artifact exists to show.")
     lines.append("")
 
+    records, bad_records = load_run_records()
+    lines.append("## Delivery timing (from the run records)")
+    lines.append("")
+    if not records:
+        lines.append("No run records yet. They start with the first delivery by")
+        lines.append("`push_artifact.sh` PUSH_ARTIFACT_VERSION 2026-12-27.1, which commits")
+        lines.append("`runs/<YYYY-MM>/<date>__<NN>__<slot>.json` beside every artifact. Until then")
+        lines.append("this ledger can say WHAT was published, not WHEN or whether it was late.")
+        lines.append("")
+    else:
+        lines.append("| Routine | Records | Late | Median lag (min) | Worst lag (min) | Status disagreements |")
+        lines.append("|---|---|---|---|---|---|")
+        for routine, _fire, _days, pattern, _cadence in SCHEDULE:
+            rs = [rec for rec in records if fnmatch.fnmatch(rec["artifact"], pattern)]
+            if not rs:
+                continue
+            lags = sorted(rec["delivery_lag_min"] for rec in rs
+                          if isinstance(rec.get("delivery_lag_min"), int))
+            med = lags[len(lags) // 2] if lags else None
+            late = sum(1 for rec in rs if rec.get("run_status") == "late")
+            dis = sum(1 for rec in rs if rec.get("status_consistent") is False)
+            lines.append("| %s | %d | %d | %s | %s | %d |" % (
+                routine, len(rs), late, "—" if med is None else med,
+                "—" if not lags else lags[-1], dis))
+        lines.append("")
+        lines.append("**What this table means.** `Late` counts runs the window check labelled late")
+        lines.append("(the platform stalled the fire past the slot's `late_after_min`). The lag is")
+        lines.append("the time from the scheduled fire to the push. A `Status disagreement` is a")
+        lines.append("run whose scan line and front matter claimed different states - a defect")
+        lines.append("of that run's artifact, not of this ledger. It does not mean the data was")
+        lines.append("wrong, only that the artifact described itself two ways.")
+        if bad_records:
+            lines.append("")
+            lines.append("%d run record(s) did not parse and are not counted." % bad_records)
+        lines.append("")
+
     if off:
         lines.append("## Published off schedule")
         lines.append("")
@@ -375,14 +502,16 @@ def render(rows, sessions):
     lines.append("| Field | Value |")
     lines.append("|---|---|")
     lines.append("| Trading-day calendar | the `us-eod/*.csv` file set |")
-    lines.append("| Schedule | the migration repo's ROSTER.md, copied into this script |")
+    lines.append("| Schedule | the migration repo's roster.json (2026-12-12), copied into this script |")
+    lines.append("| Timing | the `runs/` records committed by push_artifact.sh, where present |")
     lines.append("| Date of an artifact | the date in its path |")
     lines.append("| Names published | the row count of a CSV, or the count the artifact states |")
     lines.append("")
     return "\n".join(lines) + "\n"
 
 
-CSV_COLS = ["date", "routine", "fire_et", "schedule", "expected", "state", "artifact", "bytes", "names"]
+CSV_COLS = ["date", "routine", "fire_et", "schedule", "expected", "state", "artifact", "bytes", "names",
+            "run_status", "delivery_lag_min", "status_consistent", "scan_state"]
 
 
 def render_csv(rows):

@@ -36,6 +36,12 @@ BUILDERS = (
     ("build_run_ledger", "which routine published what, and when"),
     ("build_settle_drift", "the 08:00 ET EU/UK move against the 12:15 ET settled move"),
     ("build_charts", "the renders of what is already computed"),
+    # 2026-12-27 - the reading layer. ORDER MATTERS: exceptions and Today read the
+    # ledger and the confirmation view built above; the dashboard reads them all.
+    ("build_exceptions", "only what needs a human's eye, and where the routines disagree"),
+    ("build_today", "the one page to open first - the session in a two-minute read"),
+    ("build_scorecard", "weekly rates with their sample sizes and 95% intervals"),
+    ("build_dashboard", "the same views, interactive, in one self-contained HTML file"),
 )
 
 ROLES = {
@@ -57,6 +63,9 @@ ROLES = {
     "run-ledger.csv": "machine - the same rows",
     "settle-drift.md": "brief - how far the 08:00 ET EU/UK move travelled by the close, with the selection gap",
     "settle-drift.csv": "machine - one row per compared name per session",
+    "exceptions.md": "brief - what is not routine today: misses, contradictions, unexplained moves, routine conflicts",
+    "exceptions.json": "machine - the same lists",
+    "today.md": "brief - the one page to open first: fleet strip, names, board diff, exceptions, reading order",
     "client-safe/": "the same artifacts rendered for a client that shows bold, italics and lists only",
     "_manifest.json": "this file",
 }
@@ -77,6 +86,13 @@ SOURCES = {
                      "options-flow/<date>.md", "earnings/<date>-{reminders,reactions}.md"],
     "thesis-score": ["daily-briefs/<date>-pre-market.md", "us-stocks-in-play/<date>.md"],
     "run-ledger": ["every published artifact, against the roster's schedule"],
+    "exceptions": ["derived/<date>/{confirmation.csv,ledger.jsonl}", "earnings/<date>-reactions.md",
+                   "ntrt/<date>.csv", "daily-briefs/<date>-pre-market.csv",
+                   "daily-screens/<date>/pre-market-gapper.csv", "preopen-feed/<date>-0830.jsonl",
+                   "us-eod/<date>.csv", "refs/skipped-markers/", "runs/"],
+    "today": ["derived/<date>/{confirmation.csv,ledger.jsonl,exceptions.json}",
+              "daily-screens/<date>/{tier-a,focus}.csv", "every scheduled artifact's scan line",
+              "refs/skipped-markers/", "runs/"],
 }
 
 

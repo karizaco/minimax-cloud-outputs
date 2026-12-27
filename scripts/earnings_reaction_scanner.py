@@ -267,7 +267,7 @@ def guidance_ratio_cell(name, region, move):
 
 # Bump this on every behavioural change. The self-heal guard below compares it
 # against the copy in the shared repo.
-SCRIPT_VERSION = "2026-12-24.1"
+SCRIPT_VERSION = "2026-12-27.1"
 # CAPABILITY MARKER. The fetch ladder must demand it: a stale CDN blob can
 # carry an older SCRIPT_VERSION and still parse, so SCRIPT_VERSION alone is
 # not a sufficient test for "this copy has the v2 contract".
@@ -455,6 +455,19 @@ def degrade(source, detail):
         if s == source:
             return
     DEGRADED.append((source, detail))
+
+
+def status_word(unverifiable, degraded_count):
+    """The artifact's `- Status:` word (PROMPT-BLOCKS.md, STATUS CONTRACT).
+
+    Until 2026-12-27 the line read `ok` on every run Yahoo had not blocked - including
+    every run whose source-health section counted degraded sources, so the settled files
+    of 2026-12-11..24 carried a DEGRADED 1 banner over `Status: ok`. The word now says
+    the same thing as the count: `degraded` when any source degraded the run.
+    """
+    if unverifiable:
+        return "reference_close_unverifiable"
+    return "degraded" if degraded_count > 0 else "ok"
 
 
 def exclude(symbol, reason):
@@ -2365,6 +2378,55 @@ def event_freshness(c):
     return 2
 
 
+# THE OUTLIER RESERVE (2026-12-27).
+#
+# The US slice of the catalyst budget is sized by the EARNINGS rows (event freshness
+# 0 or 1), because this scanner explains earnings reactions. A move that no earnings
+# event can explain therefore got no lookup at all, however large it was: on the
+# 2026-12-24 fire XIFR printed +93.74% pre-market (us-eod confirmed +95.64% on 27M
+# shares - a take-private bid) and was published as "no catalyst lookup (outside the
+# per-run budget)", because the budget allocated 0 US lookups that morning. The
+# biggest move of the day was the one row nobody looked at.
+#
+# So a small RESERVE of US lookups goes to the largest US movers whose earnings event
+# cannot explain them (freshness 2), above a move floor. It is taken inside the US
+# ceiling, so the foreign floors are never squeezed; when the ceiling binds, the
+# reserve displaces the LAST-ranked earnings rows, not the first.
+OUTLIER_RESERVE = 2          # US lookups reserved for the largest unexplained movers
+OUTLIER_MIN_MOVE = 15.0      # |move| in percent that qualifies a row for the reserve
+
+
+def outlier_rows(rows, freshness, k=OUTLIER_RESERVE, floor=OUTLIER_MIN_MOVE):
+    """The k largest US movers that no dated earnings event explains.
+
+    rows: the tagged US candidates (dicts with "name" and "mx", the larger of the
+    pre-market and post-close move magnitudes). freshness: event_freshness, passed in
+    so this stays pure. A row qualifies when freshness(row) == 2 and mx >= floor.
+    """
+    out = []
+    for c in sorted(rows, key=lambda c: -(c.get("mx") or 0)):
+        if len(out) >= k:
+            break
+        if (c.get("mx") or 0) >= floor and freshness(c) == 2:
+            out.append(c)
+    return out
+
+
+def pick_us_targets(rows, freshness, alloc, reserve):
+    """The US catalyst targets: the earnings ranking, with the reserve guaranteed.
+
+    The ranking is unchanged - AMC reactions first, then event freshness, then the size
+    of the move - and fills alloc minus the reserve; the reserve rows fill the rest.
+    A reserve row that the ranking already picked is not counted twice.
+    """
+    ranked = sorted(rows, key=lambda c: (0 if c.get("tag") == "AMC_REACTION" else 1,
+                                         freshness(c), -(c.get("mx") or 0)))
+    keep = reserve[:max(0, alloc)]
+    names = {c["name"] for c in keep}
+    head = [c for c in ranked if c["name"] not in names][:max(0, alloc - len(keep))]
+    return head + keep
+
+
 def cal_event_cell(name):
     """The calendar-sourced EVENT line for a row nobody searched.
 
@@ -3291,6 +3353,11 @@ US_CEIL = max(0, CATALYST_TOTAL_CAP - FOREIGN_FLOORS)
 CAT_ALLOC = {"US": min(US_CEIL, len(FRESH_US) + len(NEAR_US)),
              "EU": CATALYST_BUDGET["EU"], "AU": CATALYST_BUDGET["AU"],
              "APAC": CATALYST_BUDGET["APAC"]}
+# THE OUTLIER RESERVE: the largest unexplained US movers get a lookup too (see
+# outlier_rows), inside the US ceiling.
+OUTLIER_US = outlier_rows([c for _, c in tagged], event_freshness)
+CAT_ALLOC["US"] = min(US_CEIL, CAT_ALLOC["US"] + len(OUTLIER_US))
+health["catalyst_outlier_reserve"] = len(OUTLIER_US)
 _leftover = max(0, CATALYST_TOTAL_CAP - sum(CAT_ALLOC.values()))
 _pools = {"EU": len(eu_final), "AU": len(au), "APAC": len(apac)}
 for _reg in sorted(_pools, key=lambda k: (-_pools[k], k)):
@@ -3302,10 +3369,8 @@ for _reg in sorted(_pools, key=lambda k: (-_pools[k], k)):
 
 # The US targets: AMC reactions first (the artifact's strongest), then by
 # event freshness, then by the size of the move.
-targets_us = [c for _, c in
-              sorted(tagged, key=lambda t: (0 if t[1]["tag"] == "AMC_REACTION" else 1,
-                                           event_freshness(t[1]), -t[1]["mx"]))
-              [:CAT_ALLOC["US"]]]
+targets_us = pick_us_targets([c for _, c in tagged], event_freshness,
+                             CAT_ALLOC["US"], OUTLIER_US)
 targets_eu = [g(r0["d"], "name") for r0 in
               sorted(eu_final, key=next_earn_rank)[:CAT_ALLOC["EU"]]]
 def au_freshness(r0):
@@ -3527,7 +3592,7 @@ if SETTLE_MODE:
     B(f"- artifact_contract: {ARTIFACT_CONTRACT}")
     B(f"- morning_artifact: earnings/{MORNING_ARTIFACT}"
       + ("" if _morning else " (NOT FOUND - the morning scan move is unavailable)"))
-    B(f"- Status: `{'reference_close_unverifiable' if reference_close_unverifiable() else 'ok'}`")
+    B(f"- Status: `{status_word(reference_close_unverifiable(), len(DEGRADED))}`")
     B("")
     for _line in reference_close_banner():  # empty unless Yahoo blocked the run
         B(_line)
@@ -3755,9 +3820,9 @@ A(f"  EU/UK session is still OPEN at the 08:00 ET fire (it closes 11:30 ET in wi
 A(f"  its rows read `live`: the move is a mid-session snapshot, not the session's result.")
 A(f"- ref_close_source: yahoo_chart_daily (Yahoo Finance daily chart bars; the base")
 A(f"  every published row is measured against)")
-# `ok` unless Yahoo's rate limit decided what was published (the breaker
-# latched, or every Yahoo answer was a 429) - then the status says so.
-A(f"- Status: `{'reference_close_unverifiable' if reference_close_unverifiable() else 'ok'}`")
+# `ok` unless a source degraded the run (`degraded`) or Yahoo's rate limit decided
+# what was published (the breaker latched, or every Yahoo answer was a 429).
+A(f"- Status: `{status_word(reference_close_unverifiable(), len(DEGRADED))}`")
 A("")
 for _line in reference_close_banner():      # empty unless Yahoo blocked the run
     A(_line)
@@ -4002,7 +4067,10 @@ A(f"- catalyst_budget: {CAT_ALLOC['US']} US + {CAT_ALLOC['EU']} EU + "
   f"allocated by the evidence gap: the US slice covers the rows whose earnings "
   f"event can still explain today's move, the EU/AU/APAC floors are never "
   f"squeezed because no bulk calendar reaches those markets, and whatever the "
-  f"US slice does not need goes to the region with the most unexplained rows")
+  f"US slice does not need goes to the region with the most unexplained rows; "
+  f"{len(OUTLIER_US)} of the US lookups are the outlier reserve (the largest US movers "
+  f"that no dated earnings event explains, |move| >= {OUTLIER_MIN_MOVE:.0f}%"
+  f"{': ' + ', '.join(c['name'] for c in OUTLIER_US) if OUTLIER_US else ''})")
 A(f"- earnings_calendar: Nasdaq public earnings calendar "
   f"(calls={health['calendar_calls']} errors={health['calendar_errors']} "
   f"symbols={health['calendar_symbols']}"

@@ -30,7 +30,10 @@ INDEX = os.path.join(REPO, "ARTIFACT-INDEX.md")
 # settings directory - git-ignored and machine-local like `.vscode` and `.idea`.
 # Unskipped, it became an "unindexed family" finding, and the pre-commit hook
 # (which blocks on any finding) refused every commit from a clone that had one.
-SKIP_DIRS = {".git", ".vscode", "__pycache__", ".idea", ".claude"}
+SKIP_DIRS = {".git", ".vscode", "__pycache__", ".idea", ".claude",
+             # `_work` is machine-local scratch (never tracked: `git ls-files _work` is
+             # empty). Its prompt drafts cite paths of another repo and read as rot.
+             "_work"}
 
 # Top-level directories that are deliberately not listed in the index.
 INDEX_EXEMPT = set()
@@ -65,6 +68,25 @@ EXTERNAL_PATHS = {
         "schema and publish instructions, in the migration repo",
     "research/logs/audit.log":
         "a host-side log path named by a brief, not a repo artifact",
+}
+
+# Artifacts that were NEVER PRODUCED, cited by a cron artifact that expected them.
+# The citing file is a cron product, so a tooling session must not edit it (it would be
+# a second writer). The citation is not rot - the target genuinely does not exist and
+# the miss is recorded in `derived/run-ledger.md` - so each one is listed here with the
+# reason, exactly like EXTERNAL_PATHS. A NEW absence is still a finding until someone
+# adds it here with its reason.
+KNOWN_ABSENT = {
+    "us-stocks-in-play/2026-12-10.md":
+        "#17's 15:50 pre-close board for 2026-12-10 was never published; the 12-11 boards cite it as 'yesterday'",
+    "us-stocks-in-play/2026-12-10-candidates.csv":
+        "the companion CSV of the same never-published 2026-12-10 pre-close board",
+    "daily-screens/2026-12-11/breadth.md":
+        "the 2026-12-11 sweep (#09) did not run, so its breadth.md was never written; #10 cites it",
+    "preopen-feed/2026-11-26-0950.jsonl":
+        "Thanksgiving: the 09:50 checkpoint declined (market closed) and wrote only its SKIPPED marker",
+    "preopen-feed/2026-11-26-0950.md":
+        "Thanksgiving: the 09:50 checkpoint declined (market closed) and wrote only its SKIPPED marker",
 }
 
 # Directory names that exist in more than one repo, so a reference under them
@@ -325,6 +347,9 @@ def check_links():
                     continue
                 checked += 1
                 if resolve(token, md, names) is None:
+                    if token in KNOWN_ABSENT:
+                        declared += 1
+                        continue
                     if skip_marker and declares_absence(para):
                         # A skip marker naming the artifact it deliberately did
                         # NOT write. That is the marker's job.

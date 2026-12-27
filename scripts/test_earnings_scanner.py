@@ -943,6 +943,90 @@ class CalendarOutage(ScannerCase):
         self.assertIn("def screener_earn_dates(", src)
         self.assertIn("US_ER_FALLBACK", src)
 
+class OutlierReserve(ScannerCase):
+    """THE 2026-12-24 MISS: XIFR printed +93.74% pre-market on a take-private bid, no
+    earnings event explained it, and the US slice of the budget was sized by earnings
+    rows only - so the biggest move of the day was published with "no catalyst lookup
+    (outside the per-run budget)". The largest unexplained US movers now get a reserve."""
+
+    @staticmethod
+    def rows():
+        # (name, tag, mx, freshness) - the 2026-12-24 shape: one huge non-earnings
+        # gap, one mid-size, and a set of earnings rows that fill the ceiling.
+        spec = [("XIFR", "PRE_GAP", 93.74, 2), ("SGLY", "PRE_GAP", 26.0, 2),
+                ("SMALL", "PRE_GAP", 4.0, 2)]
+        spec += [("E%d" % i, "AMC_REACTION", 10.0 - i, 0) for i in range(9)]
+        return [{"name": n, "tag": t, "mx": mx, "_f": f} for n, t, mx, f in spec]
+
+    @staticmethod
+    def fresh(c):
+        return c["_f"]
+
+    def test_the_largest_unexplained_movers_are_reserved(self):
+        out = self.ns["outlier_rows"](self.rows(), self.fresh)
+        self.assertEqual([c["name"] for c in out], ["XIFR", "SGLY"])
+
+    def test_a_small_move_or_an_earnings_row_never_takes_the_reserve(self):
+        out = self.ns["outlier_rows"](self.rows(), self.fresh, k=5)
+        names = [c["name"] for c in out]
+        self.assertNotIn("SMALL", names, "a 4% move is below the floor")
+        self.assertFalse(any(n.startswith("E") for n in names),
+                         "an earnings row is already covered by the earnings slice")
+
+    def test_the_reserve_is_picked_even_when_the_ceiling_binds(self):
+        rows = self.rows()
+        reserve = self.ns["outlier_rows"](rows, self.fresh)
+        picked = self.ns["pick_us_targets"](rows, self.fresh, 8, reserve)
+        names = [c["name"] for c in picked]
+        self.assertEqual(len(names), 8)
+        self.assertIn("XIFR", names)
+        self.assertIn("SGLY", names)
+        # The reserve displaces the LAST-ranked earnings rows, not the first.
+        self.assertEqual(names[:6], ["E0", "E1", "E2", "E3", "E4", "E5"])
+
+    def test_the_old_ranking_would_have_missed_xifr(self):
+        """Teeth: the pre-2026-12-27 pick (the earnings ranking alone) excludes XIFR,
+        so the test above is measuring the fix and not the fixture."""
+        rows = self.rows()
+        picked = self.ns["pick_us_targets"](rows, self.fresh, 8, [])
+        self.assertNotIn("XIFR", [c["name"] for c in picked])
+
+    def test_no_reserve_row_is_counted_twice(self):
+        rows = [{"name": "BIG", "tag": "AMC_REACTION", "mx": 40.0, "_f": 2}]
+        reserve = self.ns["outlier_rows"](rows, self.fresh)
+        picked = self.ns["pick_us_targets"](rows, self.fresh, 3, reserve)
+        self.assertEqual([c["name"] for c in picked], ["BIG"])
+
+    def test_the_allocation_adds_the_reserve_inside_the_ceiling(self):
+        """Structural: the reserve is added to the US slice and capped by US_CEIL, so
+        the foreign floors and the 16-lookup cap are never exceeded."""
+        with open(SCANNER, encoding="utf-8") as fh:
+            src = fh.read()
+        self.assertIn('CAT_ALLOC["US"] = min(US_CEIL, CAT_ALLOC["US"] + len(OUTLIER_US))', src)
+        self.assertIn("targets_us = pick_us_targets(", src)
+
+
+class StatusWord(ScannerCase):
+    """The `- Status:` line said `ok` over a DEGRADED banner on every settled file of
+    2026-12-11..24. The word now follows the degraded count."""
+
+    def test_a_degraded_run_says_degraded(self):
+        self.assertEqual(self.ns["status_word"](False, 1), "degraded")
+
+    def test_a_clean_run_says_ok(self):
+        self.assertEqual(self.ns["status_word"](False, 0), "ok")
+
+    def test_an_unverifiable_reference_close_still_wins(self):
+        self.assertEqual(self.ns["status_word"](True, 3), "reference_close_unverifiable")
+
+    def test_both_status_lines_use_it(self):
+        with open(SCANNER, encoding="utf-8") as fh:
+            src = fh.read()
+        self.assertEqual(src.count("- Status: `{status_word(reference_close_unverifiable(), "
+                                   "len(DEGRADED))}`"), 2)
+        self.assertNotIn("else 'ok'}`\")", src)
+
+
 # THE RUNNER LIVES AT THE END OF THE FILE (2026-12-24). It used to sit in the
 # middle, and a test class appended after it NEVER RAN: unittest.main() is
 # called at import time, so every class defined below it was dead code that

@@ -94,6 +94,17 @@ class DeclaredAbsence(unittest.TestCase):
         self.assertEqual(findings, [], "\n".join(findings))
         self.assertGreater(checked, 0, "no citation was checked - the test is vacuous")
 
+    def test_every_known_absence_is_still_absent(self):
+        """KNOWN_ABSENT is an exemption for artifacts that were NEVER produced. If one
+        of them appears (a late backfill), its entry is stale and must be removed -
+        otherwise the list would quietly grow into a blanket exemption."""
+        present = [p for p in C.KNOWN_ABSENT if os.path.exists(os.path.join(C.REPO, p))]
+        self.assertEqual(present, [], "these 'never produced' paths now exist: %s" % present)
+
+    def test_every_known_absence_says_why(self):
+        for path, why in C.KNOWN_ABSENT.items():
+            self.assertGreater(len(why.split()), 5, "%s has no real reason" % path)
+
 
 if __name__ == "__main__":
     unittest.main(verbosity=2)

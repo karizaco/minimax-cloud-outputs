@@ -82,6 +82,9 @@ All 25 top-level directories. "Live" means the routine is still producing into i
 | `cron-prompts/` | prompt engineering | 3 `.HARDENED.md` prompt files | **Yes** |
 | `scripts/` | routine engineering | 5 pipeline scripts plus 3 repo-consistency tools | **Yes** |
 | `archive/` | retired artifact families | `README.md` (the convention) and `daily-screens-breadth/` | **No** — by design |
+| `archive-monitor/` | **not an artifact family** — the daily `archive-flip-monitor-daily` task (07:30 ET) | `PROMPT.md` (byte-identical to the deployed prompt), `archive_baseline.tsv` (every archived conversation), `check_archive_flips.py`, `README.md`. Its commits are the `archive-monitor: refresh baseline` lines in the log | **Yes**, daily |
+| `runs/` | `push_artifact.sh` (PUSH_ARTIFACT_VERSION 2026-12-27.1), in the same commit as every delivery | `runs/<YYYY-MM>/<date>__<NN>__<slot>.json` — one **run record** per delivered slot: scheduled fire, first and last push time, stall and delivery lag, `run_status` (on_time / late), the early-close flag, and the artifact's scan-line state beside its front-matter status (`status_consistent`). Read by `scripts/build_run_ledger.py` and the Today page. Monthly directories, so Rule 3's dated-directory manifest does not apply | **Yes**, from 2026-12-28 |
+| `.github/` | repo automation | `.github/workflows/rebuild-derived.yml` — rebuilds `derived/` on GitHub (17:45 UTC Mon-Fri, 04:00 UTC Tue-Sat, 23:30 UTC Sun, and on demand), so the views no longer depend on a local merge | **Yes** |
 
 Read the "Live?" column as a statement about the **routine**, not about the files. A directory can be
 live and still contain fossils inside it (`us-eod/` is live and still carries the superseded
@@ -155,7 +158,12 @@ and safe to run on any checkout; none of them invents a value.
 | `scripts/install_hooks.py` | Installs the tracked git hooks into `.git/hooks/` and clears a `core.hooksPath` that points outside the repo | Never — it reports; it never removes a hook it did not write |
 | `scripts/build_confirmation.py` | Counts how many of the five pre-market routines saw each name, and which of them agreed | Never |
 | `scripts/build_thesis_score.py` | Extracts the published thesis verdicts from the briefs, by contract, and reports which briefs score | Never |
-| `scripts/build_run_ledger.py` | Joins every published artifact to the roster's schedule: published, missing, off-schedule, before onset | Never |
+| `scripts/build_run_ledger.py` | Joins every published artifact to the roster's schedule (re-read 2026-12-27: weekend routines and ISO-week files counted correctly, #04b/#15b/#15c/#17b/#92a/#92b added) and the `runs/` records' delivery timing | Never |
+| `scripts/_fleetview.py` | The one reader of a session's fleet state for the human-facing views: scan line, front matter, body `Status:`, skip markers, run records, onset | Never - it writes nothing |
+| `scripts/build_exceptions.py` | `derived/<date>/exceptions.{md,json}`: missing slots, status contradictions, late runs, skips that contradict the calendar, unexplained large moves, routine conflicts | Never |
+| `scripts/build_today.py` | `derived/today.md` + `derived/<date>/today.md`: the session in a two-minute read | Never |
+| `scripts/build_scorecard.py` | `derived/scorecard.{md,json}`: weekly rates with n, 95% Wilson intervals, thin flags, step changes, and the reading load | Never |
+| `scripts/build_dashboard.py` | `derived/dashboard/index.html`: one self-contained interactive page (Today, reliability heatmap, trends, names) | Never |
 
 ```bash
 python3 scripts/check_artifacts.py                    # all three checks
@@ -173,6 +181,8 @@ They are described in `derived/README.md`; the short version:
 
 | View | The question it answers | Why no routine answers it |
 |---|---|---|
+| `derived/today.md` | **Start here.** What happened in the latest session, in two minutes, and which files to open next? | Forty narrative files a day and no page that says which three to read |
+| `derived/scorecard.md` | Are the routines' calls holding up week by week, and how sure can we be? | Each outcome view printed one pooled number with its sample size elsewhere and no trend |
 | `derived/persistence.md` | How long has this name been on the board, and what left today? | Every dated screen is a snapshot with no memory of yesterday's |
 | `derived/<date>/gap-reconciliation.md` | Did the morning's pre-market gaps hold into the close? | The 08:30 scanner, the 15:50 digest and the 18:30 sweep each hold one piece |
 | `derived/<date>/sector-flow.md` | Which sectors gained the board, and does the board agree with the ETF tape? | The sweep describes the rotation in prose and never tabulates it |

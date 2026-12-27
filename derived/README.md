@@ -2,7 +2,7 @@
 
 **Source:** `scripts/build_derived.py` over the artifact families named below.
 **Built:** regenerate with one command; nothing here is written by a cron.
-**Covers:** sessions 2026-10-22 → 2026-11-06, plus two undated renders in `charts/`.
+**Covers:** every session the builders find on disk (from 2026-10-22), plus the cross-session views; rebuilt on GitHub by `.github/workflows/rebuild-derived.yml` (17:45 UTC Mon-Fri, 04:00 UTC Tue-Sat, 23:30 UTC Sun) and locally by the `post-merge` hook.
 
 > **The three things to know before reading anything in here.**
 >
@@ -15,6 +15,22 @@
 > 3. **Read-only, and no trade language.** Nothing here states a direction, a size
 >    or a recommendation. The labels that look like judgements (`held`, `faded`,
 >    `reversed`) describe a session's price path and nothing else.
+
+## Start here — the reading layer (2026-12-27)
+
+A trading session publishes ~40 narrative files (2026-12-23: ~151,000 words). Open these first:
+
+| Open | What it gives you | Built by |
+|---|---|---|
+| `derived/today.md` | **the latest session in a two-minute read**: every scheduled slot's state (OK / DEGRADED n / LATE / SKIPPED / MISSING), the names the most pre-market routines saw, the board diff against the previous session, the top exceptions, and the artifacts in reading order. `derived/<date>/today.md` for any earlier session | `scripts/build_today.py` |
+| `derived/<date>/exceptions.md` | **only what is not routine**: missing slots, artifacts whose banner and front matter disagree, late runs, skips that contradict the calendar, large moves no routine explained, and where the routines disagree (pre-market moves of opposite sign, a catalyst one routine has and another calls unexplained) | `scripts/build_exceptions.py` |
+| `derived/scorecard.md` | **are the routines' calls holding up?** Weekly rates - fleet reliability, the thesis HELD rate, the setup journal, settle drift - each with its sample size and a 95% Wilson interval, a `thin` flag under 20 rows, and a step-change note where intervals separate. Plus the **reading load** per session, the measure for the fleet's new artifact-layout rule | `scripts/build_scorecard.py` |
+| `derived/dashboard/index.html` | the same, interactive, in one self-contained file (no network): Today, a reliability heatmap (routine x weekday), the trends with their intervals, and a searchable names table with a per-session drill-down. Light and dark modes; a table view under every chart | `scripts/build_dashboard.py` |
+
+All four read the same status the same way (`scripts/_fleetview.py`): the artifact's scan
+line, its front matter and body `Status:`, the skip markers in `refs/skipped-markers/`, and
+the run records in `runs/` that `push_artifact.sh` commits beside every delivery from
+2026-12-28.
 
 ## Why this directory exists rather than files inside `daily-screens/<date>/`
 
@@ -41,6 +57,10 @@ crons commit to. Keeping them here makes the provenance unambiguous: if it is in
 | **Yesterday's short list** | `<date>/yesterday-short-list.{md,csv}` | Did yesterday's Tier-A names show up in this morning's feed? | the previous `tier-a.csv` and that morning's `ntrt/<date>.csv` |
 | **Thesis score** | `thesis-score.{md,csv}` | Did yesterday's published thesis hold — and which briefs score at all? | the thesis-verdict tables in the published briefs |
 | **Run ledger** | `run-ledger.{md,csv}` | Which routine published what, on which day, and which are missing | every published artifact, against the roster's schedule |
+| **Today** | `today.md`, `<date>/today.md` | What happened this session, in two minutes, and what to open next? | every scheduled artifact, the skip markers, the run records, `<date>/{confirmation,ledger,exceptions}` |
+| **Exceptions** | `<date>/exceptions.{md,json}` | What is not routine today, and where do the routines disagree? | the pre-market families, `us-eod/<date>.csv`, `<date>/{confirmation.csv,ledger.jsonl}` |
+| **Scorecard** | `scorecard.{md,json}` | Are the calls holding up week by week, and how sure can we be? | `run-ledger.csv`, `thesis-score.csv`, `setup-journal.csv`, `settle-drift.csv`, word counts |
+| **Dashboard** | `dashboard/index.html` | All of the above, interactive | the views above |
 | **Settle drift** | `settle-drift.{md,csv}` | How far did the 08:00 ET EU/UK move travel by the close — and how many morning rows could not be compared? | `earnings/<date>-reactions-settled.md`, `earnings/<date>-reactions.md` |
 
 Each dated directory carries a `_manifest.json` naming its files and what each
@@ -75,6 +95,10 @@ python3 scripts/build_sector_flow.py --check
 python3 scripts/build_ledger.py --check
 python3 scripts/build_charts.py --check
 python3 scripts/build_settle_drift.py --check
+python3 scripts/build_exceptions.py --check
+python3 scripts/build_today.py --check
+python3 scripts/build_scorecard.py --check
+python3 scripts/build_dashboard.py --check
 ```
 
 A rebuild that changes nothing writes nothing: the provenance line carries the

@@ -444,6 +444,154 @@ class RunLedger(BuilderCase):
                 "unknown state %r" % r["state"])
 
 
+class RunLedgerWeekendsAndRecords(BuilderCase):
+    """2026-12-27: a WEEKEND routine was matched against TRADING sessions, so every
+    Saturday/Sunday delivery read "off schedule" and #01/#06/#14/#22 showed 0 published
+    for the whole archive. And the run records push_artifact.sh now commits are joined."""
+
+    def _write(self, rel, body="x\n"):
+        path = os.path.join(self.root, rel)
+        os.makedirs(os.path.dirname(path), exist_ok=True)
+        with open(path, "w", encoding="utf-8") as fh:
+            fh.write(body)
+
+    def _rows(self):
+        run_builder("build_run_ledger", self.root)
+        return list(csv.DictReader(open(os.path.join(
+            self.root, "derived", "run-ledger.csv"), encoding="utf-8")))
+
+    def _md(self):
+        return open(os.path.join(self.root, "derived", "run-ledger.md"), encoding="utf-8").read()
+
+    def setUp(self):
+        super().setUp()
+        # A Monday session, so the calendar range spans the weekend of 11-07/11-08.
+        self._write("us-eod/2026-11-09.csv", "ticker,close\nACME,1\n")
+
+    def test_a_saturday_routine_is_published_on_schedule(self):
+        self._write("daily-screens/2026-11-07/weekly-ipo.md", "# IPO\n")
+        r = [x for x in self._rows() if x["routine"].startswith("06-")]
+        self.assertEqual([x["state"] for x in r if x["date"] == "2026-11-07"], ["published"])
+
+    def test_an_iso_week_artifact_is_its_sunday_delivery(self):
+        self._write("mcp-health/2026-W45.md", "# health\n")
+        r = [x for x in self._rows() if x["routine"].startswith("01-")]
+        self.assertEqual([(x["date"], x["state"]) for x in r if x["artifact"]],
+                         [("2026-11-08", "published")])
+
+    def test_a_missing_sunday_is_a_miss_once_the_routine_has_started(self):
+        self._write("macro-calendar/2026-11-01-week-ahead.md", "# wk\n")
+        r = {x["date"]: x["state"] for x in self._rows() if x["routine"].startswith("14-")}
+        self.assertEqual(r.get("2026-11-08"), "missing")
+
+    def test_a_run_record_is_joined_to_its_artifact(self):
+        self._write("us-stocks-in-play/2026-11-06-open.md", "# open\n")
+        self._write("runs/2026-11/2026-11-06__17__us-stocks-in-play-open.json", json.dumps({
+            "schema": "run-record/1", "nn": "17",
+            "artifact": "us-stocks-in-play/2026-11-06-open.md",
+            "artifact_date": "2026-11-06", "run_status": "late", "delivery_lag_min": 46,
+            "status_consistent": False, "scan_state": "degraded"}))
+        r = [x for x in self._rows() if x["artifact"] == "us-stocks-in-play/2026-11-06-open.md"]
+        self.assertEqual(len(r), 1)
+        self.assertEqual((r[0]["run_status"], r[0]["delivery_lag_min"], r[0]["status_consistent"]),
+                         ("late", "46", "False"))
+        md = self._md()
+        self.assertIn("## Delivery timing (from the run records)", md)
+        self.assertIn("| 17-us-stocks-in-play-open | 1 | 1 | 46 | 46 | 1 |", md)
+
+    def test_no_records_is_said_not_hidden(self):
+        self._rows()
+        self.assertIn("No run records yet", self._md())
+
+
+class ReadingLayer(BuilderCase):
+    """2026-12-27: the human-facing views - _fleetview, exceptions, Today, scorecard,
+    dashboard. Each test names the behaviour a reader depends on."""
+
+    def _write(self, rel, body):
+        path = os.path.join(self.root, rel)
+        os.makedirs(os.path.dirname(path), exist_ok=True)
+        with open(path, "w", encoding="utf-8") as fh:
+            fh.write(body)
+
+    def test_a_banner_that_disagrees_with_its_front_matter_is_caught(self):
+        import _fleetview as F
+        self._write("x.md", "---\nstatus: ok\ndegraded_sources: 2\n---\n# T\n\n"
+                            "**DEGRADED 2 · ACME · two feeds blocked**\n")
+        c = F.status_claims(os.path.join(self.root, "x.md"))
+        self.assertEqual((c["scan"], c["scan_n"], c["consistent"]), ("degraded", 2, False))
+
+    def test_an_agreeing_artifact_is_consistent(self):
+        import _fleetview as F
+        self._write("y.md", "---\nstatus: degraded\ndegraded_sources: 2\n---\n# T\n\n"
+                            "**DEGRADED 2 · ACME · two feeds blocked**\n")
+        self.assertTrue(F.status_claims(os.path.join(self.root, "y.md"))["consistent"])
+
+    def test_an_ok_banner_over_degraded_sources_is_caught(self):
+        """The 2026-12-23 reminders file: `**OK ...**` beside `degraded_sources: 6`."""
+        import _fleetview as F
+        self._write("z.md", "---\nstatus: ok\ndegraded_sources: 6\n---\n# T\n\n**OK · none · quiet**\n")
+        self.assertFalse(F.status_claims(os.path.join(self.root, "z.md"))["consistent"])
+
+    def test_a_sign_flip_is_a_conflict_and_pull_noise_is_not(self):
+        import build_exceptions as BX
+        views = {
+            "FLIP": {"a": {"gap": -7.2, "catalyst": None, "says_none": False},
+                     "b": {"gap": 12.4, "catalyst": None, "says_none": False}},
+            "NOISE": {"a": {"gap": 120.0, "catalyst": None, "says_none": False},
+                      "b": {"gap": 122.0, "catalyst": None, "says_none": False}},
+            "FLAT": {"a": {"gap": 3.4, "catalyst": None, "says_none": False},
+                     "b": {"gap": -0.04, "catalyst": None, "says_none": False}},
+        }
+        rows = {r["ticker"]: r for r in BX.gap_conflicts(views)}
+        self.assertIn("FLIP", rows)
+        self.assertTrue(rows["FLIP"]["sign_flip"])
+        self.assertNotIn("NOISE", rows, "2 pp on a 120% gapper is pull-time noise")
+        self.assertFalse(rows.get("FLAT", {}).get("sign_flip", False),
+                         "+3.4 against -0.04 is a flat print, not a direction disagreement")
+
+    def test_a_catalyst_explained_in_one_routine_and_not_another_is_listed(self):
+        import build_exceptions as BX
+        views = {"XIFR": {"NTRT #25": {"gap": 96.0, "catalyst": "Ares to acquire", "says_none": False},
+                          "earnings #15": {"gap": 93.7, "catalyst": None, "says_none": True}}}
+        rows = BX.catalyst_conflicts(views)
+        self.assertEqual([r["ticker"] for r in rows], ["XIFR"])
+        self.assertEqual(rows[0]["unexplained_in"], ["earnings #15"])
+
+    def test_the_wilson_interval_matches_the_textbook_value(self):
+        import build_scorecard as SC
+        lo, hi = SC.wilson(5, 10)
+        self.assertAlmostEqual(lo, 0.2366, places=3)
+        self.assertAlmostEqual(hi, 0.7634, places=3)
+        self.assertEqual(SC.wilson(0, 0), (None, None))
+
+    def test_a_step_change_needs_separated_intervals(self):
+        import build_scorecard as SC
+        rows = [SC.rate_row("W1", 60, 100), SC.rate_row("W2", 5, 100), SC.rate_row("W3", 6, 100)]
+        sh = SC.shifts(rows)
+        self.assertEqual([(a["week"], b["week"]) for a, b in sh], [("W1", "W2")])
+
+    def test_the_dashboard_cannot_be_broken_out_of_its_data_block(self):
+        import build_dashboard as BD
+        html = BD.render({"x": "</script><script>alert(1)</script>"})
+        self.assertNotIn("</script><script>alert(1)", html)
+        self.assertIn("<\\/script>", html)
+
+    def test_the_reading_layer_builds_end_to_end_on_the_mini_repo(self):
+        for name in ("build_ledger", "build_confirmation", "build_run_ledger",
+                     "build_exceptions", "build_today", "build_scorecard", "build_dashboard"):
+            self.assertEqual(run_builder(name, self.root), 0, name)
+        d = os.path.join(self.root, "derived")
+        self.assertTrue(os.path.exists(os.path.join(d, "2026-11-06", "today.md")))
+        self.assertTrue(os.path.exists(os.path.join(d, "2026-11-06", "exceptions.md")))
+        self.assertTrue(os.path.exists(os.path.join(d, "scorecard.md")))
+        html = open(os.path.join(d, "dashboard", "index.html"), encoding="utf-8").read()
+        self.assertIn('<script id="data" type="application/json">', html)
+        today = open(os.path.join(d, "2026-11-06", "today.md"), encoding="utf-8").read()
+        self.assertIn("## Fleet", today)
+        self.assertIn("**Built:**", today)
+
+
 class YesterdayShortList(BuilderCase):
     def _write_brief(self, date, header, rows):
         path = os.path.join(self.root, "daily-briefs", date + "-pre-market.csv")
