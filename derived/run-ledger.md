@@ -1,6 +1,6 @@
 # Run ledger — which routine published what, and when
 
-**Source:** derived read of the published artifacts, against the schedule in the migration repo's roster.json (as of 2026-12-12, re-read 2026-12-27), and the run records in `runs/`; no source file is modified · **Built:** 2026-12-27 · **Covers:** 1236 artifact-date rows across 29 routines and 47 trading sessions · read-only
+**Source:** derived read of the published artifacts, against the schedule in the migration repo's roster.json (as of 2026-12-12, re-read 2026-12-27), and the run records in `runs/`; no source file is modified · **Built:** 2026-12-27 · **Covers:** 1237 artifact-date rows across 29 routines and 47 trading sessions · read-only
 
 > **Read this before the table.**
 >
@@ -24,10 +24,10 @@
 | published, on schedule | 953 |
 | published, off schedule | 3 |
 | published, before the calendar this repo records | 57 |
-| published, after the calendar this repo records | 1 |
+| published, after the calendar this repo records | 2 |
 | expected but not present in this repo | 37 |
 | expected, before the routine had started publishing here | 185 |
-| **total** | **1236** |
+| **total** | **1237** |
 
 ## By routine
 
@@ -1333,6 +1333,7 @@ counted apart from the scheduled runs so the two are not confused.
 | 2026-12-24 | 26b-agentic-pre-market-brief-refresh-0920 | published | `daily-briefs/2026-12-24-pre-market-refresh.md` | — |
 | 2026-12-24 | 92a-preopen-catalyst-capture-0830 | published | `preopen-feed/2026-12-24-0830.md` | — |
 | 2026-12-26 | 06-stock-screener-pattern-study-backlog | published_after_calendar | `daily-screens/2026-12-26/weekly-ipo.md` | — |
+| 2026-12-27 | 01-weekly-mcp-health-check | published_after_calendar | `mcp-health/2026-W52.md` | — |
 
 ## Method and caveats
 
