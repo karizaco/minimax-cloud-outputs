@@ -13,7 +13,7 @@ The names the most pre-market routines saw: **MRNA** (3), **ICHR** (3), **ORCL**
 
 | Slot (ET) | Routine | State | Note |
 |---|---|---|---|
-| 06:00 | Earnings reminders | DEGRADED 1 · status disagrees | US earnings calendar 2026-12-17 · implied move blocked at Cboe |
+| 03:30 | Earnings reminders | DEGRADED 1 · status disagrees | US earnings calendar 2026-12-17 · implied move blocked at Cboe |
 | 06:30 | Asia pre-market | OK | Asia pre-market reactions · all four markets traded on 17 Dec |
 | 08:00 | Earnings reactions | OK |  |
 | 08:30 | Pre-market brief | DEGRADED 1 · status disagrees | Moderna prints and the chip bid extend · the Philadelphia Fed release page was unreachable |

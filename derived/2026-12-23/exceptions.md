@@ -12,7 +12,7 @@
 | Slot | Routine | Exception | Detail |
 |---|---|---|---|
 | 09:50 | Pre-open feed 09:50 | skip reason contradicts the calendar | the market is closed - the scanner's pre-market anchor is stale: 47/547 priced rows match the scanner's own close (floor |
-| 06:00 | Earnings reminders | status disagrees | scan line `OK`, artifact `earnings/2026-12-23-reminders.md` |
+| 03:30 | Earnings reminders | status disagrees | scan line `OK`, artifact `earnings/2026-12-23-reminders.md` |
 | 08:30 | Pre-market brief | status disagrees | scan line `DEGRADED 2`, artifact `daily-briefs/2026-12-23-pre-market.md` |
 | 12:15 | EU/UK settlement | status disagrees | scan line `DEGRADED 1`, artifact `earnings/2026-12-23-reactions-settled.md` |
 | 22:30 | Post-market brief | status disagrees | scan line `OK`, artifact `daily-briefs/2026-12-23-post-market.md` |

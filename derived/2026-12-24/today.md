@@ -13,7 +13,7 @@ The names the most pre-market routines saw: **UUUU** (4), **XIFR** (3), **CMRC**
 
 | Slot (ET) | Routine | State | Note |
 |---|---|---|---|
-| 06:00 | Earnings reminders | OK | 19-earnings-reminder-daily · empty roster, Christmas Eve |
+| 03:30 | Earnings reminders | OK | 19-earnings-reminder-daily · empty roster, Christmas Eve |
 | 06:30 | Asia pre-market | DEGRADED 1 | Asia pre-market reactions · HK ex-date register unreachable |
 | 08:00 | Earnings reactions | OK |  |
 | 08:30 | Pre-market brief | DEGRADED 2 · status disagrees | US pre-market brief · XIFR merger, rare earths unwind |

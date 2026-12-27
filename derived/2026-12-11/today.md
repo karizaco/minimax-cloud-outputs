@@ -12,7 +12,7 @@
 
 | Slot (ET) | Routine | State | Note |
 |---|---|---|---|
-| 06:00 | Earnings reminders | MISSING |  |
+| 03:30 | Earnings reminders | MISSING |  |
 | 06:30 | Asia pre-market | DEGRADED 1 · status disagrees | Asia pre-market reactions · AI-capex rout, chips limit-down |
 | 08:00 | Earnings reactions | OK |  |
 | 08:30 | Pre-market brief | DEGRADED 3 · status disagrees | US pre-market brief 2026-12-11 · tail tier is a floor, no 08:30 macro print |
@@ -64,7 +64,7 @@ more than two boards are in `derived/persistence.md`.
 
 ## Exceptions
 
-- **Earnings reminders** (06:00) is missing - no artifact and no marker.
+- **Earnings reminders** (03:30) is missing - no artifact and no marker.
 - **NTRT gap brief** (08:45) is missing - no artifact and no marker.
 - **Stocks in play (settled)** (17:10) is missing - no artifact and no marker.
 - **Daily sweep** (18:30) is missing - no artifact and no marker.

@@ -13,7 +13,7 @@ The names the most pre-market routines saw: **LAES** (3), **CIEN** (3), **CIFR**
 
 | Slot (ET) | Routine | State | Note |
 |---|---|---|---|
-| 06:00 | Earnings reminders | OK |  |
+| 03:30 | Earnings reminders | OK |  |
 | 06:30 | Asia pre-market | OK · status disagrees | Asia pre-market reactions · chip-led rebound, Hong Kong flat |
 | 08:00 | Earnings reactions | OK |  |
 | 08:30 | Pre-market brief | DEGRADED 4 · status disagrees | US pre-market brief 2026-12-10 · the 3% band is complete, the tail is a floor |

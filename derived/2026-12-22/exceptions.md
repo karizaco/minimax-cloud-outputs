@@ -12,7 +12,7 @@
 | Slot | Routine | Exception | Detail |
 |---|---|---|---|
 | 08:34 | Pre-market gapper | missing | no artifact and no skip marker |
-| 06:00 | Earnings reminders | status disagrees | scan line `OK`, artifact `earnings/2026-12-22-reminders.md` |
+| 03:30 | Earnings reminders | status disagrees | scan line `OK`, artifact `earnings/2026-12-22-reminders.md` |
 | 06:30 | Asia pre-market | status disagrees | scan line `OK`, artifact `asia-pre-market/2026-12-22.md` |
 | 08:00 | Earnings reactions | status disagrees | scan line `DEGRADED 1`, artifact `earnings/2026-12-22-reactions.md` |
 | 08:30 | Pre-market brief | status disagrees | scan line `DEGRADED 1`, artifact `daily-briefs/2026-12-22-pre-market.md` |

@@ -13,7 +13,7 @@ The names the most pre-market routines saw: **MU** (3), **SNDK** (3), **PRGS** (
 
 | Slot (ET) | Routine | State | Note |
 |---|---|---|---|
-| 06:00 | Earnings reminders | OK · status disagrees | Carnival and Darden are the only S&P 500 names reporting - a thin pre-holiday session |
+| 03:30 | Earnings reminders | OK · status disagrees | Carnival and Darden are the only S&P 500 names reporting - a thin pre-holiday session |
 | 06:30 | Asia pre-market | OK | Asia pre-market reactions · all four markets traded on 18 Dec |
 | 08:00 | Earnings reactions | OK |  |
 | 08:30 | Pre-market brief | DEGRADED 1 · status disagrees | a tender offer on a thin tape · Yahoo's news API was rate-limited from this egress |

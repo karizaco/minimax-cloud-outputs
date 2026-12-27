@@ -13,7 +13,7 @@ The names the most pre-market routines saw: **ANNX** (3), **LAES** (3), **EXK** 
 
 | Slot (ET) | Routine | State | Note |
 |---|---|---|---|
-| 06:00 | Earnings reminders | DEGRADED 2 · status disagrees | Earnings reminder Dec 16 · no implied moves; Cboe stale, Yahoo 429 |
+| 03:30 | Earnings reminders | DEGRADED 2 · status disagrees | Earnings reminder Dec 16 · no implied moves; Cboe stale, Yahoo 429 |
 | 06:30 | Asia pre-market | DEGRADED 2 | Asia pre-market reactions · Taiwan's limit-up rebound is state-assisted; Korea's flat c... |
 | 08:00 | Earnings reactions | OK |  |
 | 08:30 | Pre-market brief | DEGRADED 1 · status disagrees | Jabil's beat anchors the AI bid · the Census release was unreachable from this run |

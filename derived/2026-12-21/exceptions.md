@@ -11,7 +11,7 @@
 
 | Slot | Routine | Exception | Detail |
 |---|---|---|---|
-| 06:00 | Earnings reminders | status disagrees | scan line `DEGRADED 2`, artifact `earnings/2026-12-21-reminders.md` |
+| 03:30 | Earnings reminders | status disagrees | scan line `DEGRADED 2`, artifact `earnings/2026-12-21-reminders.md` |
 | 08:30 | Pre-market brief | status disagrees | scan line `DEGRADED 1`, artifact `daily-briefs/2026-12-21-pre-market.md` |
 | 12:15 | EU/UK settlement | status disagrees | scan line `DEGRADED 1`, artifact `earnings/2026-12-21-reactions-settled.md` |
 | 22:30 | Post-market brief | status disagrees | scan line `DEGRADED 3`, artifact `daily-briefs/2026-12-21-post-market.md` |

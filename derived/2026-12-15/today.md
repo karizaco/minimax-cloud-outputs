@@ -13,7 +13,7 @@ The names the most pre-market routines saw: **ORCL** (3), **ABSI** (2), **KMTS**
 
 | Slot (ET) | Routine | State | Note |
 |---|---|---|---|
-| 06:00 | Earnings reminders | OK |  |
+| 03:30 | Earnings reminders | OK |  |
 | 06:30 | Asia pre-market | DEGRADED 1 | Asia pre-market reactions · AI de-risking hits Korea hardest; HKEX register unreachable |
 | 08:00 | Earnings reactions | OK |  |
 | 08:30 | Pre-market brief | OK | Oracle’s AI-cloud beat anchors the tape · biotech splits both ways, two cash deals carr... |

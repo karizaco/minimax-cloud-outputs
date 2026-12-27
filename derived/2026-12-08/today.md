@@ -13,7 +13,7 @@ The names the most pre-market routines saw: **RBLX** (3), **IMUX** (2), **COGT**
 
 | Slot (ET) | Routine | State | Note |
 |---|---|---|---|
-| 06:00 | Earnings reminders | OK |  |
+| 03:30 | Earnings reminders | OK |  |
 | 06:30 | Asia pre-market | OK |  |
 | 08:00 | Earnings reactions | OK |  |
 | 08:30 | Pre-market brief | OK |  |

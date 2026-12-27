@@ -1,6 +1,6 @@
 # Run ledger — which routine published what, and when
 
-**Source:** derived read of the published artifacts, against the schedule in the migration repo's roster.json (as of 2026-12-12, re-read 2026-12-27), and the run records in `runs/`; no source file is modified · **Built:** 2026-12-27 · **Covers:** 1237 artifact-date rows across 29 routines and 47 trading sessions · read-only
+**Source:** derived read of the published artifacts, against the schedule in the migration repo's roster.json (as of 2026-12-12, re-read 2026-12-27), and the run records in `runs/`; no source file is modified · **Built:** 2026-12-27 · **Covers:** 1239 artifact-date rows across 29 routines and 47 trading sessions · read-only
 
 > **Read this before the table.**
 >
@@ -24,17 +24,17 @@
 | published, on schedule | 953 |
 | published, off schedule | 3 |
 | published, before the calendar this repo records | 57 |
-| published, after the calendar this repo records | 2 |
+| published, after the calendar this repo records | 4 |
 | expected but not present in this repo | 37 |
 | expected, before the routine had started publishing here | 185 |
-| **total** | **1237** |
+| **total** | **1239** |
 
 ## By routine
 
 | Routine | Fire | Schedule | Published | Missing | Off schedule | Last published here |
 |---|---|---|---|---|---|---|
 | 01-weekly-mcp-health-check | 02:00 | Sun | 8 | 0 | 0 | 2026-12-20 |
-| 19-earnings-reminder-daily | 06:00 | Mon-Fri | 46 | 1 | 0 | 2026-12-24 |
+| 19-earnings-reminder-daily | 03:30 | Mon-Fri | 46 | 1 | 0 | 2026-12-24 |
 | 02-asia-pre-market-reactions | 06:30 | Mon-Fri | 47 | 0 | 0 | 2026-12-24 |
 | 15-earnings-reaction-scanner | 08:00 | Mon-Fri | 40 | 3 | 1 | 2026-12-24 |
 | 26-agentic-pre-market-brief | 08:30 | Mon-Fri | 46 | 1 | 1 | 2026-12-24 |
@@ -71,10 +71,17 @@ this artifact exists to show.
 
 ## Delivery timing (from the run records)
 
-No run records yet. They start with the first delivery by
-`push_artifact.sh` PUSH_ARTIFACT_VERSION 2026-12-27.1, which commits
-`runs/<YYYY-MM>/<date>__<NN>__<slot>.json` beside every artifact. Until then
-this ledger can say WHAT was published, not WHEN or whether it was late.
+| Routine | Records | Late | Median lag (min) | Worst lag (min) | Status disagreements |
+|---|---|---|---|---|---|
+| 14-macro-calendar-week-ahead | 1 | 0 | 11 | 11 | 0 |
+| 22-weekly-market-recap-preview | 1 | 0 | 33 | 33 | 0 |
+
+**What this table means.** `Late` counts runs the window check labelled late
+(the platform stalled the fire past the slot's `late_after_min`). The lag is
+the time from the scheduled fire to the push. A `Status disagreement` is a
+run whose scan line and front matter claimed different states - a defect
+of that run's artifact, not of this ledger. It does not mean the data was
+wrong, only that the artifact described itself two ways.
 
 ## Published off schedule
 
@@ -122,7 +129,7 @@ counted apart from the scheduled runs so the two are not confused.
 | 2026-12-10 | 17b-us-stocks-in-play-settlement | 17:10 |
 | 2026-12-11 | 09-stock-screener-daily-sweep-18:30 | 18:30 |
 | 2026-12-11 | 17b-us-stocks-in-play-settlement | 17:10 |
-| 2026-12-11 | 19-earnings-reminder-daily | 06:00 |
+| 2026-12-11 | 19-earnings-reminder-daily | 03:30 |
 | 2026-12-11 | 25-ntrt-gap-brief-daily | 08:45 |
 | 2026-12-22 | 08-stock-screener-pre-market-gapper | 08:34 |
 | 2026-12-23 | 92b-preopen-catalyst-capture-0950 | 09:50 |
@@ -1334,6 +1341,8 @@ counted apart from the scheduled runs so the two are not confused.
 | 2026-12-24 | 92a-preopen-catalyst-capture-0830 | published | `preopen-feed/2026-12-24-0830.md` | — |
 | 2026-12-26 | 06-stock-screener-pattern-study-backlog | published_after_calendar | `daily-screens/2026-12-26/weekly-ipo.md` | — |
 | 2026-12-27 | 01-weekly-mcp-health-check | published_after_calendar | `mcp-health/2026-W52.md` | — |
+| 2026-12-27 | 14-macro-calendar-week-ahead | published_after_calendar | `macro-calendar/2026-12-27-week-ahead.md` | — |
+| 2026-12-27 | 22-weekly-market-recap-preview | published_after_calendar | `weekly/2026-12-27-preview.md` | — |
 
 ## Method and caveats
 

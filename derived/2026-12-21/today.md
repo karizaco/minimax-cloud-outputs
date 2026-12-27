@@ -13,7 +13,7 @@ The names the most pre-market routines saw: **ONDS** (3), **GOOGL** (3), **ANT**
 
 | Slot (ET) | Routine | State | Note |
 |---|---|---|---|
-| 06:00 | Earnings reminders | DEGRADED 2 · status disagrees | Earnings reminder 2026-12-21 · empty roster, two calendar sources blocked |
+| 03:30 | Earnings reminders | DEGRADED 2 · status disagrees | Earnings reminder 2026-12-21 · empty roster, two calendar sources blocked |
 | 06:30 | Asia pre-market | OK | Asia pre-market reactions · one Hong Kong print needed a corporate-action check |
 | 08:00 | Earnings reactions | OK |  |
 | 08:30 | Pre-market brief | DEGRADED 1 · status disagrees | a satellite JV and three cash deals · cron #19's earnings roster is degraded |

@@ -13,7 +13,7 @@ The names the most pre-market routines saw: **BMY** (3), **ORCL** (3), **FISN** 
 
 | Slot (ET) | Routine | State | Note |
 |---|---|---|---|
-| 06:00 | Earnings reminders | OK |  |
+| 03:30 | Earnings reminders | OK |  |
 | 06:30 | Asia pre-market | DEGRADED 1 | Asia pre-market reactions · Friday’s AI rout reversed; the oil crash drives the split |
 | 08:00 | Earnings reactions | OK |  |
 | 08:30 | Pre-market brief | OK | Quantum and biopharma lead the tape · gaps partly given back |

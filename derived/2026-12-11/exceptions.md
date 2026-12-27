@@ -11,7 +11,7 @@
 
 | Slot | Routine | Exception | Detail |
 |---|---|---|---|
-| 06:00 | Earnings reminders | missing | no artifact and no skip marker |
+| 03:30 | Earnings reminders | missing | no artifact and no skip marker |
 | 08:45 | NTRT gap brief | missing | no artifact and no skip marker |
 | 17:10 | Stocks in play (settled) | missing | no artifact and no skip marker |
 | 18:30 | Daily sweep | missing | no artifact and no skip marker |

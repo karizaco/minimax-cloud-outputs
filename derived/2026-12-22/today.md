@@ -13,7 +13,7 @@ The names the most pre-market routines saw: **UAMY** (3), **MP** (3), **NVDA** (
 
 | Slot (ET) | Routine | State | Note |
 |---|---|---|---|
-| 06:00 | Earnings reminders | OK · status disagrees | Earnings reminder · one in-scope US name reports today |
+| 03:30 | Earnings reminders | OK · status disagrees | Earnings reminder · one in-scope US name reports today |
 | 06:30 | Asia pre-market | OK · status disagrees | Asia pre-market reactions · chip-export-control shock hit the AI complex; autos and pro... |
 | 08:00 | Earnings reactions | DEGRADED 1 · status disagrees | US chip export-control selloff · EU rows are live mid-session, not settled |
 | 08:30 | Pre-market brief | DEGRADED 1 · status disagrees | the chip complex is repriced by a vote - cron #19's option-chain leg is stale upstream |
