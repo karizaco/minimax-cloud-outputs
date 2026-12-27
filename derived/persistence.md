@@ -1,6 +1,6 @@
 # Persistence — how long a name stays on the board
 
-**Source:** derived join over daily-screens/<date>/{tier-a,focus}.csv (no source file is modified) · **Built:** 2026-12-09 · **Covers:** boards dated 2026-10-22 → 2026-12-08 (32 dates) · read-only
+**Source:** derived join over daily-screens/<date>/{tier-a,focus}.csv (no source file is modified) · **Built:** 2026-12-27 · **Covers:** boards dated 2026-10-22 → 2026-12-24 (43 dates) · read-only
 
 > **Deviations, stated up front.**
 > 
@@ -11,94 +11,91 @@
 > 2. **It does not modify `daily-sweep.md`.** The streak column a reader wants in the
 >    sweep lives here instead, because that file is a cron product and this builder
 >    must not become a second writer on it.
-> 3. **25 date(s) published no readable Tier-A board** and are not counted
+> 3. **28 date(s) published no readable Tier-A board** and are not counted
 >    as boards — see *Coverage* below. A streak spanning one of them is not broken
 >    by a run that produced nothing.
 
 ## What this says
 
-Across 32 Tier-A boards the names that recur are:
+Across 43 Tier-A boards the names that recur are:
 
 | Ticker | Days on Tier-A | First seen | Last seen | Current streak | Longest streak |
 |---|---|---|---|---|---|
+| LAES | 5 | 2026-12-03 | 2026-12-21 | 0 | 2 |
 | MRNA | 4 | 2026-10-30 | 2026-11-06 | 0 | 2 |
 | NTSK | 4 | 2026-10-28 | 2026-12-04 | 0 | 2 |
+| QNT | 4 | 2026-11-11 | 2026-12-21 | 0 | 2 |
+| NUAI | 4 | 2026-11-19 | 2026-12-24 | 1 | 1 |
+| SHAZ | 4 | 2026-11-12 | 2026-12-24 | 1 | 1 |
 | CDNA | 3 | 2026-10-30 | 2026-11-04 | 0 | 2 |
+| CHTR | 3 | 2026-11-27 | 2026-12-09 | 0 | 2 |
 | FIGS | 3 | 2026-10-29 | 2026-11-03 | 0 | 2 |
 | FTAI | 3 | 2026-10-30 | 2026-11-04 | 0 | 2 |
-| LAES | 3 | 2026-12-03 | 2026-12-08 | 1 | 2 |
-| QNT | 3 | 2026-11-11 | 2026-12-04 | 0 | 2 |
-| BE | 2 | 2026-12-01 | 2026-12-02 | 0 | 2 |
-| BRBR | 2 | 2026-11-18 | 2026-11-19 | 0 | 2 |
-| CAI | 2 | 2026-11-02 | 2026-11-03 | 0 | 2 |
 
 The table above is a **count of appearances**, not a judgement about the names.
 A name on a long streak has been converging across several screens; a name with
 `days 1` appeared once and may not be back. The two are different signals and a
 single-day sweep cannot tell them apart.
 
-### New to the 2026-12-08 board
+### New to the 2026-12-24 board
 
 | Ticker | Board |
 |---|---|
-| CELH | tier-a |
-| CHTR | tier-a |
-| LAES | tier-a |
-| MOD | tier-a |
+| ALM | tier-a |
+| ERAS | tier-a |
 | NUAI | tier-a |
-| CELH | focus |
-| CHTR | focus |
-| CRTO | focus |
-| LAES | focus |
-| MOD | focus |
+| SHAZ | tier-a |
+| ABVX | focus |
+| ALM | focus |
+| ALOY | focus |
+| BHF | focus |
+| BRUN | focus |
+| CRWV | focus |
+| ERAS | focus |
+| HYMC | focus |
+| MDXG | focus |
 | NUAI | focus |
-| OOMA | focus |
-| SENS | focus |
-| SEZL | focus |
-| SMWB | focus |
-| WGS | focus |
+| SHAZ | focus |
 
-### Off the board as of 2026-12-08
+### Off the board as of 2026-12-24
 
 The mirror of the arrivals table: what left, and after how long.
 
 | Ticker | Board | Last seen | Streak at exit | Days on board |
 |---|---|---|---|---|
-| AKAM | tier-a | 2026-12-07 | 1 | 1 |
-| ETON | tier-a | 2026-12-07 | 1 | 1 |
-| PBLS | tier-a | 2026-12-07 | 1 | 1 |
-| S | tier-a | 2026-12-07 | 1 | 1 |
-| AKAM | focus | 2026-12-07 | 1 | 1 |
-| ALVO | focus | 2026-12-07 | 1 | 1 |
-| AMC | focus | 2026-12-07 | 1 | 1 |
-| BAH | focus | 2026-12-07 | 1 | 1 |
-| DFTX | focus | 2026-12-07 | 1 | 1 |
-| DOCU | focus | 2026-12-07 | 1 | 1 |
-| ETON | focus | 2026-12-07 | 1 | 1 |
-| NP | focus | 2026-12-07 | 1 | 1 |
-| PBLS | focus | 2026-12-07 | 1 | 2 |
-| PD | focus | 2026-12-07 | 1 | 1 |
-| S | focus | 2026-12-07 | 1 | 2 |
+| ASST | tier-a | 2026-12-23 | 1 | 1 |
+| FLO | tier-a | 2026-12-23 | 1 | 1 |
+| USAR | tier-a | 2026-12-23 | 1 | 1 |
+| ANT | focus | 2026-12-23 | 1 | 5 |
+| ASST | focus | 2026-12-23 | 1 | 1 |
+| BAND | focus | 2026-12-23 | 1 | 1 |
+| DHT | focus | 2026-12-23 | 1 | 1 |
+| FLO | focus | 2026-12-23 | 1 | 1 |
+| MP | focus | 2026-12-23 | 1 | 1 |
+| MSTR | focus | 2026-12-23 | 1 | 1 |
+| NVDA | focus | 2026-12-23 | 1 | 4 |
+| PEPG | focus | 2026-12-23 | 1 | 2 |
+| USAR | focus | 2026-12-23 | 1 | 2 |
+| VSNT | focus | 2026-12-23 | 1 | 1 |
 
 ## The latest board, with streaks
 
-Tier-A on 2026-12-08, with the persistence column a sweep table does not carry.
+Tier-A on 2026-12-24, with the persistence column a sweep table does not carry.
 
 | Ticker | Days on Tier-A | Current streak | Longest streak | Focus days |
 |---|---|---|---|---|
-| CELH | 1 | 1 | 1 | 1 |
-| CHTR | 2 | 1 | 1 | 3 |
-| LAES | 3 | 1 | 2 | 3 |
-| MOD | 2 | 1 | 1 | 2 |
-| NUAI | 2 | 1 | 1 | 3 |
-| RBLX | 2 | 2 | 2 | 2 |
+| ALM | 1 | 1 | 1 | 2 |
+| ERAS | 1 | 1 | 1 | 1 |
+| NUAI | 4 | 1 | 1 | 5 |
+| SHAZ | 4 | 1 | 1 | 5 |
+| UUUU | 2 | 2 | 2 | 3 |
 
 ## Coverage
 
 | Board | Dated directories | Readable boards |
 |---|---|---|
-| tier-a | 57 | 32 |
-| focus | 57 | 32 |
+| tier-a | 71 | 43 |
+| focus | 71 | 43 |
 
 Dates that published no readable Tier-A board:
 
@@ -128,7 +125,10 @@ Dates that published no readable Tier-A board:
 | 2026-11-21 | no tier-a.csv |
 | 2026-11-28 | no tier-a.csv |
 | 2026-12-05 | no tier-a.csv |
-| 2026-12-09 | no tier-a.csv |
+| 2026-12-11 | no tier-a.csv |
+| 2026-12-12 | no tier-a.csv |
+| 2026-12-19 | no tier-a.csv |
+| 2026-12-26 | no tier-a.csv |
 
 ## How to read it
 

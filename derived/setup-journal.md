@@ -1,6 +1,6 @@
 # Setup journal — next session versus the published close
 
-**Source:** derived join of `daily-screens/<date>/{stalk,tier-a}.csv` to the next `us-eod/<date>.csv` (no routine artifact is modified) · **Built:** 2026-12-09 · **Covers:** 529 published setup-row(s) across 2026-10-22 → 2026-12-08; 523 scored, 6 waiting on a session that has not settled · read-only
+**Source:** derived join of `daily-screens/<date>/{stalk,tier-a}.csv` to the next `us-eod/<date>.csv` (no routine artifact is modified) · **Built:** 2026-12-27 · **Covers:** 578 published setup-row(s) across 2026-10-22 → 2026-12-24; 573 scored, 5 waiting on a session that has not settled · read-only
 
 > **Read this before the table.**
 >
@@ -29,18 +29,18 @@
 
 | Stylists | Scored | Next close up | Next close down | Median next change |
 |---|---|---|---|---|
-| peoplewish|qullamaggie|stockbee | 60 | 28 | 27 | +0.04 |
+| peoplewish|qullamaggie|stockbee | 80 | 36 | 37 | -0.01 |
 | peoplewish | 58 | 15 | 35 | -1.19 |
 | (no stylist column on that date) | 56 | 15 | 33 | -0.66 |
 | jeff_sun | 52 | 20 | 26 | -0.23 |
 | stockbee | 37 | 18 | 16 | +0.18 |
 | jeff_sun|stockbee | 34 | 11 | 19 | -0.34 |
+| jeff_sun|peoplewish|stockbee | 26 | 17 | 8 | +0.89 |
 | peoplewish|qullamaggie | 23 | 11 | 12 | -0.73 |
+| hernandez|peoplewish|qullamaggie|stockbee | 21 | 15 | 4 | +1.75 |
 | qullamaggie | 19 | 10 | 8 | +0.50 |
 | hernandez|peoplewish|qullamaggie | 18 | 8 | 9 | -0.29 |
-| jeff_sun|peoplewish|stockbee | 18 | 11 | 7 | +0.62 |
-| hernandez|peoplewish|qullamaggie|stockbee | 15 | 11 | 2 | +2.55 |
-| jeff_sun|peoplewish|qullamaggie|stockbee | 10 | 3 | 7 | -2.52 |
+| jeff_sun|peoplewish|qullamaggie|stockbee | 16 | 6 | 9 | -1.53 |
 | jeff_sun|qullamaggie|stockbee | 10 | 6 | 4 | +2.62 |
 | jeff_sun|peoplewish | 9 | 4 | 4 | -0.25 |
 | jeff_sun|peoplewish|qullamaggie | 9 | 1 | 7 | -1.75 |
@@ -48,9 +48,9 @@
 | hernandez|jeff_sun | 8 | 4 | 4 | -0.10 |
 | hernandez|jeff_sun|stockbee | 8 | 4 | 3 | +0.60 |
 | hernandez|stockbee | 8 | 2 | 5 | -2.35 |
-| hernandez|jeff_sun|peoplewish|qullamaggie|stockbee | 4 | 2 | 1 | +2.60 |
+| hernandez|jeff_sun|peoplewish|qullamaggie|stockbee | 5 | 2 | 2 | -0.06 |
+| hernandez|peoplewish|stockbee | 4 | 2 | 2 | -0.79 |
 | hernandez|jeff_sun|qullamaggie|stockbee | 3 | 3 | 0 | +4.34 |
-| hernandez|peoplewish|stockbee | 2 | 1 | 1 | -2.62 |
 | hernandez|qullamaggie|stockbee | 2 | 1 | 1 | -1.92 |
 
 Combinations that appear once are omitted from this table and kept in the
@@ -584,10 +584,60 @@ neither.
 | 2026-12-07 | 2026-12-08 | PBLS | tier-a | hernandez|peoplewish|stockbee | -1.15 | -5.94 | held |
 | 2026-12-07 | 2026-12-08 | RBLX | tier-a | jeff_sun|peoplewish|qullamaggie|stockbee | +0.77 | +6.04 | held |
 | 2026-12-07 | 2026-12-08 | S | tier-a | peoplewish|qullamaggie|stockbee | +0.28 | +4.56 | held |
+| 2026-12-08 | 2026-12-09 | CELH | tier-a | hernandez|peoplewish|stockbee | +0.48 | +2.65 | held |
+| 2026-12-08 | 2026-12-09 | CHTR | tier-a | jeff_sun|peoplewish|qullamaggie|stockbee | -1.01 | +2.07 | reversed |
+| 2026-12-08 | 2026-12-09 | LAES | tier-a | peoplewish|qullamaggie|stockbee | — | — | no_bar |
+| 2026-12-08 | 2026-12-09 | MOD | tier-a | jeff_sun|peoplewish|qullamaggie|stockbee | +23.64 | +22.72 | held |
+| 2026-12-08 | 2026-12-09 | NUAI | tier-a | peoplewish|qullamaggie|stockbee | -0.80 | -5.06 | held |
+| 2026-12-08 | 2026-12-09 | RBLX | tier-a | jeff_sun|peoplewish|qullamaggie|stockbee | +0.09 | +2.35 | up |
+| 2026-12-09 | 2026-12-10 | APP | tier-a | jeff_sun|peoplewish|stockbee | -0.34 | +0.25 | reversed |
+| 2026-12-09 | 2026-12-10 | CHTR | tier-a | peoplewish|qullamaggie|stockbee | -0.38 | -4.12 | held |
+| 2026-12-09 | 2026-12-10 | FSLY | tier-a | peoplewish|qullamaggie|stockbee | +0.10 | -7.58 | reversed |
+| 2026-12-09 | 2026-12-10 | FTNT | tier-a | peoplewish|qullamaggie|stockbee | +1.93 | -2.50 | reversed |
+| 2026-12-09 | 2026-12-10 | LUMN | tier-a | jeff_sun|peoplewish|stockbee | -1.78 | -7.93 | held |
+| 2026-12-09 | 2026-12-10 | SAIL | tier-a | peoplewish|qullamaggie|stockbee | +1.09 | -2.26 | reversed |
+| 2026-12-10 | 2026-12-11 | AVAV | tier-a | peoplewish|qullamaggie|stockbee | +0.86 | -2.79 | reversed |
+| 2026-12-10 | 2026-12-11 | DNTH | tier-a | peoplewish|qullamaggie|stockbee | -0.70 | +6.72 | reversed |
+| 2026-12-10 | 2026-12-11 | MBX | tier-a | hernandez|jeff_sun|peoplewish|qullamaggie|stockbee | -3.27 | -4.87 | held |
+| 2026-12-10 | 2026-12-11 | MOD | tier-a | peoplewish|qullamaggie|stockbee | — | +0.04 | flat |
+| 2026-12-10 | 2026-12-11 | NAVN | tier-a | peoplewish|qullamaggie|stockbee | -0.79 | +2.32 | reversed |
+| 2026-12-10 | 2026-12-11 | VKTX | tier-a | hernandez|jeff_sun|peoplewish|stockbee | -4.11 | -5.62 | held |
+| 2026-12-14 | 2026-12-15 | LSCC | tier-a | jeff_sun|peoplewish|stockbee | +2.86 | +2.34 | held |
+| 2026-12-14 | 2026-12-15 | SHOP | tier-a | jeff_sun|peoplewish|stockbee | — | — | no_bar |
+| 2026-12-15 | 2026-12-16 | LAES | tier-a | peoplewish|qullamaggie|stockbee | — | — | no_bar |
+| 2026-12-15 | 2026-12-16 | LQDA | tier-a | hernandez|peoplewish|stockbee | +0.07 | -2.29 | reversed |
+| 2026-12-15 | 2026-12-16 | ORKA | tier-a | peoplewish|qullamaggie|stockbee | +1.24 | +15.87 | held |
+| 2026-12-15 | 2026-12-16 | VCYT | tier-a | hernandez|peoplewish|qullamaggie|stockbee | +0.00 | -0.63 | down |
+| 2026-12-16 | 2026-12-17 | LMND | tier-a | jeff_sun|peoplewish|stockbee | +2.04 | +1.97 | held |
+| 2026-12-16 | 2026-12-17 | NUAI | tier-a | peoplewish|qullamaggie|stockbee | +1.50 | +8.80 | held |
+| 2026-12-16 | 2026-12-17 | ORCL | tier-a | jeff_sun|peoplewish|stockbee | +3.91 | +6.85 | held |
+| 2026-12-16 | 2026-12-17 | RLAY | tier-a | hernandez|peoplewish|qullamaggie|stockbee | +1.57 | +3.99 | held |
+| 2026-12-17 | 2026-12-18 | CBRS | tier-a | jeff_sun|peoplewish|stockbee | -2.83 | +0.71 | reversed |
+| 2026-12-17 | 2026-12-18 | EXK | tier-a | jeff_sun|peoplewish|qullamaggie|stockbee | — | — | no_bar |
+| 2026-12-17 | 2026-12-18 | FLNC | tier-a | peoplewish|qullamaggie|stockbee | -1.97 | +5.22 | reversed |
+| 2026-12-17 | 2026-12-18 | FRVO | tier-a | jeff_sun|peoplewish|qullamaggie|stockbee | -1.33 | -2.77 | held |
+| 2026-12-17 | 2026-12-18 | ORKA | tier-a | hernandez|peoplewish|qullamaggie|stockbee | -0.52 | +2.66 | reversed |
+| 2026-12-17 | 2026-12-18 | SHAZ | tier-a | jeff_sun|peoplewish|qullamaggie|stockbee | — | +0.00 | flat |
+| 2026-12-17 | 2026-12-18 | TXG | tier-a | hernandez|peoplewish|qullamaggie|stockbee | -0.51 | +1.70 | reversed |
+| 2026-12-17 | 2026-12-18 | XENE | tier-a | hernandez|jeff_sun|qullamaggie|stockbee | — | — | no_bar |
+| 2026-12-18 | 2026-12-21 | ALAB | tier-a | jeff_sun|peoplewish|qullamaggie|stockbee | -4.24 | -6.69 | held |
+| 2026-12-18 | 2026-12-21 | WOLF | tier-a | peoplewish|qullamaggie|stockbee | — | -4.47 | down |
+| 2026-12-21 | 2026-12-22 | ANT | tier-a | peoplewish|qullamaggie|stockbee | -3.37 | -7.14 | held |
+| 2026-12-21 | 2026-12-22 | LAES | tier-a | peoplewish|qullamaggie|stockbee | — | — | no_bar |
+| 2026-12-21 | 2026-12-22 | QNT | tier-a | peoplewish|qullamaggie|stockbee | -2.09 | -6.03 | held |
+| 2026-12-21 | 2026-12-22 | RGTI | tier-a | peoplewish|qullamaggie|stockbee | -3.76 | -10.88 | held |
+| 2026-12-22 | 2026-12-23 | ASTS | tier-a | hernandez|peoplewish|qullamaggie|stockbee | -0.80 | -5.18 | held |
+| 2026-12-22 | 2026-12-23 | ONDS | tier-a | peoplewish|qullamaggie|stockbee | +3.93 | -0.21 | faded |
+| 2026-12-22 | 2026-12-23 | RBLX | tier-a | hernandez|peoplewish|qullamaggie|stockbee | -0.23 | +1.75 | reversed |
+| 2026-12-22 | 2026-12-23 | XE | tier-a | peoplewish|qullamaggie|stockbee | -0.41 | +1.73 | reversed |
+| 2026-12-23 | 2026-12-24 | ASST | tier-a | peoplewish|qullamaggie|stockbee | +5.12 | +7.33 | held |
+| 2026-12-23 | 2026-12-24 | FLO | tier-a | peoplewish|qullamaggie|stockbee | +0.80 | +4.21 | held |
+| 2026-12-23 | 2026-12-24 | USAR | tier-a | jeff_sun|peoplewish|stockbee | -8.51 | +4.73 | reversed |
+| 2026-12-23 | 2026-12-24 | UUUU | tier-a | jeff_sun|peoplewish|stockbee | — | +3.05 | up |
 
 ## Not yet scored
 
-6 name-row(s) were published on 2026-12-08 and have no later settled session
+5 name-row(s) were published on 2026-12-24 and have no later settled session
 in `us-eod/`. They are waiting, not failed.
 
 ## Rules

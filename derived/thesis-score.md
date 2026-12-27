@@ -1,6 +1,6 @@
 # Thesis scorecard — did yesterday's published thesis hold?
 
-**Source:** derived read of the thesis-verdict tables in the published briefs (no source file is modified) · **Built:** 2026-12-09 · **Covers:** 24 brief(s) scored, 832 name-verdict row(s); 155 brief(s) published no score · read-only
+**Source:** derived read of the thesis-verdict tables in the published briefs (no source file is modified) · **Built:** 2026-12-27 · **Covers:** 35 brief(s) scored, 1054 name-verdict row(s); 212 brief(s) published no score · read-only
 
 > **Read this before the table.**
 >
@@ -42,8 +42,19 @@
 | `daily-briefs/2026-12-07-pre-market.md` | 2026-12-07 | invalidation | 26 |
 | `daily-briefs/2026-12-08-pre-market.md` | 2026-12-08 | invalidation | 20 |
 | `daily-briefs/2026-12-09-pre-market.md` | 2026-12-09 | invalidation | 21 |
+| `daily-briefs/2026-12-10-pre-market.md` | 2026-12-10 | invalidation | 15 |
+| `daily-briefs/2026-12-11-pre-market.md` | 2026-12-11 | invalidation | 25 |
+| `daily-briefs/2026-12-14-pre-market.md` | 2026-12-14 | invalidation | 25 |
+| `daily-briefs/2026-12-15-pre-market.md` | 2026-12-15 | invalidation | 14 |
+| `daily-briefs/2026-12-16-pre-market.md` | 2026-12-16 | invalidation | 19 |
+| `daily-briefs/2026-12-17-pre-market.md` | 2026-12-17 | invalidation | 12 |
+| `daily-briefs/2026-12-18-pre-market.md` | 2026-12-18 | invalidation | 5 |
+| `daily-briefs/2026-12-21-pre-market.md` | 2026-12-21 | invalidation | 30 |
+| `daily-briefs/2026-12-22-pre-market.md` | 2026-12-22 | invalidation | 54 |
+| `daily-briefs/2026-12-23-pre-market.md` | 2026-12-23 | invalidation | 16 |
+| `daily-briefs/2026-12-24-pre-market.md` | 2026-12-24 | invalidation | 7 |
 
-155 brief(s) published no thesis score:
+212 brief(s) published no thesis score:
 
 | Brief | Date |
 |---|---|
@@ -119,7 +130,30 @@
 | `daily-briefs/2026-12-07-pre-market-refresh.md` | 2026-12-07 |
 | `daily-briefs/2026-12-08-post-market.md` | 2026-12-08 |
 | `daily-briefs/2026-12-08-pre-market-refresh.md` | 2026-12-08 |
+| `daily-briefs/2026-12-09-post-market.md` | 2026-12-09 |
 | `daily-briefs/2026-12-09-pre-market-refresh.md` | 2026-12-09 |
+| `daily-briefs/2026-12-10-post-market.md` | 2026-12-10 |
+| `daily-briefs/2026-12-10-pre-market-refresh.md` | 2026-12-10 |
+| `daily-briefs/2026-12-11-post-market.md` | 2026-12-11 |
+| `daily-briefs/2026-12-11-pre-market-refresh.md` | 2026-12-11 |
+| `daily-briefs/2026-12-14-post-market.md` | 2026-12-14 |
+| `daily-briefs/2026-12-14-pre-market-refresh.md` | 2026-12-14 |
+| `daily-briefs/2026-12-15-post-market.md` | 2026-12-15 |
+| `daily-briefs/2026-12-15-pre-market-refresh.md` | 2026-12-15 |
+| `daily-briefs/2026-12-16-post-market.md` | 2026-12-16 |
+| `daily-briefs/2026-12-16-pre-market-refresh.md` | 2026-12-16 |
+| `daily-briefs/2026-12-17-post-market.md` | 2026-12-17 |
+| `daily-briefs/2026-12-17-pre-market-refresh.md` | 2026-12-17 |
+| `daily-briefs/2026-12-18-post-market.md` | 2026-12-18 |
+| `daily-briefs/2026-12-18-pre-market-refresh.md` | 2026-12-18 |
+| `daily-briefs/2026-12-21-post-market.md` | 2026-12-21 |
+| `daily-briefs/2026-12-21-pre-market-refresh.md` | 2026-12-21 |
+| `daily-briefs/2026-12-22-post-market.md` | 2026-12-22 |
+| `daily-briefs/2026-12-22-pre-market-refresh.md` | 2026-12-22 |
+| `daily-briefs/2026-12-23-post-market.md` | 2026-12-23 |
+| `daily-briefs/2026-12-23-pre-market-refresh.md` | 2026-12-23 |
+| `daily-briefs/2026-12-24-post-market.md` | 2026-12-24 |
+| `daily-briefs/2026-12-24-pre-market-refresh.md` | 2026-12-24 |
 | `us-stocks-in-play/2026-10-13-open.md` | 2026-10-13 |
 | `us-stocks-in-play/2026-10-14.md` | 2026-10-14 |
 | `us-stocks-in-play/2026-10-15.md` | 2026-10-15 |
@@ -190,6 +224,36 @@
 | `us-stocks-in-play/2026-12-08-settled.md` | 2026-12-08 |
 | `us-stocks-in-play/2026-12-08.md` | 2026-12-08 |
 | `us-stocks-in-play/2026-12-09-open.md` | 2026-12-09 |
+| `us-stocks-in-play/2026-12-09-settled.md` | 2026-12-09 |
+| `us-stocks-in-play/2026-12-09.md` | 2026-12-09 |
+| `us-stocks-in-play/2026-12-10-open.md` | 2026-12-10 |
+| `us-stocks-in-play/2026-12-11-open.md` | 2026-12-11 |
+| `us-stocks-in-play/2026-12-11.md` | 2026-12-11 |
+| `us-stocks-in-play/2026-12-14-open.md` | 2026-12-14 |
+| `us-stocks-in-play/2026-12-14-settled.md` | 2026-12-14 |
+| `us-stocks-in-play/2026-12-14.md` | 2026-12-14 |
+| `us-stocks-in-play/2026-12-15-open.md` | 2026-12-15 |
+| `us-stocks-in-play/2026-12-15-settled.md` | 2026-12-15 |
+| `us-stocks-in-play/2026-12-15.md` | 2026-12-15 |
+| `us-stocks-in-play/2026-12-16-open.md` | 2026-12-16 |
+| `us-stocks-in-play/2026-12-16-settled.md` | 2026-12-16 |
+| `us-stocks-in-play/2026-12-16.md` | 2026-12-16 |
+| `us-stocks-in-play/2026-12-17-open.md` | 2026-12-17 |
+| `us-stocks-in-play/2026-12-17-settled.md` | 2026-12-17 |
+| `us-stocks-in-play/2026-12-17.md` | 2026-12-17 |
+| `us-stocks-in-play/2026-12-18-open.md` | 2026-12-18 |
+| `us-stocks-in-play/2026-12-18-settled.md` | 2026-12-18 |
+| `us-stocks-in-play/2026-12-18.md` | 2026-12-18 |
+| `us-stocks-in-play/2026-12-21-open.md` | 2026-12-21 |
+| `us-stocks-in-play/2026-12-21-settled.md` | 2026-12-21 |
+| `us-stocks-in-play/2026-12-21.md` | 2026-12-21 |
+| `us-stocks-in-play/2026-12-22-open.md` | 2026-12-22 |
+| `us-stocks-in-play/2026-12-22-settled.md` | 2026-12-22 |
+| `us-stocks-in-play/2026-12-22.md` | 2026-12-22 |
+| `us-stocks-in-play/2026-12-23-open.md` | 2026-12-23 |
+| `us-stocks-in-play/2026-12-23-settled.md` | 2026-12-23 |
+| `us-stocks-in-play/2026-12-23.md` | 2026-12-23 |
+| `us-stocks-in-play/2026-12-24-open.md` | 2026-12-24 |
 | `weekly/2026-11-01-preview-tldr.md` | 2026-11-01 |
 | `weekly/2026-11-01-preview.md` | 2026-11-01 |
 | `weekly/2026-11-08-preview-tldr.md` | 2026-11-08 |
@@ -202,13 +266,17 @@
 | `weekly/2026-11-29-preview.md` | 2026-11-29 |
 | `weekly/2026-12-06-preview-tldr.md` | 2026-12-06 |
 | `weekly/2026-12-06-preview.md` | 2026-12-06 |
+| `weekly/2026-12-13-preview-tldr.md` | 2026-12-13 |
+| `weekly/2026-12-13-preview.md` | 2026-12-13 |
+| `weekly/2026-12-20-preview-tldr.md` | 2026-12-20 |
+| `weekly/2026-12-20-preview.md` | 2026-12-20 |
 
 ## By contract
 
 | Contract | Briefs | Rows | HELD | BROKE | PARTIAL | UNJUDGED | HELD rate |
 |---|---|---|---|---|---|---|---|
 | gap | 1 | 105 | 58 | 10 | 0 | 37 | 85.3% |
-| invalidation | 23 | 727 | 226 | 430 | 65 | 6 | 31.3% |
+| invalidation | 34 | 949 | 245 | 605 | 93 | 6 | 26.0% |
 
 **What the HELD rate is.** The share of JUDGED names whose thesis held, where
 judged means HELD, BROKE or PARTIAL - an UNJUDGED row has no level and no
@@ -1051,20 +1119,247 @@ comparable across contracts and is not a measure of the routine's quality.
 | 2026-12-09 | invalidation | TOL | **PARTIAL** | -5.48% |
 | 2026-12-09 | invalidation | UAMY | **BROKE** | -2.30% |
 | 2026-12-09 | invalidation | UEC | **BROKE** | +2.03% |
+| 2026-12-10 | invalidation | ATEN | **PARTIAL** | -6.49% |
+| 2026-12-10 | invalidation | CAN | **BROKE** | +5.00% |
+| 2026-12-10 | invalidation | GLOO | **BROKE** | -13.41% |
+| 2026-12-10 | invalidation | GME | **PARTIAL** | -0.32% |
+| 2026-12-10 | invalidation | IVA | **BROKE** | -82.63% |
+| 2026-12-10 | invalidation | JILL | **PARTIAL** | -25.18% |
+| 2026-12-10 | invalidation | LULU | **HELD** | +3.66% |
+| 2026-12-10 | invalidation | MAMA | **BROKE** | -23.82% |
+| 2026-12-10 | invalidation | MU | **BROKE** | +11.12% |
+| 2026-12-10 | invalidation | NET | **BROKE** | -7.02% |
+| 2026-12-10 | invalidation | NVDA | **BROKE** | +2.28% |
+| 2026-12-10 | invalidation | PLAB | **BROKE** | -22.93% |
+| 2026-12-10 | invalidation | SAIL | **BROKE** | -8.59% |
+| 2026-12-10 | invalidation | SNDK | **HELD** | +4.26% |
+| 2026-12-10 | invalidation | WOOF | **BROKE** | -24.26% |
+| 2026-12-11 | invalidation | ACIU | **BROKE** | -2.44% |
+| 2026-12-11 | invalidation | ACRV | **BROKE** | -55.83% |
+| 2026-12-11 | invalidation | ADBE | **PARTIAL** | -1.96% |
+| 2026-12-11 | invalidation | ASST | **BROKE** | -11.17% |
+| 2026-12-11 | invalidation | BIRK | **BROKE** | -23.05% |
+| 2026-12-11 | invalidation | BMNR | **BROKE** | -6.80% |
+| 2026-12-11 | invalidation | CIEN | **BROKE** | -11.61% |
+| 2026-12-11 | invalidation | CLSK | **BROKE** | -3.75% |
+| 2026-12-11 | invalidation | COIN | **BROKE** | -6.33% |
+| 2026-12-11 | invalidation | FAMI | **PARTIAL** | -87.56% |
+| 2026-12-11 | invalidation | FIG | **BROKE** | -8.85% |
+| 2026-12-11 | invalidation | IMA | **PARTIAL** | -22.67% |
+| 2026-12-11 | invalidation | LOVE | **BROKE** | -50.26% |
+| 2026-12-11 | invalidation | MARA | **BROKE** | -7.97% |
+| 2026-12-11 | invalidation | MSTR | **BROKE** | -8.23% |
+| 2026-12-11 | invalidation | MU | **BROKE** | -3.97% |
+| 2026-12-11 | invalidation | NMRA | **BROKE** | -7.62% |
+| 2026-12-11 | invalidation | NVDA | **BROKE** | -5.46% |
+| 2026-12-11 | invalidation | OXM | **HELD** | +5.75% |
+| 2026-12-11 | invalidation | RIOT | **BROKE** | -5.67% |
+| 2026-12-11 | invalidation | SNDK | **BROKE** | -8.55% |
+| 2026-12-11 | invalidation | TSM | **BROKE** | -5.03% |
+| 2026-12-11 | invalidation | VYGR | **PARTIAL** | -33.72% |
+| 2026-12-11 | invalidation | WYFI | **BROKE** | -5.23% |
+| 2026-12-11 | invalidation | XHG | **BROKE** | -63.38% |
+| 2026-12-14 | invalidation | APP | **BROKE** | +2.32% |
+| 2026-12-14 | invalidation | BP | **BROKE** | -5.54% |
+| 2026-12-14 | invalidation | CIFR | **BROKE** | -10.30% |
+| 2026-12-14 | invalidation | ECO | **BROKE** | -7.15% |
+| 2026-12-14 | invalidation | EQNR | **BROKE** | -6.90% |
+| 2026-12-14 | invalidation | FRO | **BROKE** | -6.48% |
+| 2026-12-14 | invalidation | GME | **BROKE** | -17.56% |
+| 2026-12-14 | invalidation | HAFN | **BROKE** | -7.14% |
+| 2026-12-14 | invalidation | KOS | **BROKE** | -9.55% |
+| 2026-12-14 | invalidation | MITK | **BROKE** | +0.90% |
+| 2026-12-14 | invalidation | NAT | **BROKE** | -9.28% |
+| 2026-12-14 | invalidation | NET | **BROKE** | -6.48% |
+| 2026-12-14 | invalidation | OCGN | **BROKE** | -10.18% |
+| 2026-12-14 | invalidation | OXY | **BROKE** | -4.70% |
+| 2026-12-14 | invalidation | PL | **PARTIAL** | -4.13% |
+| 2026-12-14 | invalidation | PTEN | **BROKE** | -9.98% |
+| 2026-12-14 | invalidation | QMCO | **BROKE** | -3.63% |
+| 2026-12-14 | invalidation | RANI | **BROKE** | +0.16% |
+| 2026-12-14 | invalidation | RH | **BROKE** | -22.61% |
+| 2026-12-14 | invalidation | SHEL | **BROKE** | -5.44% |
+| 2026-12-14 | invalidation | SSL | **PARTIAL** | -10.18% |
+| 2026-12-14 | invalidation | TRMD | **BROKE** | -6.01% |
+| 2026-12-14 | invalidation | TTE | **BROKE** | -4.64% |
+| 2026-12-14 | invalidation | VG | **BROKE** | -6.58% |
+| 2026-12-14 | invalidation | VNDA | **BROKE** | +3.56% |
+| 2026-12-15 | invalidation | BA | **BROKE** | -5.44% |
+| 2026-12-15 | invalidation | BMY | **PARTIAL** | -8.40% |
+| 2026-12-15 | invalidation | CABA | **BROKE** | -70.84% |
+| 2026-12-15 | invalidation | GAU | **BROKE** | -5.16% |
+| 2026-12-15 | invalidation | GE | **PARTIAL** | -2.25% |
+| 2026-12-15 | invalidation | GLD | **BROKE** | -1.59% |
+| 2026-12-15 | invalidation | HMY | **PARTIAL** | -2.23% |
+| 2026-12-15 | invalidation | LEGN | **BROKE** | -4.41% |
+| 2026-12-15 | invalidation | PFG | **BROKE** | +5.00% |
+| 2026-12-15 | invalidation | PONY | **BROKE** | -1.96% |
+| 2026-12-15 | invalidation | SBSW | **BROKE** | -5.26% |
+| 2026-12-15 | invalidation | SRPT | **BROKE** | -7.49% |
+| 2026-12-15 | invalidation | VNDA | **BROKE** | -10.65% |
+| 2026-12-15 | invalidation | WRD | **BROKE** | -1.26% |
+| 2026-12-16 | invalidation | ABSI | **PARTIAL** | -33.32% |
+| 2026-12-16 | invalidation | ACI | **BROKE** | -11.24% |
+| 2026-12-16 | invalidation | AGLT | **BROKE** | -0.46% |
+| 2026-12-16 | invalidation | AZN | **BROKE** | -1.77% |
+| 2026-12-16 | invalidation | BRUN | **BROKE** | -3.62% |
+| 2026-12-16 | invalidation | BTQ | **BROKE** | +1.10% |
+| 2026-12-16 | invalidation | GFI | **BROKE** | +0.36% |
+| 2026-12-16 | invalidation | KMTS | **BROKE** | -14.23% |
+| 2026-12-16 | invalidation | KOD | **BROKE** | +3.40% |
+| 2026-12-16 | invalidation | NBIS | **BROKE** | +1.39% |
+| 2026-12-16 | invalidation | NVAX | **BROKE** | -1.78% |
+| 2026-12-16 | invalidation | PYXS | **PARTIAL** | -8.95% |
+| 2026-12-16 | invalidation | RKLB | **BROKE** | +0.18% |
+| 2026-12-16 | invalidation | RYTM | **BROKE** | -0.13% |
+| 2026-12-16 | invalidation | SES | **BROKE** | -0.84% |
+| 2026-12-16 | invalidation | SPCE | **BROKE** | +1.91% |
+| 2026-12-16 | invalidation | SVM | **BROKE** | +0.57% |
+| 2026-12-16 | invalidation | TMC | **BROKE** | +1.62% |
+| 2026-12-16 | invalidation | TVGN | **BROKE** | -37.18% |
+| 2026-12-17 | invalidation | AG | **BROKE** | -10.96% |
+| 2026-12-17 | invalidation | ANNX | **BROKE** | -44.40% |
+| 2026-12-17 | invalidation | COHR | **BROKE** | +3.10% |
+| 2026-12-17 | invalidation | CUVL | **BROKE** | -33.91% |
+| 2026-12-17 | invalidation | GYRE | **BROKE** | -6.01% |
+| 2026-12-17 | invalidation | IQ | **BROKE** | -13.46% |
+| 2026-12-17 | invalidation | LAES | **BROKE** | -25.09% |
+| 2026-12-17 | invalidation | NHP | **HELD** | +0.67% |
+| 2026-12-17 | invalidation | PRAX | **PARTIAL** | -8.57% |
+| 2026-12-17 | invalidation | PROK | **BROKE** | -6.31% |
+| 2026-12-17 | invalidation | REA | **BROKE** | -1.61% |
+| 2026-12-17 | invalidation | TMC | **BROKE** | +2.66% |
+| 2026-12-18 | invalidation | FCEL | **BROKE** | -6.48% |
+| 2026-12-18 | invalidation | LEN | **PARTIAL** | -5.49% |
+| 2026-12-18 | invalidation | MLKN | **BROKE** | -21.45% |
+| 2026-12-18 | invalidation | TE | **BROKE** | -27.96% |
+| 2026-12-18 | invalidation | TMC | **BROKE** | -5.70% |
+| 2026-12-21 | invalidation | AAOI | **BROKE** | -4.94% |
+| 2026-12-21 | invalidation | ABTC | **PARTIAL** | -2.43% |
+| 2026-12-21 | invalidation | ASST | **HELD** | +2.40% |
+| 2026-12-21 | invalidation | BB | **HELD** | +8.62% |
+| 2026-12-21 | invalidation | BMNR | **HELD** | +1.28% |
+| 2026-12-21 | invalidation | CLSK | **HELD** | +8.37% |
+| 2026-12-21 | invalidation | COIN | **HELD** | +0.86% |
+| 2026-12-21 | invalidation | CRCL | **HELD** | +1.60% |
+| 2026-12-21 | invalidation | DELL | **HELD** | +1.28% |
+| 2026-12-21 | invalidation | GLXY | **BROKE** | +3.82% |
+| 2026-12-21 | invalidation | HOOD | **HELD** | +0.98% |
+| 2026-12-21 | invalidation | INTC | **BROKE** | +0.36% |
+| 2026-12-21 | invalidation | IREN | **HELD** | +7.51% |
+| 2026-12-21 | invalidation | MARA | **HELD** | +7.23% |
+| 2026-12-21 | invalidation | MSTR | **HELD** | +0.59% |
+| 2026-12-21 | invalidation | MU | **BROKE** | -6.21% |
+| 2026-12-21 | invalidation | MXL | **BROKE** | -2.70% |
+| 2026-12-21 | invalidation | NBTX | **BROKE** | -39.12% |
+| 2026-12-21 | invalidation | NKE | **BROKE** | -6.64% |
+| 2026-12-21 | invalidation | PRGS | **BROKE** | -21.74% |
+| 2026-12-21 | invalidation | PURR | **BROKE** | +1.75% |
+| 2026-12-21 | invalidation | RDHL | **BROKE** | -9.02% |
+| 2026-12-21 | invalidation | SBET | **HELD** | +3.76% |
+| 2026-12-21 | invalidation | SIMO | **PARTIAL** | -2.34% |
+| 2026-12-21 | invalidation | SKHY | **BROKE** | -3.33% |
+| 2026-12-21 | invalidation | SNDK | **BROKE** | -4.38% |
+| 2026-12-21 | invalidation | STLA | **HELD** | +1.77% |
+| 2026-12-21 | invalidation | UMC | **BROKE** | -2.19% |
+| 2026-12-21 | invalidation | USDE | **BROKE** | -4.68% |
+| 2026-12-21 | invalidation | WGO | **PARTIAL** | -6.00% |
+| 2026-12-22 | invalidation | ADAM | **BROKE** | -1.22% |
+| 2026-12-22 | invalidation | ATER | **BROKE** | +9.00% |
+| 2026-12-22 | invalidation | ATXG | **BROKE** | +7.32% |
+| 2026-12-22 | invalidation | BRAI | **BROKE** | -3.79% |
+| 2026-12-22 | invalidation | BRUN | **BROKE** | -1.94% |
+| 2026-12-22 | invalidation | CGTL | **PARTIAL** | -6.25% |
+| 2026-12-22 | invalidation | CRML | **BROKE** | -5.60% |
+| 2026-12-22 | invalidation | CRWV | **BROKE** | -1.17% |
+| 2026-12-22 | invalidation | CSTE | **BROKE** | -28.57% |
+| 2026-12-22 | invalidation | DH | **PARTIAL** | -19.01% |
+| 2026-12-22 | invalidation | EJH | **BROKE** | -33.20% |
+| 2026-12-22 | invalidation | EOSE | **BROKE** | -6.08% |
+| 2026-12-22 | invalidation | EVO | **PARTIAL** | -4.85% |
+| 2026-12-22 | invalidation | FFTT | **BROKE** | -34.42% |
+| 2026-12-22 | invalidation | HCAI | **BROKE** | -55.77% |
+| 2026-12-22 | invalidation | HEPS | **BROKE** | -31.54% |
+| 2026-12-22 | invalidation | HIT | **HELD** | +21.89% |
+| 2026-12-22 | invalidation | HYFM | **BROKE** | -6.54% |
+| 2026-12-22 | invalidation | JUNS | **PARTIAL** | -32.81% |
+| 2026-12-22 | invalidation | LIS | **BROKE** | -21.32% |
+| 2026-12-22 | invalidation | MLYS | **BROKE** | +8.23% |
+| 2026-12-22 | invalidation | NAUT | **BROKE** | +0.75% |
+| 2026-12-22 | invalidation | NNBR | **BROKE** | +0.76% |
+| 2026-12-22 | invalidation | NNE | **BROKE** | -3.11% |
+| 2026-12-22 | invalidation | NSTR | **BROKE** | -74.42% |
+| 2026-12-22 | invalidation | NWCL | **BROKE** | -14.08% |
+| 2026-12-22 | invalidation | OCGN | **BROKE** | -4.96% |
+| 2026-12-22 | invalidation | OKLO | **BROKE** | -0.05% |
+| 2026-12-22 | invalidation | OMSW | **PARTIAL** | -61.94% |
+| 2026-12-22 | invalidation | QBTS | **BROKE** | +0.67% |
+| 2026-12-22 | invalidation | RCAT | **BROKE** | -0.40% |
+| 2026-12-22 | invalidation | RGTI | **BROKE** | -3.26% |
+| 2026-12-22 | invalidation | RNAZ | **BROKE** | -29.68% |
+| 2026-12-22 | invalidation | RZLV | **PARTIAL** | -7.79% |
+| 2026-12-22 | invalidation | SATL | **BROKE** | +8.45% |
+| 2026-12-22 | invalidation | SES | **BROKE** | -11.96% |
+| 2026-12-22 | invalidation | SIDU | **BROKE** | -6.25% |
+| 2026-12-22 | invalidation | SMR | **BROKE** | -2.90% |
+| 2026-12-22 | invalidation | SORN | **BROKE** | -21.94% |
+| 2026-12-22 | invalidation | TECK | **PARTIAL** | -4.76% |
+| 2026-12-22 | invalidation | TMC | **BROKE** | -7.80% |
+| 2026-12-22 | invalidation | TRLV | **BROKE** | -3.95% |
+| 2026-12-22 | invalidation | TWG | **BROKE** | +9.86% |
+| 2026-12-22 | invalidation | UEC | **BROKE** | -1.23% |
+| 2026-12-22 | invalidation | URG | **BROKE** | -16.28% |
+| 2026-12-22 | invalidation | UUUU | **BROKE** | -1.52% |
+| 2026-12-22 | invalidation | VBIO | **BROKE** | -13.69% |
+| 2026-12-22 | invalidation | VGAS | **BROKE** | -46.01% |
+| 2026-12-22 | invalidation | VKTX | **BROKE** | -27.72% |
+| 2026-12-22 | invalidation | VRXA | **BROKE** | -21.48% |
+| 2026-12-22 | invalidation | WFF | **BROKE** | -13.65% |
+| 2026-12-22 | invalidation | YSS | **BROKE** | +8.01% |
+| 2026-12-22 | invalidation | ZDGE | **BROKE** | -32.89% |
+| 2026-12-22 | invalidation | ZJYL | **BROKE** | -18.80% |
+| 2026-12-23 | invalidation | AAOI | **BROKE** | -7.99% |
+| 2026-12-23 | invalidation | ALAB | **BROKE** | -7.19% |
+| 2026-12-23 | invalidation | AMAT | **BROKE** | -5.60% |
+| 2026-12-23 | invalidation | AXTI | **BROKE** | -15.04% |
+| 2026-12-23 | invalidation | BTGO | **BROKE** | +2.59% |
+| 2026-12-23 | invalidation | CGEM | **PARTIAL** | -15.69% |
+| 2026-12-23 | invalidation | COHR | **BROKE** | -12.62% |
+| 2026-12-23 | invalidation | KLAC | **BROKE** | -5.88% |
+| 2026-12-23 | invalidation | LEGN | **PARTIAL** | -12.14% |
+| 2026-12-23 | invalidation | LITE | **BROKE** | -8.12% |
+| 2026-12-23 | invalidation | LRCX | **BROKE** | -5.78% |
+| 2026-12-23 | invalidation | MRVL | **BROKE** | -7.64% |
+| 2026-12-23 | invalidation | MXL | **BROKE** | -8.27% |
+| 2026-12-23 | invalidation | SNDK | **BROKE** | -6.00% |
+| 2026-12-23 | invalidation | TALO | **BROKE** | -0.36% |
+| 2026-12-23 | invalidation | USAR | **BROKE** | +7.31% |
+| 2026-12-24 | invalidation | AUPH | **BROKE** | +0.47% |
+| 2026-12-24 | invalidation | CMPS | **BROKE** | +0.09% |
+| 2026-12-24 | invalidation | HUBG | **BROKE** | -11.59% |
+| 2026-12-24 | invalidation | KBH | **HELD** | +2.30% |
+| 2026-12-24 | invalidation | MP | **BROKE** | -1.84% |
+| 2026-12-24 | invalidation | NB | **BROKE** | -3.54% |
+| 2026-12-24 | invalidation | UAMY | **BROKE** | -9.09% |
 
 ## Names by verdict
 
 | Ticker | HELD | BROKE | PARTIAL | UNJUDGED | Judged in |
 |---|---|---|---|---|---|
 | AAL | 1 | 0 | 0 | 0 | 2026-11-10:invalidation |
-| AAOI | 1 | 7 | 1 | 0 | 2026-11-12:invalidation, 2026-11-13:invalidation, 2026-11-18:invalidation, 2026-11-19:invalidation, 2026-11-20:invalidation, 2026-11-23:invalidation, 2026-11-27:invalidation, 2026-12-03:invalidation, 2026-12-08:invalidation |
+| AAOI | 1 | 9 | 1 | 0 | 2026-11-12:invalidation, 2026-11-13:invalidation, 2026-11-18:invalidation, 2026-11-19:invalidation, 2026-11-20:invalidation, 2026-11-23:invalidation, 2026-11-27:invalidation, 2026-12-03:invalidation, 2026-12-08:invalidation, 2026-12-21:invalidation, 2026-12-23:invalidation |
 | AAON | 1 | 0 | 0 | 0 | 2026-11-11:invalidation |
 | ABCL | 0 | 1 | 0 | 0 | 2026-11-30:invalidation |
 | ABEO | 0 | 1 | 0 | 0 | 2026-11-10:invalidation |
 | ABNB | 1 | 0 | 0 | 0 | 2026-11-09:invalidation |
 | ABOS | 1 | 0 | 0 | 0 | 2026-11-05:gap |
-| ABSI | 0 | 1 | 0 | 0 | 2026-11-13:invalidation |
-| ABTC | 0 | 2 | 0 | 0 | 2026-11-17:invalidation, 2026-12-09:invalidation |
+| ABSI | 0 | 1 | 1 | 0 | 2026-11-13:invalidation, 2026-12-16:invalidation |
+| ABTC | 0 | 2 | 1 | 0 | 2026-11-17:invalidation, 2026-12-09:invalidation, 2026-12-21:invalidation |
+| ACI | 0 | 1 | 0 | 0 | 2026-12-16:invalidation |
+| ACIU | 0 | 1 | 0 | 0 | 2026-12-11:invalidation |
+| ACRV | 0 | 1 | 0 | 0 | 2026-12-11:invalidation |
+| ADAM | 0 | 1 | 0 | 0 | 2026-12-22:invalidation |
+| ADBE | 0 | 0 | 1 | 0 | 2026-12-11:invalidation |
 | ADGM | 1 | 0 | 0 | 0 | 2026-11-06:invalidation |
 | ADI | 0 | 1 | 0 | 0 | 2026-11-25:invalidation |
 | ADMA | 1 | 0 | 0 | 0 | 2026-11-06:invalidation |
@@ -1072,25 +1367,27 @@ comparable across contracts and is not a measure of the routine's quality.
 | AEHL | 1 | 0 | 0 | 0 | 2026-11-06:invalidation |
 | AEHR | 1 | 4 | 0 | 0 | 2026-11-12:invalidation, 2026-11-19:invalidation, 2026-11-23:invalidation, 2026-11-27:invalidation, 2026-12-07:invalidation |
 | AEO | 0 | 0 | 1 | 0 | 2026-12-04:invalidation |
-| AG | 1 | 0 | 0 | 0 | 2026-11-10:invalidation |
+| AG | 1 | 1 | 0 | 0 | 2026-11-10:invalidation, 2026-12-17:invalidation |
+| AGLT | 0 | 1 | 0 | 0 | 2026-12-16:invalidation |
 | AI | 0 | 1 | 0 | 0 | 2026-12-04:invalidation |
 | AIOK | 0 | 0 | 0 | 1 | 2026-11-05:gap |
 | AKBA | 1 | 0 | 0 | 0 | 2026-11-06:invalidation |
-| ALAB | 1 | 5 | 0 | 0 | 2026-11-12:invalidation, 2026-11-18:invalidation, 2026-11-25:invalidation, 2026-12-02:invalidation, 2026-12-03:invalidation, 2026-12-07:invalidation |
+| ALAB | 1 | 6 | 0 | 0 | 2026-11-12:invalidation, 2026-11-18:invalidation, 2026-11-25:invalidation, 2026-12-02:invalidation, 2026-12-03:invalidation, 2026-12-07:invalidation, 2026-12-23:invalidation |
 | ALIT | 1 | 0 | 0 | 0 | 2026-11-05:gap |
 | ALK | 1 | 0 | 0 | 0 | 2026-11-10:invalidation |
 | ALLT | 0 | 1 | 0 | 0 | 2026-11-13:invalidation |
 | ALNT | 0 | 1 | 0 | 0 | 2026-11-06:invalidation |
-| AMAT | 2 | 1 | 0 | 0 | 2026-11-09:invalidation, 2026-11-12:invalidation, 2026-11-16:invalidation |
+| AMAT | 2 | 2 | 0 | 0 | 2026-11-09:invalidation, 2026-11-12:invalidation, 2026-11-16:invalidation, 2026-12-23:invalidation |
 | AMBA | 0 | 0 | 1 | 0 | 2026-11-27:invalidation |
 | AMD | 4 | 6 | 1 | 0 | 2026-11-05:gap, 2026-11-06:invalidation, 2026-11-09:invalidation, 2026-11-10:invalidation, 2026-11-12:invalidation, 2026-11-16:invalidation, 2026-11-23:invalidation, 2026-11-25:invalidation, 2026-11-30:invalidation, 2026-12-03:invalidation, 2026-12-08:invalidation |
 | AMTX | 1 | 0 | 0 | 0 | 2026-11-06:invalidation |
 | AMZN | 1 | 1 | 0 | 0 | 2026-11-10:invalidation, 2026-11-27:invalidation |
 | ANET | 2 | 0 | 0 | 0 | 2026-11-06:invalidation, 2026-11-12:invalidation |
+| ANNX | 0 | 1 | 0 | 0 | 2026-12-17:invalidation |
 | ANT | 0 | 2 | 0 | 0 | 2026-11-23:invalidation, 2026-11-25:invalidation |
 | ANVS | 1 | 0 | 0 | 0 | 2026-11-06:invalidation |
 | APLD | 4 | 4 | 0 | 0 | 2026-11-05:gap, 2026-11-09:invalidation, 2026-11-12:invalidation, 2026-11-19:invalidation, 2026-11-23:invalidation, 2026-11-25:invalidation, 2026-11-27:invalidation, 2026-12-03:invalidation |
-| APP | 1 | 0 | 0 | 0 | 2026-11-06:invalidation |
+| APP | 1 | 1 | 0 | 0 | 2026-11-06:invalidation, 2026-12-14:invalidation |
 | APPS | 0 | 1 | 0 | 0 | 2026-11-11:invalidation |
 | ARAY | 2 | 0 | 0 | 0 | 2026-11-05:gap, 2026-11-06:invalidation |
 | ARBK | 0 | 0 | 1 | 0 | 2026-12-04:invalidation |
@@ -1105,16 +1402,23 @@ comparable across contracts and is not a measure of the routine's quality.
 | ASM | 1 | 0 | 0 | 1 | 2026-11-05:gap, 2026-11-10:invalidation |
 | ASML | 1 | 0 | 0 | 0 | 2026-11-10:invalidation |
 | ASO | 0 | 0 | 1 | 0 | 2026-12-09:invalidation |
-| ASST | 0 | 2 | 0 | 0 | 2026-11-17:invalidation, 2026-11-20:invalidation |
+| ASST | 1 | 3 | 0 | 0 | 2026-11-17:invalidation, 2026-11-20:invalidation, 2026-12-11:invalidation, 2026-12-21:invalidation |
 | ASTS | 0 | 1 | 0 | 0 | 2026-11-09:invalidation |
 | ASX | 3 | 1 | 0 | 0 | 2026-11-09:invalidation, 2026-11-10:invalidation, 2026-11-11:invalidation, 2026-11-23:invalidation |
+| ATEN | 0 | 0 | 1 | 0 | 2026-12-10:invalidation |
+| ATER | 0 | 1 | 0 | 0 | 2026-12-22:invalidation |
+| ATXG | 0 | 1 | 0 | 0 | 2026-12-22:invalidation |
 | AU | 1 | 3 | 0 | 0 | 2026-11-10:invalidation, 2026-11-19:invalidation, 2026-11-20:invalidation, 2026-11-23:invalidation |
 | AUID | 0 | 1 | 0 | 0 | 2026-12-07:invalidation |
+| AUPH | 0 | 1 | 0 | 0 | 2026-12-24:invalidation |
 | AVGO | 4 | 3 | 0 | 0 | 2026-11-06:invalidation, 2026-11-10:invalidation, 2026-11-12:invalidation, 2026-11-23:invalidation, 2026-11-25:invalidation, 2026-11-27:invalidation, 2026-12-04:invalidation |
 | AXON | 0 | 1 | 0 | 0 | 2026-11-09:invalidation |
-| AXTI | 2 | 4 | 0 | 0 | 2026-11-09:invalidation, 2026-11-12:invalidation, 2026-11-13:invalidation, 2026-11-23:invalidation, 2026-12-03:invalidation, 2026-12-09:invalidation |
+| AXTI | 2 | 5 | 0 | 0 | 2026-11-09:invalidation, 2026-11-12:invalidation, 2026-11-13:invalidation, 2026-11-23:invalidation, 2026-12-03:invalidation, 2026-12-09:invalidation, 2026-12-23:invalidation |
+| AZN | 0 | 1 | 0 | 0 | 2026-12-16:invalidation |
+| BA | 0 | 1 | 0 | 0 | 2026-12-15:invalidation |
 | BABA | 0 | 0 | 1 | 0 | 2026-11-20:invalidation |
 | BATL | 1 | 0 | 0 | 0 | 2026-11-05:gap |
+| BB | 1 | 0 | 0 | 0 | 2026-12-21:invalidation |
 | BBD | 1 | 0 | 0 | 0 | 2026-11-10:invalidation |
 | BBVA | 1 | 0 | 0 | 0 | 2026-11-10:invalidation |
 | BBY | 0 | 1 | 0 | 0 | 2026-11-25:invalidation |
@@ -1126,6 +1430,7 @@ comparable across contracts and is not a measure of the routine's quality.
 | BHF | 0 | 1 | 0 | 0 | 2026-12-08:invalidation |
 | BHP | 1 | 0 | 0 | 0 | 2026-11-10:invalidation |
 | BIDU | 0 | 1 | 0 | 0 | 2026-11-17:invalidation |
+| BIRK | 0 | 1 | 0 | 0 | 2026-12-11:invalidation |
 | BIVI | 1 | 0 | 0 | 0 | 2026-11-05:gap |
 | BJ | 0 | 0 | 1 | 0 | 2026-11-23:invalidation |
 | BKSY | 1 | 0 | 0 | 0 | 2026-11-06:invalidation |
@@ -1133,17 +1438,23 @@ comparable across contracts and is not a measure of the routine's quality.
 | BLBD | 0 | 1 | 0 | 0 | 2026-12-04:invalidation |
 | BLDP | 0 | 0 | 1 | 0 | 2026-11-17:invalidation |
 | BLNK | 0 | 1 | 0 | 0 | 2026-11-06:invalidation |
-| BMNR | 0 | 1 | 3 | 0 | 2026-11-10:invalidation, 2026-11-17:invalidation, 2026-11-20:invalidation, 2026-12-04:invalidation |
+| BMNR | 1 | 2 | 3 | 0 | 2026-11-10:invalidation, 2026-11-17:invalidation, 2026-11-20:invalidation, 2026-12-04:invalidation, 2026-12-11:invalidation, 2026-12-21:invalidation |
+| BMY | 0 | 0 | 1 | 0 | 2026-12-15:invalidation |
+| BP | 0 | 1 | 0 | 0 | 2026-12-14:invalidation |
+| BRAI | 0 | 1 | 0 | 0 | 2026-12-22:invalidation |
 | BROS | 1 | 0 | 0 | 0 | 2026-11-06:invalidation |
-| BRUN | 0 | 1 | 0 | 0 | 2026-11-13:invalidation |
+| BRUN | 0 | 3 | 0 | 0 | 2026-11-13:invalidation, 2026-12-16:invalidation, 2026-12-22:invalidation |
 | BTBT | 0 | 0 | 1 | 0 | 2026-11-13:invalidation |
 | BTDR | 1 | 2 | 0 | 1 | 2026-11-05:gap, 2026-11-17:invalidation, 2026-11-25:invalidation, 2026-12-03:invalidation |
-| BTQ | 0 | 1 | 0 | 0 | 2026-12-08:invalidation |
+| BTGO | 0 | 1 | 0 | 0 | 2026-12-23:invalidation |
+| BTQ | 0 | 2 | 0 | 0 | 2026-12-08:invalidation, 2026-12-16:invalidation |
 | BURU | 1 | 0 | 0 | 0 | 2026-11-06:invalidation |
 | BZ | 0 | 1 | 0 | 0 | 2026-11-13:invalidation |
 | BZFD | 1 | 0 | 0 | 0 | 2026-11-06:invalidation |
+| CABA | 0 | 1 | 0 | 0 | 2026-12-15:invalidation |
 | CADL | 0 | 1 | 1 | 0 | 2026-11-16:invalidation, 2026-12-01:invalidation |
 | CAMT | 1 | 0 | 0 | 0 | 2026-11-06:invalidation |
+| CAN | 0 | 1 | 0 | 0 | 2026-12-10:invalidation |
 | CAPR | 1 | 5 | 0 | 0 | 2026-11-09:invalidation, 2026-11-12:invalidation, 2026-11-13:invalidation, 2026-11-19:invalidation, 2026-11-23:invalidation, 2026-11-24:invalidation |
 | CAVA | 0 | 1 | 0 | 0 | 2026-11-06:invalidation |
 | CBRS | 0 | 1 | 0 | 0 | 2026-12-07:invalidation |
@@ -1155,31 +1466,36 @@ comparable across contracts and is not a measure of the routine's quality.
 | CECO | 1 | 0 | 0 | 0 | 2026-11-09:invalidation |
 | CENN | 2 | 0 | 0 | 0 | 2026-11-05:gap, 2026-11-06:invalidation |
 | CEVA | 0 | 0 | 1 | 0 | 2026-11-10:invalidation |
+| CGEM | 0 | 0 | 1 | 0 | 2026-12-23:invalidation |
+| CGTL | 0 | 0 | 1 | 0 | 2026-12-22:invalidation |
 | CHA | 0 | 1 | 0 | 0 | 2026-12-01:invalidation |
 | CHSN | 0 | 0 | 0 | 1 | 2026-11-05:gap |
-| CIEN | 1 | 2 | 0 | 0 | 2026-11-12:invalidation, 2026-11-13:invalidation, 2026-11-18:invalidation |
-| CIFR | 5 | 5 | 0 | 0 | 2026-11-05:gap, 2026-11-09:invalidation, 2026-11-10:invalidation, 2026-11-12:invalidation, 2026-11-13:invalidation, 2026-11-19:invalidation, 2026-11-23:invalidation, 2026-11-25:invalidation, 2026-11-27:invalidation, 2026-12-03:invalidation |
+| CIEN | 1 | 3 | 0 | 0 | 2026-11-12:invalidation, 2026-11-13:invalidation, 2026-11-18:invalidation, 2026-12-11:invalidation |
+| CIFR | 5 | 6 | 0 | 0 | 2026-11-05:gap, 2026-11-09:invalidation, 2026-11-10:invalidation, 2026-11-12:invalidation, 2026-11-13:invalidation, 2026-11-19:invalidation, 2026-11-23:invalidation, 2026-11-25:invalidation, 2026-11-27:invalidation, 2026-12-03:invalidation, 2026-12-14:invalidation |
 | CLBT | 0 | 1 | 0 | 0 | 2026-11-13:invalidation |
 | CLMT | 0 | 0 | 1 | 0 | 2026-11-11:invalidation |
 | CLS | 0 | 1 | 0 | 0 | 2026-11-23:invalidation |
-| CLSK | 2 | 5 | 0 | 0 | 2026-11-05:gap, 2026-11-12:invalidation, 2026-11-13:invalidation, 2026-11-23:invalidation, 2026-11-25:invalidation, 2026-11-27:invalidation, 2026-12-03:invalidation |
+| CLSK | 3 | 6 | 0 | 0 | 2026-11-05:gap, 2026-11-12:invalidation, 2026-11-13:invalidation, 2026-11-23:invalidation, 2026-11-25:invalidation, 2026-11-27:invalidation, 2026-12-03:invalidation, 2026-12-11:invalidation, 2026-12-21:invalidation |
+| CMPS | 0 | 1 | 0 | 0 | 2026-12-24:invalidation |
 | COGT | 0 | 1 | 0 | 0 | 2026-12-09:invalidation |
-| COHR | 2 | 7 | 1 | 0 | 2026-11-09:invalidation, 2026-11-12:invalidation, 2026-11-13:invalidation, 2026-11-18:invalidation, 2026-11-19:invalidation, 2026-11-20:invalidation, 2026-11-23:invalidation, 2026-12-03:invalidation, 2026-12-07:invalidation, 2026-12-08:invalidation |
-| COIN | 0 | 8 | 1 | 0 | 2026-11-13:invalidation, 2026-11-17:invalidation, 2026-11-20:invalidation, 2026-11-23:invalidation, 2026-11-25:invalidation, 2026-11-27:invalidation, 2026-12-01:invalidation, 2026-12-03:invalidation, 2026-12-04:invalidation |
+| COHR | 2 | 9 | 1 | 0 | 2026-11-09:invalidation, 2026-11-12:invalidation, 2026-11-13:invalidation, 2026-11-18:invalidation, 2026-11-19:invalidation, 2026-11-20:invalidation, 2026-11-23:invalidation, 2026-12-03:invalidation, 2026-12-07:invalidation, 2026-12-08:invalidation, 2026-12-17:invalidation, 2026-12-23:invalidation |
+| COIN | 1 | 9 | 1 | 0 | 2026-11-13:invalidation, 2026-11-17:invalidation, 2026-11-20:invalidation, 2026-11-23:invalidation, 2026-11-25:invalidation, 2026-11-27:invalidation, 2026-12-01:invalidation, 2026-12-03:invalidation, 2026-12-04:invalidation, 2026-12-11:invalidation, 2026-12-21:invalidation |
 | CORZ | 2 | 4 | 0 | 0 | 2026-11-05:gap, 2026-11-12:invalidation, 2026-11-13:invalidation, 2026-11-19:invalidation, 2026-11-25:invalidation, 2026-11-27:invalidation |
 | COST | 1 | 0 | 0 | 0 | 2026-11-12:invalidation |
 | CPRT | 0 | 0 | 1 | 0 | 2026-12-02:invalidation |
 | CPSH | 1 | 0 | 0 | 0 | 2026-11-05:gap |
-| CRCL | 0 | 0 | 1 | 0 | 2026-11-17:invalidation |
+| CRCL | 1 | 0 | 1 | 0 | 2026-11-17:invalidation, 2026-12-21:invalidation |
 | CRDO | 1 | 3 | 1 | 0 | 2026-11-09:invalidation, 2026-11-18:invalidation, 2026-12-02:invalidation, 2026-12-03:invalidation, 2026-12-07:invalidation |
 | CRIS | 2 | 0 | 0 | 0 | 2026-11-05:gap, 2026-11-06:invalidation |
 | CRMD | 0 | 2 | 0 | 0 | 2026-11-10:invalidation, 2026-11-13:invalidation |
-| CRML | 0 | 1 | 0 | 0 | 2026-12-09:invalidation |
+| CRML | 0 | 2 | 0 | 0 | 2026-12-09:invalidation, 2026-12-22:invalidation |
 | CRWD | 0 | 1 | 0 | 0 | 2026-11-24:invalidation |
-| CRWV | 3 | 5 | 1 | 0 | 2026-11-05:gap, 2026-11-09:invalidation, 2026-11-10:invalidation, 2026-11-12:invalidation, 2026-11-13:invalidation, 2026-11-23:invalidation, 2026-11-25:invalidation, 2026-12-07:invalidation, 2026-12-08:invalidation |
+| CRWV | 3 | 6 | 1 | 0 | 2026-11-05:gap, 2026-11-09:invalidation, 2026-11-10:invalidation, 2026-11-12:invalidation, 2026-11-13:invalidation, 2026-11-23:invalidation, 2026-11-25:invalidation, 2026-12-07:invalidation, 2026-12-08:invalidation, 2026-12-22:invalidation |
 | CSCO | 0 | 1 | 0 | 0 | 2026-11-16:invalidation |
+| CSTE | 0 | 1 | 0 | 0 | 2026-12-22:invalidation |
 | CTVA | 0 | 1 | 0 | 0 | 2026-11-13:invalidation |
 | CURV | 0 | 1 | 0 | 0 | 2026-12-07:invalidation |
+| CUVL | 0 | 1 | 0 | 0 | 2026-12-17:invalidation |
 | CVS | 0 | 0 | 1 | 0 | 2026-11-24:invalidation |
 | CYH | 1 | 0 | 0 | 0 | 2026-11-05:gap |
 | CYPH | 0 | 2 | 0 | 0 | 2026-11-20:invalidation, 2026-11-23:invalidation |
@@ -1193,7 +1509,8 @@ comparable across contracts and is not a measure of the routine's quality.
 | DDD | 1 | 0 | 0 | 0 | 2026-11-06:invalidation |
 | DDOG | 1 | 0 | 0 | 0 | 2026-11-05:gap |
 | DE | 0 | 1 | 0 | 0 | 2026-11-27:invalidation |
-| DELL | 1 | 2 | 0 | 0 | 2026-11-12:invalidation, 2026-11-25:invalidation, 2026-11-27:invalidation |
+| DELL | 2 | 2 | 0 | 0 | 2026-11-12:invalidation, 2026-11-25:invalidation, 2026-11-27:invalidation, 2026-12-21:invalidation |
+| DH | 0 | 0 | 1 | 0 | 2026-12-22:invalidation |
 | DIS | 0 | 0 | 1 | 0 | 2026-11-18:invalidation |
 | DJT | 1 | 0 | 0 | 0 | 2026-11-05:gap |
 | DKI | 1 | 0 | 0 | 1 | 2026-11-05:gap, 2026-11-06:invalidation |
@@ -1204,9 +1521,11 @@ comparable across contracts and is not a measure of the routine's quality.
 | DOX | 1 | 0 | 0 | 0 | 2026-11-05:gap |
 | DRTS | 0 | 1 | 0 | 0 | 2026-11-17:invalidation |
 | DUOL | 1 | 0 | 0 | 0 | 2026-11-05:gap |
+| ECO | 0 | 1 | 0 | 0 | 2026-12-14:invalidation |
 | EGO | 0 | 0 | 0 | 1 | 2026-11-05:gap |
 | EHGO | 0 | 0 | 0 | 1 | 2026-11-05:gap |
 | EIKN | 0 | 1 | 0 | 0 | 2026-12-09:invalidation |
+| EJH | 0 | 1 | 0 | 0 | 2026-12-22:invalidation |
 | ELPW | 0 | 1 | 0 | 0 | 2026-11-06:invalidation |
 | ELRY | 0 | 1 | 0 | 0 | 2026-12-09:invalidation |
 | EMAT | 0 | 1 | 0 | 0 | 2026-11-11:invalidation |
@@ -1214,18 +1533,25 @@ comparable across contracts and is not a measure of the routine's quality.
 | ENOV | 1 | 0 | 0 | 0 | 2026-11-06:invalidation |
 | ENPH | 1 | 0 | 0 | 0 | 2026-11-05:gap |
 | ENVX | 0 | 1 | 0 | 0 | 2026-11-13:invalidation |
+| EOSE | 0 | 1 | 0 | 0 | 2026-12-22:invalidation |
 | EPAM | 1 | 0 | 0 | 0 | 2026-11-06:invalidation |
 | EPRX | 0 | 1 | 0 | 0 | 2026-12-08:invalidation |
+| EQNR | 0 | 1 | 0 | 0 | 2026-12-14:invalidation |
 | EQX | 1 | 0 | 0 | 0 | 2026-11-10:invalidation |
 | ERO | 1 | 0 | 0 | 0 | 2026-11-10:invalidation |
 | EROC | 0 | 1 | 0 | 0 | 2026-11-13:invalidation |
 | ESTC | 0 | 0 | 1 | 0 | 2026-11-23:invalidation |
+| EVO | 0 | 0 | 1 | 0 | 2026-12-22:invalidation |
 | EXK | 0 | 3 | 0 | 1 | 2026-11-05:gap, 2026-11-19:invalidation, 2026-11-20:invalidation, 2026-11-23:invalidation |
 | EXPE | 1 | 0 | 0 | 0 | 2026-11-06:invalidation |
 | EZGO | 0 | 0 | 1 | 0 | 2026-12-04:invalidation |
+| FAMI | 0 | 0 | 1 | 0 | 2026-12-11:invalidation |
+| FCEL | 0 | 1 | 0 | 0 | 2026-12-18:invalidation |
 | FCX | 1 | 1 | 0 | 0 | 2026-11-10:invalidation, 2026-11-19:invalidation |
 | FF | 0 | 1 | 0 | 0 | 2026-11-11:invalidation |
+| FFTT | 0 | 1 | 0 | 0 | 2026-12-22:invalidation |
 | FICO | 0 | 1 | 0 | 0 | 2026-11-06:invalidation |
+| FIG | 0 | 1 | 0 | 0 | 2026-12-11:invalidation |
 | FIGR | 0 | 1 | 0 | 0 | 2026-11-13:invalidation |
 | FIS | 1 | 0 | 0 | 0 | 2026-11-05:gap |
 | FIVN | 0 | 1 | 0 | 0 | 2026-11-09:invalidation |
@@ -1238,73 +1564,87 @@ comparable across contracts and is not a measure of the routine's quality.
 | FOSL | 1 | 0 | 0 | 0 | 2026-11-12:invalidation |
 | FOUR | 1 | 0 | 0 | 0 | 2026-11-06:invalidation |
 | FRMI | 0 | 2 | 0 | 0 | 2026-11-13:invalidation, 2026-11-19:invalidation |
-| FRO | 1 | 0 | 0 | 0 | 2026-11-23:invalidation |
+| FRO | 1 | 1 | 0 | 0 | 2026-11-23:invalidation, 2026-12-14:invalidation |
 | FROG | 1 | 0 | 0 | 0 | 2026-11-09:invalidation |
 | FSLR | 1 | 0 | 0 | 0 | 2026-11-05:gap |
 | FSM | 1 | 0 | 0 | 0 | 2026-11-10:invalidation |
 | FTCI | 0 | 2 | 0 | 0 | 2026-11-05:gap, 2026-11-06:invalidation |
 | FTH | 0 | 1 | 0 | 0 | 2026-11-10:invalidation |
 | FUN | 1 | 0 | 0 | 0 | 2026-11-06:invalidation |
+| GAU | 0 | 1 | 0 | 0 | 2026-12-15:invalidation |
 | GDX | 0 | 1 | 0 | 0 | 2026-11-19:invalidation |
 | GDXU | 0 | 1 | 0 | 0 | 2026-11-19:invalidation |
+| GE | 0 | 0 | 1 | 0 | 2026-12-15:invalidation |
 | GERN | 1 | 0 | 0 | 0 | 2026-11-05:gap |
 | GEV | 0 | 2 | 0 | 0 | 2026-11-11:invalidation, 2026-12-08:invalidation |
 | GEVO | 1 | 0 | 0 | 0 | 2026-11-12:invalidation |
-| GFI | 0 | 2 | 0 | 0 | 2026-11-20:invalidation, 2026-11-23:invalidation |
+| GFI | 0 | 3 | 0 | 0 | 2026-11-20:invalidation, 2026-11-23:invalidation, 2026-12-16:invalidation |
 | GFL | 0 | 0 | 1 | 0 | 2026-11-11:invalidation |
 | GFR | 1 | 0 | 0 | 0 | 2026-11-10:invalidation |
 | GFS | 1 | 0 | 0 | 0 | 2026-11-12:invalidation |
 | GIL | 1 | 0 | 0 | 0 | 2026-11-06:invalidation |
 | GILT | 0 | 1 | 0 | 0 | 2026-11-11:invalidation |
-| GLD | 0 | 4 | 0 | 0 | 2026-11-19:invalidation, 2026-11-20:invalidation, 2026-11-23:invalidation, 2026-11-27:invalidation |
+| GLD | 0 | 5 | 0 | 0 | 2026-11-19:invalidation, 2026-11-20:invalidation, 2026-11-23:invalidation, 2026-11-27:invalidation, 2026-12-15:invalidation |
+| GLOO | 0 | 1 | 0 | 0 | 2026-12-10:invalidation |
 | GLW | 0 | 1 | 0 | 0 | 2026-11-18:invalidation |
-| GLXY | 1 | 3 | 0 | 0 | 2026-11-05:gap, 2026-11-20:invalidation, 2026-12-01:invalidation, 2026-12-09:invalidation |
+| GLXY | 1 | 4 | 0 | 0 | 2026-11-05:gap, 2026-11-20:invalidation, 2026-12-01:invalidation, 2026-12-09:invalidation, 2026-12-21:invalidation |
+| GME | 0 | 1 | 1 | 0 | 2026-12-10:invalidation, 2026-12-14:invalidation |
 | GOOGL | 1 | 2 | 0 | 0 | 2026-11-10:invalidation, 2026-11-20:invalidation, 2026-11-27:invalidation |
 | GPUS | 1 | 1 | 0 | 0 | 2026-11-05:gap, 2026-11-06:invalidation |
 | GROY | 2 | 0 | 0 | 0 | 2026-11-06:invalidation, 2026-11-10:invalidation |
 | GRPN | 0 | 1 | 0 | 0 | 2026-11-11:invalidation |
 | GWRE | 0 | 0 | 1 | 0 | 2026-12-07:invalidation |
 | GXAI | 1 | 0 | 0 | 0 | 2026-11-06:invalidation |
+| GYRE | 0 | 1 | 0 | 0 | 2026-12-17:invalidation |
+| HAFN | 0 | 1 | 0 | 0 | 2026-12-14:invalidation |
 | HBM | 1 | 0 | 0 | 0 | 2026-11-10:invalidation |
+| HCAI | 0 | 1 | 0 | 0 | 2026-12-22:invalidation |
 | HD | 0 | 1 | 0 | 0 | 2026-11-18:invalidation |
 | HELE | 1 | 0 | 0 | 0 | 2026-11-05:gap |
 | HELP | 0 | 1 | 0 | 0 | 2026-11-17:invalidation |
+| HEPS | 0 | 1 | 0 | 0 | 2026-12-22:invalidation |
 | HIHO | 0 | 1 | 0 | 0 | 2026-11-06:invalidation |
 | HIMS | 1 | 0 | 0 | 0 | 2026-11-09:invalidation |
 | HIMX | 1 | 0 | 0 | 0 | 2026-11-06:invalidation |
+| HIT | 1 | 0 | 0 | 0 | 2026-12-22:invalidation |
 | HL | 2 | 0 | 0 | 0 | 2026-11-05:gap, 2026-11-10:invalidation |
-| HOOD | 0 | 1 | 1 | 0 | 2026-11-20:invalidation, 2026-12-04:invalidation |
+| HMY | 0 | 0 | 1 | 0 | 2026-12-15:invalidation |
+| HOOD | 1 | 1 | 1 | 0 | 2026-11-20:invalidation, 2026-12-04:invalidation, 2026-12-21:invalidation |
 | HPAI | 0 | 1 | 0 | 1 | 2026-11-05:gap, 2026-11-06:invalidation |
 | HPE | 0 | 1 | 0 | 0 | 2026-11-25:invalidation |
 | HROW | 1 | 0 | 0 | 0 | 2026-11-11:invalidation |
 | HUBC | 0 | 1 | 0 | 1 | 2026-11-05:gap, 2026-11-06:invalidation |
+| HUBG | 0 | 1 | 0 | 0 | 2026-12-24:invalidation |
 | HUBS | 0 | 0 | 1 | 0 | 2026-11-06:invalidation |
 | HUM | 0 | 0 | 1 | 0 | 2026-11-24:invalidation |
 | HUMA | 1 | 0 | 0 | 0 | 2026-11-11:invalidation |
 | HUT | 2 | 2 | 0 | 0 | 2026-11-05:gap, 2026-11-12:invalidation, 2026-11-13:invalidation, 2026-11-23:invalidation |
 | HXHX | 0 | 0 | 0 | 1 | 2026-11-05:gap |
+| HYFM | 0 | 1 | 0 | 0 | 2026-12-22:invalidation |
 | HYMC | 2 | 0 | 0 | 0 | 2026-11-05:gap, 2026-11-10:invalidation |
 | IAG | 0 | 1 | 0 | 0 | 2026-11-19:invalidation |
 | IAUX | 0 | 1 | 0 | 0 | 2026-11-19:invalidation |
 | IBRX | 0 | 1 | 0 | 0 | 2026-11-10:invalidation |
 | IESC | 0 | 1 | 0 | 0 | 2026-11-23:invalidation |
 | IHRT | 0 | 1 | 0 | 0 | 2026-11-11:invalidation |
+| IMA | 0 | 0 | 1 | 0 | 2026-12-11:invalidation |
 | IMUX | 0 | 1 | 0 | 0 | 2026-12-09:invalidation |
 | IMVT | 1 | 0 | 0 | 0 | 2026-11-10:invalidation |
 | ING | 1 | 0 | 0 | 0 | 2026-11-10:invalidation |
 | INLF | 1 | 0 | 0 | 1 | 2026-11-05:gap, 2026-11-06:invalidation |
 | INN | 0 | 1 | 0 | 0 | 2026-12-03:invalidation |
 | INOD | 0 | 1 | 0 | 0 | 2026-11-09:invalidation |
-| INTC | 3 | 3 | 0 | 0 | 2026-11-06:invalidation, 2026-11-09:invalidation, 2026-11-12:invalidation, 2026-11-23:invalidation, 2026-11-25:invalidation, 2026-12-09:invalidation |
+| INTC | 3 | 4 | 0 | 0 | 2026-11-06:invalidation, 2026-11-09:invalidation, 2026-11-12:invalidation, 2026-11-23:invalidation, 2026-11-25:invalidation, 2026-12-09:invalidation, 2026-12-21:invalidation |
 | INTU | 0 | 1 | 0 | 0 | 2026-11-23:invalidation |
 | IONQ | 0 | 1 | 0 | 0 | 2026-12-08:invalidation |
 | IONS | 0 | 1 | 0 | 0 | 2026-11-10:invalidation |
 | IOVA | 0 | 1 | 0 | 0 | 2026-12-08:invalidation |
 | IPHA | 0 | 1 | 0 | 0 | 2026-11-19:invalidation |
-| IQ | 0 | 1 | 0 | 0 | 2026-11-17:invalidation |
+| IQ | 0 | 2 | 0 | 0 | 2026-11-17:invalidation, 2026-12-17:invalidation |
 | IQMX | 0 | 1 | 0 | 0 | 2026-12-08:invalidation |
-| IREN | 3 | 4 | 0 | 1 | 2026-11-05:gap, 2026-11-09:invalidation, 2026-11-10:invalidation, 2026-11-12:invalidation, 2026-11-13:invalidation, 2026-11-25:invalidation, 2026-12-01:invalidation, 2026-12-03:invalidation |
+| IREN | 4 | 4 | 0 | 1 | 2026-11-05:gap, 2026-11-09:invalidation, 2026-11-10:invalidation, 2026-11-12:invalidation, 2026-11-13:invalidation, 2026-11-25:invalidation, 2026-12-01:invalidation, 2026-12-03:invalidation, 2026-12-21:invalidation |
 | IRWD | 0 | 1 | 0 | 0 | 2026-11-06:invalidation |
+| IVA | 0 | 1 | 0 | 0 | 2026-12-10:invalidation |
 | IVVD | 0 | 1 | 0 | 0 | 2026-11-30:invalidation |
 | JAGX | 3 | 0 | 0 | 0 | 2026-11-05:gap, 2026-11-06:invalidation, 2026-11-27:invalidation |
 | JBI | 0 | 0 | 1 | 0 | 2026-11-11:invalidation |
@@ -1312,30 +1652,43 @@ comparable across contracts and is not a measure of the routine's quality.
 | JD | 0 | 1 | 0 | 0 | 2026-11-18:invalidation |
 | JDZG | 0 | 1 | 0 | 0 | 2026-11-06:invalidation |
 | JEM | 0 | 1 | 0 | 0 | 2026-12-04:invalidation |
+| JILL | 0 | 0 | 1 | 0 | 2026-12-10:invalidation |
 | JLHL | 0 | 1 | 0 | 0 | 2026-12-09:invalidation |
 | JMIA | 0 | 1 | 0 | 0 | 2026-11-19:invalidation |
+| JUNS | 0 | 0 | 1 | 0 | 2026-12-22:invalidation |
+| KBH | 1 | 0 | 0 | 0 | 2026-12-24:invalidation |
 | KD | 1 | 0 | 0 | 0 | 2026-11-05:gap |
 | KGC | 1 | 0 | 0 | 0 | 2026-11-10:invalidation |
-| KLAC | 1 | 0 | 0 | 0 | 2026-11-09:invalidation |
+| KLAC | 1 | 1 | 0 | 0 | 2026-11-09:invalidation, 2026-12-23:invalidation |
 | KLC | 0 | 1 | 0 | 0 | 2026-11-16:invalidation |
 | KLTR | 0 | 1 | 0 | 0 | 2026-11-11:invalidation |
+| KMTS | 0 | 1 | 0 | 0 | 2026-12-16:invalidation |
+| KOD | 0 | 1 | 0 | 0 | 2026-12-16:invalidation |
+| KOS | 0 | 1 | 0 | 0 | 2026-12-14:invalidation |
 | KPTI | 1 | 0 | 0 | 0 | 2026-11-06:invalidation |
 | KYTX | 0 | 1 | 0 | 0 | 2026-11-13:invalidation |
 | LABT | 2 | 0 | 0 | 0 | 2026-11-05:gap, 2026-11-06:invalidation |
+| LAES | 0 | 1 | 0 | 0 | 2026-12-17:invalidation |
+| LEGN | 0 | 1 | 1 | 0 | 2026-12-15:invalidation, 2026-12-23:invalidation |
+| LEN | 0 | 0 | 1 | 0 | 2026-12-18:invalidation |
 | LI | 1 | 1 | 0 | 0 | 2026-11-11:invalidation, 2026-11-27:invalidation |
 | LIF | 0 | 0 | 1 | 0 | 2026-11-11:invalidation |
 | LIME | 0 | 1 | 0 | 0 | 2026-11-06:invalidation |
-| LITE | 4 | 4 | 0 | 0 | 2026-11-06:invalidation, 2026-11-09:invalidation, 2026-11-12:invalidation, 2026-11-13:invalidation, 2026-11-18:invalidation, 2026-11-20:invalidation, 2026-11-23:invalidation, 2026-12-03:invalidation |
+| LIS | 0 | 1 | 0 | 0 | 2026-12-22:invalidation |
+| LITE | 4 | 5 | 0 | 0 | 2026-11-06:invalidation, 2026-11-09:invalidation, 2026-11-12:invalidation, 2026-11-13:invalidation, 2026-11-18:invalidation, 2026-11-20:invalidation, 2026-11-23:invalidation, 2026-12-03:invalidation, 2026-12-23:invalidation |
 | LLY | 0 | 1 | 0 | 0 | 2026-12-08:invalidation |
 | LMAT | 0 | 1 | 0 | 0 | 2026-11-06:invalidation |
+| LOVE | 0 | 1 | 0 | 0 | 2026-12-11:invalidation |
 | LOW | 1 | 0 | 0 | 0 | 2026-11-19:invalidation |
 | LQDA | 0 | 1 | 0 | 0 | 2026-11-11:invalidation |
-| LRCX | 2 | 0 | 0 | 0 | 2026-11-09:invalidation, 2026-11-12:invalidation |
+| LRCX | 2 | 1 | 0 | 0 | 2026-11-09:invalidation, 2026-11-12:invalidation, 2026-12-23:invalidation |
 | LTH | 0 | 1 | 0 | 0 | 2026-12-09:invalidation |
+| LULU | 1 | 0 | 0 | 0 | 2026-12-10:invalidation |
 | LYNX | 0 | 1 | 0 | 0 | 2026-11-06:invalidation |
 | LZ | 0 | 1 | 0 | 0 | 2026-11-06:invalidation |
 | M | 0 | 1 | 0 | 0 | 2026-12-03:invalidation |
-| MARA | 0 | 4 | 0 | 0 | 2026-11-13:invalidation, 2026-11-25:invalidation, 2026-11-27:invalidation, 2026-12-01:invalidation |
+| MAMA | 0 | 1 | 0 | 0 | 2026-12-10:invalidation |
+| MARA | 1 | 5 | 0 | 0 | 2026-11-13:invalidation, 2026-11-25:invalidation, 2026-11-27:invalidation, 2026-12-01:invalidation, 2026-12-11:invalidation, 2026-12-21:invalidation |
 | MASK | 0 | 0 | 1 | 0 | 2026-11-06:invalidation |
 | MCD | 1 | 0 | 0 | 0 | 2026-11-05:gap |
 | MCHP | 0 | 1 | 0 | 0 | 2026-12-01:invalidation |
@@ -1344,99 +1697,131 @@ comparable across contracts and is not a measure of the routine's quality.
 | MELI | 1 | 0 | 0 | 0 | 2026-11-06:invalidation |
 | MERC | 0 | 1 | 0 | 1 | 2026-11-05:gap, 2026-11-06:invalidation |
 | METC | 0 | 1 | 0 | 0 | 2026-11-05:gap |
+| MITK | 0 | 1 | 0 | 0 | 2026-12-14:invalidation |
 | MKDW | 0 | 0 | 0 | 1 | 2026-11-05:gap |
+| MLKN | 0 | 1 | 0 | 0 | 2026-12-18:invalidation |
 | MLTX | 0 | 1 | 0 | 0 | 2026-11-30:invalidation |
+| MLYS | 0 | 1 | 0 | 0 | 2026-12-22:invalidation |
 | MNDY | 0 | 0 | 1 | 0 | 2026-11-10:invalidation |
 | MNTN | 1 | 0 | 0 | 0 | 2026-11-06:invalidation |
 | MOBX | 0 | 1 | 0 | 0 | 2026-11-06:invalidation |
 | MOG.A | 0 | 0 | 0 | 1 | 2026-11-23:invalidation |
 | MOH | 0 | 1 | 0 | 0 | 2026-11-24:invalidation |
+| MP | 0 | 1 | 0 | 0 | 2026-12-24:invalidation |
 | MRNA | 1 | 0 | 0 | 0 | 2026-11-09:invalidation |
-| MRVL | 4 | 5 | 0 | 0 | 2026-11-06:invalidation, 2026-11-09:invalidation, 2026-11-12:invalidation, 2026-11-18:invalidation, 2026-11-19:invalidation, 2026-11-20:invalidation, 2026-11-23:invalidation, 2026-11-25:invalidation, 2026-12-03:invalidation |
+| MRVL | 4 | 6 | 0 | 0 | 2026-11-06:invalidation, 2026-11-09:invalidation, 2026-11-12:invalidation, 2026-11-18:invalidation, 2026-11-19:invalidation, 2026-11-20:invalidation, 2026-11-23:invalidation, 2026-11-25:invalidation, 2026-12-03:invalidation, 2026-12-23:invalidation |
 | MSFT | 1 | 1 | 0 | 0 | 2026-11-10:invalidation, 2026-11-27:invalidation |
-| MSTR | 0 | 8 | 2 | 0 | 2026-11-13:invalidation, 2026-11-16:invalidation, 2026-11-17:invalidation, 2026-11-20:invalidation, 2026-11-23:invalidation, 2026-11-25:invalidation, 2026-11-27:invalidation, 2026-12-01:invalidation, 2026-12-03:invalidation, 2026-12-04:invalidation |
+| MSTR | 1 | 9 | 2 | 0 | 2026-11-13:invalidation, 2026-11-16:invalidation, 2026-11-17:invalidation, 2026-11-20:invalidation, 2026-11-23:invalidation, 2026-11-25:invalidation, 2026-11-27:invalidation, 2026-12-01:invalidation, 2026-12-03:invalidation, 2026-12-04:invalidation, 2026-12-11:invalidation, 2026-12-21:invalidation |
 | MT | 1 | 0 | 0 | 0 | 2026-11-10:invalidation |
 | MTEK | 0 | 1 | 0 | 0 | 2026-11-06:invalidation |
-| MU | 3 | 5 | 1 | 0 | 2026-11-06:invalidation, 2026-11-09:invalidation, 2026-11-12:invalidation, 2026-11-20:invalidation, 2026-11-23:invalidation, 2026-11-25:invalidation, 2026-11-27:invalidation, 2026-12-03:invalidation, 2026-12-08:invalidation |
+| MU | 3 | 8 | 1 | 0 | 2026-11-06:invalidation, 2026-11-09:invalidation, 2026-11-12:invalidation, 2026-11-20:invalidation, 2026-11-23:invalidation, 2026-11-25:invalidation, 2026-11-27:invalidation, 2026-12-03:invalidation, 2026-12-08:invalidation, 2026-12-10:invalidation, 2026-12-11:invalidation, 2026-12-21:invalidation |
 | MUX | 0 | 0 | 0 | 1 | 2026-11-05:gap |
 | MVST | 0 | 1 | 0 | 0 | 2026-11-11:invalidation |
 | MXCT | 0 | 1 | 0 | 0 | 2026-11-11:invalidation |
-| MXL | 1 | 4 | 0 | 0 | 2026-11-09:invalidation, 2026-11-23:invalidation, 2026-11-25:invalidation, 2026-11-27:invalidation, 2026-12-07:invalidation |
+| MXL | 1 | 6 | 0 | 0 | 2026-11-09:invalidation, 2026-11-23:invalidation, 2026-11-25:invalidation, 2026-11-27:invalidation, 2026-12-07:invalidation, 2026-12-21:invalidation, 2026-12-23:invalidation |
 | NAK | 1 | 0 | 0 | 0 | 2026-11-10:invalidation |
 | NAMM | 0 | 0 | 0 | 1 | 2026-11-05:gap |
-| NBIS | 2 | 6 | 0 | 1 | 2026-11-05:gap, 2026-11-09:invalidation, 2026-11-12:invalidation, 2026-11-13:invalidation, 2026-11-19:invalidation, 2026-11-20:invalidation, 2026-11-23:invalidation, 2026-11-25:invalidation, 2026-12-01:invalidation |
+| NAT | 0 | 1 | 0 | 0 | 2026-12-14:invalidation |
+| NAUT | 0 | 1 | 0 | 0 | 2026-12-22:invalidation |
+| NB | 0 | 1 | 0 | 0 | 2026-12-24:invalidation |
+| NBIS | 2 | 7 | 0 | 1 | 2026-11-05:gap, 2026-11-09:invalidation, 2026-11-12:invalidation, 2026-11-13:invalidation, 2026-11-19:invalidation, 2026-11-20:invalidation, 2026-11-23:invalidation, 2026-11-25:invalidation, 2026-12-01:invalidation, 2026-12-16:invalidation |
+| NBTX | 0 | 1 | 0 | 0 | 2026-12-21:invalidation |
 | NCEL | 0 | 0 | 0 | 1 | 2026-11-05:gap |
 | NEM | 0 | 2 | 0 | 0 | 2026-11-19:invalidation, 2026-11-20:invalidation |
-| NET | 2 | 0 | 0 | 0 | 2026-11-06:invalidation, 2026-11-09:invalidation |
+| NET | 2 | 2 | 0 | 0 | 2026-11-06:invalidation, 2026-11-09:invalidation, 2026-12-10:invalidation, 2026-12-14:invalidation |
 | NFGC | 1 | 0 | 0 | 0 | 2026-11-10:invalidation |
+| NHP | 1 | 0 | 0 | 0 | 2026-12-17:invalidation |
 | NICE | 0 | 0 | 0 | 1 | 2026-11-05:gap |
 | NIO | 0 | 1 | 0 | 0 | 2026-12-02:invalidation |
 | NIQ | 0 | 0 | 1 | 0 | 2026-11-13:invalidation |
+| NKE | 0 | 1 | 0 | 0 | 2026-12-21:invalidation |
 | NKTX | 0 | 1 | 0 | 0 | 2026-11-10:invalidation |
+| NMRA | 0 | 1 | 0 | 0 | 2026-12-11:invalidation |
 | NN | 0 | 1 | 0 | 0 | 2026-11-12:invalidation |
+| NNBR | 0 | 1 | 0 | 0 | 2026-12-22:invalidation |
+| NNE | 0 | 1 | 0 | 0 | 2026-12-22:invalidation |
 | NPCE | 0 | 1 | 0 | 0 | 2026-11-16:invalidation |
 | NPKI | 0 | 1 | 0 | 0 | 2026-11-11:invalidation |
 | NRIX | 1 | 0 | 0 | 0 | 2026-11-05:gap |
+| NSTR | 0 | 1 | 0 | 0 | 2026-12-22:invalidation |
 | NTAP | 0 | 1 | 0 | 0 | 2026-12-02:invalidation |
 | NTES | 0 | 1 | 0 | 0 | 2026-11-20:invalidation |
 | NTNX | 0 | 1 | 0 | 0 | 2026-11-27:invalidation |
 | NTRA | 0 | 1 | 0 | 0 | 2026-11-09:invalidation |
 | NUAI | 0 | 1 | 0 | 0 | 2026-12-09:invalidation |
 | NUR | 0 | 1 | 0 | 0 | 2026-11-06:invalidation |
-| NVDA | 3 | 13 | 1 | 0 | 2026-11-05:gap, 2026-11-09:invalidation, 2026-11-10:invalidation, 2026-11-12:invalidation, 2026-11-13:invalidation, 2026-11-16:invalidation, 2026-11-19:invalidation, 2026-11-20:invalidation, 2026-11-23:invalidation, 2026-11-25:invalidation, 2026-11-27:invalidation, 2026-11-30:invalidation, 2026-12-03:invalidation, 2026-12-04:invalidation, 2026-12-07:invalidation, 2026-12-08:invalidation, 2026-12-09:invalidation |
+| NVAX | 0 | 1 | 0 | 0 | 2026-12-16:invalidation |
+| NVDA | 3 | 15 | 1 | 0 | 2026-11-05:gap, 2026-11-09:invalidation, 2026-11-10:invalidation, 2026-11-12:invalidation, 2026-11-13:invalidation, 2026-11-16:invalidation, 2026-11-19:invalidation, 2026-11-20:invalidation, 2026-11-23:invalidation, 2026-11-25:invalidation, 2026-11-27:invalidation, 2026-11-30:invalidation, 2026-12-03:invalidation, 2026-12-04:invalidation, 2026-12-07:invalidation, 2026-12-08:invalidation, 2026-12-09:invalidation, 2026-12-10:invalidation, 2026-12-11:invalidation |
 | NVDL | 0 | 1 | 0 | 0 | 2026-11-13:invalidation |
 | NVO | 0 | 0 | 0 | 1 | 2026-11-05:gap |
 | NVTS | 1 | 0 | 0 | 0 | 2026-11-05:gap |
+| NWCL | 0 | 1 | 0 | 0 | 2026-12-22:invalidation |
 | NWGL | 0 | 0 | 0 | 2 | 2026-11-05:gap, 2026-11-06:invalidation |
 | NXT | 1 | 0 | 0 | 0 | 2026-11-05:gap |
-| OCGN | 1 | 0 | 0 | 0 | 2026-11-05:gap |
+| OCGN | 1 | 2 | 0 | 0 | 2026-11-05:gap, 2026-12-14:invalidation, 2026-12-22:invalidation |
 | OCUL | 1 | 0 | 0 | 0 | 2026-11-10:invalidation |
-| OKLO | 1 | 0 | 0 | 0 | 2026-11-09:invalidation |
+| OKLO | 1 | 1 | 0 | 0 | 2026-11-09:invalidation, 2026-12-22:invalidation |
 | OKTA | 1 | 1 | 0 | 0 | 2026-12-02:invalidation, 2026-12-03:invalidation |
 | OLLI | 1 | 0 | 0 | 0 | 2026-12-09:invalidation |
 | OMH | 0 | 1 | 0 | 0 | 2026-11-06:invalidation |
+| OMSW | 0 | 0 | 1 | 0 | 2026-12-22:invalidation |
 | OPTX | 0 | 1 | 0 | 0 | 2026-11-11:invalidation |
 | ORCL | 0 | 3 | 0 | 0 | 2026-11-20:invalidation, 2026-12-07:invalidation, 2026-12-08:invalidation |
 | OSCR | 1 | 0 | 0 | 0 | 2026-11-05:gap |
 | OSTX | 1 | 0 | 0 | 0 | 2026-11-06:invalidation |
 | OUST | 1 | 0 | 0 | 0 | 2026-11-05:gap |
+| OXM | 1 | 0 | 0 | 0 | 2026-12-11:invalidation |
+| OXY | 0 | 1 | 0 | 0 | 2026-12-14:invalidation |
 | PAAS | 0 | 2 | 0 | 0 | 2026-11-20:invalidation, 2026-11-23:invalidation |
 | PARA | 1 | 1 | 0 | 0 | 2026-11-05:gap, 2026-11-06:invalidation |
 | PATH | 0 | 0 | 1 | 0 | 2026-12-07:invalidation |
 | PDYN | 0 | 1 | 0 | 0 | 2026-11-11:invalidation |
 | PENG | 1 | 0 | 0 | 0 | 2026-11-06:invalidation |
 | PEPG | 1 | 0 | 0 | 0 | 2026-11-11:invalidation |
+| PFG | 0 | 1 | 0 | 0 | 2026-12-15:invalidation |
 | PH | 0 | 1 | 0 | 0 | 2026-11-06:invalidation |
 | PHAR | 0 | 1 | 0 | 0 | 2026-11-27:invalidation |
 | PHAT | 0 | 1 | 0 | 0 | 2026-12-01:invalidation |
-| PL | 0 | 1 | 0 | 0 | 2026-12-07:invalidation |
+| PL | 0 | 1 | 1 | 0 | 2026-12-07:invalidation, 2026-12-14:invalidation |
+| PLAB | 0 | 1 | 0 | 0 | 2026-12-10:invalidation |
 | PLCE | 1 | 0 | 0 | 0 | 2026-11-06:invalidation |
 | PLUG | 1 | 2 | 0 | 0 | 2026-11-05:gap, 2026-11-10:invalidation, 2026-11-11:invalidation |
 | PMAX | 1 | 0 | 0 | 1 | 2026-11-05:gap, 2026-11-06:invalidation |
 | POET | 0 | 2 | 0 | 0 | 2026-11-20:invalidation, 2026-11-30:invalidation |
 | POLA | 1 | 0 | 0 | 0 | 2026-11-05:gap |
-| PONY | 0 | 1 | 0 | 0 | 2026-11-19:invalidation |
+| PONY | 0 | 2 | 0 | 0 | 2026-11-19:invalidation, 2026-12-15:invalidation |
 | PPTA | 1 | 0 | 0 | 0 | 2026-11-10:invalidation |
+| PRAX | 0 | 0 | 1 | 0 | 2026-12-17:invalidation |
+| PRGS | 0 | 1 | 0 | 0 | 2026-12-21:invalidation |
+| PROK | 0 | 1 | 0 | 0 | 2026-12-17:invalidation |
 | PSFE | 0 | 1 | 0 | 0 | 2026-11-13:invalidation |
 | PSQL | 0 | 1 | 0 | 0 | 2026-11-30:invalidation |
+| PTEN | 0 | 1 | 0 | 0 | 2026-12-14:invalidation |
 | PTON | 0 | 1 | 0 | 0 | 2026-11-06:invalidation |
 | PUK | 1 | 0 | 0 | 0 | 2026-11-10:invalidation |
-| PURR | 0 | 1 | 1 | 0 | 2026-11-17:invalidation, 2026-11-23:invalidation |
-| QBTS | 0 | 1 | 0 | 0 | 2026-11-11:invalidation |
+| PURR | 0 | 2 | 1 | 0 | 2026-11-17:invalidation, 2026-11-23:invalidation, 2026-12-21:invalidation |
+| PYXS | 0 | 0 | 1 | 0 | 2026-12-16:invalidation |
+| QBTS | 0 | 2 | 0 | 0 | 2026-11-11:invalidation, 2026-12-22:invalidation |
 | QCOM | 0 | 1 | 0 | 0 | 2026-11-06:invalidation |
-| QMCO | 1 | 1 | 0 | 0 | 2026-11-11:invalidation, 2026-11-12:invalidation |
+| QMCO | 1 | 2 | 0 | 0 | 2026-11-11:invalidation, 2026-11-12:invalidation, 2026-12-14:invalidation |
 | QNC | 0 | 2 | 0 | 0 | 2026-12-07:invalidation, 2026-12-08:invalidation |
 | QQQ | 0 | 1 | 0 | 0 | 2026-11-27:invalidation |
 | RACC | 0 | 1 | 0 | 0 | 2026-12-07:invalidation |
 | RADX | 0 | 0 | 0 | 1 | 2026-11-05:gap |
+| RANI | 0 | 1 | 0 | 0 | 2026-12-14:invalidation |
 | RBNE | 0 | 0 | 0 | 1 | 2026-11-05:gap |
 | RBRK | 0 | 0 | 1 | 0 | 2026-12-02:invalidation |
-| RCAT | 0 | 0 | 1 | 0 | 2026-11-18:invalidation |
+| RCAT | 0 | 1 | 1 | 0 | 2026-11-18:invalidation, 2026-12-22:invalidation |
 | RCT | 1 | 0 | 0 | 0 | 2026-11-06:invalidation |
-| RIOT | 2 | 5 | 0 | 0 | 2026-11-05:gap, 2026-11-13:invalidation, 2026-11-20:invalidation, 2026-11-23:invalidation, 2026-11-25:invalidation, 2026-11-27:invalidation, 2026-12-03:invalidation |
+| RDHL | 0 | 1 | 0 | 0 | 2026-12-21:invalidation |
+| REA | 0 | 1 | 0 | 0 | 2026-12-17:invalidation |
+| RGTI | 0 | 1 | 0 | 0 | 2026-12-22:invalidation |
+| RH | 0 | 1 | 0 | 0 | 2026-12-14:invalidation |
+| RIOT | 2 | 6 | 0 | 0 | 2026-11-05:gap, 2026-11-13:invalidation, 2026-11-20:invalidation, 2026-11-23:invalidation, 2026-11-25:invalidation, 2026-11-27:invalidation, 2026-12-03:invalidation, 2026-12-11:invalidation |
 | RIVN | 0 | 1 | 0 | 0 | 2026-12-02:invalidation |
-| RKLB | 1 | 0 | 0 | 0 | 2026-11-11:invalidation |
+| RKLB | 1 | 1 | 0 | 0 | 2026-11-11:invalidation, 2026-12-16:invalidation |
 | RLX | 0 | 1 | 0 | 0 | 2026-11-23:invalidation |
+| RNAZ | 0 | 1 | 0 | 0 | 2026-12-22:invalidation |
 | ROCK | 0 | 1 | 0 | 0 | 2026-11-06:invalidation |
 | ROMA | 0 | 1 | 0 | 0 | 2026-11-27:invalidation |
 | ROST | 0 | 0 | 1 | 0 | 2026-11-23:invalidation |
@@ -1444,28 +1829,35 @@ comparable across contracts and is not a measure of the routine's quality.
 | RUM | 0 | 1 | 0 | 0 | 2026-11-12:invalidation |
 | RUN | 0 | 1 | 0 | 0 | 2026-11-06:invalidation |
 | RYDE | 0 | 1 | 0 | 0 | 2026-11-19:invalidation |
+| RYTM | 0 | 1 | 0 | 0 | 2026-12-16:invalidation |
+| RZLV | 0 | 0 | 1 | 0 | 2026-12-22:invalidation |
 | SA | 0 | 1 | 0 | 0 | 2026-11-20:invalidation |
 | SABR | 0 | 1 | 0 | 0 | 2026-11-06:invalidation |
+| SAIL | 0 | 1 | 0 | 0 | 2026-12-10:invalidation |
 | SAN | 1 | 0 | 0 | 0 | 2026-11-10:invalidation |
 | SANM | 1 | 0 | 0 | 0 | 2026-11-11:invalidation |
-| SATL | 0 | 1 | 0 | 0 | 2026-11-12:invalidation |
-| SBSW | 1 | 1 | 0 | 1 | 2026-11-05:gap, 2026-11-10:invalidation, 2026-11-19:invalidation |
+| SATL | 0 | 2 | 0 | 0 | 2026-11-12:invalidation, 2026-12-22:invalidation |
+| SBET | 1 | 0 | 0 | 0 | 2026-12-21:invalidation |
+| SBSW | 1 | 2 | 0 | 1 | 2026-11-05:gap, 2026-11-10:invalidation, 2026-11-19:invalidation, 2026-12-15:invalidation |
 | SCZM | 0 | 0 | 0 | 1 | 2026-11-05:gap |
 | SDEV | 1 | 0 | 0 | 0 | 2026-11-06:invalidation |
 | SECZ | 1 | 0 | 0 | 0 | 2026-11-11:invalidation |
 | SEDG | 0 | 0 | 0 | 1 | 2026-11-05:gap |
 | SEGG | 0 | 1 | 0 | 0 | 2026-11-05:gap |
 | SENS | 0 | 1 | 0 | 0 | 2026-11-11:invalidation |
+| SES | 0 | 2 | 0 | 0 | 2026-12-16:invalidation, 2026-12-22:invalidation |
 | SEZL | 0 | 1 | 0 | 0 | 2026-11-06:invalidation |
 | SGRX | 1 | 0 | 0 | 0 | 2026-11-05:gap |
 | SHAZ | 1 | 1 | 0 | 0 | 2026-11-09:invalidation, 2026-11-13:invalidation |
+| SHEL | 0 | 1 | 0 | 0 | 2026-12-14:invalidation |
 | SHFS | 2 | 0 | 0 | 0 | 2026-11-05:gap, 2026-11-06:invalidation |
 | SHOE | 0 | 0 | 1 | 0 | 2026-11-25:invalidation |
 | SID | 0 | 1 | 0 | 0 | 2026-11-10:invalidation |
+| SIDU | 0 | 1 | 0 | 0 | 2026-12-22:invalidation |
 | SIG | 0 | 0 | 1 | 0 | 2026-12-03:invalidation |
-| SIMO | 1 | 0 | 0 | 0 | 2026-11-09:invalidation |
+| SIMO | 1 | 0 | 1 | 0 | 2026-11-09:invalidation, 2026-12-21:invalidation |
 | SJM | 0 | 1 | 0 | 0 | 2026-11-25:invalidation |
-| SKHY | 1 | 3 | 0 | 0 | 2026-11-12:invalidation, 2026-11-20:invalidation, 2026-11-23:invalidation, 2026-11-25:invalidation |
+| SKHY | 1 | 4 | 0 | 0 | 2026-11-12:invalidation, 2026-11-20:invalidation, 2026-11-23:invalidation, 2026-11-25:invalidation, 2026-12-21:invalidation |
 | SLGB | 0 | 0 | 0 | 1 | 2026-11-05:gap |
 | SLQT | 0 | 1 | 0 | 0 | 2026-11-06:invalidation |
 | SLS | 0 | 1 | 2 | 0 | 2026-11-16:invalidation, 2026-11-19:invalidation, 2026-11-20:invalidation |
@@ -1473,26 +1865,34 @@ comparable across contracts and is not a measure of the routine's quality.
 | SMCI | 0 | 2 | 0 | 0 | 2026-11-05:gap, 2026-11-10:invalidation |
 | SMH | 0 | 1 | 0 | 0 | 2026-11-23:invalidation |
 | SMMT | 0 | 0 | 1 | 0 | 2026-11-17:invalidation |
+| SMR | 0 | 1 | 0 | 0 | 2026-12-22:invalidation |
 | SMTC | 1 | 2 | 0 | 0 | 2026-11-12:invalidation, 2026-11-25:invalidation, 2026-12-07:invalidation |
 | SMX | 1 | 0 | 0 | 0 | 2026-11-06:invalidation |
 | SNAP | 0 | 1 | 0 | 0 | 2026-11-06:invalidation |
-| SNDK | 3 | 7 | 0 | 3 | 2026-11-06:invalidation, 2026-11-09:invalidation, 2026-11-12:invalidation, 2026-11-19:invalidation, 2026-11-20:invalidation, 2026-11-23:invalidation, 2026-11-25:invalidation, 2026-11-27:invalidation, 2026-11-30:invalidation, 2026-12-01:invalidation, 2026-12-03:invalidation, 2026-12-08:invalidation, 2026-12-09:invalidation |
+| SNDK | 4 | 10 | 0 | 3 | 2026-11-06:invalidation, 2026-11-09:invalidation, 2026-11-12:invalidation, 2026-11-19:invalidation, 2026-11-20:invalidation, 2026-11-23:invalidation, 2026-11-25:invalidation, 2026-11-27:invalidation, 2026-11-30:invalidation, 2026-12-01:invalidation, 2026-12-03:invalidation, 2026-12-08:invalidation, 2026-12-09:invalidation, 2026-12-10:invalidation, 2026-12-11:invalidation, 2026-12-21:invalidation, 2026-12-23:invalidation |
+| SORN | 0 | 1 | 0 | 0 | 2026-12-22:invalidation |
+| SPCE | 0 | 1 | 0 | 0 | 2026-12-16:invalidation |
 | SPCX | 1 | 2 | 0 | 0 | 2026-11-05:gap, 2026-11-23:invalidation, 2026-12-08:invalidation |
 | SPWR | 1 | 1 | 0 | 0 | 2026-11-05:gap, 2026-11-06:invalidation |
 | SPY | 0 | 1 | 0 | 0 | 2026-11-27:invalidation |
+| SRPT | 0 | 1 | 0 | 0 | 2026-12-15:invalidation |
 | SRRK | 0 | 0 | 1 | 0 | 2026-11-11:invalidation |
+| SSL | 0 | 0 | 1 | 0 | 2026-12-14:invalidation |
 | SSRM | 1 | 0 | 0 | 0 | 2026-11-10:invalidation |
+| STLA | 1 | 0 | 0 | 0 | 2026-12-21:invalidation |
 | STLN | 0 | 1 | 0 | 0 | 2026-11-10:invalidation |
 | STX | 2 | 2 | 0 | 0 | 2026-11-06:invalidation, 2026-11-09:invalidation, 2026-11-12:invalidation, 2026-12-02:invalidation |
+| SVM | 0 | 1 | 0 | 0 | 2026-12-16:invalidation |
 | SWBI | 0 | 1 | 0 | 0 | 2026-12-07:invalidation |
 | SWKS | 1 | 0 | 0 | 0 | 2026-11-05:gap |
+| TALO | 0 | 1 | 0 | 0 | 2026-12-23:invalidation |
 | TBI | 0 | 1 | 0 | 0 | 2026-11-06:invalidation |
 | TBLA | 1 | 0 | 0 | 0 | 2026-11-05:gap |
 | TDUP | 0 | 1 | 0 | 0 | 2026-11-06:invalidation |
-| TE | 0 | 2 | 0 | 0 | 2026-11-05:gap, 2026-11-13:invalidation |
+| TE | 0 | 3 | 0 | 0 | 2026-11-05:gap, 2026-11-13:invalidation, 2026-12-18:invalidation |
 | TEAD | 1 | 0 | 0 | 0 | 2026-11-06:invalidation |
 | TEAM | 0 | 0 | 1 | 0 | 2026-11-09:invalidation |
-| TECK | 1 | 0 | 0 | 0 | 2026-11-10:invalidation |
+| TECK | 1 | 0 | 1 | 0 | 2026-11-10:invalidation, 2026-12-22:invalidation |
 | TEM | 0 | 1 | 0 | 0 | 2026-11-18:invalidation |
 | TER | 1 | 2 | 0 | 0 | 2026-11-12:invalidation, 2026-11-25:invalidation, 2026-12-07:invalidation |
 | TGT | 1 | 0 | 0 | 0 | 2026-11-19:invalidation |
@@ -1500,62 +1900,80 @@ comparable across contracts and is not a measure of the routine's quality.
 | THO | 0 | 1 | 0 | 0 | 2026-12-09:invalidation |
 | TKC | 1 | 0 | 0 | 0 | 2026-11-11:invalidation |
 | TLYS | 0 | 1 | 0 | 0 | 2026-12-04:invalidation |
+| TMC | 0 | 4 | 0 | 0 | 2026-12-16:invalidation, 2026-12-17:invalidation, 2026-12-18:invalidation, 2026-12-22:invalidation |
 | TOL | 0 | 0 | 1 | 0 | 2026-12-09:invalidation |
 | TPL | 0 | 1 | 0 | 0 | 2026-11-06:invalidation |
 | TPR | 1 | 0 | 0 | 0 | 2026-11-06:invalidation |
 | TQQQ | 0 | 1 | 0 | 0 | 2026-11-23:invalidation |
 | TREX | 0 | 1 | 0 | 0 | 2026-11-06:invalidation |
 | TRIP | 1 | 0 | 0 | 0 | 2026-11-06:invalidation |
-| TRMD | 0 | 1 | 0 | 0 | 2026-11-10:invalidation |
+| TRLV | 0 | 1 | 0 | 0 | 2026-12-22:invalidation |
+| TRMD | 0 | 2 | 0 | 0 | 2026-11-10:invalidation, 2026-12-14:invalidation |
 | TSEM | 0 | 3 | 0 | 0 | 2026-11-18:invalidation, 2026-12-03:invalidation, 2026-12-07:invalidation |
 | TSLA | 1 | 1 | 0 | 0 | 2026-11-05:gap, 2026-12-08:invalidation |
-| TSM | 1 | 1 | 0 | 0 | 2026-11-12:invalidation, 2026-11-23:invalidation |
+| TSM | 1 | 2 | 0 | 0 | 2026-11-12:invalidation, 2026-11-23:invalidation, 2026-12-11:invalidation |
 | TTD | 2 | 0 | 0 | 0 | 2026-11-10:invalidation, 2026-11-11:invalidation |
+| TTE | 0 | 1 | 0 | 0 | 2026-12-14:invalidation |
 | TTWO | 0 | 0 | 1 | 0 | 2026-11-20:invalidation |
+| TVGN | 0 | 1 | 0 | 0 | 2026-12-16:invalidation |
+| TWG | 0 | 1 | 0 | 0 | 2026-12-22:invalidation |
 | U | 1 | 0 | 0 | 0 | 2026-11-06:invalidation |
 | UAL | 1 | 0 | 0 | 0 | 2026-11-10:invalidation |
-| UAMY | 0 | 2 | 0 | 0 | 2026-11-11:invalidation, 2026-12-09:invalidation |
+| UAMY | 0 | 3 | 0 | 0 | 2026-11-11:invalidation, 2026-12-09:invalidation, 2026-12-24:invalidation |
 | UBER | 1 | 0 | 0 | 0 | 2026-11-05:gap |
 | UCTT | 0 | 1 | 0 | 0 | 2026-12-07:invalidation |
-| UEC | 1 | 1 | 0 | 0 | 2026-11-10:invalidation, 2026-12-09:invalidation |
+| UEC | 1 | 2 | 0 | 0 | 2026-11-10:invalidation, 2026-12-09:invalidation, 2026-12-22:invalidation |
 | ULCC | 0 | 1 | 0 | 0 | 2026-11-06:invalidation |
-| UMC | 1 | 1 | 1 | 0 | 2026-11-10:invalidation, 2026-11-23:invalidation, 2026-11-27:invalidation |
+| UMC | 1 | 2 | 1 | 0 | 2026-11-10:invalidation, 2026-11-23:invalidation, 2026-11-27:invalidation, 2026-12-21:invalidation |
 | UNH | 0 | 0 | 1 | 0 | 2026-11-24:invalidation |
 | URBN | 0 | 0 | 1 | 0 | 2026-11-27:invalidation |
+| URG | 0 | 1 | 0 | 0 | 2026-12-22:invalidation |
 | UROY | 0 | 1 | 0 | 0 | 2026-11-10:invalidation |
-| USAR | 0 | 1 | 0 | 0 | 2026-11-11:invalidation |
+| USAR | 0 | 2 | 0 | 0 | 2026-11-11:invalidation, 2026-12-23:invalidation |
 | USAS | 1 | 0 | 0 | 1 | 2026-11-05:gap, 2026-11-10:invalidation |
-| USDE | 0 | 1 | 0 | 0 | 2026-11-30:invalidation |
+| USDE | 0 | 2 | 0 | 0 | 2026-11-30:invalidation, 2026-12-21:invalidation |
+| UUUU | 0 | 1 | 0 | 0 | 2026-12-22:invalidation |
+| VBIO | 0 | 1 | 0 | 0 | 2026-12-22:invalidation |
 | VCEL | 1 | 0 | 0 | 0 | 2026-11-06:invalidation |
 | VCYT | 1 | 0 | 0 | 0 | 2026-11-06:invalidation |
-| VG | 0 | 1 | 0 | 0 | 2026-11-11:invalidation |
+| VG | 0 | 2 | 0 | 0 | 2026-11-11:invalidation, 2026-12-14:invalidation |
+| VGAS | 0 | 1 | 0 | 0 | 2026-12-22:invalidation |
 | VIR | 1 | 1 | 0 | 0 | 2026-11-10:invalidation, 2026-11-16:invalidation |
 | VIVK | 1 | 0 | 0 | 0 | 2026-11-06:invalidation |
+| VKTX | 0 | 1 | 0 | 0 | 2026-12-22:invalidation |
+| VNDA | 0 | 2 | 0 | 0 | 2026-12-14:invalidation, 2026-12-15:invalidation |
 | VNET | 1 | 1 | 0 | 1 | 2026-11-05:gap, 2026-11-12:invalidation, 2026-11-30:invalidation |
 | VRAX | 0 | 1 | 0 | 0 | 2026-11-06:invalidation |
+| VRXA | 0 | 1 | 0 | 0 | 2026-12-22:invalidation |
 | VST | 1 | 0 | 0 | 0 | 2026-11-05:gap |
 | VSXY | 0 | 1 | 0 | 0 | 2026-12-04:invalidation |
+| VYGR | 0 | 0 | 1 | 0 | 2026-12-11:invalidation |
 | VZLA | 1 | 0 | 0 | 0 | 2026-11-10:invalidation |
 | WDC | 2 | 1 | 0 | 0 | 2026-11-06:invalidation, 2026-11-09:invalidation, 2026-11-12:invalidation |
-| WFF | 1 | 0 | 0 | 1 | 2026-11-05:gap, 2026-11-06:invalidation |
+| WFF | 1 | 1 | 0 | 1 | 2026-11-05:gap, 2026-11-06:invalidation, 2026-12-22:invalidation |
+| WGO | 0 | 0 | 1 | 0 | 2026-12-21:invalidation |
 | WGS | 0 | 1 | 0 | 0 | 2026-11-11:invalidation |
 | WMT | 0 | 1 | 0 | 0 | 2026-11-20:invalidation |
+| WOOF | 0 | 1 | 0 | 0 | 2026-12-10:invalidation |
 | WORX | 0 | 0 | 0 | 1 | 2026-11-05:gap |
 | WRBY | 1 | 0 | 0 | 0 | 2026-11-06:invalidation |
-| WRD | 0 | 1 | 0 | 0 | 2026-11-23:invalidation |
+| WRD | 0 | 2 | 0 | 0 | 2026-11-23:invalidation, 2026-12-15:invalidation |
 | WRN | 1 | 0 | 0 | 0 | 2026-11-10:invalidation |
 | WSM | 0 | 1 | 0 | 0 | 2026-11-20:invalidation |
 | WULF | 2 | 5 | 0 | 0 | 2026-11-05:gap, 2026-11-09:invalidation, 2026-11-13:invalidation, 2026-11-19:invalidation, 2026-11-23:invalidation, 2026-11-25:invalidation, 2026-12-03:invalidation |
-| WYFI | 0 | 0 | 1 | 0 | 2026-11-11:invalidation |
+| WYFI | 0 | 1 | 1 | 0 | 2026-11-11:invalidation, 2026-12-11:invalidation |
 | XERS | 1 | 0 | 0 | 0 | 2026-11-06:invalidation |
+| XHG | 0 | 1 | 0 | 0 | 2026-12-11:invalidation |
 | XPEV | 0 | 1 | 0 | 0 | 2026-12-02:invalidation |
 | XXII | 1 | 0 | 0 | 0 | 2026-11-05:gap |
 | XYZ | 1 | 0 | 0 | 0 | 2026-11-05:gap |
 | YETI | 0 | 0 | 1 | 0 | 2026-11-13:invalidation |
 | YFOR | 1 | 0 | 0 | 1 | 2026-11-05:gap, 2026-11-06:invalidation |
+| YSS | 0 | 1 | 0 | 0 | 2026-12-22:invalidation |
+| ZDGE | 0 | 1 | 0 | 0 | 2026-12-22:invalidation |
 | ZEO | 0 | 1 | 0 | 0 | 2026-11-05:gap |
 | ZG | 0 | 1 | 0 | 0 | 2026-11-06:invalidation |
-| ZJYL | 1 | 0 | 0 | 0 | 2026-11-11:invalidation |
+| ZJYL | 1 | 1 | 0 | 0 | 2026-11-11:invalidation, 2026-12-22:invalidation |
 | ZNB | 0 | 1 | 0 | 1 | 2026-11-05:gap, 2026-11-06:invalidation |
 | ZUMZ | 0 | 0 | 1 | 0 | 2026-12-07:invalidation |
 | ZURA | 0 | 0 | 1 | 0 | 2026-11-10:invalidation |

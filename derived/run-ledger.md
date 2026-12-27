@@ -1,6 +1,6 @@
 # Run ledger — which routine published what, and when
 
-**Source:** derived read of the published artifacts, against the schedule in the migration repo's ROSTER.md (read 2026-11-09); no source file is modified · **Built:** 2026-12-09 · **Covers:** 739 artifact-date rows across 23 routines and 35 trading sessions · read-only
+**Source:** derived read of the published artifacts, against the schedule in the migration repo's ROSTER.md (read 2026-11-09); no source file is modified · **Built:** 2026-12-27 · **Covers:** 959 artifact-date rows across 23 routines and 47 trading sessions · read-only
 
 > **Read this before the table.**
 >
@@ -21,41 +21,41 @@
 
 | State | Rows |
 |---|---|
-| published, on schedule | 586 |
-| published, off schedule | 34 |
+| published, on schedule | 800 |
+| published, off schedule | 44 |
 | published, before the calendar this repo records | 57 |
-| published, after the calendar this repo records | 10 |
-| expected but not present in this repo | 25 |
+| published, after the calendar this repo records | 1 |
+| expected but not present in this repo | 30 |
 | expected, before the routine had started publishing here | 27 |
-| **total** | **739** |
+| **total** | **959** |
 
 ## By routine
 
 | Routine | Fire | Schedule | Published | Missing | Off schedule | Last published here |
 |---|---|---|---|---|---|---|
-| 01-weekly-mcp-health-check | 02:00 | Sun | 0 | 0 | 6 | — |
-| 19-earnings-reminder-daily | 06:00 | Mon-Fri | 35 | 0 | 0 | 2026-12-08 |
-| 02-asia-pre-market-reactions | 06:30 | Mon-Fri | 35 | 0 | 0 | 2026-12-08 |
-| 15-earnings-reaction-scanner | 08:00 | Mon-Fri | 28 | 3 | 1 | 2026-12-08 |
-| 08-stock-screener-pre-market-gapper | 08:30 | Mon-Fri | 33 | 2 | 0 | 2026-12-08 |
-| 26-agentic-pre-market-brief | 08:30 | Mon-Fri | 34 | 1 | 1 | 2026-12-08 |
-| 25-ntrt-gap-brief-daily | 09:00 | Mon-Fri | 35 | 1 | 0 | 2026-12-08 |
-| 26b-agentic-pre-market-brief-refresh-0920 | 09:20 | Mon-Fri | 24 | 0 | 0 | 2026-12-08 |
-| 07-stock-screener-focus-rvol-09:45 | 09:45 | Mon-Fri | 33 | 2 | 0 | 2026-12-08 |
-| 17-us-stocks-in-play-open | 09:50 | Mon-Fri | 24 | 11 | 0 | 2026-12-08 |
-| 12-cross-asset-correlation-snapshot | 10:00 | Mon-Fri | 29 | 2 | 1 | 2026-12-08 |
-| 10-stock-screener-breadth-snapshot | 14:00 | Mon-Fri | 31 | 0 | 0 | 2026-12-08 |
-| 13-macro-calendar-midweek | 14:00 | Wed | 6 | 1 | 0 | 2026-11-25 |
-| 06-stock-screener-pattern-study-backlog | 15:00 | Sat | 0 | 0 | 7 | — |
-| 14-macro-calendar-week-ahead | 15:00 | Sun | 0 | 0 | 6 | — |
-| 17-us-stocks-in-play | 15:50 | Mon-Fri | 35 | 0 | 0 | 2026-12-08 |
-| 04-reversal-bullish-3:55 | 15:55 | Mon-Fri | 35 | 0 | 0 | 2026-12-08 |
-| 20-eod-watchlist-csv-snapshot | 16:00 | Mon-Fri | 35 | 0 | 0 | 2026-12-08 |
-| 05-eod-international-daily | 16:30 | Mon-Fri | 31 | 0 | 0 | 2026-12-08 |
-| 16-unusual-options-flow-daily | 16:35 | Mon-Fri | 35 | 0 | 0 | 2026-12-08 |
-| 22-weekly-market-recap-preview | 17:47 | Sun | 0 | 0 | 12 | — |
-| 09-stock-screener-daily-sweep-18:30 | 18:30 | Mon-Fri | 33 | 2 | 0 | 2026-12-08 |
-| 23-agentic-post-market-brief | 22:30 | Mon-Fri | 35 | 0 | 0 | 2026-12-08 |
+| 01-weekly-mcp-health-check | 02:00 | Sun | 0 | 0 | 8 | — |
+| 19-earnings-reminder-daily | 06:00 | Mon-Fri | 46 | 1 | 0 | 2026-12-24 |
+| 02-asia-pre-market-reactions | 06:30 | Mon-Fri | 47 | 0 | 0 | 2026-12-24 |
+| 15-earnings-reaction-scanner | 08:00 | Mon-Fri | 40 | 3 | 1 | 2026-12-24 |
+| 08-stock-screener-pre-market-gapper | 08:30 | Mon-Fri | 44 | 3 | 0 | 2026-12-24 |
+| 26-agentic-pre-market-brief | 08:30 | Mon-Fri | 46 | 1 | 1 | 2026-12-24 |
+| 25-ntrt-gap-brief-daily | 09:00 | Mon-Fri | 46 | 2 | 0 | 2026-12-24 |
+| 26b-agentic-pre-market-brief-refresh-0920 | 09:20 | Mon-Fri | 36 | 0 | 0 | 2026-12-24 |
+| 07-stock-screener-focus-rvol-09:45 | 09:45 | Mon-Fri | 45 | 2 | 0 | 2026-12-24 |
+| 17-us-stocks-in-play-open | 09:50 | Mon-Fri | 36 | 11 | 0 | 2026-12-24 |
+| 12-cross-asset-correlation-snapshot | 10:00 | Mon-Fri | 41 | 2 | 1 | 2026-12-24 |
+| 10-stock-screener-breadth-snapshot | 14:00 | Mon-Fri | 43 | 0 | 0 | 2026-12-24 |
+| 13-macro-calendar-midweek | 14:00 | Wed | 10 | 0 | 0 | 2026-12-23 |
+| 06-stock-screener-pattern-study-backlog | 15:00 | Sat | 0 | 0 | 9 | — |
+| 14-macro-calendar-week-ahead | 15:00 | Sun | 0 | 0 | 8 | — |
+| 17-us-stocks-in-play | 15:50 | Mon-Fri | 45 | 2 | 0 | 2026-12-23 |
+| 04-reversal-bullish-3:55 | 15:55 | Mon-Fri | 47 | 0 | 0 | 2026-12-24 |
+| 20-eod-watchlist-csv-snapshot | 16:00 | Mon-Fri | 47 | 0 | 0 | 2026-12-24 |
+| 05-eod-international-daily | 16:30 | Mon-Fri | 43 | 0 | 0 | 2026-12-24 |
+| 16-unusual-options-flow-daily | 16:35 | Mon-Fri | 47 | 0 | 0 | 2026-12-24 |
+| 22-weekly-market-recap-preview | 17:47 | Sun | 0 | 0 | 16 | — |
+| 09-stock-screener-daily-sweep-18:30 | 18:30 | Mon-Fri | 44 | 3 | 0 | 2026-12-24 |
+| 23-agentic-post-market-brief | 22:30 | Mon-Fri | 47 | 0 | 0 | 2026-12-24 |
 
 **What this table means.** `Published` counts the artifact-date pairs this
 repo holds for that routine on a day its schedule covers. `Missing` counts the
@@ -95,12 +95,22 @@ this artifact exists to show.
 | 2026-12-06 | 14-macro-calendar-week-ahead | `macro-calendar/2026-12-06-week-ahead.md` |
 | 2026-12-06 | 22-weekly-market-recap-preview | `weekly/2026-12-06-preview-tldr.md` |
 | 2026-12-06 | 22-weekly-market-recap-preview | `weekly/2026-12-06-preview.md` |
+| 2026-12-12 | 06-stock-screener-pattern-study-backlog | `daily-screens/2026-12-12/weekly-ipo.md` |
+| 2026-12-13 | 14-macro-calendar-week-ahead | `macro-calendar/2026-12-13-week-ahead.md` |
+| 2026-12-13 | 22-weekly-market-recap-preview | `weekly/2026-12-13-preview-tldr.md` |
+| 2026-12-13 | 22-weekly-market-recap-preview | `weekly/2026-12-13-preview.md` |
+| 2026-12-19 | 06-stock-screener-pattern-study-backlog | `daily-screens/2026-12-19/weekly-ipo.md` |
+| 2026-12-20 | 14-macro-calendar-week-ahead | `macro-calendar/2026-12-20-week-ahead.md` |
+| 2026-12-20 | 22-weekly-market-recap-preview | `weekly/2026-12-20-preview-tldr.md` |
+| 2026-12-20 | 22-weekly-market-recap-preview | `weekly/2026-12-20-preview.md` |
 | 2026-W44 | 01-weekly-mcp-health-check | `mcp-health/2026-W44.md` |
 | 2026-W45 | 01-weekly-mcp-health-check | `mcp-health/2026-W45.md` |
 | 2026-W46 | 01-weekly-mcp-health-check | `mcp-health/2026-W46.md` |
 | 2026-W47 | 01-weekly-mcp-health-check | `mcp-health/2026-W47.md` |
 | 2026-W48 | 01-weekly-mcp-health-check | `mcp-health/2026-W48.md` |
 | 2026-W49 | 01-weekly-mcp-health-check | `mcp-health/2026-W49.md` |
+| 2026-W50 | 01-weekly-mcp-health-check | `mcp-health/2026-W50.md` |
+| 2026-W51 | 01-weekly-mcp-health-check | `mcp-health/2026-W51.md` |
 
 An artifact on a day the schedule does not cover is not an error - a
 routine can be re-run manually, and a holiday can shift a fire. It is
@@ -134,7 +144,12 @@ counted apart from the scheduled runs so the two are not confused.
 | 2026-11-02 | 17-us-stocks-in-play-open | 09:50 |
 | 2026-11-03 | 17-us-stocks-in-play-open | 09:50 |
 | 2026-11-04 | 17-us-stocks-in-play-open | 09:50 |
-| 2026-12-02 | 13-macro-calendar-midweek | 14:00 |
+| 2026-12-10 | 17-us-stocks-in-play | 15:50 |
+| 2026-12-11 | 09-stock-screener-daily-sweep-18:30 | 18:30 |
+| 2026-12-11 | 19-earnings-reminder-daily | 06:00 |
+| 2026-12-11 | 25-ntrt-gap-brief-daily | 09:00 |
+| 2026-12-22 | 08-stock-screener-pre-market-gapper | 08:30 |
+| 2026-12-24 | 17-us-stocks-in-play | 15:50 |
 
 ## Every published artifact
 
@@ -752,6 +767,7 @@ counted apart from the scheduled runs so the two are not confused.
 | 2026-12-02 | 09-stock-screener-daily-sweep-18:30 | published | `daily-screens/2026-12-02/daily-sweep.md` | — |
 | 2026-12-02 | 10-stock-screener-breadth-snapshot | published | `daily-screens/2026-12-02/breadth-snapshot.md` | — |
 | 2026-12-02 | 12-cross-asset-correlation-snapshot | published | `cross-asset/2026-12-02.md` | — |
+| 2026-12-02 | 13-macro-calendar-midweek | published | `macro-calendar/2026-12-02-midweek.md` | — |
 | 2026-12-02 | 15-earnings-reaction-scanner | published | `earnings/2026-12-02-reactions.md` | — |
 | 2026-12-02 | 16-unusual-options-flow-daily | published | `options-flow/2026-12-02.md` | — |
 | 2026-12-02 | 17-us-stocks-in-play | published | `us-stocks-in-play/2026-12-02.md` | — |
@@ -838,22 +854,236 @@ counted apart from the scheduled runs so the two are not confused.
 | 2026-12-08 | 25-ntrt-gap-brief-daily | published | `ntrt/2026-12-08.md` | — |
 | 2026-12-08 | 26-agentic-pre-market-brief | published | `daily-briefs/2026-12-08-pre-market.md` | — |
 | 2026-12-08 | 26b-agentic-pre-market-brief-refresh-0920 | published | `daily-briefs/2026-12-08-pre-market-refresh.md` | — |
-| 2026-12-09 | 02-asia-pre-market-reactions | published_after_calendar | `asia-pre-market/2026-12-09.md` | — |
-| 2026-12-09 | 07-stock-screener-focus-rvol-09:45 | published_after_calendar | `daily-screens/2026-12-09/focus-rvol-snapshot.md` | — |
-| 2026-12-09 | 08-stock-screener-pre-market-gapper | published_after_calendar | `daily-screens/2026-12-09/pre-market-gapper.md` | — |
-| 2026-12-09 | 12-cross-asset-correlation-snapshot | published_after_calendar | `cross-asset/2026-12-09.md` | — |
-| 2026-12-09 | 15-earnings-reaction-scanner | published_after_calendar | `earnings/2026-12-09-reactions.md` | — |
-| 2026-12-09 | 17-us-stocks-in-play-open | published_after_calendar | `us-stocks-in-play/2026-12-09-open.md` | — |
-| 2026-12-09 | 19-earnings-reminder-daily | published_after_calendar | `earnings/2026-12-09-reminders.md` | — |
-| 2026-12-09 | 25-ntrt-gap-brief-daily | published_after_calendar | `ntrt/2026-12-09.md` | — |
-| 2026-12-09 | 26-agentic-pre-market-brief | published_after_calendar | `daily-briefs/2026-12-09-pre-market.md` | — |
-| 2026-12-09 | 26b-agentic-pre-market-brief-refresh-0920 | published_after_calendar | `daily-briefs/2026-12-09-pre-market-refresh.md` | — |
+| 2026-12-09 | 02-asia-pre-market-reactions | published | `asia-pre-market/2026-12-09.md` | — |
+| 2026-12-09 | 04-reversal-bullish-3:55 | published | `daily-screens/2026-12-09/reversal-bullish-3_55.md` | — |
+| 2026-12-09 | 05-eod-international-daily | published | `international-eod/2026-12-09/summary.md` | — |
+| 2026-12-09 | 07-stock-screener-focus-rvol-09:45 | published | `daily-screens/2026-12-09/focus-rvol-snapshot.md` | — |
+| 2026-12-09 | 08-stock-screener-pre-market-gapper | published | `daily-screens/2026-12-09/pre-market-gapper.md` | — |
+| 2026-12-09 | 09-stock-screener-daily-sweep-18:30 | published | `daily-screens/2026-12-09/daily-sweep.md` | — |
+| 2026-12-09 | 10-stock-screener-breadth-snapshot | published | `daily-screens/2026-12-09/breadth-snapshot.md` | — |
+| 2026-12-09 | 12-cross-asset-correlation-snapshot | published | `cross-asset/2026-12-09.md` | — |
+| 2026-12-09 | 13-macro-calendar-midweek | published | `macro-calendar/2026-12-09-midweek.md` | — |
+| 2026-12-09 | 15-earnings-reaction-scanner | published | `earnings/2026-12-09-reactions.md` | — |
+| 2026-12-09 | 16-unusual-options-flow-daily | published | `options-flow/2026-12-09.md` | — |
+| 2026-12-09 | 17-us-stocks-in-play | published | `us-stocks-in-play/2026-12-09.md` | — |
+| 2026-12-09 | 17-us-stocks-in-play-open | published | `us-stocks-in-play/2026-12-09-open.md` | — |
+| 2026-12-09 | 19-earnings-reminder-daily | published | `earnings/2026-12-09-reminders.md` | — |
+| 2026-12-09 | 20-eod-watchlist-csv-snapshot | published | `us-eod/2026-12-09.csv` | 4856 |
+| 2026-12-09 | 23-agentic-post-market-brief | published | `daily-briefs/2026-12-09-post-market.md` | — |
+| 2026-12-09 | 25-ntrt-gap-brief-daily | published | `ntrt/2026-12-09.md` | — |
+| 2026-12-09 | 26-agentic-pre-market-brief | published | `daily-briefs/2026-12-09-pre-market.md` | — |
+| 2026-12-09 | 26b-agentic-pre-market-brief-refresh-0920 | published | `daily-briefs/2026-12-09-pre-market-refresh.md` | — |
+| 2026-12-10 | 02-asia-pre-market-reactions | published | `asia-pre-market/2026-12-10.md` | — |
+| 2026-12-10 | 04-reversal-bullish-3:55 | published | `daily-screens/2026-12-10/reversal-bullish-3_55.md` | — |
+| 2026-12-10 | 05-eod-international-daily | published | `international-eod/2026-12-10/summary.md` | — |
+| 2026-12-10 | 07-stock-screener-focus-rvol-09:45 | published | `daily-screens/2026-12-10/focus-rvol-snapshot.md` | — |
+| 2026-12-10 | 08-stock-screener-pre-market-gapper | published | `daily-screens/2026-12-10/pre-market-gapper.md` | — |
+| 2026-12-10 | 09-stock-screener-daily-sweep-18:30 | published | `daily-screens/2026-12-10/daily-sweep.md` | — |
+| 2026-12-10 | 10-stock-screener-breadth-snapshot | published | `daily-screens/2026-12-10/breadth-snapshot.md` | — |
+| 2026-12-10 | 12-cross-asset-correlation-snapshot | published | `cross-asset/2026-12-10.md` | — |
+| 2026-12-10 | 15-earnings-reaction-scanner | published | `earnings/2026-12-10-reactions.md` | — |
+| 2026-12-10 | 16-unusual-options-flow-daily | published | `options-flow/2026-12-10.md` | — |
+| 2026-12-10 | 17-us-stocks-in-play-open | published | `us-stocks-in-play/2026-12-10-open.md` | — |
+| 2026-12-10 | 19-earnings-reminder-daily | published | `earnings/2026-12-10-reminders.md` | — |
+| 2026-12-10 | 20-eod-watchlist-csv-snapshot | published | `us-eod/2026-12-10.csv` | 4858 |
+| 2026-12-10 | 23-agentic-post-market-brief | published | `daily-briefs/2026-12-10-post-market.md` | — |
+| 2026-12-10 | 25-ntrt-gap-brief-daily | published | `ntrt/2026-12-10.md` | — |
+| 2026-12-10 | 26-agentic-pre-market-brief | published | `daily-briefs/2026-12-10-pre-market.md` | — |
+| 2026-12-10 | 26b-agentic-pre-market-brief-refresh-0920 | published | `daily-briefs/2026-12-10-pre-market-refresh.md` | — |
+| 2026-12-11 | 02-asia-pre-market-reactions | published | `asia-pre-market/2026-12-11.md` | — |
+| 2026-12-11 | 04-reversal-bullish-3:55 | published | `daily-screens/2026-12-11/reversal-bullish-3_55.md` | — |
+| 2026-12-11 | 05-eod-international-daily | published | `international-eod/2026-12-11/summary.md` | — |
+| 2026-12-11 | 07-stock-screener-focus-rvol-09:45 | published | `daily-screens/2026-12-11/focus-rvol-snapshot.md` | — |
+| 2026-12-11 | 08-stock-screener-pre-market-gapper | published | `daily-screens/2026-12-11/pre-market-gapper.md` | — |
+| 2026-12-11 | 10-stock-screener-breadth-snapshot | published | `daily-screens/2026-12-11/breadth-snapshot.md` | — |
+| 2026-12-11 | 12-cross-asset-correlation-snapshot | published | `cross-asset/2026-12-11.md` | — |
+| 2026-12-11 | 15-earnings-reaction-scanner | published | `earnings/2026-12-11-reactions.md` | — |
+| 2026-12-11 | 16-unusual-options-flow-daily | published | `options-flow/2026-12-11.md` | — |
+| 2026-12-11 | 17-us-stocks-in-play | published | `us-stocks-in-play/2026-12-11.md` | — |
+| 2026-12-11 | 17-us-stocks-in-play-open | published | `us-stocks-in-play/2026-12-11-open.md` | — |
+| 2026-12-11 | 20-eod-watchlist-csv-snapshot | published | `us-eod/2026-12-11.csv` | 4854 |
+| 2026-12-11 | 23-agentic-post-market-brief | published | `daily-briefs/2026-12-11-post-market.md` | — |
+| 2026-12-11 | 26-agentic-pre-market-brief | published | `daily-briefs/2026-12-11-pre-market.md` | — |
+| 2026-12-11 | 26b-agentic-pre-market-brief-refresh-0920 | published | `daily-briefs/2026-12-11-pre-market-refresh.md` | — |
+| 2026-12-12 | 06-stock-screener-pattern-study-backlog | published_off_schedule | `daily-screens/2026-12-12/weekly-ipo.md` | — |
+| 2026-12-13 | 14-macro-calendar-week-ahead | published_off_schedule | `macro-calendar/2026-12-13-week-ahead.md` | — |
+| 2026-12-13 | 22-weekly-market-recap-preview | published_off_schedule | `weekly/2026-12-13-preview-tldr.md` | — |
+| 2026-12-13 | 22-weekly-market-recap-preview | published_off_schedule | `weekly/2026-12-13-preview.md` | — |
+| 2026-12-14 | 02-asia-pre-market-reactions | published | `asia-pre-market/2026-12-14.md` | — |
+| 2026-12-14 | 04-reversal-bullish-3:55 | published | `daily-screens/2026-12-14/reversal-bullish-3_55.md` | — |
+| 2026-12-14 | 05-eod-international-daily | published | `international-eod/2026-12-14/summary.md` | — |
+| 2026-12-14 | 07-stock-screener-focus-rvol-09:45 | published | `daily-screens/2026-12-14/focus-rvol-snapshot.md` | — |
+| 2026-12-14 | 08-stock-screener-pre-market-gapper | published | `daily-screens/2026-12-14/pre-market-gapper.md` | — |
+| 2026-12-14 | 09-stock-screener-daily-sweep-18:30 | published | `daily-screens/2026-12-14/daily-sweep.md` | — |
+| 2026-12-14 | 10-stock-screener-breadth-snapshot | published | `daily-screens/2026-12-14/breadth-snapshot.md` | — |
+| 2026-12-14 | 12-cross-asset-correlation-snapshot | published | `cross-asset/2026-12-14.md` | — |
+| 2026-12-14 | 15-earnings-reaction-scanner | published | `earnings/2026-12-14-reactions.md` | — |
+| 2026-12-14 | 16-unusual-options-flow-daily | published | `options-flow/2026-12-14.md` | — |
+| 2026-12-14 | 17-us-stocks-in-play | published | `us-stocks-in-play/2026-12-14.md` | — |
+| 2026-12-14 | 17-us-stocks-in-play-open | published | `us-stocks-in-play/2026-12-14-open.md` | — |
+| 2026-12-14 | 19-earnings-reminder-daily | published | `earnings/2026-12-14-reminders.md` | — |
+| 2026-12-14 | 20-eod-watchlist-csv-snapshot | published | `us-eod/2026-12-14.csv` | 4852 |
+| 2026-12-14 | 23-agentic-post-market-brief | published | `daily-briefs/2026-12-14-post-market.md` | — |
+| 2026-12-14 | 25-ntrt-gap-brief-daily | published | `ntrt/2026-12-14.md` | — |
+| 2026-12-14 | 26-agentic-pre-market-brief | published | `daily-briefs/2026-12-14-pre-market.md` | — |
+| 2026-12-14 | 26b-agentic-pre-market-brief-refresh-0920 | published | `daily-briefs/2026-12-14-pre-market-refresh.md` | — |
+| 2026-12-15 | 02-asia-pre-market-reactions | published | `asia-pre-market/2026-12-15.md` | — |
+| 2026-12-15 | 04-reversal-bullish-3:55 | published | `daily-screens/2026-12-15/reversal-bullish-3_55.md` | — |
+| 2026-12-15 | 05-eod-international-daily | published | `international-eod/2026-12-15/summary.md` | — |
+| 2026-12-15 | 07-stock-screener-focus-rvol-09:45 | published | `daily-screens/2026-12-15/focus-rvol-snapshot.md` | — |
+| 2026-12-15 | 08-stock-screener-pre-market-gapper | published | `daily-screens/2026-12-15/pre-market-gapper.md` | — |
+| 2026-12-15 | 09-stock-screener-daily-sweep-18:30 | published | `daily-screens/2026-12-15/daily-sweep.md` | — |
+| 2026-12-15 | 10-stock-screener-breadth-snapshot | published | `daily-screens/2026-12-15/breadth-snapshot.md` | — |
+| 2026-12-15 | 12-cross-asset-correlation-snapshot | published | `cross-asset/2026-12-15.md` | — |
+| 2026-12-15 | 15-earnings-reaction-scanner | published | `earnings/2026-12-15-reactions.md` | — |
+| 2026-12-15 | 16-unusual-options-flow-daily | published | `options-flow/2026-12-15.md` | — |
+| 2026-12-15 | 17-us-stocks-in-play | published | `us-stocks-in-play/2026-12-15.md` | — |
+| 2026-12-15 | 17-us-stocks-in-play-open | published | `us-stocks-in-play/2026-12-15-open.md` | — |
+| 2026-12-15 | 19-earnings-reminder-daily | published | `earnings/2026-12-15-reminders.md` | — |
+| 2026-12-15 | 20-eod-watchlist-csv-snapshot | published | `us-eod/2026-12-15.csv` | 4846 |
+| 2026-12-15 | 23-agentic-post-market-brief | published | `daily-briefs/2026-12-15-post-market.md` | — |
+| 2026-12-15 | 25-ntrt-gap-brief-daily | published | `ntrt/2026-12-15.md` | — |
+| 2026-12-15 | 26-agentic-pre-market-brief | published | `daily-briefs/2026-12-15-pre-market.md` | — |
+| 2026-12-15 | 26b-agentic-pre-market-brief-refresh-0920 | published | `daily-briefs/2026-12-15-pre-market-refresh.md` | — |
+| 2026-12-16 | 02-asia-pre-market-reactions | published | `asia-pre-market/2026-12-16.md` | — |
+| 2026-12-16 | 04-reversal-bullish-3:55 | published | `daily-screens/2026-12-16/reversal-bullish-3_55.md` | — |
+| 2026-12-16 | 05-eod-international-daily | published | `international-eod/2026-12-16/summary.md` | — |
+| 2026-12-16 | 07-stock-screener-focus-rvol-09:45 | published | `daily-screens/2026-12-16/focus-rvol-snapshot.md` | — |
+| 2026-12-16 | 08-stock-screener-pre-market-gapper | published | `daily-screens/2026-12-16/pre-market-gapper.md` | — |
+| 2026-12-16 | 09-stock-screener-daily-sweep-18:30 | published | `daily-screens/2026-12-16/daily-sweep.md` | — |
+| 2026-12-16 | 10-stock-screener-breadth-snapshot | published | `daily-screens/2026-12-16/breadth-snapshot.md` | — |
+| 2026-12-16 | 12-cross-asset-correlation-snapshot | published | `cross-asset/2026-12-16.md` | — |
+| 2026-12-16 | 13-macro-calendar-midweek | published | `macro-calendar/2026-12-16-midweek.md` | — |
+| 2026-12-16 | 15-earnings-reaction-scanner | published | `earnings/2026-12-16-reactions.md` | — |
+| 2026-12-16 | 16-unusual-options-flow-daily | published | `options-flow/2026-12-16.md` | — |
+| 2026-12-16 | 17-us-stocks-in-play | published | `us-stocks-in-play/2026-12-16.md` | — |
+| 2026-12-16 | 17-us-stocks-in-play-open | published | `us-stocks-in-play/2026-12-16-open.md` | — |
+| 2026-12-16 | 19-earnings-reminder-daily | published | `earnings/2026-12-16-reminders.md` | — |
+| 2026-12-16 | 20-eod-watchlist-csv-snapshot | published | `us-eod/2026-12-16.csv` | 4847 |
+| 2026-12-16 | 23-agentic-post-market-brief | published | `daily-briefs/2026-12-16-post-market.md` | — |
+| 2026-12-16 | 25-ntrt-gap-brief-daily | published | `ntrt/2026-12-16.md` | — |
+| 2026-12-16 | 26-agentic-pre-market-brief | published | `daily-briefs/2026-12-16-pre-market.md` | — |
+| 2026-12-16 | 26b-agentic-pre-market-brief-refresh-0920 | published | `daily-briefs/2026-12-16-pre-market-refresh.md` | — |
+| 2026-12-17 | 02-asia-pre-market-reactions | published | `asia-pre-market/2026-12-17.md` | — |
+| 2026-12-17 | 04-reversal-bullish-3:55 | published | `daily-screens/2026-12-17/reversal-bullish-3_55.md` | — |
+| 2026-12-17 | 05-eod-international-daily | published | `international-eod/2026-12-17/summary.md` | — |
+| 2026-12-17 | 07-stock-screener-focus-rvol-09:45 | published | `daily-screens/2026-12-17/focus-rvol-snapshot.md` | — |
+| 2026-12-17 | 08-stock-screener-pre-market-gapper | published | `daily-screens/2026-12-17/pre-market-gapper.md` | — |
+| 2026-12-17 | 09-stock-screener-daily-sweep-18:30 | published | `daily-screens/2026-12-17/daily-sweep.md` | — |
+| 2026-12-17 | 10-stock-screener-breadth-snapshot | published | `daily-screens/2026-12-17/breadth-snapshot.md` | — |
+| 2026-12-17 | 12-cross-asset-correlation-snapshot | published | `cross-asset/2026-12-17.md` | — |
+| 2026-12-17 | 15-earnings-reaction-scanner | published | `earnings/2026-12-17-reactions.md` | — |
+| 2026-12-17 | 16-unusual-options-flow-daily | published | `options-flow/2026-12-17.md` | — |
+| 2026-12-17 | 17-us-stocks-in-play | published | `us-stocks-in-play/2026-12-17.md` | — |
+| 2026-12-17 | 17-us-stocks-in-play-open | published | `us-stocks-in-play/2026-12-17-open.md` | — |
+| 2026-12-17 | 19-earnings-reminder-daily | published | `earnings/2026-12-17-reminders.md` | — |
+| 2026-12-17 | 20-eod-watchlist-csv-snapshot | published | `us-eod/2026-12-17.csv` | 4871 |
+| 2026-12-17 | 23-agentic-post-market-brief | published | `daily-briefs/2026-12-17-post-market.md` | — |
+| 2026-12-17 | 25-ntrt-gap-brief-daily | published | `ntrt/2026-12-17.md` | — |
+| 2026-12-17 | 26-agentic-pre-market-brief | published | `daily-briefs/2026-12-17-pre-market.md` | — |
+| 2026-12-17 | 26b-agentic-pre-market-brief-refresh-0920 | published | `daily-briefs/2026-12-17-pre-market-refresh.md` | — |
+| 2026-12-18 | 02-asia-pre-market-reactions | published | `asia-pre-market/2026-12-18.md` | — |
+| 2026-12-18 | 04-reversal-bullish-3:55 | published | `daily-screens/2026-12-18/reversal-bullish-3_55.md` | — |
+| 2026-12-18 | 05-eod-international-daily | published | `international-eod/2026-12-18/summary.md` | — |
+| 2026-12-18 | 07-stock-screener-focus-rvol-09:45 | published | `daily-screens/2026-12-18/focus-rvol-snapshot.md` | — |
+| 2026-12-18 | 08-stock-screener-pre-market-gapper | published | `daily-screens/2026-12-18/pre-market-gapper.md` | — |
+| 2026-12-18 | 09-stock-screener-daily-sweep-18:30 | published | `daily-screens/2026-12-18/daily-sweep.md` | — |
+| 2026-12-18 | 10-stock-screener-breadth-snapshot | published | `daily-screens/2026-12-18/breadth-snapshot.md` | — |
+| 2026-12-18 | 12-cross-asset-correlation-snapshot | published | `cross-asset/2026-12-18.md` | — |
+| 2026-12-18 | 15-earnings-reaction-scanner | published | `earnings/2026-12-18-reactions.md` | — |
+| 2026-12-18 | 16-unusual-options-flow-daily | published | `options-flow/2026-12-18.md` | — |
+| 2026-12-18 | 17-us-stocks-in-play | published | `us-stocks-in-play/2026-12-18.md` | — |
+| 2026-12-18 | 17-us-stocks-in-play-open | published | `us-stocks-in-play/2026-12-18-open.md` | — |
+| 2026-12-18 | 19-earnings-reminder-daily | published | `earnings/2026-12-18-reminders.md` | — |
+| 2026-12-18 | 20-eod-watchlist-csv-snapshot | published | `us-eod/2026-12-18.csv` | 4869 |
+| 2026-12-18 | 23-agentic-post-market-brief | published | `daily-briefs/2026-12-18-post-market.md` | — |
+| 2026-12-18 | 25-ntrt-gap-brief-daily | published | `ntrt/2026-12-18.md` | — |
+| 2026-12-18 | 26-agentic-pre-market-brief | published | `daily-briefs/2026-12-18-pre-market.md` | — |
+| 2026-12-18 | 26b-agentic-pre-market-brief-refresh-0920 | published | `daily-briefs/2026-12-18-pre-market-refresh.md` | — |
+| 2026-12-19 | 06-stock-screener-pattern-study-backlog | published_off_schedule | `daily-screens/2026-12-19/weekly-ipo.md` | — |
+| 2026-12-20 | 14-macro-calendar-week-ahead | published_off_schedule | `macro-calendar/2026-12-20-week-ahead.md` | — |
+| 2026-12-20 | 22-weekly-market-recap-preview | published_off_schedule | `weekly/2026-12-20-preview-tldr.md` | — |
+| 2026-12-20 | 22-weekly-market-recap-preview | published_off_schedule | `weekly/2026-12-20-preview.md` | — |
+| 2026-12-21 | 02-asia-pre-market-reactions | published | `asia-pre-market/2026-12-21.md` | — |
+| 2026-12-21 | 04-reversal-bullish-3:55 | published | `daily-screens/2026-12-21/reversal-bullish-3_55.md` | — |
+| 2026-12-21 | 05-eod-international-daily | published | `international-eod/2026-12-21/summary.md` | — |
+| 2026-12-21 | 07-stock-screener-focus-rvol-09:45 | published | `daily-screens/2026-12-21/focus-rvol-snapshot.md` | — |
+| 2026-12-21 | 08-stock-screener-pre-market-gapper | published | `daily-screens/2026-12-21/pre-market-gapper.md` | — |
+| 2026-12-21 | 09-stock-screener-daily-sweep-18:30 | published | `daily-screens/2026-12-21/daily-sweep.md` | — |
+| 2026-12-21 | 10-stock-screener-breadth-snapshot | published | `daily-screens/2026-12-21/breadth-snapshot.md` | — |
+| 2026-12-21 | 12-cross-asset-correlation-snapshot | published | `cross-asset/2026-12-21.md` | — |
+| 2026-12-21 | 15-earnings-reaction-scanner | published | `earnings/2026-12-21-reactions.md` | — |
+| 2026-12-21 | 16-unusual-options-flow-daily | published | `options-flow/2026-12-21.md` | — |
+| 2026-12-21 | 17-us-stocks-in-play | published | `us-stocks-in-play/2026-12-21.md` | — |
+| 2026-12-21 | 17-us-stocks-in-play-open | published | `us-stocks-in-play/2026-12-21-open.md` | — |
+| 2026-12-21 | 19-earnings-reminder-daily | published | `earnings/2026-12-21-reminders.md` | — |
+| 2026-12-21 | 20-eod-watchlist-csv-snapshot | published | `us-eod/2026-12-21.csv` | 4865 |
+| 2026-12-21 | 23-agentic-post-market-brief | published | `daily-briefs/2026-12-21-post-market.md` | — |
+| 2026-12-21 | 25-ntrt-gap-brief-daily | published | `ntrt/2026-12-21.md` | — |
+| 2026-12-21 | 26-agentic-pre-market-brief | published | `daily-briefs/2026-12-21-pre-market.md` | — |
+| 2026-12-21 | 26b-agentic-pre-market-brief-refresh-0920 | published | `daily-briefs/2026-12-21-pre-market-refresh.md` | — |
+| 2026-12-22 | 02-asia-pre-market-reactions | published | `asia-pre-market/2026-12-22.md` | — |
+| 2026-12-22 | 04-reversal-bullish-3:55 | published | `daily-screens/2026-12-22/reversal-bullish-3_55.md` | — |
+| 2026-12-22 | 05-eod-international-daily | published | `international-eod/2026-12-22/summary.md` | — |
+| 2026-12-22 | 07-stock-screener-focus-rvol-09:45 | published | `daily-screens/2026-12-22/focus-rvol-snapshot.md` | — |
+| 2026-12-22 | 09-stock-screener-daily-sweep-18:30 | published | `daily-screens/2026-12-22/daily-sweep.md` | — |
+| 2026-12-22 | 10-stock-screener-breadth-snapshot | published | `daily-screens/2026-12-22/breadth-snapshot.md` | — |
+| 2026-12-22 | 12-cross-asset-correlation-snapshot | published | `cross-asset/2026-12-22.md` | — |
+| 2026-12-22 | 15-earnings-reaction-scanner | published | `earnings/2026-12-22-reactions.md` | — |
+| 2026-12-22 | 16-unusual-options-flow-daily | published | `options-flow/2026-12-22.md` | — |
+| 2026-12-22 | 17-us-stocks-in-play | published | `us-stocks-in-play/2026-12-22.md` | — |
+| 2026-12-22 | 17-us-stocks-in-play-open | published | `us-stocks-in-play/2026-12-22-open.md` | — |
+| 2026-12-22 | 19-earnings-reminder-daily | published | `earnings/2026-12-22-reminders.md` | — |
+| 2026-12-22 | 20-eod-watchlist-csv-snapshot | published | `us-eod/2026-12-22.csv` | 4862 |
+| 2026-12-22 | 23-agentic-post-market-brief | published | `daily-briefs/2026-12-22-post-market.md` | — |
+| 2026-12-22 | 25-ntrt-gap-brief-daily | published | `ntrt/2026-12-22.md` | — |
+| 2026-12-22 | 26-agentic-pre-market-brief | published | `daily-briefs/2026-12-22-pre-market.md` | — |
+| 2026-12-22 | 26b-agentic-pre-market-brief-refresh-0920 | published | `daily-briefs/2026-12-22-pre-market-refresh.md` | — |
+| 2026-12-23 | 02-asia-pre-market-reactions | published | `asia-pre-market/2026-12-23.md` | — |
+| 2026-12-23 | 04-reversal-bullish-3:55 | published | `daily-screens/2026-12-23/reversal-bullish-3_55.md` | — |
+| 2026-12-23 | 05-eod-international-daily | published | `international-eod/2026-12-23/summary.md` | — |
+| 2026-12-23 | 07-stock-screener-focus-rvol-09:45 | published | `daily-screens/2026-12-23/focus-rvol-snapshot.md` | — |
+| 2026-12-23 | 08-stock-screener-pre-market-gapper | published | `daily-screens/2026-12-23/pre-market-gapper.md` | — |
+| 2026-12-23 | 09-stock-screener-daily-sweep-18:30 | published | `daily-screens/2026-12-23/daily-sweep.md` | — |
+| 2026-12-23 | 10-stock-screener-breadth-snapshot | published | `daily-screens/2026-12-23/breadth-snapshot.md` | — |
+| 2026-12-23 | 12-cross-asset-correlation-snapshot | published | `cross-asset/2026-12-23.md` | — |
+| 2026-12-23 | 13-macro-calendar-midweek | published | `macro-calendar/2026-12-23-midweek.md` | — |
+| 2026-12-23 | 15-earnings-reaction-scanner | published | `earnings/2026-12-23-reactions.md` | — |
+| 2026-12-23 | 16-unusual-options-flow-daily | published | `options-flow/2026-12-23.md` | — |
+| 2026-12-23 | 17-us-stocks-in-play | published | `us-stocks-in-play/2026-12-23.md` | — |
+| 2026-12-23 | 17-us-stocks-in-play-open | published | `us-stocks-in-play/2026-12-23-open.md` | — |
+| 2026-12-23 | 19-earnings-reminder-daily | published | `earnings/2026-12-23-reminders.md` | — |
+| 2026-12-23 | 20-eod-watchlist-csv-snapshot | published | `us-eod/2026-12-23.csv` | 4862 |
+| 2026-12-23 | 23-agentic-post-market-brief | published | `daily-briefs/2026-12-23-post-market.md` | — |
+| 2026-12-23 | 25-ntrt-gap-brief-daily | published | `ntrt/2026-12-23.md` | — |
+| 2026-12-23 | 26-agentic-pre-market-brief | published | `daily-briefs/2026-12-23-pre-market.md` | — |
+| 2026-12-23 | 26b-agentic-pre-market-brief-refresh-0920 | published | `daily-briefs/2026-12-23-pre-market-refresh.md` | — |
+| 2026-12-24 | 02-asia-pre-market-reactions | published | `asia-pre-market/2026-12-24.md` | — |
+| 2026-12-24 | 04-reversal-bullish-3:55 | published | `daily-screens/2026-12-24/reversal-bullish-3_55.md` | — |
+| 2026-12-24 | 05-eod-international-daily | published | `international-eod/2026-12-24/summary.md` | — |
+| 2026-12-24 | 07-stock-screener-focus-rvol-09:45 | published | `daily-screens/2026-12-24/focus-rvol-snapshot.md` | — |
+| 2026-12-24 | 08-stock-screener-pre-market-gapper | published | `daily-screens/2026-12-24/pre-market-gapper.md` | — |
+| 2026-12-24 | 09-stock-screener-daily-sweep-18:30 | published | `daily-screens/2026-12-24/daily-sweep.md` | — |
+| 2026-12-24 | 10-stock-screener-breadth-snapshot | published | `daily-screens/2026-12-24/breadth-snapshot.md` | — |
+| 2026-12-24 | 12-cross-asset-correlation-snapshot | published | `cross-asset/2026-12-24.md` | — |
+| 2026-12-24 | 15-earnings-reaction-scanner | published | `earnings/2026-12-24-reactions.md` | — |
+| 2026-12-24 | 16-unusual-options-flow-daily | published | `options-flow/2026-12-24.md` | — |
+| 2026-12-24 | 17-us-stocks-in-play-open | published | `us-stocks-in-play/2026-12-24-open.md` | — |
+| 2026-12-24 | 19-earnings-reminder-daily | published | `earnings/2026-12-24-reminders.md` | — |
+| 2026-12-24 | 20-eod-watchlist-csv-snapshot | published | `us-eod/2026-12-24.csv` | 4857 |
+| 2026-12-24 | 23-agentic-post-market-brief | published | `daily-briefs/2026-12-24-post-market.md` | — |
+| 2026-12-24 | 25-ntrt-gap-brief-daily | published | `ntrt/2026-12-24.md` | — |
+| 2026-12-24 | 26-agentic-pre-market-brief | published | `daily-briefs/2026-12-24-pre-market.md` | — |
+| 2026-12-24 | 26b-agentic-pre-market-brief-refresh-0920 | published | `daily-briefs/2026-12-24-pre-market-refresh.md` | — |
+| 2026-12-26 | 06-stock-screener-pattern-study-backlog | published_after_calendar | `daily-screens/2026-12-26/weekly-ipo.md` | — |
 | 2026-W44 | 01-weekly-mcp-health-check | published_off_schedule | `mcp-health/2026-W44.md` | — |
 | 2026-W45 | 01-weekly-mcp-health-check | published_off_schedule | `mcp-health/2026-W45.md` | — |
 | 2026-W46 | 01-weekly-mcp-health-check | published_off_schedule | `mcp-health/2026-W46.md` | — |
 | 2026-W47 | 01-weekly-mcp-health-check | published_off_schedule | `mcp-health/2026-W47.md` | — |
 | 2026-W48 | 01-weekly-mcp-health-check | published_off_schedule | `mcp-health/2026-W48.md` | — |
 | 2026-W49 | 01-weekly-mcp-health-check | published_off_schedule | `mcp-health/2026-W49.md` | — |
+| 2026-W50 | 01-weekly-mcp-health-check | published_off_schedule | `mcp-health/2026-W50.md` | — |
+| 2026-W51 | 01-weekly-mcp-health-check | published_off_schedule | `mcp-health/2026-W51.md` | — |
 
 ## Method and caveats
 

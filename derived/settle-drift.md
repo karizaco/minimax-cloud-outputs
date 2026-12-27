@@ -1,16 +1,16 @@
 # Settle drift — how far the 08:00 ET EU/UK move travelled by the close
 
-**Source:** derived read of `earnings/<date>-reactions-settled.md` (the 12:15 ET settlement pass) and the morning `earnings/<date>-reactions.md`; no source file is modified · **Built:** 2026-12-09 · **Covers:** 19 settle session(s), 2026-11-11 → 2026-12-08; 338 compared row(s) · read-only
+**Source:** derived read of `earnings/<date>-reactions-settled.md` (the 12:15 ET settlement pass) and the morning `earnings/<date>-reactions.md`; no source file is modified · **Built:** 2026-12-27 · **Covers:** 31 settle session(s), 2026-11-11 → 2026-12-24; 555 compared row(s) · read-only
 
 > **Read this before the tables.**
 >
 > 1. **The comparison only covers rows that are in BOTH tables, and that set is
 >    biased.** The settle pass re-selects its rows by the SETTLED move, so a morning
 >    row whose reaction faded below the cut is not republished and its drift is never
->    measured: **216 of 554 morning EU/UK row(s) (39%) were not in the settled table.**
->    The measured drift therefore UNDERSTATES fading. 215 settled row(s) grew into the
+>    measured: **349 of 904 morning EU/UK row(s) (39%) were not in the settled table.**
+>    The measured drift therefore UNDERSTATES fading. 355 settled row(s) grew into the
 >    table with no morning move and are not compared either.
-> 2. **Small sample.** 19 session(s). A per-market figure with fewer than 5 rows
+> 2. **Small sample.** 31 session(s). A per-market figure with fewer than 5 rows
 >    is printed but marked *too few to read* - one large mover sets its median.
 > 3. **Descriptive only.** `held`, `extended`, `faded` and `reversed` describe the
 >    path between two prints. Nothing here is a direction, a size or a recommendation.
@@ -19,9 +19,9 @@
 
 | Sessions | Compared rows | Median abs drift (pp) | Max (pp) | Rows > 1pp | Held / extended / faded / reversed |
 |---|---|---|---|---|---|
-| 19 | 338 | 1.15 | 12.46 | 185 (54.7%) | 153 / 147 / 37 / 1 |
+| 31 | 555 | 1.04 | 12.46 | 284 (51.2%) | 271 / 219 / 63 / 2 |
 
-**What this shows.** Of the 338 EU/UK rows that appear in both the 08:00 ET scan and the 12:15 ET settle pass, 185 (54.7%) ended more than 1pp away from the move the morning artifact printed. Of those, 147 extended, 37 faded and 1 reversed. The morning EU/UK move is a snapshot, and this is how far the snapshot was from the session's result.
+**What this shows.** Of the 555 EU/UK rows that appear in both the 08:00 ET scan and the 12:15 ET settle pass, 284 (51.2%) ended more than 1pp away from the move the morning artifact printed. Of those, 219 extended, 63 faded and 2 reversed. The morning EU/UK move is a snapshot, and this is how far the snapshot was from the session's result.
 
 **What it does not show.** It is not the drift of *every* morning row - see note 1 above: the rows that faded out of the settle table are missing, so fading is under-counted. **The extended-versus-faded split is the number that selection distorts most**: a table re-selected by the settled move keeps the reactions that grew and loses the ones that shrank, so a lopsided split here is what the method would produce even if reactions faded as often as they extended. Do not read it as a tendency. It also says nothing about the US rows, which the settle pass does not republish (the US session is open at 12:15 ET).
 
@@ -48,6 +48,18 @@
 | 2026-12-04 | 21 | 0.70 | 0.70 | 2.30 | 8 (38%) | 13 / 6 / 2 / 0 | 2026-12-03.1 |
 | 2026-12-07 | 18 | 0.58 | 0.63 | 2.94 | 8 (44%) | 10 / 5 / 3 / 0 | 2026-12-03.1 |
 | 2026-12-08 | 18 | 1.77 | 2.07 | 8.50 | 12 (67%) | 6 / 10 / 2 / 0 | 2026-12-03.1 |
+| 2026-12-09 | 12 | 1.39 | 1.40 | 6.91 | 8 (67%) | 4 / 5 / 3 / 0 | 2026-12-03.1 |
+| 2026-12-10 | 16 | 1.01 | 1.08 | 8.72 | 8 (50%) | 8 / 6 / 2 / 0 | 2026-12-09.1 |
+| 2026-12-11 | 17 | 1.78 | 1.78 | 4.05 | 12 (71%) | 5 / 11 / 1 / 0 | 2026-12-09.1 |
+| 2026-12-14 | 21 | 1.04 | 1.04 | 10.87 | 11 (52%) | 10 / 8 / 3 / 0 | 2026-12-09.1 |
+| 2026-12-15 | 14 | 1.58 | 1.76 | 6.44 | 10 (71%) | 4 / 6 / 4 / 0 | 2026-12-09.1 |
+| 2026-12-16 | 16 | 1.27 | 1.41 | 4.19 | 10 (62%) | 6 / 7 / 3 / 0 | 2026-12-09.1 |
+| 2026-12-17 | 21 | 0.79 | 0.79 | 3.87 | 6 (29%) | 15 / 4 / 2 / 0 | 2026-12-09.1 |
+| 2026-12-18 | 14 | 0.97 | 1.03 | 3.98 | 7 (50%) | 7 / 7 / 0 / 0 | 2026-12-09.1 |
+| 2026-12-21 | 21 | 1.18 | 1.18 | 5.23 | 12 (57%) | 9 / 6 / 6 / 0 | 2026-12-09.1 |
+| 2026-12-22 | 20 | 0.68 | 0.74 | 8.32 | 8 (40%) | 12 / 5 / 2 / 1 | 2026-12-09.1 |
+| 2026-12-23 | 16 | 0.77 | 0.85 | 2.75 | 7 (44%) | 9 / 7 / 0 / 0 | 2026-12-23.1 |
+| 2026-12-24 | 29 | 0.00 | 0.00 | 0.68 | 0 (0%) | 29 / 0 / 0 / 0 | 2026-12-24.1 |
 
 **How to read it.** The *Artifact's median* is the figure the settle pass printed in its own `scan_to_settle` line. It takes the upper-middle value on an even count, while this view takes the true median, so the two can differ by a few hundredths on an even count; a larger gap would mean the two read different rows. A session-to-session swing in the median is not, on its own, a trend: each session has 15-25 compared rows.
 
@@ -55,22 +67,23 @@
 
 | Market | Compared | Median abs drift (pp) | Max (pp) | Rows > 1pp | Held / ext / faded / rev | Readable? |
 |---|---|---|---|---|---|---|
-| sweden | 47 | 1.57 | 7.27 | 29 (62%) | 18 / 23 / 6 / 0 | yes |
-| norway | 46 | 1.13 | 12.46 | 26 (56%) | 20 / 19 / 6 / 1 | yes |
-| france | 36 | 1.21 | 5.37 | 19 (53%) | 17 / 16 / 3 / 0 | yes |
-| germany | 32 | 1.76 | 8.50 | 23 (72%) | 9 / 22 / 1 / 0 | yes |
-| poland | 31 | 0.73 | 4.84 | 11 (36%) | 20 / 9 / 2 / 0 | yes |
-| uk | 31 | 1.27 | 5.14 | 18 (58%) | 13 / 15 / 3 / 0 | yes |
-| denmark | 22 | 1.35 | 4.40 | 13 (59%) | 9 / 9 / 4 / 0 | yes |
-| finland | 21 | 1.44 | 11.99 | 12 (57%) | 9 / 9 / 3 / 0 | yes |
-| italy | 16 | 0.84 | 5.44 | 8 (50%) | 8 / 6 / 2 / 0 | yes |
-| spain | 16 | 0.80 | 5.27 | 8 (50%) | 8 / 6 / 2 / 0 | yes |
-| switzerland | 13 | 0.66 | 2.90 | 5 (38%) | 8 / 2 / 3 / 0 | yes |
-| austria | 11 | 1.02 | 7.61 | 6 (54%) | 5 / 5 / 1 / 0 | yes |
-| netherlands | 10 | 1.28 | 4.77 | 5 (50%) | 5 / 5 / 0 / 0 | yes |
-| belgium | 4 | 0.66 | 1.62 | 2 (50%) | 2 / 1 / 1 / 0 | too few to read |
-| ireland | 1 | 0.36 | 0.36 | 0 (0%) | 1 / 0 / 0 / 0 | too few to read |
-| portugal | 1 | 0.50 | 0.50 | 0 (0%) | 1 / 0 / 0 / 0 | too few to read |
+| sweden | 76 | 1.40 | 7.27 | 48 (63%) | 28 / 34 / 14 / 0 | yes |
+| norway | 74 | 1.06 | 12.46 | 40 (54%) | 34 / 30 / 9 / 1 | yes |
+| germany | 57 | 1.41 | 8.72 | 37 (65%) | 20 / 32 / 5 / 0 | yes |
+| poland | 57 | 0.81 | 4.84 | 25 (44%) | 32 / 20 / 5 / 0 | yes |
+| france | 56 | 1.21 | 6.44 | 29 (52%) | 27 / 24 / 5 / 0 | yes |
+| uk | 54 | 1.04 | 5.23 | 28 (52%) | 26 / 20 / 8 / 0 | yes |
+| denmark | 29 | 1.43 | 4.40 | 17 (59%) | 12 / 12 / 5 / 0 | yes |
+| finland | 27 | 1.44 | 11.99 | 16 (59%) | 11 / 12 / 3 / 1 | yes |
+| italy | 27 | 0.76 | 5.44 | 9 (33%) | 18 / 7 / 2 / 0 | yes |
+| spain | 23 | 0.52 | 5.27 | 10 (44%) | 13 / 8 / 2 / 0 | yes |
+| switzerland | 20 | 0.62 | 3.04 | 6 (30%) | 14 / 3 / 3 / 0 | yes |
+| austria | 16 | 1.16 | 7.61 | 9 (56%) | 7 / 8 / 1 / 0 | yes |
+| netherlands | 15 | 0.72 | 4.77 | 5 (33%) | 10 / 5 / 0 / 0 | yes |
+| greece | 10 | 0.42 | 1.42 | 1 (10%) | 9 / 1 / 0 / 0 | yes |
+| belgium | 9 | 0.34 | 1.62 | 2 (22%) | 7 / 1 / 1 / 0 | yes |
+| portugal | 3 | 0.72 | 1.51 | 1 (33%) | 2 / 1 / 0 / 0 | too few to read |
+| ireland | 2 | 1.43 | 2.51 | 1 (50%) | 1 / 1 / 0 / 0 | too few to read |
 
 **How to read it.** A market's drift mixes two things this table cannot separate: how much of the session was still to run at 08:00 ET (close times differ by venue - most close at 11:30 ET in winter, a few earlier) and which names the per-market cap let into the table. A high figure on a thin row count is one name, not a market property.
 
@@ -97,6 +110,18 @@
 | 2026-12-04 | 30 | 30 | 21 | 9 | 9 (AG1, CMP, DIE, GXI, IQMX, KGH, KNOS, PHO, ...) |
 | 2026-12-07 | 30 | 30 | 18 | 12 | 12 (ATS, DBG, DFENS, DIG, ENA, IFX, JSW, KESKOB, ...) |
 | 2026-12-08 | 30 | 30 | 18 | 12 | 12 (ACP, ANTIN, ATS, BO, BOKUS, CHG, OCDO, OHB, ...) |
+| 2026-12-09 | 30 | 30 | 12 | 18 | 18 (ABVX, ASM, CAF, COLUM, CPS, DFENS, GSF, IQMX, ...) |
+| 2026-12-10 | 29 | 30 | 16 | 14 | 13 (AF, BYGGP, CAP, CPS, EVD, HUNT, NESTE, NGS, ...) |
+| 2026-12-11 | 29 | 30 | 17 | 13 | 12 (AZE, BDB, CMBT, DNO, FLERIE, MICC, OVH, OVS, ...) |
+| 2026-12-14 | 30 | 30 | 21 | 9 | 9 (AMP, CLAV, DFENS, FRAS, LUVE, METK, MRB, PPC, ...) |
+| 2026-12-15 | 26 | 29 | 14 | 15 | 12 (ACX, ADEN, GXI, KOMPL, LLOY, MBK, MRB, PKO, ...) |
+| 2026-12-16 | 29 | 29 | 16 | 13 | 13 (ATS, BNP, DVYSR, EL, HAS, HLUN_B, HMS, IFX, ...) |
+| 2026-12-17 | 30 | 30 | 21 | 9 | 9 (BO, ELG, EVN, HUBN, NANEXA, OPTIMA, PRY, SMDS, ...) |
+| 2026-12-18 | 29 | 30 | 14 | 16 | 15 (AG1, ATS, ATT, CAP, DNORD, EYDAP, FLERIE, GBF, ...) |
+| 2026-12-21 | 29 | 30 | 21 | 9 | 8 (ALLEI, BICO, DTG, ENRGY, FCT, MBK, PRX, VOE) |
+| 2026-12-22 | 30 | 30 | 20 | 10 | 10 (AKTR, ASM, ASML, AZM, BAMI, BEKB, BONEX, ROVI, ...) |
+| 2026-12-23 | 29 | 29 | 16 | 13 | 13 (AAL, CLA_B, DEZ, ENR, ERA, HOME, MDV, METK, ...) |
+| 2026-12-24 | 30 | 30 | 29 | 1 | 1 (ENO) |
 
 **What the last column means.** These morning rows had a printed 08:00 ET move and no settled move in this view. Most fell below the settle pass's selection cut, and some may have been dropped by its reference-close gate. Their drift is unknown here, not zero.
 
@@ -442,6 +467,223 @@
 | 2026-12-08 | BEKB | belgium | +7.15 | +6.92 | -0.23 | held |
 | 2026-12-08 | ECH | poland | -7.64 | -7.64 | +0.00 | held |
 | 2026-12-08 | RUG | sweden | +7.71 | +7.71 | +0.00 | held |
+| 2026-12-09 | GIL | germany | -13.83 | -20.74 | -6.91 | extended |
+| 2026-12-09 | TUI1 | germany | +11.31 | +9.25 | -2.06 | faded |
+| 2026-12-09 | NEX | france | -22.54 | -20.61 | +1.93 | faded |
+| 2026-12-09 | HLUN_A | denmark | +3.58 | +5.44 | +1.86 | extended |
+| 2026-12-09 | ATRLJ_B | sweden | +6.47 | +7.93 | +1.46 | extended |
+| 2026-12-09 | PDX | sweden | -4.75 | -6.15 | -1.40 | extended |
+| 2026-12-09 | IHP | uk | +7.51 | +8.88 | +1.37 | extended |
+| 2026-12-09 | KMAR | norway | +6.07 | +5.03 | -1.04 | faded |
+| 2026-12-09 | MRO | uk | +22.55 | +21.92 | -0.63 | held |
+| 2026-12-09 | NANO | france | -5.64 | -5.38 | +0.26 | held |
+| 2026-12-09 | SAX | germany | +7.21 | +6.97 | -0.24 | held |
+| 2026-12-09 | PKN | poland | -5.07 | -5.24 | -0.17 | held |
+| 2026-12-10 | GIL | germany | -4.70 | -13.42 | -8.72 | extended |
+| 2026-12-10 | AKER | norway | -5.09 | -7.45 | -2.36 | extended |
+| 2026-12-10 | LXS | germany | -3.46 | -5.14 | -1.68 | extended |
+| 2026-12-10 | FRAS | uk | +6.74 | +5.18 | -1.56 | faded |
+| 2026-12-10 | INVP | uk | -4.20 | -5.66 | -1.46 | extended |
+| 2026-12-10 | SF | sweden | +10.42 | +9.03 | -1.39 | faded |
+| 2026-12-10 | MDV | poland | -3.60 | -4.68 | -1.08 | extended |
+| 2026-12-10 | PUUILO | finland | +4.22 | +5.30 | +1.08 | extended |
+| 2026-12-10 | NCOD | norway | -3.72 | -4.65 | -0.93 | held |
+| 2026-12-10 | NEX | france | +4.26 | +5.07 | +0.81 | held |
+| 2026-12-10 | BFG | italy | +5.84 | +6.60 | +0.76 | held |
+| 2026-12-10 | OVS | italy | -6.93 | -7.69 | -0.76 | held |
+| 2026-12-10 | PGE | poland | -3.53 | -4.19 | -0.66 | held |
+| 2026-12-10 | DAE | switzerland | -3.99 | -4.61 | -0.62 | held |
+| 2026-12-10 | XVIVO | sweden | -5.73 | -6.16 | -0.43 | held |
+| 2026-12-10 | ATS | austria | +4.32 | +4.13 | -0.19 | held |
+| 2026-12-11 | KRU | poland | +2.65 | +6.70 | +4.05 | extended |
+| 2026-12-11 | VOLCAR_B | sweden | -8.76 | -4.91 | +3.85 | faded |
+| 2026-12-11 | WIZZ | uk | +5.28 | +8.70 | +3.42 | extended |
+| 2026-12-11 | FIA1S | finland | +5.63 | +8.66 | +3.03 | extended |
+| 2026-12-11 | AF | france | +4.22 | +7.23 | +3.01 | extended |
+| 2026-12-11 | RYA | ireland | +4.83 | +7.34 | +2.51 | extended |
+| 2026-12-11 | TGS | norway | -5.31 | -7.37 | -2.06 | extended |
+| 2026-12-11 | OKEA | norway | -5.28 | -7.14 | -1.86 | extended |
+| 2026-12-11 | VAR | norway | -4.69 | -6.47 | -1.78 | extended |
+| 2026-12-11 | DNORD | denmark | -4.19 | -5.62 | -1.43 | extended |
+| 2026-12-11 | ITH | uk | -4.85 | -6.27 | -1.42 | extended |
+| 2026-12-11 | OMV | austria | -4.01 | -5.38 | -1.37 | extended |
+| 2026-12-11 | AGN | netherlands | -4.33 | -5.05 | -0.72 | held |
+| 2026-12-11 | GALP | portugal | -3.95 | -4.67 | -0.72 | held |
+| 2026-12-11 | FRAS | uk | +5.03 | +5.64 | +0.61 | held |
+| 2026-12-11 | MAU | france | -5.39 | -5.78 | -0.39 | held |
+| 2026-12-11 | ETE | greece | -4.29 | -4.61 | -0.32 | held |
+| 2026-12-14 | IQMX | finland | +19.69 | +30.56 | +10.87 | extended |
+| 2026-12-14 | HEM | sweden | +9.52 | +6.15 | -3.37 | faded |
+| 2026-12-14 | SENS | switzerland | +5.95 | +8.99 | +3.04 | extended |
+| 2026-12-14 | OPL | poland | +5.24 | +8.11 | +2.87 | extended |
+| 2026-12-14 | PUM | germany | -12.76 | -14.50 | -1.74 | extended |
+| 2026-12-14 | PXM | poland | +8.04 | +9.67 | +1.63 | extended |
+| 2026-12-14 | A3M | spain | -15.32 | -16.75 | -1.43 | extended |
+| 2026-12-14 | BTS_B | sweden | +13.52 | +14.77 | +1.25 | extended |
+| 2026-12-14 | YSN | germany | +10.68 | +11.84 | +1.16 | extended |
+| 2026-12-14 | GXI | germany | +6.69 | +5.64 | -1.05 | faded |
+| 2026-12-14 | DYVOX | sweden | +7.09 | +6.05 | -1.04 | faded |
+| 2026-12-14 | EYDAP | greece | -6.13 | -5.16 | +0.97 | held |
+| 2026-12-14 | ZEG | uk | +4.58 | +5.54 | +0.96 | held |
+| 2026-12-14 | AKTR | greece | -5.71 | -6.46 | -0.75 | held |
+| 2026-12-14 | ARG | france | -14.08 | -14.65 | -0.57 | held |
+| 2026-12-14 | TITC | belgium | -5.90 | -5.45 | +0.45 | held |
+| 2026-12-14 | PHM | spain | -5.31 | -5.68 | -0.37 | held |
+| 2026-12-14 | CENER | belgium | -6.49 | -6.83 | -0.34 | held |
+| 2026-12-14 | IWS | norway | +6.31 | +6.62 | +0.31 | held |
+| 2026-12-14 | GIL | germany | -6.95 | -6.95 | +0.00 | held |
+| 2026-12-14 | GPP | poland | +6.95 | +6.95 | +0.00 | held |
+| 2026-12-15 | ABVX | france | +4.72 | +11.16 | +6.44 | extended |
+| 2026-12-15 | HUNT | norway | +6.90 | +10.56 | +3.66 | extended |
+| 2026-12-15 | FLS | denmark | -3.65 | -6.08 | -2.43 | extended |
+| 2026-12-15 | SUS | sweden | +5.03 | +7.23 | +2.20 | extended |
+| 2026-12-15 | LYKO_A | sweden | +6.12 | +8.22 | +2.10 | extended |
+| 2026-12-15 | AUTO | norway | +7.99 | +6.10 | -1.89 | faded |
+| 2026-12-15 | SOI | france | -6.68 | -4.92 | +1.76 | faded |
+| 2026-12-15 | HEI | germany | -5.71 | -7.12 | -1.41 | extended |
+| 2026-12-15 | SECARE | sweden | -17.46 | -16.10 | +1.36 | faded |
+| 2026-12-15 | DFENS | norway | +9.68 | +8.39 | -1.29 | faded |
+| 2026-12-15 | PGHN | switzerland | -5.15 | -4.23 | +0.92 | held |
+| 2026-12-15 | SENSO | finland | +5.61 | +6.17 | +0.56 | held |
+| 2026-12-15 | RAND | netherlands | +4.13 | +4.37 | +0.24 | held |
+| 2026-12-15 | HOLN | switzerland | -4.82 | -4.63 | +0.19 | held |
+| 2026-12-16 | KTY | poland | -8.63 | -12.82 | -4.19 | extended |
+| 2026-12-16 | VWS | denmark | +8.11 | +5.01 | -3.10 | faded |
+| 2026-12-16 | BC | italy | -6.05 | -8.93 | -2.88 | extended |
+| 2026-12-16 | MIL | poland | -4.88 | -7.33 | -2.45 | extended |
+| 2026-12-16 | RSW | uk | +14.21 | +12.11 | -2.10 | faded |
+| 2026-12-16 | GIL | germany | -6.50 | -8.54 | -2.04 | extended |
+| 2026-12-16 | FRVIA | france | -9.61 | -11.26 | -1.65 | extended |
+| 2026-12-16 | TKMS | germany | -5.30 | -6.71 | -1.41 | extended |
+| 2026-12-16 | HEM | sweden | -7.71 | -6.57 | +1.14 | faded |
+| 2026-12-16 | ABSO | sweden | +28.96 | +30.05 | +1.09 | extended |
+| 2026-12-16 | NGS | norway | +6.71 | +5.81 | -0.90 | held |
+| 2026-12-16 | BRBY | uk | -3.57 | -4.37 | -0.80 | held |
+| 2026-12-16 | MDV | poland | -7.76 | -7.22 | +0.54 | held |
+| 2026-12-16 | COLR | belgium | -4.20 | -3.68 | +0.52 | held |
+| 2026-12-16 | HUNT | norway | +7.80 | +7.99 | +0.19 | held |
+| 2026-12-16 | KCC | norway | -5.37 | -5.37 | +0.00 | held |
+| 2026-12-17 | SOI | france | +7.38 | +11.25 | +3.87 | extended |
+| 2026-12-17 | ATS | austria | +5.77 | +8.27 | +2.50 | extended |
+| 2026-12-17 | AQ | sweden | +8.76 | +10.67 | +1.91 | extended |
+| 2026-12-17 | WAS | poland | +16.82 | +15.45 | -1.37 | faded |
+| 2026-12-17 | ONT | uk | +10.85 | +9.70 | -1.15 | faded |
+| 2026-12-17 | KTY | poland | +4.44 | +5.46 | +1.02 | extended |
+| 2026-12-17 | BESI | netherlands | +5.54 | +6.53 | +0.99 | held |
+| 2026-12-17 | TPRO | italy | +8.79 | +9.77 | +0.98 | held |
+| 2026-12-17 | RPI | uk | +7.04 | +8.00 | +0.96 | held |
+| 2026-12-17 | CURY | uk | -12.81 | -13.67 | -0.86 | held |
+| 2026-12-17 | PXM | poland | +5.86 | +6.65 | +0.79 | held |
+| 2026-12-17 | ELPE | greece | +5.43 | +6.14 | +0.71 | held |
+| 2026-12-17 | SIVE | sweden | +15.13 | +15.54 | +0.41 | held |
+| 2026-12-17 | IQMX | finland | +8.85 | +9.20 | +0.35 | held |
+| 2026-12-17 | WAF | germany | +7.10 | +7.41 | +0.31 | held |
+| 2026-12-17 | MYCR | sweden | +6.69 | +6.96 | +0.27 | held |
+| 2026-12-17 | AIXA | germany | +6.18 | +6.42 | +0.24 | held |
+| 2026-12-17 | HUNT | norway | +5.60 | +5.78 | +0.18 | held |
+| 2026-12-17 | PFS0 | germany | +7.53 | +7.37 | -0.16 | held |
+| 2026-12-17 | VRC | poland | +7.10 | +7.25 | +0.15 | held |
+| 2026-12-17 | ASM | netherlands | +7.26 | +7.23 | -0.03 | held |
+| 2026-12-18 | NANO | france | -30.68 | -34.66 | -3.98 | extended |
+| 2026-12-18 | CLAV | sweden | +7.14 | +10.64 | +3.50 | extended |
+| 2026-12-18 | TKMS | germany | +5.37 | +7.54 | +2.17 | extended |
+| 2026-12-18 | VU | france | +6.91 | +8.47 | +1.56 | extended |
+| 2026-12-18 | CMP | poland | -3.61 | -5.08 | -1.47 | extended |
+| 2026-12-18 | RBW | poland | -3.66 | -4.91 | -1.25 | extended |
+| 2026-12-18 | JAREN | norway | -4.48 | -5.51 | -1.03 | extended |
+| 2026-12-18 | OVS | italy | +3.43 | +4.34 | +0.91 | held |
+| 2026-12-18 | CAI | austria | -8.37 | -9.22 | -0.85 | held |
+| 2026-12-18 | FCT | italy | +3.36 | +4.16 | +0.80 | held |
+| 2026-12-18 | BFG | italy | +3.34 | +4.06 | +0.72 | held |
+| 2026-12-18 | SER | uk | -5.93 | -5.49 | +0.44 | held |
+| 2026-12-18 | DYVOX | sweden | -6.40 | -6.69 | -0.29 | held |
+| 2026-12-18 | XPLRA | norway | +4.48 | +4.30 | -0.18 | held |
+| 2026-12-21 | SER | uk | -12.67 | -7.44 | +5.23 | faded |
+| 2026-12-21 | KWS | germany | -11.55 | -6.93 | +4.62 | faded |
+| 2026-12-21 | XPLRA | norway | -5.67 | -9.45 | -3.78 | extended |
+| 2026-12-21 | BGEO | uk | +6.20 | +8.63 | +2.43 | extended |
+| 2026-12-21 | MDV | poland | +4.11 | +5.84 | +1.73 | extended |
+| 2026-12-21 | HNSA | sweden | -9.68 | -8.09 | +1.59 | faded |
+| 2026-12-21 | SZG | germany | +9.72 | +8.13 | -1.59 | faded |
+| 2026-12-21 | SSIC | uk | +7.46 | +5.97 | -1.49 | faded |
+| 2026-12-21 | AKTR | greece | +5.53 | +6.95 | +1.42 | extended |
+| 2026-12-21 | OPM | france | +4.39 | +5.69 | +1.30 | extended |
+| 2026-12-21 | DFENS | norway | +5.31 | +6.49 | +1.18 | extended |
+| 2026-12-21 | BONEX | sweden | -13.74 | -12.63 | +1.11 | faded |
+| 2026-12-21 | LDO | italy | +4.13 | +4.71 | +0.58 | held |
+| 2026-12-21 | OPTIMA | greece | -6.49 | -7.01 | -0.52 | held |
+| 2026-12-21 | ENO | spain | -13.07 | -12.61 | +0.46 | held |
+| 2026-12-21 | MVC | spain | -7.38 | -7.75 | -0.37 | held |
+| 2026-12-21 | LOG | spain | -9.46 | -9.21 | +0.25 | held |
+| 2026-12-21 | ENG | spain | -7.21 | -7.00 | +0.21 | held |
+| 2026-12-21 | FRVIA | france | +5.44 | +5.23 | -0.21 | held |
+| 2026-12-21 | MTX | germany | +6.79 | +6.95 | +0.16 | held |
+| 2026-12-21 | MLG | poland | +6.02 | +6.02 | +0.00 | held |
+| 2026-12-22 | IQMX | finland | -4.40 | +3.92 | +8.32 | reversed |
+| 2026-12-22 | HUNT | norway | +3.28 | +7.30 | +4.02 | extended |
+| 2026-12-22 | YUBICO | sweden | +5.46 | +7.94 | +2.48 | extended |
+| 2026-12-22 | WAS | poland | -7.51 | -5.14 | +2.37 | faded |
+| 2026-12-22 | CYNCA | sweden | +5.64 | +7.70 | +2.06 | extended |
+| 2026-12-22 | CMP | poland | +4.60 | +3.07 | -1.53 | faded |
+| 2026-12-22 | ATS | austria | -5.57 | -6.86 | -1.29 | extended |
+| 2026-12-22 | IDEX | norway | -5.47 | -6.57 | -1.10 | extended |
+| 2026-12-22 | GENO | norway | +7.11 | +7.85 | +0.74 | held |
+| 2026-12-22 | SOI | france | -7.69 | -8.43 | -0.74 | held |
+| 2026-12-22 | BKW | switzerland | -10.52 | -11.14 | -0.62 | held |
+| 2026-12-22 | BOOZT_DKK | denmark | +8.39 | +9.00 | +0.61 | held |
+| 2026-12-22 | PCELL | sweden | +11.08 | +10.55 | -0.53 | held |
+| 2026-12-22 | CE | italy | +3.74 | +4.13 | +0.39 | held |
+| 2026-12-22 | SIGN | switzerland | +3.93 | +3.60 | -0.33 | held |
+| 2026-12-22 | BESI | netherlands | -3.55 | -3.76 | -0.21 | held |
+| 2026-12-22 | AIXA | germany | -4.57 | -4.38 | +0.19 | held |
+| 2026-12-22 | CENER | belgium | +6.84 | +6.74 | -0.10 | held |
+| 2026-12-22 | CGEO | uk | -2.79 | -2.89 | -0.10 | held |
+| 2026-12-22 | RKT | uk | -7.65 | -7.72 | -0.07 | held |
+| 2026-12-23 | CHG | germany | +4.72 | +7.47 | +2.75 | extended |
+| 2026-12-23 | NWG | poland | +3.26 | +5.68 | +2.42 | extended |
+| 2026-12-23 | REACH | norway | +4.80 | +7.00 | +2.20 | extended |
+| 2026-12-23 | KFAST_B | sweden | +5.60 | +7.26 | +1.66 | extended |
+| 2026-12-23 | RF | france | -9.51 | -11.05 | -1.54 | extended |
+| 2026-12-23 | EGL | portugal | +3.40 | +4.91 | +1.51 | extended |
+| 2026-12-23 | ENO | spain | +3.74 | +4.75 | +1.01 | extended |
+| 2026-12-23 | MRB | poland | +5.51 | +6.36 | +0.85 | held |
+| 2026-12-23 | BFG | italy | +3.03 | +3.73 | +0.70 | held |
+| 2026-12-23 | VISC | sweden | +6.56 | +6.96 | +0.40 | held |
+| 2026-12-23 | HUNT | norway | +5.44 | +5.10 | -0.34 | held |
+| 2026-12-23 | ENRGY | belgium | -3.81 | -3.60 | +0.21 | held |
+| 2026-12-23 | ALO | france | +6.40 | +6.28 | -0.12 | held |
+| 2026-12-23 | MOH | greece | -4.39 | -4.30 | +0.09 | held |
+| 2026-12-23 | ENDUR | norway | +5.61 | +5.61 | +0.00 | held |
+| 2026-12-23 | SOLAR_B | denmark | +3.59 | +3.59 | +0.00 | held |
+| 2026-12-24 | ABVX | france | +3.71 | +3.03 | -0.68 | held |
+| 2026-12-24 | SOI | france | +3.70 | +3.19 | -0.51 | held |
+| 2026-12-24 | RF | france | +2.96 | +3.21 | +0.25 | held |
+| 2026-12-24 | AEVS | switzerland | +4.23 | +4.23 | +0.00 | held |
+| 2026-12-24 | AKTR | greece | -2.98 | -2.98 | +0.00 | held |
+| 2026-12-24 | ATT | poland | +4.45 | +4.45 | +0.00 | held |
+| 2026-12-24 | BFG | italy | +3.73 | +3.73 | +0.00 | held |
+| 2026-12-24 | BMA | norway | +10.40 | +10.40 | +0.00 | held |
+| 2026-12-24 | BTRW | uk | +2.55 | +2.55 | +0.00 | held |
+| 2026-12-24 | CHG | germany | +7.47 | +7.47 | +0.00 | held |
+| 2026-12-24 | CMCX | uk | +3.29 | +3.29 | +0.00 | held |
+| 2026-12-24 | ELPE | greece | -3.49 | -3.49 | +0.00 | held |
+| 2026-12-24 | ENDUR | norway | +5.61 | +5.61 | +0.00 | held |
+| 2026-12-24 | ENEA | sweden | +10.07 | +10.07 | +0.00 | held |
+| 2026-12-24 | ENR | germany | +3.12 | +3.12 | +0.00 | held |
+| 2026-12-24 | HUNT | norway | +5.10 | +5.10 | +0.00 | held |
+| 2026-12-24 | IMB | uk | +4.87 | +4.87 | +0.00 | held |
+| 2026-12-24 | KABE_B | sweden | -12.37 | -12.37 | +0.00 | held |
+| 2026-12-24 | KFAST_B | sweden | +7.26 | +7.26 | +0.00 | held |
+| 2026-12-24 | MOH | greece | -4.30 | -4.30 | +0.00 | held |
+| 2026-12-24 | MRB | poland | +6.36 | +6.36 | +0.00 | held |
+| 2026-12-24 | NDX1 | germany | +3.08 | +3.08 | +0.00 | held |
+| 2026-12-24 | NWG | poland | +5.68 | +5.68 | +0.00 | held |
+| 2026-12-24 | REACH | norway | +7.00 | +7.00 | +0.00 | held |
+| 2026-12-24 | RHM | germany | +3.56 | +3.56 | +0.00 | held |
+| 2026-12-24 | ROB | poland | +5.04 | +5.04 | +0.00 | held |
+| 2026-12-24 | SER | uk | -2.54 | -2.54 | +0.00 | held |
+| 2026-12-24 | SOLAR_B | denmark | +3.59 | +3.59 | +0.00 | held |
+| 2026-12-24 | VISC | sweden | +6.96 | +6.96 | +0.00 | held |
 
 ## Method & caveats
 
@@ -477,4 +719,16 @@
 | 2026-12-04 | `earnings/2026-12-04-reactions-settled.md` | found | found | 0 |
 | 2026-12-07 | `earnings/2026-12-07-reactions-settled.md` | found | found | 0 |
 | 2026-12-08 | `earnings/2026-12-08-reactions-settled.md` | found | found | 0 |
+| 2026-12-09 | `earnings/2026-12-09-reactions-settled.md` | found | found | 0 |
+| 2026-12-10 | `earnings/2026-12-10-reactions-settled.md` | found | found | 0 |
+| 2026-12-11 | `earnings/2026-12-11-reactions-settled.md` | found | found | 0 |
+| 2026-12-14 | `earnings/2026-12-14-reactions-settled.md` | found | found | 0 |
+| 2026-12-15 | `earnings/2026-12-15-reactions-settled.md` | found | found | 0 |
+| 2026-12-16 | `earnings/2026-12-16-reactions-settled.md` | found | found | 0 |
+| 2026-12-17 | `earnings/2026-12-17-reactions-settled.md` | found | found | 0 |
+| 2026-12-18 | `earnings/2026-12-18-reactions-settled.md` | found | found | 0 |
+| 2026-12-21 | `earnings/2026-12-21-reactions-settled.md` | found | found | 0 |
+| 2026-12-22 | `earnings/2026-12-22-reactions-settled.md` | found | found | 0 |
+| 2026-12-23 | `earnings/2026-12-23-reactions-settled.md` | found | found | 0 |
+| 2026-12-24 | `earnings/2026-12-24-reactions-settled.md` | found | found | 0 |
 
