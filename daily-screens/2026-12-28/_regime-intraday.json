@@ -1,0 +1,32 @@
+{
+  "_schema": 2,
+  "_note": "cron #10 intraday breadth snapshot \u2014 flat regime schema, see SKILL.md \u00a73.5",
+  "size_cut_pct": 0,
+  "uncertainty": false,
+  "late_cycle": false,
+  "breadth_pct_spx": 64.46,
+  "index_below_20sma": false,
+  "vix": 15.71,
+  "vix3m": 18.52,
+  "atr_extensions": {
+    "IWM": {
+      "extension_pct": -1.57
+    },
+    "QQQ": {
+      "extension_pct": 1.19
+    },
+    "QQQE": {
+      "extension_pct": 1.28
+    },
+    "RSP": {
+      "extension_pct": 0.64
+    },
+    "SPY": {
+      "extension_pct": 0.22
+    }
+  },
+  "_vix_source": "Yahoo chart API (^VIX / ^VIX3M) \u2014 FALLBACK: the Cboe delayed-quote CDN answered HTTP 403 (Cloudflare) from this egress; both symbols read from the SAME on-grid 5-minute bar stamped 13:55:00 ET (it closes 14:00:00 ET), the last COMPLETED bar at the 14:00:01 ET fire clock",
+  "_vix_quote_time_et": "2026-12-28 14:00:00 ET",
+  "_vix_session_mode": "regular hours \u2014 live print (Yahoo 5m bar pinned to the fire clock; two independent pulls of the pinned bar agreed exactly)",
+  "_data_date": "2026-12-24"
+}
