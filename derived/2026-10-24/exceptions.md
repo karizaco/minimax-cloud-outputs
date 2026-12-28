@@ -1,6 +1,6 @@
 # Exceptions — 2026-10-24
 
-**Source:** derived read of the session's artifacts, (no confirmation view for this session), the ledger, the skip markers and the run records; no source file is modified · **Built:** 2026-12-27 · **Covers:** session 2026-10-24 · 0 exception(s), 0 routine conflict(s) · pre-market families read: earnings #15
+**Source:** derived read of the session's artifacts, (no confirmation view for this session), the ledger, the skip markers and the run records; no source file is modified · **Built:** 2026-12-28 · **Covers:** session 2026-10-24 · 0 exception(s), 0 routine conflict(s) · pre-market families read: earnings #15
 
 **No US session on this date** (a weekend or a holiday). Only the fleet section applies.
 

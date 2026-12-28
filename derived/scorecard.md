@@ -1,6 +1,6 @@
 # Scorecard — are the routines' calls holding up?
 
-**Source:** derived re-read of `derived/{run-ledger,thesis-score,setup-journal,settle-drift}.csv` and the narrative artifacts' word counts; no source file is modified · **Built:** 2026-12-27 · **Covers:** 10 ISO week(s), 2026-W43 → 2026-W52 · read-only
+**Source:** derived re-read of `derived/{run-ledger,thesis-score,setup-journal,settle-drift}.csv` and the narrative artifacts' word counts; no source file is modified · **Built:** 2026-12-28 · **Covers:** 11 ISO week(s), 2026-W43 → 2026-W53 · read-only
 
 > **Read this before the tables.**
 >
@@ -47,6 +47,7 @@ artifact may be a run that fired and failed to push.
 | 2026-W50 | 5 | 107 | 4 | 4% | 1%-9% |  |
 | 2026-W51 | 5 | 75 | 1 | 1% | 0%-7% |  |
 | 2026-W52 | 4 | 107 | 15 | 14% | 9%-22% |  |
+| 2026-W53 | 1 | 14 | 4 | 29% | 12%-55% | thin |
 
 **Step changes:** 2026-W46 (59%) → 2026-W47 (3%); 2026-W48 (2%) → 2026-W49 (14%); 2026-W51 (1%) → 2026-W52 (14%). The intervals do not overlap, so the HELD rate really moved there. Before reading it as performance, check whether the routine's own rule or wording changed that week - a definition change moves a rate as much as a market does.
 
@@ -90,6 +91,7 @@ to copy - see `derived/setup-journal.md` for the per-stylist split.
 | 2026-W50 | 81 | 48 | 59% | 48%-69% | 11 |  |
 | 2026-W51 | 86 | 44 | 51% | 41%-61% | 12 |  |
 | 2026-W52 | 86 | 27 | 31% | 23%-42% | 9 |  |
+| 2026-W53 | 4 | 0 | 0% | 0%-49% | 0 | thin |
 
 **Step change:** 2026-W48 (73%) → 2026-W49 (47%). The intervals do not overlap, so the drift share really moved there. Before reading it as performance, check whether the routine's own rule or wording changed that week - a definition change moves a rate as much as a market does.
 
@@ -112,6 +114,7 @@ fading - the share is a floor on how much the morning print can move, not an est
 | 2026-W50 | 5 | 170,166 | 681 |
 | 2026-W51 | 5 | 184,768 | 739 |
 | 2026-W52 | 4 | 155,127 | 621 |
+| 2026-W53 | 1 | 57,841 | 231 |
 
 **What this shows.** The words of narrative markdown the routines published per trading
 session (skip markers, `_`-prefixed scratch files and `derived/` excluded). It is the

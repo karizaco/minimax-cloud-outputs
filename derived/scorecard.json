@@ -173,6 +173,16 @@
    "hi": 0.21848345140402237,
    "thin": false,
    "briefs": 4
+  },
+  {
+   "week": "2026-W53",
+   "n": 14,
+   "k": 4,
+   "rate": 0.2857142857142857,
+   "lo": 0.11721187910109099,
+   "hi": 0.5464954117248438,
+   "thin": true,
+   "briefs": 1
   }
  ],
  "setups": [
@@ -347,6 +357,16 @@
    "hi": 0.4182060168554501,
    "thin": false,
    "faded_or_reversed": 9
+  },
+  {
+   "week": "2026-W53",
+   "n": 4,
+   "k": 0,
+   "rate": 0.0,
+   "lo": 0.0,
+   "hi": 0.48990002040399916,
+   "thin": true,
+   "faded_or_reversed": 0
   }
  ],
  "reading_load_days": [
@@ -637,6 +657,12 @@
    "files": 34,
    "words": 123205,
    "minutes": 493
+  },
+  {
+   "date": "2026-12-28",
+   "files": 14,
+   "words": 57841,
+   "minutes": 231
   }
  ],
  "reading_load_weeks": [
@@ -699,6 +725,12 @@
    "sessions": 4,
    "median_words": 155127,
    "median_minutes": 621
+  },
+  {
+   "week": "2026-W53",
+   "sessions": 1,
+   "median_words": 57841,
+   "median_minutes": 231
   }
  ]
 }

@@ -1,6 +1,6 @@
 # Today — 2026-11-25
 
-**Source:** derived join of the session's artifacts, the skip markers, the run records, `derived/2026-11-25/{confirmation.csv,ledger.jsonl,exceptions.json}`; no source file is modified · **Built:** 2026-12-27 · **Covers:** session 2026-11-25 · 22 scheduled slot(s) · read-only
+**Source:** derived join of the session's artifacts, the skip markers, the run records, `derived/2026-11-25/{confirmation.csv,ledger.jsonl,exceptions.json}`; no source file is modified · **Built:** 2026-12-28 · **Covers:** session 2026-11-25 · 22 scheduled slot(s) · read-only
 
 **22 of 22 scheduled slots published**.
 The names the most pre-market routines saw: **NVDA** (3), **DE** (3), **AMBA** (2), **NNNN** (2), **URBN** (2).

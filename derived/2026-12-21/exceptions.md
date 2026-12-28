@@ -1,6 +1,6 @@
 # Exceptions — 2026-12-21
 
-**Source:** derived read of the session's artifacts, `derived/2026-12-21/confirmation.csv`, the ledger, the skip markers and the run records; no source file is modified · **Built:** 2026-12-27 · **Covers:** session 2026-12-21 · 17 exception(s), 157 routine conflict(s) · pre-market families read: NTRT #25, brief #26, earnings #15, gapper #08, pre-open #92a
+**Source:** derived read of the session's artifacts, `derived/2026-12-21/confirmation.csv`, the ledger, the skip markers and the run records; no source file is modified · **Built:** 2026-12-28 · **Covers:** session 2026-12-21 · 17 exception(s), 157 routine conflict(s) · pre-market families read: NTRT #25, brief #26, earnings #15, gapper #08, pre-open #92a
 
 > **Read this before the lists.** These are the items that are NOT routine. A conflict
 > is a disagreement between routines that pulled at different minutes, not proof that

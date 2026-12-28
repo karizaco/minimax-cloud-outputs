@@ -1,6 +1,6 @@
 # Ledger — what every routine saw on 2026-12-11
 
-**Source:** derived join over 4 artifact(s): `earnings/2026-12-11-reactions.md`, `us-eod/2026-12-11.csv`, `us-stocks-in-play/2026-12-11-candidates.csv`, `options-flow/2026-12-11.md` · **Built:** 2026-12-27 · **Covers:** 1027 name(s) any routine mentioned; 799 seen by two or more · read-only
+**Source:** derived join over 4 artifact(s): `earnings/2026-12-11-reactions.md`, `us-eod/2026-12-11.csv`, `us-stocks-in-play/2026-12-11-candidates.csv`, `options-flow/2026-12-11.md` · **Built:** 2026-12-28 · **Covers:** 1027 name(s) any routine mentioned; 799 seen by two or more · read-only
 
 > **Read this before the table.**
 > 

@@ -1,6 +1,6 @@
 # Persistence — how long a name stays on the board
 
-**Source:** derived join over daily-screens/<date>/{tier-a,focus}.csv (no source file is modified) · **Built:** 2026-12-27 · **Covers:** boards dated 2026-10-22 → 2026-12-24 (43 dates) · read-only
+**Source:** derived join over daily-screens/<date>/{tier-a,focus}.csv (no source file is modified) · **Built:** 2026-12-28 · **Covers:** boards dated 2026-10-22 → 2026-12-24 (43 dates) · read-only
 
 > **Deviations, stated up front.**
 > 
@@ -11,7 +11,7 @@
 > 2. **It does not modify `daily-sweep.md`.** The streak column a reader wants in the
 >    sweep lives here instead, because that file is a cron product and this builder
 >    must not become a second writer on it.
-> 3. **28 date(s) published no readable Tier-A board** and are not counted
+> 3. **29 date(s) published no readable Tier-A board** and are not counted
 >    as boards — see *Coverage* below. A streak spanning one of them is not broken
 >    by a run that produced nothing.
 
@@ -94,8 +94,8 @@ Tier-A on 2026-12-24, with the persistence column a sweep table does not carry.
 
 | Board | Dated directories | Readable boards |
 |---|---|---|
-| tier-a | 71 | 43 |
-| focus | 71 | 43 |
+| tier-a | 72 | 43 |
+| focus | 72 | 43 |
 
 Dates that published no readable Tier-A board:
 
@@ -129,6 +129,7 @@ Dates that published no readable Tier-A board:
 | 2026-12-12 | no tier-a.csv |
 | 2026-12-19 | no tier-a.csv |
 | 2026-12-26 | no tier-a.csv |
+| 2026-12-28 | no tier-a.csv |
 
 ## How to read it
 

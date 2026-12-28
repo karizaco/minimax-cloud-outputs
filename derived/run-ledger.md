@@ -1,6 +1,6 @@
 # Run ledger — which routine published what, and when
 
-**Source:** derived read of the published artifacts, against the schedule in the migration repo's roster.json (as of 2026-12-12, re-read 2026-12-27), and the run records in `runs/`; no source file is modified · **Built:** 2026-12-27 · **Covers:** 1239 artifact-date rows across 29 routines and 47 trading sessions · read-only
+**Source:** derived read of the published artifacts, against the schedule in the migration repo's roster.json (as of 2026-12-12, re-read 2026-12-27), and the run records in `runs/`; no source file is modified · **Built:** 2026-12-28 · **Covers:** 1252 artifact-date rows across 29 routines and 47 trading sessions · read-only
 
 > **Read this before the table.**
 >
@@ -24,10 +24,10 @@
 | published, on schedule | 953 |
 | published, off schedule | 3 |
 | published, before the calendar this repo records | 57 |
-| published, after the calendar this repo records | 4 |
+| published, after the calendar this repo records | 17 |
 | expected but not present in this repo | 37 |
 | expected, before the routine had started publishing here | 185 |
-| **total** | **1239** |
+| **total** | **1252** |
 
 ## By routine
 
@@ -73,6 +73,17 @@ this artifact exists to show.
 
 | Routine | Records | Late | Median lag (min) | Worst lag (min) | Status disagreements |
 |---|---|---|---|---|---|
+| 19-earnings-reminder-daily | 1 | 0 | 15 | 15 | 0 |
+| 02-asia-pre-market-reactions | 1 | 0 | 24 | 24 | 0 |
+| 26-agentic-pre-market-brief | 1 | 0 | 24 | 24 | 0 |
+| 92a-preopen-catalyst-capture-0830 | 1 | 0 | 4 | 4 | 0 |
+| 08-stock-screener-pre-market-gapper | 1 | 0 | — | — | 0 |
+| 25-ntrt-gap-brief-daily | 1 | 1 | 21 | 21 | 0 |
+| 26b-agentic-pre-market-brief-refresh-0920 | 1 | 0 | 9 | 9 | 0 |
+| 17-us-stocks-in-play-open | 1 | 0 | 12 | 12 | 0 |
+| 92b-preopen-catalyst-capture-0950 | 1 | 0 | 4 | 4 | 0 |
+| 12-cross-asset-correlation-snapshot | 1 | 0 | 4 | 4 | 0 |
+| 15b-earnings-reaction-settlement | 1 | 0 | 7 | 7 | 0 |
 | 14-macro-calendar-week-ahead | 1 | 0 | 11 | 11 | 0 |
 | 22-weekly-market-recap-preview | 1 | 0 | 33 | 33 | 0 |
 
@@ -1343,6 +1354,19 @@ counted apart from the scheduled runs so the two are not confused.
 | 2026-12-27 | 01-weekly-mcp-health-check | published_after_calendar | `mcp-health/2026-W52.md` | — |
 | 2026-12-27 | 14-macro-calendar-week-ahead | published_after_calendar | `macro-calendar/2026-12-27-week-ahead.md` | — |
 | 2026-12-27 | 22-weekly-market-recap-preview | published_after_calendar | `weekly/2026-12-27-preview.md` | — |
+| 2026-12-28 | 02-asia-pre-market-reactions | published_after_calendar | `asia-pre-market/2026-12-28.md` | — |
+| 2026-12-28 | 07-stock-screener-focus-rvol-09:45 | published_after_calendar | `daily-screens/2026-12-28/focus-rvol-snapshot.md` | — |
+| 2026-12-28 | 08-stock-screener-pre-market-gapper | published_after_calendar | `daily-screens/2026-12-28/pre-market-gapper.md` | — |
+| 2026-12-28 | 12-cross-asset-correlation-snapshot | published_after_calendar | `cross-asset/2026-12-28.md` | — |
+| 2026-12-28 | 15-earnings-reaction-scanner | published_after_calendar | `earnings/2026-12-28-reactions.md` | — |
+| 2026-12-28 | 15b-earnings-reaction-settlement | published_after_calendar | `earnings/2026-12-28-reactions-settled.md` | — |
+| 2026-12-28 | 17-us-stocks-in-play-open | published_after_calendar | `us-stocks-in-play/2026-12-28-open.md` | — |
+| 2026-12-28 | 19-earnings-reminder-daily | published_after_calendar | `earnings/2026-12-28-reminders.md` | — |
+| 2026-12-28 | 25-ntrt-gap-brief-daily | published_after_calendar | `ntrt/2026-12-28.md` | — |
+| 2026-12-28 | 26-agentic-pre-market-brief | published_after_calendar | `daily-briefs/2026-12-28-pre-market.md` | — |
+| 2026-12-28 | 26b-agentic-pre-market-brief-refresh-0920 | published_after_calendar | `daily-briefs/2026-12-28-pre-market-refresh.md` | — |
+| 2026-12-28 | 92a-preopen-catalyst-capture-0830 | published_after_calendar | `preopen-feed/2026-12-28-0830.md` | — |
+| 2026-12-28 | 92b-preopen-catalyst-capture-0950 | published_after_calendar | `preopen-feed/2026-12-28-0950.md` | — |
 
 ## Method and caveats
 

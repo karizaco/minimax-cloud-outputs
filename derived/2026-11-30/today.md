@@ -1,6 +1,6 @@
 # Today — 2026-11-30
 
-**Source:** derived join of the session's artifacts, the skip markers, the run records, `derived/2026-11-30/{confirmation.csv,ledger.jsonl,exceptions.json}`; no source file is modified · **Built:** 2026-12-27 · **Covers:** session 2026-11-30 · 21 scheduled slot(s) · read-only
+**Source:** derived join of the session's artifacts, the skip markers, the run records, `derived/2026-11-30/{confirmation.csv,ledger.jsonl,exceptions.json}`; no source file is modified · **Built:** 2026-12-28 · **Covers:** session 2026-11-30 · 21 scheduled slot(s) · read-only
 
 **21 of 21 scheduled slots published**.
 The names the most pre-market routines saw: **SNDK** (3), **ANT** (3), **TSLA** (3), **SPCX** (3), **NVDA** (3).

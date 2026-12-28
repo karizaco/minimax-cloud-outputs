@@ -1,6 +1,6 @@
 # Setup journal — next session versus the published close
 
-**Source:** derived join of `daily-screens/<date>/{stalk,tier-a}.csv` to the next `us-eod/<date>.csv` (no routine artifact is modified) · **Built:** 2026-12-27 · **Covers:** 578 published setup-row(s) across 2026-10-22 → 2026-12-24; 573 scored, 5 waiting on a session that has not settled · read-only
+**Source:** derived join of `daily-screens/<date>/{stalk,tier-a}.csv` to the next `us-eod/<date>.csv` (no routine artifact is modified) · **Built:** 2026-12-28 · **Covers:** 578 published setup-row(s) across 2026-10-22 → 2026-12-24; 573 scored, 5 waiting on a session that has not settled · read-only
 
 > **Read this before the table.**
 >

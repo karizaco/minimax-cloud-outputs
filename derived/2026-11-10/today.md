@@ -1,6 +1,6 @@
 # Today — 2026-11-10
 
-**Source:** derived join of the session's artifacts, the skip markers, the run records, `derived/2026-11-10/{confirmation.csv,ledger.jsonl,exceptions.json}`; no source file is modified · **Built:** 2026-12-27 · **Covers:** session 2026-11-10 · 20 scheduled slot(s) · read-only
+**Source:** derived join of the session's artifacts, the skip markers, the run records, `derived/2026-11-10/{confirmation.csv,ledger.jsonl,exceptions.json}`; no source file is modified · **Built:** 2026-12-28 · **Covers:** session 2026-11-10 · 20 scheduled slot(s) · read-only
 
 **20 of 20 scheduled slots published**.
 The names the most pre-market routines saw: **TTD** (4), **RKLB** (3), **PEPG** (2), **APPS** (2), **BW** (2).
