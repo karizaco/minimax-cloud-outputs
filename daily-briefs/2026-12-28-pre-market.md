@@ -5,8 +5,10 @@ contract: premarket-brief-artifact-v3
 fire_time_et: 2026-12-28 08:30
 snapshot_et: 08:34
 source: TradingView america scanner (one pull, 08:34 ET) + MCP-bridge market-recap
-status: ok
-themes: 5
+status: degraded
+run_status: on_time
+lag_min: 22
+themes: 6
 up_3pct: 130
 down_3pct: 461
 screen_complete: true
@@ -17,7 +19,7 @@ degraded_sources: 3
 
 # Pre-market brief - Monday 28 December 2026
 
-**DEGRADED 3 · US pre-market brief · rare earths bid, chips and travel sold**
+**DEGRADED 3 · US pre-market brief · rare earths bid, chips sold, published 22 min late**
 
 ## Bottom line
 
@@ -404,6 +406,7 @@ Front-month futures and the overnight markets, as of the timestamps shown. Cash 
 | Published watchlist | refs/watchlist.yaml | ok - 8 tickers, fetched at run time |
 | News wires | Reuters, AP, Dow Jones/Morningstar, WSJ, Yahoo Finance, Investing.com, Seoul Economic Daily, Aju Press, GlobeNewswire | ok - every published catalyst carries a source URL in the cluster section |
 | Tail screen coverage | scanner.tradingview.com/america/scan, +/-15% band | degraded - 400 of 2,701 rows returned, so the tail cohort below is a floor and not the whole band |
+| Fire dispatch and publication | window_check.sh at 08:31 ET, and this artifact's own front matter | ok - the 08:30 ET fire was dispatched on time and the first window check reported stall_min 0 and run-status on_time. The tape is the 08:34 ET pull of that slot, four minutes into it, so this board is a live read of the slot and not a reconstruction; it was published 22 minutes after the slot, and that 22 minutes is this agent's processing time, not a platform stall - the run record therefore carries stall_min 0 |
 | Macro coverage | macro_actual.py (Empire State, Employment Situation) | degraded - the Empire leg returned a month-anchored December value whose release date is 2026-12-15, so no release of the day is published and the Dallas Fed at 10:30 ET was not pulled |
 
 Cap reconciliation rebuilt two caps outright, and both are published with the source that won:
