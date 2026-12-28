@@ -8,6 +8,8 @@ _contract: premarket-artifact-v7 · flagged: 0 · scanned: 12 · gate: |gap|>=4.
 
 # Pre-Market Gapper — Monday, 28 December 2026
 
+**DEGRADED 2 · US pre-market gap board · no executed tape, so the Focus book is unmeasured**
+
 Pre-market snapshots **08:40:19 ET (wave 1, 12 names), 08:49:26 ET (wave 2, 0 names)**; universe = the Focus list of the completed **2026-12-24** 18:30 ET sweep (12 names); every gap is measured against that session's settled close. **The Nasdaq extended-trading tape answered HTTP 403 from this egress, so the Focus book carries NO executed prints and the market ladder (TradingView) is the book.**
 
 ## TL;DR
