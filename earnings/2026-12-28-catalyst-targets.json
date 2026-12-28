@@ -1,0 +1,108 @@
+{
+  "us": [],
+  "eu": [
+    {
+      "name": "BTRW",
+      "company": "Barratt Redrow plc",
+      "market": "uk",
+      "chg": 2.55
+    },
+    {
+      "name": "SER",
+      "company": "Serica Energy PLC",
+      "market": "uk",
+      "chg": -2.54
+    },
+    {
+      "name": "IMB",
+      "company": "Imperial Brands PLC",
+      "market": "uk",
+      "chg": 4.87
+    }
+  ],
+  "au": [],
+  "apac": [
+    {
+      "name": "W05",
+      "market": "singapore",
+      "company": "Wing Tai Holdings Limited",
+      "chg": -2.88
+    },
+    {
+      "name": "H22",
+      "market": "singapore",
+      "company": "Hong Leong Asia Ltd.",
+      "chg": 2.72
+    },
+    {
+      "name": "CH",
+      "market": "thailand",
+      "company": "Chin Huay Public Co., Ltd.",
+      "chg": 6.06
+    },
+    {
+      "name": "6017",
+      "market": "ksa",
+      "company": "Jahez International Company for Information Systems Technology",
+      "chg": 9.77
+    },
+    {
+      "name": "301053",
+      "market": "china",
+      "company": "Yoantion Industrial Inc. Ltd. Class A",
+      "chg": 20.01
+    },
+    {
+      "name": "ONEPOINT",
+      "market": "india",
+      "company": "One Point One Solutions Ltd.",
+      "chg": -20.0
+    },
+    {
+      "name": "ALSL",
+      "market": "india",
+      "company": "Alacrity Securities Ltd.",
+      "chg": -20
+    },
+    {
+      "name": "GCSL",
+      "market": "india",
+      "company": "Gretex Corporate Services Ltd",
+      "chg": -20.0
+    },
+    {
+      "name": "688635",
+      "market": "china",
+      "company": "Wuhan Changjin Photonics Technology Co., Ltd. Class A",
+      "chg": 20.0
+    },
+    {
+      "name": "301560",
+      "market": "china",
+      "company": "PXI Auto Components Suzhou Co. Ltd. Class A",
+      "chg": 19.98
+    },
+    {
+      "name": "BIZ",
+      "market": "thailand",
+      "company": "Business Alignment Public Co. Ltd.",
+      "chg": -12.46
+    }
+  ],
+  "budget": {
+    "US": 0,
+    "EU": 3,
+    "AU": 2,
+    "APAC": 11
+  },
+  "budget_total": 16,
+  "budget_cap": 16,
+  "budget_rule": "the US slice covers the rows whose earnings event can still explain today's move (fresh = the report is dated on the scan date), the EU/AU/APAC floors are never squeezed, and the leftover goes to the region with the most unexplained rows",
+  "calendar_fallback": "none",
+  "calendar_fallback_rows": 0,
+  "earnings_calendar_rows": 0,
+  "asx_announcement_rows": 0,
+  "asx_fresh": [],
+  "earnings_field_stale_rows": 0,
+  "catalyst_file": "/workspace/catalog/catalysts/2026-12-28.md"
+}
