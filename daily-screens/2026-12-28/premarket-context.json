@@ -1,0 +1,65 @@
+{
+  "catalysts": {
+    "CRML": {
+      "confirmed": true,
+      "source": "PriceMarket / SquawkNews pre-market coverage and Jin10 (via Binance Square), Dec 28 2026",
+      "note": "group move on one policy story: Trump let the AI chip export bill become law and China weighs rare-earth export limits — CRML +14.3% pre-market"
+    },
+    "USAR": {
+      "confirmed": true,
+      "source": "Stocktwits via Yahoo Finance, Dec 27 2026 21:02 PT; Reuters, Dec 28 2026",
+      "note": "Trump did not veto the Export Controls Modernization Act (it takes effect in 10 days) and Beijing weighs rare-earth limits — USAR gapped ~9% pre-market"
+    },
+    "UUUU": {
+      "confirmed": true,
+      "source": "Stocktwits via Yahoo Finance, Dec 27 2026 (USAR, MP, UUUU jumped overnight); Nasdaq /info quote, Dec 28 2026",
+      "note": "the same policy story — UUUU jumped nearly 9% overnight on the rare-earth supply-chain re-rating"
+    },
+    "NB": {
+      "confirmed": true,
+      "source": "Jin10 via Binance Square, Dec 28 2026 (MP +3.2%, USAR +8.8%, NioCorp +4.9%, CRML +10.5%)",
+      "note": "group move on the same rare-earth/critical-minerals policy story"
+    },
+    "ALM": {
+      "confirmed": true,
+      "source": "Seeking Alpha, 'Biggest stock movers Monday: ALM, USAR, UUUU, CRML, RCAT, AGLT', Dec 28 2026",
+      "note": "group move on the same policy story (ALM tungsten +4.6% on the live quote)"
+    },
+    "UAMY": {
+      "confirmed": false,
+      "source": "no UAMY-specific release found this run; the move tracks the same critical-minerals complex",
+      "note": "group move, not an issuer release — antimony is on the same China-export-curb list (no UAMY release found)"
+    },
+    "SMCI": {
+      "confirmed": true,
+      "source": "Yahoo Finance / Benzinga, Dec 28 2026 06:27 ET",
+      "note": "Super Micro seeks approval for 750M more shares as its headroom runs low — dilution overhang, SMCI -5.8% pre-market"
+    }
+  },
+  "notes": [
+    "**The driver class on the ladder is wrong for the biggest names, and this run says so.** The engine classified CRML, UAMY, USAR, UUUU, NB and ALM as IDIOSYNCRATIC because the materials ETFs were flat (XLB -0.30%), but the whole critical-minerals and rare-earth complex gapped on ONE policy story: Trump did not veto the Export Controls Modernization Act on Sunday night, so it takes effect in 10 days, and Beijing was weighing rare-earth export limits in response. A group moving on one story is a SECTOR/policy beta, not six independent setups.",
+    "**The market backdrop is a second, opposite driver.** Reuters (Dec 28): US index futures slipped as tighter chip restrictions against China revived AI-trade worries and Washington's strikes on Cuba added geopolitical uncertainty — SPY -0.60% and QQQ -0.91% pre-market, SMH -1.94%. The lower half of the ladder (SMCI -5.8%, BTDR -5.8%, LAES -6.8%, XNDU -6.2%) is that backdrop plus any name-specific news; SMCI also carries its own dilution catalyst.",
+    "**The denominator is confirmed three ways.** Every reference close is the 2026-12-24 settled close taken from the prior sweep's own focus.csv (close column chosen BY DATE; screen_close_resolved rejected as the T+1 data date) and confirmed independently by the TradingView scanner, the Nasdaq session-exact per-symbol history and the bridge's market-recap quotes (UUUU 6.75, CRML 2.94, UAMY 2.74, USAR 6.095 — all agreeing).",
+    "**Two published defects were worked around at run time.** (1) The resolver sends a Chrome-like User-Agent to api.nasdaq.com, which this egress SILENTLY blocks (measured this run: plain Mozilla/5.0 -> HTTP 200 in 3.0 s; Chrome-like UA -> timeout to the 30 s deadline), so the run used a local copy with the plain UA and the session calendar was resolved from the market's own SPY history. (2) The renderer hard-coded 'ok' for the tape and Cboe in its source table; the local copy derives those statuses from the pull data instead of asserting them."
+  ],
+  "source_health": [
+    {
+      "source": "Nasdaq /historical (per symbol, session-exact)",
+      "query": "api.nasdaq.com/api/quote/<SYM>/historical?assetclass=stocks (urllib, plain Mozilla/5.0 UA)",
+      "status": "ok",
+      "role": "session-exact confirmation of the 2026-12-24 reference close for all 12 Focus names"
+    },
+    {
+      "source": "Bridge market-recap (Yahoo Finance keyless)",
+      "query": "mcp_bridge.py market-recap get_quotes (batched, 7 symbols, 1 unit)",
+      "status": "ok",
+      "role": "independent confirmation of the prior regular-session close; serves the 2026-12-24 close, never a pre-market print"
+    },
+    {
+      "source": "web_search / wire and pre-market coverage",
+      "query": "Reuters, Stocktwits via Yahoo Finance, Seeking Alpha, Jin10 via Binance Square, Benzinga",
+      "status": "ok",
+      "role": "the confirmed catalysts and the group-move note"
+    }
+  ]
+}
