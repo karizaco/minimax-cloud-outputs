@@ -18,6 +18,8 @@ _contract: breadth-artifact-v1 · data_date 2026-12-28 · universe 892 names · 
 
 # Breadth & Regime Snapshot — Tuesday, 29 December 2026 (intraday, cron #10)
 
+**DEGRADED 1 · US large-cap breadth, intraday 14:00 ET · Cboe volatility feed 403, Yahoo fallback**
+
 Intraday read fired **2026-12-29 14:00:00 ET**. The settled breadth layer is the **2026-12-28** close (shibui is T+1 and today's bar has not landed yet); the tape and the volatility pair below are the **live 2026-12-29 session**. Source of record for prices: the MCP bridge's `market-recap` — every symbol cross-checked against CNBC inside the same response and all `agree`.
 
 ## TL;DR
