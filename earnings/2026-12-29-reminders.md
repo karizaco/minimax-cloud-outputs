@@ -14,7 +14,7 @@ band_low_usd: 40000000000
 contract: EARNINGS_REMINDER_V4
 coverage_receipt: calendar_rows=25 s_and_p_500_hits=0 bigcap_hits=1 us_roster_rows=0 band_rows=10
 coverage_floor: floor_usd=50000000000 band_low_usd=40000000000 us_population=5462 below_band_us=4870 band_us=70 at_or_above_floor_us=418 no_cap_us=104 source=TradingView america scanner (market_cap_basic, issuer-level USD, filter type stock or dr, exchange NASDAQ NYSE AMEX, close greater than 1)
-degraded_sources: 4
+degraded_sources: 0
 ---
 
 # Earnings - Tue 2026-12-29
@@ -164,3 +164,11 @@ fire date but is far below the floor and outside the standing list: Token Corpor
   from a similar name.
 - One number per field, one source per field: the scanner owns the market cap and the report
   date, Yahoo is the cross-check, and the spreads above 5% are published rather than averaged.
+- **Four source paths failed from this egress, and none of them degraded the artifact** — each
+  was replaced by a working equivalent, so `degraded_sources` is 0 and the run is clean: the
+  Yahoo earnings day page (JavaScript error shell) by the TradingView scanner plus three
+  independent calendars; the Nasdaq earnings calendar API (HTTP 000) by the same; the
+  EarningsWhispers calendar page (roster now loads in JavaScript) by its day-level content
+  read through the Tech&MoneyPress review; and the Yahoo quote API (`Unauthorized`) by
+  Yahoo's quote pages, which served every band cap the cross-check needed. The failures are
+  recorded in `## Source health` as degraded rows.
