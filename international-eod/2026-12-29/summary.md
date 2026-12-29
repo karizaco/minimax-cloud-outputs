@@ -1,6 +1,6 @@
 # Cron #05 eod-international-daily - Tuesday, 29 December 2026
 
-**OK - all 16 international EOD markets traded on the first full session after Christmas - caps in USD, prices in listing currency**
+**OK · international EOD, 16 markets · caps in USD, prices in listing currency**
 
 ## TL;DR
 

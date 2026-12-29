@@ -1,6 +1,6 @@
 {
  "date": "2026-12-29",
- "generated_at": "2026-12-29T21:40:37Z",
+ "generated_at": "2026-12-29T21:42:48Z",
  "provenance": "TradingView per-country scanners (issuer-country filtered, type=stock, one complete pull per region, 16/16, each asserted on the set test) plus the America scanner for the US-listing map and the cross-venue cap check; index levels from the TradingView global index scan and the venues' own index pages and the exchange wires (Kabutan, Taipei Ticker, Euronext live index pages, Euronext Athens, Nasdaq OMX, Wiener Boerse, AAP, Yahoo Finance, Alliance News, CNBC via EuropeQuant); the per-region prior-session anchors were probed against Yahoo's session bars rather than assumed; FX from Frankfurter (rate date 2026-12-29) with TWD from open.er-api; catalysts sourced inline from the exchange wires, company releases and analyst notes named in each row.",
  "market_cap_unit": "USD",
  "price_currency": "listing (the currency column)",
