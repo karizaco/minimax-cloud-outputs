@@ -11,7 +11,7 @@
 > 2. **It does not modify `daily-sweep.md`.** The streak column a reader wants in the
 >    sweep lives here instead, because that file is a cron product and this builder
 >    must not become a second writer on it.
-> 3. **28 date(s) published no readable Tier-A board** and are not counted
+> 3. **29 date(s) published no readable Tier-A board** and are not counted
 >    as boards — see *Coverage* below. A streak spanning one of them is not broken
 >    by a run that produced nothing.
 
@@ -97,8 +97,8 @@ Tier-A on 2026-12-28, with the persistence column a sweep table does not carry.
 
 | Board | Dated directories | Readable boards |
 |---|---|---|
-| tier-a | 72 | 44 |
-| focus | 72 | 44 |
+| tier-a | 73 | 44 |
+| focus | 73 | 44 |
 
 Dates that published no readable Tier-A board:
 
@@ -132,6 +132,7 @@ Dates that published no readable Tier-A board:
 | 2026-12-12 | no tier-a.csv |
 | 2026-12-19 | no tier-a.csv |
 | 2026-12-26 | no tier-a.csv |
+| 2026-12-29 | no tier-a.csv |
 
 ## How to read it
 

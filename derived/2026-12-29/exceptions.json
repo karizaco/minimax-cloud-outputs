@@ -1,0 +1,664 @@
+{
+ "date": "2026-12-29",
+ "trading_day": true,
+ "fleet": {
+  "missing": [],
+  "disagrees": [],
+  "late": [],
+  "skip_contradicts_calendar": [],
+  "degraded": [
+   {
+    "routine": "15-earnings-reaction-scanner",
+    "label": "Earnings reactions",
+    "nn": "15",
+    "slot": "08:00",
+    "days": "Mon-Fri",
+    "artifact": "earnings/2026-12-29-reactions.md",
+    "state": "published",
+    "scan": "degraded",
+    "scan_n": 1,
+    "caveat": "earnings-reaction-scanner \u00b7 Nasdaq earnings calendar degraded",
+    "consistent": true,
+    "run_status": "on_time",
+    "lag_min": 13,
+    "reason": null
+   },
+   {
+    "routine": "08-stock-screener-pre-market-gapper",
+    "label": "Pre-market gapper",
+    "nn": "08",
+    "slot": "08:34",
+    "days": "Mon-Fri",
+    "artifact": "daily-screens/2026-12-29/pre-market-gapper.md",
+    "state": "published",
+    "scan": "degraded",
+    "scan_n": 1,
+    "caveat": "US pre-market gap board \u00b7 the tape of record was substituted, so size is a stand-in reading",
+    "consistent": true,
+    "run_status": "on_time",
+    "lag_min": null,
+    "reason": null
+   },
+   {
+    "routine": "25-ntrt-gap-brief-daily",
+    "label": "NTRT gap brief",
+    "nn": "25",
+    "slot": "08:45",
+    "days": "Mon-Fri",
+    "artifact": "ntrt/2026-12-29.md",
+    "state": "published",
+    "scan": "degraded",
+    "scan_n": 1,
+    "caveat": "SEED +105.8% is the day's extreme \u00b7 pre-open tape short at 83 rows",
+    "consistent": true,
+    "run_status": "on_time",
+    "lag_min": 19,
+    "reason": null
+   },
+   {
+    "routine": "17-us-stocks-in-play-open",
+    "label": "Stocks in play (open)",
+    "nn": "17",
+    "slot": "09:50",
+    "days": "Mon-Fri",
+    "artifact": "us-stocks-in-play/2026-12-29-open.md",
+    "state": "published",
+    "scan": "degraded",
+    "scan_n": 2,
+    "caveat": "US stocks in play (open) \u00b7 rare earths bid, Xerox squeeze unwinds",
+    "consistent": true,
+    "run_status": "on_time",
+    "lag_min": 9,
+    "reason": null
+   },
+   {
+    "routine": "15b-earnings-reaction-settlement",
+    "label": "EU/UK settlement",
+    "nn": "15b",
+    "slot": "12:15",
+    "days": "Mon-Fri",
+    "artifact": "earnings/2026-12-29-reactions-settled.md",
+    "state": "published",
+    "scan": "degraded",
+    "scan_n": 1,
+    "caveat": "EU/UK earnings-reaction settlement, 26 rows \u00b7 US gap path is mid-session, not a settled close",
+    "consistent": true,
+    "run_status": "on_time",
+    "lag_min": 4,
+    "reason": null
+   }
+  ]
+ },
+ "confirmed": [],
+ "unexplained_movers": [],
+ "not_looked_up": [],
+ "gap_conflicts": [
+  {
+   "ticker": "SEED",
+   "spread_pp": 109.69,
+   "sign_flip": true,
+   "values": {
+    "NTRT #25": 105.77,
+    "brief #26": -3.92
+   }
+  },
+  {
+   "ticker": "DLXY",
+   "spread_pp": 15.89,
+   "sign_flip": true,
+   "values": {
+    "NTRT #25": -3.74,
+    "brief #26": 12.15
+   }
+  },
+  {
+   "ticker": "SAGT",
+   "spread_pp": 11.53,
+   "sign_flip": true,
+   "values": {
+    "NTRT #25": 7.29,
+    "brief #26": -4.24
+   }
+  },
+  {
+   "ticker": "NUR",
+   "spread_pp": 6.41,
+   "sign_flip": true,
+   "values": {
+    "NTRT #25": 3.24,
+    "brief #26": -3.17,
+    "pre-open #92a": -3.17
+   }
+  },
+  {
+   "ticker": "LZM",
+   "spread_pp": 19.57,
+   "sign_flip": false,
+   "values": {
+    "NTRT #25": 6.37,
+    "brief #26": 13.92,
+    "earnings #15": 25.94,
+    "pre-open #92a": 15.48
+   }
+  },
+  {
+   "ticker": "FOFO",
+   "spread_pp": 17.13,
+   "sign_flip": false,
+   "values": {
+    "NTRT #25": 31.19,
+    "brief #26": 47.43,
+    "pre-open #92a": 48.32
+   }
+  },
+  {
+   "ticker": "RMSG",
+   "spread_pp": 12.16,
+   "sign_flip": false,
+   "values": {
+    "NTRT #25": 50.06,
+    "brief #26": 62.22,
+    "pre-open #92a": 60.33
+   }
+  },
+  {
+   "ticker": "JEM",
+   "spread_pp": 11.31,
+   "sign_flip": false,
+   "values": {
+    "NTRT #25": 11.67,
+    "brief #26": 22.98,
+    "pre-open #92a": 20.96
+   }
+  },
+  {
+   "ticker": "AURE",
+   "spread_pp": 9.63,
+   "sign_flip": false,
+   "values": {
+    "NTRT #25": 4.23,
+    "brief #26": 13.86
+   }
+  },
+  {
+   "ticker": "NTCL",
+   "spread_pp": 6.71,
+   "sign_flip": false,
+   "values": {
+    "NTRT #25": -7.26,
+    "brief #26": -13.97
+   }
+  },
+  {
+   "ticker": "GYGY",
+   "spread_pp": 6.41,
+   "sign_flip": false,
+   "values": {
+    "NTRT #25": 13.78,
+    "brief #26": 7.37
+   }
+  },
+  {
+   "ticker": "SGLY",
+   "spread_pp": 6.1,
+   "sign_flip": false,
+   "values": {
+    "NTRT #25": 18.07,
+    "brief #26": 24.17,
+    "pre-open #92a": 22.51
+   }
+  },
+  {
+   "ticker": "AGRZ",
+   "spread_pp": 5.9,
+   "sign_flip": false,
+   "values": {
+    "NTRT #25": 11.83,
+    "brief #26": 5.93
+   }
+  },
+  {
+   "ticker": "DERM",
+   "spread_pp": 5.44,
+   "sign_flip": false,
+   "values": {
+    "NTRT #25": 3.26,
+    "brief #26": 8.7
+   }
+  },
+  {
+   "ticker": "XCUR",
+   "spread_pp": 5.24,
+   "sign_flip": false,
+   "values": {
+    "NTRT #25": 12.57,
+    "brief #26": 7.33
+   }
+  },
+  {
+   "ticker": "IMCC",
+   "spread_pp": 5.08,
+   "sign_flip": false,
+   "values": {
+    "NTRT #25": -13.45,
+    "brief #26": -17.87,
+    "pre-open #92a": -18.53
+   }
+  },
+  {
+   "ticker": "RIME",
+   "spread_pp": 4.75,
+   "sign_flip": false,
+   "values": {
+    "NTRT #25": -9.66,
+    "brief #26": -12.63,
+    "pre-open #92a": -14.41
+   }
+  },
+  {
+   "ticker": "SPPL",
+   "spread_pp": 4.51,
+   "sign_flip": false,
+   "values": {
+    "NTRT #25": -9.06,
+    "brief #26": -4.9,
+    "pre-open #92a": -4.55
+   }
+  },
+  {
+   "ticker": "VEEE",
+   "spread_pp": 4.5,
+   "sign_flip": false,
+   "values": {
+    "NTRT #25": -11.92,
+    "brief #26": -7.42
+   }
+  },
+  {
+   "ticker": "ELPW",
+   "spread_pp": 4.15,
+   "sign_flip": false,
+   "values": {
+    "NTRT #25": -15.77,
+    "brief #26": -11.96,
+    "pre-open #92a": -11.62
+   }
+  },
+  {
+   "ticker": "PMAX",
+   "spread_pp": 4.15,
+   "sign_flip": false,
+   "values": {
+    "NTRT #25": -3.54,
+    "brief #26": -7.69,
+    "pre-open #92a": -7.69
+   }
+  },
+  {
+   "ticker": "NEXR",
+   "spread_pp": 4.12,
+   "sign_flip": false,
+   "values": {
+    "NTRT #25": -15.97,
+    "brief #26": -11.85,
+    "pre-open #92a": -15.97
+   }
+  },
+  {
+   "ticker": "NIVF",
+   "spread_pp": 4.11,
+   "sign_flip": false,
+   "values": {
+    "NTRT #25": -19.2,
+    "brief #26": -15.09,
+    "pre-open #92a": -17.81
+   }
+  },
+  {
+   "ticker": "MRNO",
+   "spread_pp": 4.03,
+   "sign_flip": false,
+   "values": {
+    "NTRT #25": -5.67,
+    "brief #26": -9.46,
+    "pre-open #92a": -9.7
+   }
+  },
+  {
+   "ticker": "OBAI",
+   "spread_pp": 3.85,
+   "sign_flip": false,
+   "values": {
+    "NTRT #25": 3.12,
+    "brief #26": -0.73
+   }
+  },
+  {
+   "ticker": "VERI",
+   "spread_pp": 3.43,
+   "sign_flip": false,
+   "values": {
+    "NTRT #25": 3.62,
+    "brief #26": 0.19
+   }
+  },
+  {
+   "ticker": "CRML",
+   "spread_pp": 3.42,
+   "sign_flip": false,
+   "values": {
+    "NTRT #25": 4.27,
+    "brief #26": 0.85
+   }
+  },
+  {
+   "ticker": "BGL",
+   "spread_pp": 3.39,
+   "sign_flip": false,
+   "values": {
+    "NTRT #25": -22.02,
+    "brief #26": -18.67,
+    "pre-open #92a": -18.63
+   }
+  },
+  {
+   "ticker": "SLBT",
+   "spread_pp": 3.38,
+   "sign_flip": false,
+   "values": {
+    "NTRT #25": 6.92,
+    "brief #26": 10.3
+   }
+  },
+  {
+   "ticker": "GPRO",
+   "spread_pp": 3.18,
+   "sign_flip": false,
+   "values": {
+    "NTRT #25": 4.19,
+    "brief #26": 7.08,
+    "pre-open #92a": 7.37
+   }
+  },
+  {
+   "ticker": "VBIO",
+   "spread_pp": 3.05,
+   "sign_flip": false,
+   "values": {
+    "NTRT #25": -3.05,
+    "brief #26": -6.1
+   }
+  },
+  {
+   "ticker": "WNW",
+   "spread_pp": 2.79,
+   "sign_flip": false,
+   "values": {
+    "NTRT #25": 6.5,
+    "brief #26": 6.51,
+    "pre-open #92a": 3.72
+   }
+  },
+  {
+   "ticker": "TEAD",
+   "spread_pp": 2.75,
+   "sign_flip": false,
+   "values": {
+    "NTRT #25": 4.45,
+    "brief #26": 1.7
+   }
+  },
+  {
+   "ticker": "VRAX",
+   "spread_pp": 2.59,
+   "sign_flip": false,
+   "values": {
+    "NTRT #25": -8.25,
+    "brief #26": -5.66
+   }
+  },
+  {
+   "ticker": "OMSW",
+   "spread_pp": 2.58,
+   "sign_flip": false,
+   "values": {
+    "NTRT #25": -5.59,
+    "brief #26": -8.02,
+    "pre-open #92a": -8.17
+   }
+  },
+  {
+   "ticker": "RFL",
+   "spread_pp": 2.55,
+   "sign_flip": false,
+   "values": {
+    "NTRT #25": -3.42,
+    "brief #26": -5.97,
+    "pre-open #92a": -5.97
+   }
+  },
+  {
+   "ticker": "HCWB",
+   "spread_pp": 2.38,
+   "sign_flip": false,
+   "values": {
+    "NTRT #25": -5.88,
+    "brief #26": -3.5
+   }
+  },
+  {
+   "ticker": "BTQ",
+   "spread_pp": 2.29,
+   "sign_flip": false,
+   "values": {
+    "NTRT #25": 5.34,
+    "brief #26": 3.05,
+    "pre-open #92a": 3.05
+   }
+  },
+  {
+   "ticker": "LAES",
+   "spread_pp": 2.27,
+   "sign_flip": false,
+   "values": {
+    "NTRT #25": 5.92,
+    "brief #26": 3.65,
+    "pre-open #92a": 3.65
+   }
+  },
+  {
+   "ticker": "MI",
+   "spread_pp": 2.24,
+   "sign_flip": false,
+   "values": {
+    "NTRT #25": -9.19,
+    "brief #26": -8.48,
+    "pre-open #92a": -6.95
+   }
+  },
+  {
+   "ticker": "SDA",
+   "spread_pp": 2.23,
+   "sign_flip": false,
+   "values": {
+    "NTRT #25": -6.21,
+    "brief #26": -8.44
+   }
+  },
+  {
+   "ticker": "CBUS",
+   "spread_pp": 2.22,
+   "sign_flip": false,
+   "values": {
+    "NTRT #25": 5.86,
+    "brief #26": 8.08
+   }
+  },
+  {
+   "ticker": "SLND",
+   "spread_pp": 2.18,
+   "sign_flip": false,
+   "values": {
+    "NTRT #25": 12.11,
+    "brief #26": 9.93,
+    "pre-open #92a": 10.0
+   }
+  },
+  {
+   "ticker": "WETO",
+   "spread_pp": 2.09,
+   "sign_flip": false,
+   "values": {
+    "NTRT #25": -4.02,
+    "brief #26": -1.93
+   }
+  },
+  {
+   "ticker": "HUHU",
+   "spread_pp": 1.88,
+   "sign_flip": false,
+   "values": {
+    "NTRT #25": -3.15,
+    "brief #26": -1.27
+   }
+  },
+  {
+   "ticker": "ZOAR",
+   "spread_pp": 1.85,
+   "sign_flip": false,
+   "values": {
+    "NTRT #25": 10.19,
+    "brief #26": 12.04
+   }
+  },
+  {
+   "ticker": "UTI",
+   "spread_pp": 1.85,
+   "sign_flip": false,
+   "values": {
+    "NTRT #25": 7.04,
+    "brief #26": 5.19
+   }
+  },
+  {
+   "ticker": "ONCY",
+   "spread_pp": 1.82,
+   "sign_flip": false,
+   "values": {
+    "NTRT #25": -8.08,
+    "brief #26": -6.26,
+    "pre-open #92a": -6.26
+   }
+  },
+  {
+   "ticker": "AMOD",
+   "spread_pp": 1.79,
+   "sign_flip": false,
+   "values": {
+    "NTRT #25": 4.49,
+    "brief #26": 2.7,
+    "pre-open #92a": 2.7
+   }
+  },
+  {
+   "ticker": "COOT",
+   "spread_pp": 1.76,
+   "sign_flip": false,
+   "values": {
+    "NTRT #25": 3.57,
+    "brief #26": 1.81
+   }
+  },
+  {
+   "ticker": "FRMM",
+   "spread_pp": 1.72,
+   "sign_flip": false,
+   "values": {
+    "NTRT #25": -3.36,
+    "brief #26": -5.08
+   }
+  },
+  {
+   "ticker": "SDOT",
+   "spread_pp": 1.68,
+   "sign_flip": false,
+   "values": {
+    "NTRT #25": 5.88,
+    "brief #26": 5.88,
+    "pre-open #92a": 7.56
+   }
+  }
+ ],
+ "catalyst_conflicts": [
+  {
+   "ticker": "FOFO",
+   "move": 48.32,
+   "explained_by": {
+    "NTRT #25": "Immediate suspension of sales under its at-the-market equity offering program (Dec 29)"
+   },
+   "unexplained_in": [
+    "pre-open #92a"
+   ]
+  },
+  {
+   "ticker": "NIVF",
+   "move": 19.2,
+   "explained_by": {
+    "NTRT #25": "1-for-200 reverse stock split effective Dec 28, 2026"
+   },
+   "unexplained_in": [
+    "pre-open #92a"
+   ]
+  },
+  {
+   "ticker": "XRX",
+   "move": 10.12,
+   "explained_by": {
+    "NTRT #25": "Cyber-attack fears are reviving demand for paper records; retail buying and short covering extended Monday's +35.1% to $1.77 (Benzinga, Dec 29)"
+   },
+   "unexplained_in": [
+    "pre-open #92a"
+   ]
+  },
+  {
+   "ticker": "GPRO",
+   "move": 7.37,
+   "explained_by": {
+    "NTRT #25": "Streamer 'TOGI' Stoffer's stake drove a +25.9% Monday and a five-session +95.3%; shareholders vote on a cash-and-stock merger Monday (Asktraders, Dec 28)"
+   },
+   "unexplained_in": [
+    "pre-open #92a"
+   ]
+  },
+  {
+   "ticker": "IONQ",
+   "move": 6.9,
+   "explained_by": {
+    "NTRT #25": "Added to the S&P MidCap 400, replacing Equitable Holdings, effective Jan 4 (Barron's, Dec 29)",
+    "pre-open #92a": "IonQ's announced addition to the S&P MidCap 400 is driving attention, with traders anticipating index-fund buying and possible short covering. Others caution that inclusion does not change the business and point to dilution and valuation concerns."
+   },
+   "unexplained_in": [
+    "earnings #15"
+   ]
+  },
+  {
+   "ticker": "LAES",
+   "move": 5.92,
+   "explained_by": {
+    "NTRT #25": "Commits $100M for US expansion, including $50M into quantum technologies (Dec 29)"
+   },
+   "unexplained_in": [
+    "pre-open #92a"
+   ]
+  }
+ ],
+ "families_read": [
+  "NTRT #25",
+  "brief #26",
+  "earnings #15",
+  "gapper #08",
+  "pre-open #92a"
+ ],
+ "count": 0,
+ "conflicts": 58
+}

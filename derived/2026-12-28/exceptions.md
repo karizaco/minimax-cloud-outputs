@@ -1,6 +1,6 @@
 # Exceptions — 2026-12-28
 
-**Source:** derived read of the session's artifacts, `derived/2026-12-28/confirmation.csv`, the ledger, the skip markers and the run records; no source file is modified · **Built:** 2026-12-29 · **Covers:** session 2026-12-28 · 2 exception(s), 96 routine conflict(s) · pre-market families read: NTRT #25, brief #26, earnings #15, gapper #08, pre-open #92a
+**Source:** derived read of the session's artifacts, `derived/2026-12-28/confirmation.csv`, the ledger, the skip markers and the run records; no source file is modified · **Built:** 2026-12-29 · **Covers:** session 2026-12-28 · 3 exception(s), 96 routine conflict(s) · pre-market families read: NTRT #25, brief #26, earnings #15, gapper #08, pre-open #92a
 
 > **Read this before the lists.** These are the items that are NOT routine. A conflict
 > is a disagreement between routines that pulled at different minutes, not proof that
@@ -11,6 +11,7 @@
 
 | Slot | Routine | Exception | Detail |
 |---|---|---|---|
+| 22:30 | Post-market brief | missing | no artifact and no skip marker |
 | 08:45 | NTRT gap brief | late | 21 min after the slot |
 
 **What this means.** A *missing* slot has neither an artifact nor a marker - the

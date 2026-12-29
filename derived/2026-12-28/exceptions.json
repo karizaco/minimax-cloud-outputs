@@ -2,7 +2,24 @@
  "date": "2026-12-28",
  "trading_day": true,
  "fleet": {
-  "missing": [],
+  "missing": [
+   {
+    "routine": "23-agentic-post-market-brief",
+    "label": "Post-market brief",
+    "nn": "23",
+    "slot": "22:30",
+    "days": "Mon-Fri",
+    "artifact": null,
+    "state": "missing",
+    "scan": null,
+    "scan_n": null,
+    "caveat": null,
+    "consistent": null,
+    "run_status": null,
+    "lag_min": null,
+    "reason": null
+   }
+  ],
   "disagrees": [],
   "late": [
    {
@@ -1191,6 +1208,6 @@
   "gapper #08",
   "pre-open #92a"
  ],
- "count": 2,
+ "count": 3,
  "conflicts": 96
 }

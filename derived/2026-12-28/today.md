@@ -2,9 +2,9 @@
 
 **Source:** derived join of the session's artifacts, the skip markers, the run records, `derived/2026-12-28/{confirmation.csv,ledger.jsonl,exceptions.json}`; no source file is modified · **Built:** 2026-12-29 · **Covers:** session 2026-12-28 · 24 scheduled slot(s) · read-only
 
-**23 of 24 scheduled slots published** — 10 with degraded sources, 1 late, 1 not due yet.
+**23 of 24 scheduled slots published** — 10 with degraded sources, 1 late, **1 missing**.
 The names the most pre-market routines saw: **USAR** (3), **UUUU** (3), **LAES** (3), **IREN** (3), **MP** (3).
-2 exception(s) need a look - see `derived/2026-12-28/exceptions.md`.
+3 exception(s) need a look - see `derived/2026-12-28/exceptions.md`.
 
 > Every value below is copied from the artifact named beside it. A blank is *not
 > measured*, never zero. Nothing here is a direction, a size or a recommendation.
@@ -36,7 +36,7 @@ The names the most pre-market routines saw: **USAR** (3), **UUUU** (3), **LAES**
 | 16:35 | Options flow | OK |  |
 | 17:10 | Stocks in play (settled) | DEGRADED 4 | US stocks in play settlement · settled volume re-read from Yahoo's post-bell bar |
 | 18:30 | Daily sweep | DEGRADED 2 | US end-of-day screener sweep · Cboe 403; shibui holiday bar forced the session back to... |
-| 22:30 | Post-market brief | not yet |  |
+| 22:30 | Post-market brief | MISSING |  |
 
 **How to read it.** `DEGRADED n` is the artifact's own count of degraded sources -
 open its source-health section before trusting a number from it. `status disagrees`
@@ -81,6 +81,7 @@ more than two boards are in `derived/persistence.md`.
 
 ## Exceptions
 
+- **Post-market brief** (22:30) is missing - no artifact and no marker.
 - **PDX** settled -17.6% and no routine published a catalyst.
 - 7 name(s) carry opposite-signed pre-market moves in different routines (NSPR, OMSW, NXB, FFR, SMSI).
 
