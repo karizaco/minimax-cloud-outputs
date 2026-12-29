@@ -42,6 +42,11 @@
       "confirmed": false,
       "source": "TheStreet, 12/28 18:37 ET",
       "note": "no catalyst confirmed in this run for Monday's -11.2% (Agility Robotics: no immediate catalyst identified); the near-term event is a major January reveal."
+    },
+    "ATER": {
+      "confirmed": false,
+      "source": "Benzinga pre-market movers, 12/29 08:02 ET",
+      "note": "no catalyst confirmed in this run - Aterian fell over 41% Monday and is down again pre-market; no issuer release found."
     }
   },
   "notes": [
@@ -49,7 +54,7 @@
     "**The pre-market RANGE on every Focus row comes from TradingView**, because the substitute source carries no range; the substitute's price, volume and clock are its own.",
     "**One story moves two rows.** CRML (ladder) and USAR (Focus) are the same POLICY trade - China's rare-earth export limits against the US AI-chip export bill - not two independent setups; CRML +19.4% and USAR +13.1% on Monday, +5.7% and +2.9% pre-market today.",
     "**The quantum complex is three separate catalysts, one complex.** IONQ (S&P MidCap 400 inclusion), LAES ($100M US expansion) and XNDU (Rosenblatt's Quantum Computing Series) each have their own confirmed news, and the sector ETF proxies were flat, so the engine classifies them IDIOSYNCRATIC.",
-    "**The tape's own fade is published, not hidden.** Xerox was +18.1% pre-market at 06:14 ET and is +11.2% at this snapshot; LZM printed +9.4% on the first pull and is +5.4% now. The ladder is re-scanned on every wave, so its gaps MOVE between the pull and the render.",
+    "**The tape's own fade is published, not hidden.** Xerox was +18.1% pre-market at 06:14 ET and is +11.0% at this snapshot; LZM printed +9.4% on the first pull and is +6.1% now. The ladder is re-scanned on every wave, so its gaps MOVE between the pull and the render.",
     "**Macro backdrop:** index futures lower on geopolitical tension (US strikes on Cuba), tighter AI-chip export controls and caution ahead of the FOMC minutes on Dec 30 - SPY -0.01%, QQQ -0.17%, IWM -0.14% pre-market; bitcoin -0.87% overnight from 12-28 16:00 ET, so the crypto-beta names in the Focus book (IREN, GLXY, MSTR) did not move.",
     "**Agility Robotics (AGLT)** fell ~11% Monday into a major January reveal and is +1.8% pre-market - a five-origin, three-stylist setup that went nowhere, and the top non-qualifying name on this board.",
     "**Cboe answered this run** (it needs a www.cboe.com Referer header; the universe resolver did not send one, so the resolver's Cboe confirmation was empty while the pull's cross-check succeeded) - the reference close is therefore confirmed by four sources on every Focus name: the sweep's own focus.csv, TradingView, Cboe and Nasdaq's secondaryData."
