@@ -17,7 +17,7 @@ One pull of the TradingView `america` scanner at **09:21:32**, before the 09:30 
 
 ## Bottom line
 
-1. **The one setup** - **LZM** (Lifezone Metals Limited) - a break of its pre-market high **5.37** is the trigger, invalidated by a trade back to/below prior close **4.24**; the gap is **+6.09%** at a print of **4.4983**, which is 22% of its 4.25-5.37 pre-market range - its catalyst is anchored: the US$831 million MOU to sell its 84% interest in Tembo Nickel to Lygend Resources, with a 60-day exclusivity period and regulatory approvals outstanding - so this is a rung 1 - the class is one of the five slot: `CASH-IN+ANCHORED`.
+1. **The one setup** - **LZM** (Lifezone Metals Limited) - a break of its pre-market high **5.37** is the trigger, invalidated by a trade back to/below prior close **4.24**; the gap is **+6.09%** at a print of **4.4983**, which is 22% of its 4.25-5.37 pre-market range - its catalyst is anchored: the US$831 million MOU to sell its 84% interest in Tembo Nickel to Lygend Resources - cash comes TO the holder, with a 60-day exclusivity period and regulatory approvals outstanding - so this is a rung 1 - the class is one of the five slot: `CASH-OUT+ANCHORED`.
 2. **The one risk** - **XRX** - the day's biggest gate-passing move is a squeeze with 42.9% of the public float short, printing on churn volume - if it unwinds, the high-beta complex unwinds with it: XRX is **+14.07%** at **2.019** against a prior close of **1.77**, and a trade back to/below the prior close **1.77** says the gap is gone.
 3. **The one thing to watch at the open** - **GPRO** - the morning brief's own setup - it gave back 2.90pp and half its pre-market range since 08:30 and never broke its 0.9650 trigger: GPRO is **+4.18%** at a print of **0.9339** against a prior close of **0.90**, inside a 0.9027-0.965 pre-market range; an open above **0.9339** keeps it bid, below **0.9027** confirms the gap is gone.
 
@@ -121,7 +121,7 @@ Real prints on thin books: the Gate-A-passing, Gate-B-failing names, published i
 
 The names the gates and the table cap left out, on this pull's print (**09:21:32**) instead of the 08:30 one, ranked by `|gap|` and direction-agnostic. `gate-fail` failed the liquidity or the quality gate, `unranked` cleared both gates but did not make the headline tables. This is a watchlist, not a second set of setups - no name here is promoted into the top-of-book. The `flat-print` cohort (a gap inside 3%) is absent by construction: those names are outside the band and therefore not in this file's CSV. **24 of 367** candidates are shown, and the cohorts are mixed on purpose - the gate-failing cohort alone is 359 names deep and would read as noise.
 
-| Ticker | Cohort | Prior close | Pre-market last | Gap % | PM range | Key level | Key level | Invalidation |
+| Ticker | Cohort | Prior close | Pre-market last | Gap % | PM range | Key level | Invalidation |
 |---|---|---|---|---|---|---|---|
 | SEED | gate-fail | 0.41 | 0.8665 | +113.53% | 0.3732-0.9351 | prior close 0.41 | back to/below prior close 0.41 |
 | RMSG | gate-fail | 0.09 | 0.1314 | +46.00% | 0.0851-0.1777 | prior close 0.09 | back to/below prior close 0.09 |
@@ -160,7 +160,7 @@ One row per headline name, all from the SAME single pull. **Print** is a descrip
 | CRML | Critical Metals Corp. | +7.64% | 3.51-3.7783 | 100 | 17.53% | AUCTION+holding | NONE | n/a | prior close 3.51 | back to/below prior close 3.51 |
 | UTI | Universal Technical Institute Inc | +7.04% | 27.44-29 | 94 | 3.17% | AUCTION+holding | NONE | n/a | prior close 27.00 | back to/below prior close 27.00 |
 | YOU | Clear Secure, Inc. | +6.26% | 58.5-62 | 93 | 2.08% | AUCTION+holding | NONE | n/a | prior close 58.12 | back to/below prior close 58.12 |
-| LZM | Lifezone Metals Limited | +6.09% | 4.25-5.37 | 22 | 975.22% | CHURN+half-filled | CASH-IN+ANCHORED | n/a | prior close 4.24 | back to/below prior close 4.24 |
+| LZM | Lifezone Metals Limited | +6.09% | 4.25-5.37 | 22 | 975.22% | CHURN+half-filled | CASH-OUT+ANCHORED | n/a | prior close 4.24 | back to/below prior close 4.24 |
 | XPEV | XPeng Inc. | +5.62% | 9.1-9.62 | 92 | 7.40% | AUCTION+holding | CORPORATE-EVENT | n/a | prior close 9.07 | back to/below prior close 9.07 |
 | ARQQ | Arqit Quantum Inc. | +5.61% | 18.3647-19.19 | 100 | 2.39% | AUCTION+holding | NONE | n/a | prior close 18.17 | back to/below prior close 18.17 |
 | LAES | SEALSQ Corp | +5.48% | 2.22-2.3483 | 70 | 3.63% | AUCTION+mid | NONE | n/a | prior close 2.19 | back to/below prior close 2.19 |
@@ -208,7 +208,7 @@ One row per headline name, all from the SAME single pull. **Print** is a descrip
 
 | Ticker | Morning gap | Refresh gap | Change | Driver |
 |---|---|---|---|---|
-| LZM | +13.92% | +6.09% | -7.83pp | CASH-IN+ANCHORED |
+| LZM | +13.92% | +6.09% | -7.83pp | CASH-OUT+ANCHORED |
 | CRML | +0.85% | +7.64% | +6.79pp | NONE |
 | USAR | -0.22% | +4.13% | +4.35pp | NONE |
 | XRX | +10.12% | +14.07% | +3.95pp | CORPORATE-EVENT |
