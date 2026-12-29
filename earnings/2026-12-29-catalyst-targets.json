@@ -1,0 +1,112 @@
+{
+  "us": [
+    {
+      "name": "LZM",
+      "tag": "PRE_GAP",
+      "company": "Lifezone Metals Limited",
+      "market": "us",
+      "last_earnings": "2026-10-29",
+      "event_freshness": 2,
+      "premarket_pct": 25.943396226415082
+    }
+  ],
+  "eu": [
+    {
+      "name": "MIL",
+      "company": "Bank Millennium SA",
+      "market": "poland",
+      "chg": 3.64
+    },
+    {
+      "name": "BEWI",
+      "company": "Bewi ASA",
+      "market": "norway",
+      "chg": 3.9
+    },
+    {
+      "name": "LINK",
+      "company": "LINK Mobility Group Holding ASA",
+      "market": "norway",
+      "chg": 3.69
+    },
+    {
+      "name": "ADVE",
+      "company": "Advenica AB",
+      "market": "sweden",
+      "chg": 12.76
+    },
+    {
+      "name": "NANEXA",
+      "company": "Nanexa AB",
+      "market": "sweden",
+      "chg": 3.52
+    },
+    {
+      "name": "EOLU_B",
+      "company": "Eolus AB Class B",
+      "market": "sweden",
+      "chg": 3.1
+    },
+    {
+      "name": "CHEF",
+      "company": "Cheffelo AB",
+      "market": "sweden",
+      "chg": 6.13
+    },
+    {
+      "name": "FIA1S",
+      "company": "Finnair Oyj",
+      "market": "finland",
+      "chg": -2.75
+    },
+    {
+      "name": "HOME",
+      "company": "Neinor Homes SA",
+      "market": "spain",
+      "chg": -2.82
+    },
+    {
+      "name": "IDEX",
+      "company": "IDEX Biometrics ASA",
+      "market": "norway",
+      "chg": -4.76
+    }
+  ],
+  "au": [],
+  "apac": [
+    {
+      "name": "G07",
+      "market": "singapore",
+      "company": "Great Eastern Holdings Limited",
+      "chg": 3.62
+    },
+    {
+      "name": "MIM",
+      "market": "singapore",
+      "company": "Mi Material Holding Limited",
+      "chg": 7.95
+    },
+    {
+      "name": "G92",
+      "market": "singapore",
+      "company": "China Aviation Oil (Singapore) Corporation Ltd",
+      "chg": 5.36
+    }
+  ],
+  "budget": {
+    "US": 1,
+    "EU": 10,
+    "AU": 2,
+    "APAC": 3
+  },
+  "budget_total": 16,
+  "budget_cap": 16,
+  "budget_rule": "the US slice covers the rows whose earnings event can still explain today's move (fresh = the report is dated on the scan date), the EU/AU/APAC floors are never squeezed, and the leftover goes to the region with the most unexplained rows",
+  "calendar_fallback": "none",
+  "calendar_fallback_rows": 0,
+  "earnings_calendar_rows": 0,
+  "asx_announcement_rows": 0,
+  "asx_fresh": [],
+  "earnings_field_stale_rows": 0,
+  "catalyst_file": "/workspace/catalog/catalysts/2026-12-29.md"
+}
