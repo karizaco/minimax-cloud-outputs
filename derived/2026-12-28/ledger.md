@@ -1,6 +1,6 @@
 # Ledger — what every routine saw on 2026-12-28
 
-**Source:** derived join over 1 artifact(s): `earnings/2026-12-28-reactions.md` · **Built:** 2026-12-28 · **Covers:** 61 name(s) any routine mentioned; 0 seen by two or more · read-only
+**Source:** derived join over 5 artifact(s): `daily-screens/2026-12-28/{master,focus,tier-a}.csv`, `earnings/2026-12-28-reactions.md`, `us-eod/2026-12-28.csv`, `us-stocks-in-play/2026-12-28-candidates.csv`, `options-flow/2026-12-28.md` · **Built:** 2026-12-29 · **Covers:** 784 name(s) any routine mentioned; 652 seen by two or more · read-only
 
 > **Read this before the table.**
 > 
@@ -14,32 +14,28 @@
 > 3. **`unusual_options_flow: null` is not `false`.** Null means the flow screen
 >    did not run for this date; false means it ran and did not surface the name.
 > 4. **Deviations and degraded paths.**
->    - No settled EOD file for 2026-12-28 (`us-eod/<date>.csv`), so no settled close, change or sector is available for any row.
->    - No options-flow artifact for 2026-12-28 (`options-flow/<date>.md`), so `unusual_options_flow` is null rather than false — the screen's silence cannot be distinguished from it not having run.
->    - No in-play candidate file for this date, so no RVol or gap verdict is available.
->    - No readable screen board for this date, so no tier or stylist count is available.
 >    - 61 row(s) carry `catalyst_status: not_looked_up` — the earnings scanner states "no catalyst lookup (outside the per-run budget)" for them. That is a budget decision, not a finding of no catalyst.
 
 ## Coverage — what this ledger actually knows
 
 | Routine | Rows it contributed to | Share |
 |---|---|---|
-| `screen` | 0 | 0% |
-| `earnings` | 61 | 100% |
-| `eod` | 0 | 0% |
-| `in_play` | 0 | 0% |
-| `options_flow` | 0 | 0% |
+| `screen` | 569 | 73% |
+| `earnings` | 61 | 8% |
+| `eod` | 621 | 79% |
+| `in_play` | 306 | 39% |
+| `options_flow` | 36 | 5% |
 
 | Field | Filled | Null |
 |---|---|---|
-| `pre_mkt_pct` | 61 | 0 |
-| `settled_change_pct` | 0 | 61 |
-| `catalyst` | 61 | 0 |
-| `sector` | 0 | 61 |
-| `rvol` | 0 | 61 |
-| `gap_verdict` | 0 | 61 |
-| `options_own_history_ratio` | 0 | 61 |
-| `gap_outcome` | 61 | 0 |
+| `pre_mkt_pct` | 61 | 723 |
+| `settled_change_pct` | 621 | 163 |
+| `catalyst` | 61 | 723 |
+| `sector` | 718 | 66 |
+| `rvol` | 300 | 484 |
+| `gap_verdict` | 306 | 478 |
+| `options_own_history_ratio` | 29 | 755 |
+| `gap_outcome` | 61 | 723 |
 
 **What the coverage table means.** A low fill rate is not a fault in the
 ledger — it is the actual overlap between routines that screen different
@@ -52,6 +48,7 @@ this table is that the gap is now measurable instead of being invisible.
 
 | Status | Rows | Meaning |
 |---|---|---|
+| `no_earnings_row` | 723 | the earnings scanner did not cover this name at all |
 | `not_looked_up` | 61 | the scanner states the lookup was outside its per-run budget |
 
 `not_looked_up` is the row that matters. **It is a budget decision, not a
@@ -61,7 +58,54 @@ those two cases, and a reader of a brief would reasonably assume the second.
 
 ## Names three or more routines saw
 
-No name on this date was seen by three or more routines.
+The rows where this artifact earns its place: a name several independent
+routines touched on the same session, with each routine's column beside the
+others.
+
+| Ticker | Seen by | Pre-mkt % | Settled chg % | Path | Tier | RVol | Flow | Catalyst |
+|---|---|---|---|---|---|---|---|---|
+| UUUU | 5 | +6.52 | +5.78 | `held` | TECH_WATCH | 1.36 | yes | not_looked_up |
+| MSTR | 5 | -4.37 | -3.49 | `held` | B | 0.74 | yes | not_looked_up |
+| BMNR | 5 | -4.09 | -2.99 | `held` | B | 0.60 | yes | not_looked_up |
+| MP | 5 | +4.64 | +1.27 | `faded` | C | 1.89 | yes | not_looked_up |
+| SNDK | 5 | -4.36 | +0.27 | `faded` | C | 0.76 | yes | not_looked_up |
+| ATER | 4 | -5.24 | -41.27 | `extended` | TECH_WATCH | 1.41 | no | not_looked_up |
+| XRX | 4 | — | +35.11 | — | A | 2.68 | yes | — |
+| UAMY | 4 | +6.93 | +13.87 | `extended` | TECH_WATCH | 1.37 | no | not_looked_up |
+| USAR | 4 | +9.11 | +13.13 | `extended` | A | 2.85 | no | not_looked_up |
+| AGLT | 4 | -4.12 | -11.20 | `extended` | SOFT_A | 0.82 | no | not_looked_up |
+| MRNA | 4 | -2.72 | -6.42 | `extended` | SOFT_A | 0.74 | no | not_looked_up |
+| CIFR | 4 | — | +5.66 | — | SOFT_A | 0.84 | yes | — |
+| CBRS | 4 | -5.41 | -5.10 | `held` | SOFT_A | 0.72 | no | not_looked_up |
+| RGTI | 4 | -5.01 | -5.10 | `held` | SOFT_A | 0.88 | no | not_looked_up |
+| IONQ | 4 | — | -4.67 | — | B | 0.79 | yes | — |
+| AXTI | 4 | -5.48 | -3.72 | `held` | B | 0.91 | no | not_looked_up |
+| COIN | 4 | -4.21 | -3.56 | `held` | B | 0.78 | no | not_looked_up |
+| SMCI | 4 | -6.29 | -3.43 | `held` | B | 0.68 | no | not_looked_up |
+| RIVN | 4 | — | -3.35 | — | B | 0.79 | yes | — |
+| DELL | 4 | -4.01 | -3.27 | `held` | B | 0.56 | no | not_looked_up |
+| INTC | 4 | -2.87 | +2.40 | `reversed` | master | — | yes | not_looked_up |
+| MU | 4 | — | -1.83 | — | C | 0.60 | yes | — |
+| CRWV | 4 | — | +1.30 | — | C | 0.61 | yes | — |
+| NVDA | 4 | -2.38 | +0.07 | `faded` | master,focus | — | yes | not_looked_up |
+| IREN | 4 | -5.60 | — | `no_close` | C | 0.87 | yes | not_looked_up |
+| LAES | 4 | -6.36 | — | `no_close` | B | 0.42 | yes | not_looked_up |
+| AOMC | 3 | — | +24.15 | — | TECH_WATCH | 1.98 | no | — |
+| FUBO | 3 | — | +10.43 | — | SOFT_A | 1.27 | no | — |
+| ALOY | 3 | — | +9.31 | — | TECH_WATCH | 1.62 | no | — |
+| DJT | 3 | — | -9.18 | — | TECH_WATCH | 1.70 | yes | — |
+| QNT | 3 | — | -7.28 | — | SOFT_A | 0.82 | no | — |
+| WHR | 3 | — | +6.90 | — | B | 0.64 | no | — |
+| ACDC | 3 | — | +6.80 | — | TECH_WATCH | 1.09 | no | — |
+| DAVE | 3 | — | -6.60 | — | TECH_WATCH | 1.17 | no | — |
+| YOU | 3 | — | +6.54 | — | SOFT_A | 0.92 | no | — |
+| FIP | 3 | — | +6.36 | — | TECH_WATCH | 1.79 | no | — |
+| PLAY | 3 | — | +6.25 | — | B | 0.95 | no | — |
+| TSHA | 3 | — | +5.81 | — | TECH_WATCH | 1.11 | no | — |
+| BOOT | 3 | — | +5.60 | — | SOFT_A | 1.66 | no | — |
+| LUNR | 3 | — | -5.56 | — | B | 0.81 | no | — |
+
+*86 further row(s) in `ledger.jsonl`.*
 
 ## How to read `ledger.jsonl`
 

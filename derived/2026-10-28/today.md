@@ -1,6 +1,6 @@
 # Today — 2026-10-28
 
-**Source:** derived join of the session's artifacts, the skip markers, the run records, `derived/2026-10-28/{confirmation.csv,ledger.jsonl,exceptions.json}`; no source file is modified · **Built:** 2026-12-28 · **Covers:** session 2026-10-28 · 18 scheduled slot(s) · read-only
+**Source:** derived join of the session's artifacts, the skip markers, the run records, `derived/2026-10-28/{confirmation.csv,ledger.jsonl,exceptions.json}`; no source file is modified · **Built:** 2026-12-29 · **Covers:** session 2026-10-28 · 18 scheduled slot(s) · read-only
 
 **16 of 18 scheduled slots published** — **2 missing**.
 The names the most pre-market routines saw: **APH** (2), **BSX** (2), **GEV** (2), **GOOGL** (2), **MSFT** (2).

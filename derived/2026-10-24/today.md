@@ -1,6 +1,6 @@
 # Today — 2026-10-24
 
-**Source:** derived join of the session's artifacts, the skip markers, the run records, `derived/2026-10-24/{confirmation.csv,ledger.jsonl,exceptions.json}`; no source file is modified · **Built:** 2026-12-28 · **Covers:** session 2026-10-24 · 1 scheduled slot(s) · read-only
+**Source:** derived join of the session's artifacts, the skip markers, the run records, `derived/2026-10-24/{confirmation.csv,ledger.jsonl,exceptions.json}`; no source file is modified · **Built:** 2026-12-29 · **Covers:** session 2026-10-24 · 1 scheduled slot(s) · read-only
 
 **No US session on 2026-10-24.** The weekday routines declined with markers; the strip below shows the weekend routines and the skips.
 

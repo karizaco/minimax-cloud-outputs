@@ -1,6 +1,6 @@
 # Today — 2026-12-23
 
-**Source:** derived join of the session's artifacts, the skip markers, the run records, `derived/2026-12-23/{confirmation.csv,ledger.jsonl,exceptions.json}`; no source file is modified · **Built:** 2026-12-28 · **Covers:** session 2026-12-23 · 24 scheduled slot(s) · read-only
+**Source:** derived join of the session's artifacts, the skip markers, the run records, `derived/2026-12-23/{confirmation.csv,ledger.jsonl,exceptions.json}`; no source file is modified · **Built:** 2026-12-29 · **Covers:** session 2026-12-23 · 24 scheduled slot(s) · read-only
 
 **23 of 24 scheduled slots published** — 9 with degraded sources, 1 declined with a marker.
 The names the most pre-market routines saw: **USAR** (4), **MP** (4), **UUUU** (4), **CRML** (3), **ANT** (3).

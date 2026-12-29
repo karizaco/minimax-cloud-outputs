@@ -103,11 +103,149 @@
     "run_status": "on_time",
     "lag_min": 7,
     "reason": null
+   },
+   {
+    "routine": "10-stock-screener-breadth-snapshot",
+    "label": "Breadth",
+    "nn": "10",
+    "slot": "14:00",
+    "days": "Mon-Fri",
+    "artifact": "daily-screens/2026-12-28/breadth-snapshot.md",
+    "state": "published",
+    "scan": "degraded",
+    "scan_n": 3,
+    "caveat": "intraday breadth & regime snapshot \u00b7 Cboe volatility feed blocked, Yahoo fallback bar off-grid, bridge second-source check disagreed",
+    "consistent": true,
+    "run_status": "on_time",
+    "lag_min": 31,
+    "reason": null
+   },
+   {
+    "routine": "17-us-stocks-in-play",
+    "label": "Stocks in play (pre-close)",
+    "nn": "17",
+    "slot": "15:50",
+    "days": "Mon-Fri",
+    "artifact": "us-stocks-in-play/2026-12-28.md",
+    "state": "published",
+    "scan": "degraded",
+    "scan_n": 4,
+    "caveat": "US stocks in play (preclose) \u00b7 the chip bill takes AI hardware down and rare earths up",
+    "consistent": true,
+    "run_status": "on_time",
+    "lag_min": null,
+    "reason": null
+   },
+   {
+    "routine": "15c-earnings-reaction-bell",
+    "label": "Earnings bell read",
+    "nn": "15c",
+    "slot": "16:05",
+    "days": "Mon-Fri",
+    "artifact": "earnings/2026-12-28-reactions-bell.md",
+    "state": "published",
+    "scan": "degraded",
+    "scan_n": 1,
+    "caveat": "EU/UK earnings-reaction settlement, 4 rows \u00b7 US gap path is the settled 16:00 close",
+    "consistent": true,
+    "run_status": "on_time",
+    "lag_min": 12,
+    "reason": null
+   },
+   {
+    "routine": "17b-us-stocks-in-play-settlement",
+    "label": "Stocks in play (settled)",
+    "nn": "17b",
+    "slot": "17:10",
+    "days": "Mon-Fri",
+    "artifact": "us-stocks-in-play/2026-12-28-settled.md",
+    "state": "published",
+    "scan": "degraded",
+    "scan_n": 4,
+    "caveat": "US stocks in play settlement \u00b7 settled volume re-read from Yahoo's post-bell bar",
+    "consistent": true,
+    "run_status": "on_time",
+    "lag_min": 10,
+    "reason": null
+   },
+   {
+    "routine": "09-stock-screener-daily-sweep-18:30",
+    "label": "Daily sweep",
+    "nn": "09",
+    "slot": "18:30",
+    "days": "Mon-Fri",
+    "artifact": "daily-screens/2026-12-28/daily-sweep.md",
+    "state": "published",
+    "scan": "degraded",
+    "scan_n": 2,
+    "caveat": "US end-of-day screener sweep \u00b7 Cboe 403; shibui holiday bar forced the session back to 2026-12-24",
+    "consistent": true,
+    "run_status": "on_time",
+    "lag_min": 6,
+    "reason": null
    }
   ]
  },
- "confirmed": [],
- "unexplained_movers": [],
+ "confirmed": [
+  {
+   "ticker": "AGLT",
+   "n": 3,
+   "families": "screen|gap_brief|reactions"
+  },
+  {
+   "ticker": "ANT",
+   "n": 3,
+   "families": "screen|options_flow|reactions"
+  },
+  {
+   "ticker": "IREN",
+   "n": 3,
+   "families": "screen|options_flow|reactions"
+  },
+  {
+   "ticker": "LAES",
+   "n": 3,
+   "families": "gap_brief|options_flow|reactions"
+  },
+  {
+   "ticker": "MP",
+   "n": 3,
+   "families": "gap_brief|options_flow|reactions"
+  },
+  {
+   "ticker": "MSTR",
+   "n": 3,
+   "families": "screen|options_flow|reactions"
+  },
+  {
+   "ticker": "NVDA",
+   "n": 3,
+   "families": "screen|options_flow|reactions"
+  },
+  {
+   "ticker": "SNDK",
+   "n": 3,
+   "families": "screen|options_flow|reactions"
+  },
+  {
+   "ticker": "USAR",
+   "n": 3,
+   "families": "screen|gap_brief|reactions"
+  },
+  {
+   "ticker": "UUUU",
+   "n": 3,
+   "families": "gap_brief|options_flow|reactions"
+  }
+ ],
+ "unexplained_movers": [
+  {
+   "ticker": "PDX",
+   "change_pct": -17.58,
+   "market_cap_usd": 743923584.0,
+   "name": "PIMCO Energy and Tactical Credit Opportu"
+  }
+ ],
  "not_looked_up": [],
  "gap_conflicts": [
   {
@@ -1053,6 +1191,6 @@
   "gapper #08",
   "pre-open #92a"
  ],
- "count": 1,
+ "count": 2,
  "conflicts": 96
 }

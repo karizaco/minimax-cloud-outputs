@@ -1,6 +1,6 @@
 # Today — 2026-11-04
 
-**Source:** derived join of the session's artifacts, the skip markers, the run records, `derived/2026-11-04/{confirmation.csv,ledger.jsonl,exceptions.json}`; no source file is modified · **Built:** 2026-12-28 · **Covers:** session 2026-11-04 · 19 scheduled slot(s) · read-only
+**Source:** derived join of the session's artifacts, the skip markers, the run records, `derived/2026-11-04/{confirmation.csv,ledger.jsonl,exceptions.json}`; no source file is modified · **Built:** 2026-12-29 · **Covers:** session 2026-11-04 · 19 scheduled slot(s) · read-only
 
 **18 of 19 scheduled slots published** — **1 missing**.
 The names the most pre-market routines saw: **CIFR** (3), **CLSK** (3), **CORZ** (3), **AMZN** (3), **FIS** (2).

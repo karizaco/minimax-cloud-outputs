@@ -1,6 +1,6 @@
 # Today — 2026-12-21
 
-**Source:** derived join of the session's artifacts, the skip markers, the run records, `derived/2026-12-21/{confirmation.csv,ledger.jsonl,exceptions.json}`; no source file is modified · **Built:** 2026-12-28 · **Covers:** session 2026-12-21 · 23 scheduled slot(s) · read-only
+**Source:** derived join of the session's artifacts, the skip markers, the run records, `derived/2026-12-21/{confirmation.csv,ledger.jsonl,exceptions.json}`; no source file is modified · **Built:** 2026-12-29 · **Covers:** session 2026-12-21 · 23 scheduled slot(s) · read-only
 
 **23 of 23 scheduled slots published** — 9 with degraded sources.
 The names the most pre-market routines saw: **ONDS** (3), **GOOGL** (3), **ANT** (3), **CSBR** (2), **ZJYL** (2).
