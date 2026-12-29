@@ -159,7 +159,7 @@ Source: the Firefly release (29 December).
 
 ## 3. Pre-market gaps - top 25 market-wide
 
-The headline table is the 25 best gappers that clear both gates: pre-market volume of at least 100,000 shares (or a $200 million cap with 10,000 shares), and a reconciled market cap of $100 million or more. Only 12 names clear both gates on the upside this morning, so the table is 12 rows rather than 25. Every level below is from the 08:32 ET pull, and the %ADV ratios are not a measure of liquidity at this hour - a full pre-market session is a small share of a day's volume, so the 5% of ADV test in the setup filter is a late-session test applied to an early tape.
+The headline table is the 25 best gappers that clear both gates: pre-market volume of at least 100,000 shares (or a $200 million cap with 10,000 shares), and a reconciled market cap of $100 million or more. Only 12 names clear both gates on the upside this morning, so the table is 12 rows rather than 25. Every level below is from the 08:32 ET pull, and the %ADV ratios are not a measure of liquidity at this hour - a full pre-market session is a small share of a day's volume, so the 5% of ADV test in the setup filter is a late-session test applied to an early tape. No name on the screen carries a halt flag, so every gap published here is a printed gap rather than a stopped tape, and the outsized regular-session turnover sits in the same names the pre-market shows - Huachen AI Parking Management turned 451.9 million shares on 28 December and GoPro 288.4 million.
 
 | Ticker | Prior close | Pre-market last | Gap % | PM range | Gap:raise | Key level | Invalidation |
 |---|---|---|---|---|---|---|---|
