@@ -1,0 +1,72 @@
+{
+  "catalysts": {
+    "XRX": {
+      "confirmed": true,
+      "source": "Benzinga, 12/29 06:14 ET (AI-cyberattack story, retail buying, elevated short interest)",
+      "note": "AI-powered cyberattack concerns push companies back toward paper-based recordkeeping; +35.1% Monday to $1.77 and +18.1% pre-market at the article's print - the gap has already given back about a third. Elevated short interest adds volatility; no issuer release."
+    },
+    "IONQ": {
+      "confirmed": true,
+      "source": "S&P Dow Jones Indices confirmation, reported 12/29 (Reuters via Investing.com 08:42 ET; CNBC 08:07 ET)",
+      "note": "S&P MidCap 400 inclusion effective Jan 4, 2027, replacing Equitable Holdings (acquired by Corebridge Financial) - index demand ahead of the rebalance."
+    },
+    "LAES": {
+      "confirmed": true,
+      "source": "SEALSQ announcement reported 12/29 03:52 ET (Yahoo Finance)",
+      "note": "$100M of a $150M 2027 capital plan earmarked for US expansion (Dallas chip design/testing, post-quantum security) plus $50M into quantum technology and M&A; FY2027 revenue guided $45-55M against FY2026's at least $28.5M.",
+      "guidance_prior": 28.5,
+      "guidance_new": 50,
+      "guidance_basis": "FY2026 revenue floor $28.5M vs FY2027 guide midpoint $50M - different fiscal years, so read the ratio as a scale comparison, not a like-for-like revision"
+    },
+    "CRML": {
+      "confirmed": true,
+      "source": "Reuters / stockanalysis reporting of the China rare-earth story, 12/29; 24/7 Wall St piece 08:27 ET",
+      "note": "group move on one POLICY story - China weighs broad new rare-earth export limits after the US AI-chip export bill became law; CRML +19.4% Monday and the same story carried USAR +13.1%. Not an issuer release."
+    },
+    "LZM": {
+      "confirmed": true,
+      "source": "Business Wire issuer release, 12/29 12:11 GMT",
+      "note": "exclusive Memorandum of Agreement with Lygend for the US$831M sale of its 84% stake in Tembo Nickel (the Kabanga Nickel Project); the Board judged it the most attractive risk-adjusted, post-tax value outcome."
+    },
+    "GPRO": {
+      "confirmed": true,
+      "source": "Yahoo Finance 12/28 12:43 ET (influencer disclosure), Benzinga pre-market coverage",
+      "note": "meme-stock momentum: influencer 'Togi' (Shane Stoffer) disclosed a ~2.58M-share (~1.87% of Class A) position after buying more than 1M shares; +30% Monday and doubled on the week, still below $1."
+    },
+    "USAR": {
+      "confirmed": true,
+      "source": "stockanalysis / Reuters reporting, 12/29 06:42 ET",
+      "note": "the same POLICY story as CRML - China's rare-earth export limits against the US AI-chip export bill; +13.1% Monday, +2.9% pre-market; no issuer release, and the company has warned it could default on its $1.6B Commerce Department funding deal."
+    },
+    "AGLT": {
+      "confirmed": false,
+      "source": "TheStreet, 12/28 18:37 ET",
+      "note": "no catalyst confirmed in this run for Monday's -11.2% (Agility Robotics: no immediate catalyst identified); the near-term event is a major January reveal."
+    }
+  },
+  "notes": [
+    "**The tape of record was SUBSTITUTED.** api.nasdaq.com/api/quote/<SYM>/extended-trading answers HTTP 403 (Akamai 'Access Denied') from this egress for every symbol, so the published gap, the executed size and the pre-market volume come from the CNBC extended-hours quote, which carries the consolidated last trade with its CTA volume and its own clock. Its volume is the CUMULATIVE extended-hours volume of the session rather than the size of the single last print - read `Exec shares` as the session's pre-market size.",
+    "**The pre-market RANGE on every Focus row comes from TradingView**, because the substitute source carries no range; the substitute's price, volume and clock are its own.",
+    "**One story moves two rows.** CRML (ladder) and USAR (Focus) are the same POLICY trade - China's rare-earth export limits against the US AI-chip export bill - not two independent setups; CRML +19.4% and USAR +13.1% on Monday, +5.7% and +2.9% pre-market today.",
+    "**The quantum complex is three separate catalysts, one complex.** IONQ (S&P MidCap 400 inclusion), LAES ($100M US expansion) and XNDU (Rosenblatt's Quantum Computing Series) each have their own confirmed news, and the sector ETF proxies were flat, so the engine classifies them IDIOSYNCRATIC.",
+    "**The tape's own fade is published, not hidden.** Xerox was +18.1% pre-market at 06:14 ET and is +11.2% at this snapshot; LZM printed +9.4% on the first pull and is +5.4% now. The ladder is re-scanned on every wave, so its gaps MOVE between the pull and the render.",
+    "**Macro backdrop:** index futures lower on geopolitical tension (US strikes on Cuba), tighter AI-chip export controls and caution ahead of the FOMC minutes on Dec 30 - SPY -0.01%, QQQ -0.17%, IWM -0.14% pre-market; bitcoin -0.87% overnight from 12-28 16:00 ET, so the crypto-beta names in the Focus book (IREN, GLXY, MSTR) did not move.",
+    "**Agility Robotics (AGLT)** fell ~11% Monday into a major January reveal and is +1.8% pre-market - a five-origin, three-stylist setup that went nowhere, and the top non-qualifying name on this board.",
+    "**Cboe answered this run** (it needs a www.cboe.com Referer header; the universe resolver did not send one, so the resolver's Cboe confirmation was empty while the pull's cross-check succeeded) - the reference close is therefore confirmed by four sources on every Focus name: the sweep's own focus.csv, TradingView, Cboe and Nasdaq's secondaryData."
+  ],
+  "source_health": [
+    {
+      "source": "CNBC extended-hours quote",
+      "query": "quote.cnbc.com/quote-html-webservice/restQuote/symbolType/symbol?exthrs=1",
+      "status": "ok (substitute for the tape of record)",
+      "role": "the pre-market print, its CTA volume and its clock for every Focus name"
+    },
+    {
+      "source": "web_search / wire and issuer releases",
+      "query": "Reuters, CNBC, Benzinga, Business Wire, Yahoo Finance, TheStreet, stockanalysis",
+      "status": "ok",
+      "role": "the confirmed catalysts and the group-move notes"
+    }
+  ],
+  "prior_board": "the Focus roster turned over COMPLETELY since the 2026-12-28 board - 0 of 12 names carried over (yesterday's board was the 2026-12-24 sweep: ABVX, ALM, ALOY, BHF, BRUN, CRWV, ERAS, HYMC, MDXG, NUAI, SHAZ, UUUU), so this morning's book is a different 12 setups, not yesterday's winners carried forward"
+}
