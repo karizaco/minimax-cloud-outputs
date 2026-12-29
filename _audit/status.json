@@ -1,281 +1,306 @@
 {
- "audit_date_et": "2026-12-27",
- "audit_run_et": "2026-12-28T07:06:39-05:00",
- "origin_main_sha": "0552ab7",
- "due": 12,
- "delivered": 3,
- "missing": 9,
- "skipped_by_design_count": 0,
- "stale_routines": 0,
- "never_delivered": [],
- "not_yet_fired": [],
- "written_off": [],
- "skipped_by_design": [],
- "roster_gap": [],
- "gaps": [
-  {
-   "routine": "17-us-stocks-in-play",
-   "path": "us-stocks-in-play/2026-12-10.md",
-   "label": "MISSING",
-   "cause": "timeout",
-   "gap_age_hours": 423.3,
-   "streak": 1,
-   "detail": "Re-measured 07:06 ET: us-stocks-in-play/2026-12-10.md is still absent from origin/main 0552ab7 and from every other ref (no commit on any ref carries it). The 15:50 ET pre-close fire on 2026-12-10 started and was cut off mid-work: session 472600251011445 carries the fleet title '[10-12] 17-us-stocks-in-play-preclose', status 0 and an empty status_message, and its last turn is finish_reason stop with 226363 tokens, its transcript ending on 'Time: 16:12 ET. I need to hurry; 23 min elapsed' followed by 'Let me diagnose now.', with no board written and nothing pushed. The fire DID start and did not finish, so a re-run of that slot is needed, not a code change. The only #17 commit for 2026-12-10 (ac9f6cf) added the OPEN slot's board and CSV, never this pre-close board, so this is a missing pre-close fire and not a path mismatch. #17b's skip marker refs/skipped-markers/2026-12-10_SKIPPED_us_stocks_in_play_settled.md records that its settlement correctly declined because this board was never published. Reported on every audit published since 2026-12-11 (17 audits on the audit/status branch; today is the 18th)."
+  "audit_date_et": "2026-12-28",
+  "audit_run_et": "2026-12-29T08:49:49-05:00",
+  "origin_main_sha": "beb8d25",
+  "due": 26,
+  "delivered": 16,
+  "missing": 10,
+  "skipped_by_design_count": 0,
+  "stale_routines": 0,
+  "never_delivered": [],
+  "not_yet_fired": [],
+  "written_off": [],
+  "skipped_by_design": [],
+  "roster_gap": [],
+  "gaps": [
+    {
+      "routine": "17-us-stocks-in-play",
+      "path": "us-stocks-in-play/2026-12-10.md",
+      "label": "MISSING",
+      "cause": "timeout",
+      "gap_age_hours": 449.0,
+      "streak": 1,
+      "detail": "Re-measured 08:49 ET: us-stocks-in-play/2026-12-10.md is still absent from origin/main beb8d25 and every other ref. The 15:50 ET fire started and was cut off mid-work: session 472600251011445 is status 0 with empty status_message and its last turn ends on an unexecuted tool call ('Let me diagnose now.', 20 min in) - no board, no push. A re-run is needed, not a code change. 19th audit to report it.  The only #17 commit for 2026-12-10 is ac9f6cf, which added the OPEN board and never this pre-close board, so this is a missing pre-close fire and not a path mismatch. The routine's own work is healthy: us-stocks-in-play/2026-12-28.md landed 16.7 min after its 15:50 ET slot, so only the 2026-12-10 board is still owed."
+    },
+    {
+      "routine": "19-earnings-reminder-daily",
+      "path": "earnings/2026-12-11-reminders.md",
+      "label": "MISSING",
+      "cause": "platform_500",
+      "gap_age_hours": 434.8,
+      "streak": 1,
+      "detail": "Re-measured 08:49 ET: earnings/2026-12-11-reminders.md is still absent from origin/main beb8d25 and every other ref. The 06:00 ET fire closed status 2 with status_message 'Internal server error. Please retry your request. (500)': session 472811843141991 carries the fleet title '[11-12] 19-earnings-reminder-daily' and set its first step, so the platform's 500 killed the NEXT model call, not the dispatch. A re-run is needed. 18th audit to report it.  No commit carries 'cron 19' for 2026-12-11, so this is a missing fire and not a path mismatch. The routine's own work is healthy: earnings/2026-12-28-reminders.md landed 15.2 min after its 03:30 ET slot under the new schedule, so only the 2026-12-11 board is still owed."
+    },
+    {
+      "routine": "25-ntrt-gap-brief-daily",
+      "path": "ntrt/2026-12-11.md",
+      "label": "MISSING",
+      "cause": "quota_2056",
+      "gap_age_hours": 432.1,
+      "streak": 1,
+      "detail": "Re-measured 08:49 ET: ntrt/2026-12-11.md is still absent from origin/main beb8d25 and every other ref. The 08:45 ET fire died on the Token Plan 5-hour window: session 472852504010932 is status 2 with status_message 'Token Plan usage limit reached: Upgrade your Token Plan or purchase Credits for more usage. (2056)' and the platform fallback title '[cron] 25-ntrt-gap-brief-daily.md' - the fire never started, so no model call ran. A re-run is needed. 18th audit to report it.  This is a platform billing wall, not a routine bug: the routine's own work runs about 46 min and ntrt/2026-12-28.md landed 15.0 min after its 08:45 ET slot. No commit carries 'cron 25' for 2026-12-11, so this is a missing fire and not a path mismatch."
+    },
+    {
+      "routine": "17b-us-stocks-in-play-settlement",
+      "path": "us-stocks-in-play/2026-12-11-settled.md",
+      "label": "MISSING",
+      "cause": "quota_2056",
+      "gap_age_hours": 423.7,
+      "streak": 1,
+      "detail": "Re-measured 08:49 ET: us-stocks-in-play/2026-12-11-settled.md is still absent from origin/main beb8d25 and every other ref. The 17:10 ET fire died on the same Token Plan 5-hour window: session 472977666834765 is status 2 with status_message 'Token Plan usage limit reached: Upgrade your Token Plan or purchase Credits for more usage. (2056)' and the fallback title '[cron] 17b-us-stocks-in-play-settlement.md' - the fire never started. A re-run is needed. 18th audit to report it.  The pre-close board it would have settled did land that day, so the settlement had an input and should have run. The routine is healthy again: us-stocks-in-play/2026-12-28-settled.md landed 10.0 min after its 17:10 ET slot."
+    },
+    {
+      "routine": "09-daily-sweep-18:30",
+      "path": "daily-screens/2026-12-11/daily-sweep.md",
+      "label": "MISSING",
+      "cause": "quota_2056",
+      "gap_age_hours": 422.3,
+      "streak": 1,
+      "detail": "Re-measured 08:49 ET: daily-screens/2026-12-11/daily-sweep.md is still absent from origin/main beb8d25 and every other ref. The 18:30 ET fire died on the Token Plan 5-hour window: session 473001215074631 is status 2 with status_message 'Token Plan usage limit reached: Upgrade your Token Plan or purchase Credits for more usage. (2056)' and the fallback title '[cron] 09-stock-screener-daily-sweep-18:30.md' - the fire never started. A re-run is needed. 18th audit to report it.  No commit carries 'cron 09' for 2026-12-11, so this is a missing fire and not a path mismatch. The routine's own work is healthy: daily-screens/2026-12-28/daily-sweep.md landed 5.9 min after its 18:30 ET slot."
+    },
+    {
+      "routine": "08-pre-market-gapper",
+      "path": "daily-screens/2026-12-22/pre-market-gapper.md",
+      "label": "MISSING",
+      "cause": "push_failure",
+      "gap_age_hours": 168.3,
+      "streak": 1,
+      "detail": "Re-measured 08:49 ET: daily-screens/2026-12-22/pre-market-gapper.md is still absent from origin/main beb8d25 and every other ref. The 08:34 ET fire ran and completed normally: session 476747376140389 is status 0 with empty status_message and its last turn ends on an unexecuted tool call while it was diagnosing a failed Nasdaq pull ('the pull failed all 12'), so it stopped mid-diagnosis without writing or pushing. A re-run is needed. 7th audit to report it.  No commit carries 'cron 08' for 2026-12-22, so this is a missing fire and not a path mismatch. The routine's own work is healthy: daily-screens/2026-12-28/pre-market-gapper.md landed 18.4 min after its 08:34 ET slot."
+    },
+    {
+      "routine": "17-us-stocks-in-play",
+      "path": "us-stocks-in-play/2026-12-24.md",
+      "label": "MISSING",
+      "cause": "never_fired",
+      "gap_age_hours": 113.0,
+      "streak": 1,
+      "detail": "Re-measured 08:49 ET: us-stocks-in-play/2026-12-24.md is absent from origin/main beb8d25 and every other ref, and no commit carries a pre-close board for 2026-12-24. The 15:50 ET fire NEVER DISPATCHED: cron_read view=runs for task 457954144674016 shows the last run before it was the 09:50 ET open slot on 2026-12-24 and no run at the 15:50 ET slot, so no session was created and no model call ran. A re-run is needed. 5th audit to report it.  The task is enabled again and both of its 2026-12-28 slots landed (12.5 and 16.7 min), so the finding is the silent 2026-12-24 pre-close fire, not a dead task."
+    },
+    {
+      "routine": "17-us-stocks-in-play-open",
+      "path": "us-stocks-in-play/2026-12-25-open.md",
+      "label": "MISSING",
+      "cause": "never_fired",
+      "gap_age_hours": 95.0,
+      "streak": 1,
+      "detail": "Re-measured 08:49 ET: us-stocks-in-play/2026-12-25-open.md is absent from origin/main beb8d25 and every other ref, and no commit carries a board for 2026-12-25. The 09:50 ET open slot NEVER DISPATCHED: cron_read view=runs for task 457954144674016 shows no run between the 2026-12-24 09:50 ET slot and the 2026-12-28 09:50 ET slot, so no session was created and no model call ran. A re-run is needed. 4th audit to report it.  2026-12-25 was the NYSE Christmas closure, so no board was owed that day; the finding is the silence of a paused task, not a lost board. The task is enabled again and its 2026-12-28 open slot landed 12.5 min after its 09:50 ET slot."
+    },
+    {
+      "routine": "17-us-stocks-in-play",
+      "path": "us-stocks-in-play/2026-12-25.md",
+      "label": "MISSING",
+      "cause": "never_fired",
+      "gap_age_hours": 89.0,
+      "streak": 1,
+      "detail": "Re-measured 08:49 ET: us-stocks-in-play/2026-12-25.md is absent from origin/main beb8d25 and every other ref, and no commit carries a pre-close board for 2026-12-25. The 15:50 ET pre-close slot NEVER DISPATCHED either - no run at that slot between the 2026-12-24 09:50 ET run and the 2026-12-28 slots - so no session was created and no model call ran. A re-run is needed. 4th audit to report it.  2026-12-25 was the NYSE Christmas closure, so no board was owed that day; the finding is the silence of a paused task. The task is enabled again and both of its 2026-12-28 slots landed, so only the 2026-12-25 pre-close fire is still owed."
+    },
+    {
+      "routine": "15-earnings-reaction-scanner",
+      "path": "earnings/2026-12-28-reactions.md",
+      "label": "stalled",
+      "cause": "push_failure",
+      "gap_age_hours": 24.8,
+      "streak": 0,
+      "detail": "Re-measured 08:49 ET: earnings/2026-12-28-reactions.md IS on origin/main, first added by commit 64aa87a (cron 15b earnings-reaction-settlement 2026-12-28) at 12:21:43 ET - 261.7 min after the 08:00 ET fire, over the 45-min allowance. #15 never pushed its own board: no commit carries 'cron 15' for 2026-12-28, and its session ended at 08:12:40 ET on an unexecuted tool call. A re-run is needed.  The board only left the sandbox because #15b's push stages the whole earnings/ tree; the published blob is 48720 bytes, the size #15 wrote at 08:10 ET, and it declares no reconstruction. The scan itself is not slow - its last three due days landed 19.0, 27.6 and 8.6 min after their slots - so the allowance should not be widened; the publish step is what failed."
+    },
+    {
+      "routine": "23-agentic-post-market-brief",
+      "path": "daily-briefs/2026-12-28-post-market.md",
+      "label": "MISSING",
+      "cause": "push_failure",
+      "gap_age_hours": 10.3,
+      "streak": 1,
+      "detail": "Re-measured 08:49 ET: daily-briefs/2026-12-28-post-market.md is absent from origin/main beb8d25 and every other ref, and no commit carries 'cron 23' for 2026-12-28 - a missing fire, not a path mismatch. The 22:30 ET fire did the work: session 479065687118008 wrote the board locally at 23:00:47 ET (29291 bytes), but its last turn ends at 23:01:09 ET on an unexecuted push_artifact.sh call, so nothing was staged. A re-run is needed. 1st audit to report it.  The artifact was built and the push never landed: the routine's own work is healthy - the 2026-12-24 brief landed 13.2 min after its 22:30 ET slot - so the publish step, not the content pipeline, failed."
+    }
+  ],
+  "routines": {
+    "01-weekly-mcp-health-check": {
+      "routine": "01-weekly-mcp-health-check",
+      "state": "not_due",
+      "streak": 0,
+      "delivery_latency_min": null
+    },
+    "19-earnings-reminder-daily": {
+      "routine": "19-earnings-reminder-daily",
+      "state": "missing",
+      "streak": 1,
+      "delivery_latency_min": null
+    },
+    "02-asia-pre-market-reactions": {
+      "routine": "02-asia-pre-market-reactions",
+      "state": "delivered",
+      "streak": 0,
+      "delivery_latency_min": 24.4
+    },
+    "91-schedule-drift-guard": {
+      "routine": "91-schedule-drift-guard",
+      "state": "not_due",
+      "streak": 0,
+      "delivery_latency_min": null
+    },
+    "90-delivery-auditor": {
+      "routine": "90-delivery-auditor",
+      "state": "not_due",
+      "streak": 0,
+      "delivery_latency_min": null
+    },
+    "15-earnings-reaction-scanner": {
+      "routine": "15-earnings-reaction-scanner",
+      "state": "delivered_late",
+      "streak": 0,
+      "delivery_latency_min": 261.7
+    },
+    "26-agentic-pre-market-brief": {
+      "routine": "26-agentic-pre-market-brief",
+      "state": "delivered",
+      "streak": 0,
+      "delivery_latency_min": 20.6
+    },
+    "08-pre-market-gapper": {
+      "routine": "08-pre-market-gapper",
+      "state": "missing",
+      "streak": 1,
+      "delivery_latency_min": null
+    },
+    "92a-preopen-catalyst-capture": {
+      "routine": "92a-preopen-catalyst-capture",
+      "state": "delivered",
+      "streak": 0,
+      "delivery_latency_min": 3.8
+    },
+    "25-ntrt-gap-brief-daily": {
+      "routine": "25-ntrt-gap-brief-daily",
+      "state": "missing",
+      "streak": 1,
+      "delivery_latency_min": null
+    },
+    "26b-agentic-pre-market-brief-refresh": {
+      "routine": "26b-agentic-pre-market-brief-refresh",
+      "state": "delivered",
+      "streak": 0,
+      "delivery_latency_min": 8.8
+    },
+    "07-focus-rvol-09:45": {
+      "routine": "07-focus-rvol-09:45",
+      "state": "delivered",
+      "streak": 0,
+      "delivery_latency_min": 11.0
+    },
+    "92b-preopen-catalyst-capture": {
+      "routine": "92b-preopen-catalyst-capture",
+      "state": "delivered",
+      "streak": 0,
+      "delivery_latency_min": 4.1
+    },
+    "17-us-stocks-in-play-open": {
+      "routine": "17-us-stocks-in-play-open",
+      "state": "missing",
+      "streak": 1,
+      "delivery_latency_min": null
+    },
+    "12-cross-asset-correlation": {
+      "routine": "12-cross-asset-correlation",
+      "state": "delivered",
+      "streak": 0,
+      "delivery_latency_min": 4.2
+    },
+    "15b-earnings-reaction-settlement": {
+      "routine": "15b-earnings-reaction-settlement",
+      "state": "delivered",
+      "streak": 0,
+      "delivery_latency_min": 6.7
+    },
+    "10-breadth-snapshot": {
+      "routine": "10-breadth-snapshot",
+      "state": "delivered",
+      "streak": 0,
+      "delivery_latency_min": 30.6
+    },
+    "13-macro-calendar-midweek": {
+      "routine": "13-macro-calendar-midweek",
+      "state": "not_due",
+      "streak": 0,
+      "delivery_latency_min": null
+    },
+    "14-macro-calendar-week-ahead": {
+      "routine": "14-macro-calendar-week-ahead",
+      "state": "not_due",
+      "streak": 0,
+      "delivery_latency_min": null
+    },
+    "06-pattern-study-backlog": {
+      "routine": "06-pattern-study-backlog",
+      "state": "not_due",
+      "streak": 0,
+      "delivery_latency_min": null
+    },
+    "17-us-stocks-in-play": {
+      "routine": "17-us-stocks-in-play",
+      "state": "missing",
+      "streak": 2,
+      "delivery_latency_min": null
+    },
+    "04-reversal-bullish-3:55": {
+      "routine": "04-reversal-bullish-3:55",
+      "state": "delivered",
+      "streak": 0,
+      "delivery_latency_min": 6.4
+    },
+    "04b-reversal-bullish-settled": {
+      "routine": "04b-reversal-bullish-settled",
+      "state": "delivered",
+      "streak": 0,
+      "delivery_latency_min": 4.3
+    },
+    "20-eod-watchlist-csv": {
+      "routine": "20-eod-watchlist-csv",
+      "state": "delivered",
+      "streak": 0,
+      "delivery_latency_min": 78.0
+    },
+    "15c-earnings-reaction-bell": {
+      "routine": "15c-earnings-reaction-bell",
+      "state": "delivered",
+      "streak": 0,
+      "delivery_latency_min": 9.0
+    },
+    "05-eod-international-daily": {
+      "routine": "05-eod-international-daily",
+      "state": "delivered",
+      "streak": 0,
+      "delivery_latency_min": 22.2
+    },
+    "16-unusual-options-flow": {
+      "routine": "16-unusual-options-flow",
+      "state": "delivered",
+      "streak": 0,
+      "delivery_latency_min": 2.8
+    },
+    "17b-us-stocks-in-play-settlement": {
+      "routine": "17b-us-stocks-in-play-settlement",
+      "state": "missing",
+      "streak": 1,
+      "delivery_latency_min": null
+    },
+    "22-weekly-market-recap-preview": {
+      "routine": "22-weekly-market-recap-preview",
+      "state": "not_due",
+      "streak": 0,
+      "delivery_latency_min": null
+    },
+    "09-daily-sweep-18:30": {
+      "routine": "09-daily-sweep-18:30",
+      "state": "missing",
+      "streak": 1,
+      "delivery_latency_min": null
+    },
+    "23-agentic-post-market-brief": {
+      "routine": "23-agentic-post-market-brief",
+      "state": "missing",
+      "streak": 1,
+      "delivery_latency_min": null
+    }
   },
-  {
-   "routine": "19-earnings-reminder-daily",
-   "path": "earnings/2026-12-11-reminders.md",
-   "label": "MISSING",
-   "cause": "platform_500",
-   "gap_age_hours": 409.1,
-   "streak": 1,
-   "detail": "Re-measured 07:06 ET: earnings/2026-12-11-reminders.md is still absent from origin/main 0552ab7 and from every other ref (no commit on any ref carries it). The 06:00 ET fire on 2026-12-11 closed status 2 with status_message 'Internal server error. Please retry your request. (500)': session 472811843141991 carries the fleet title '[11-12] 19-earnings-reminder-daily' and set its first step, so the platform's 500 killed the NEXT model call rather than the dispatch, and the fire produced no model call beyond the title. No commit carries 'cron 19' for 2026-12-11, and the earnings/2026-12-11 files on the branch belong to #15 and #15b, not to #19, so this is a missing #19 fire and not a path mismatch. A re-run of that slot is needed. The routine's own work is healthy: earnings/2026-12-24-reminders.md landed 9.2 min after its 06:00 ET slot. Reported on every audit published since 2026-12-12 (16 audits; today is the 17th)."
-  },
-  {
-   "routine": "25-ntrt-gap-brief-daily",
-   "path": "ntrt/2026-12-11.md",
-   "label": "MISSING",
-   "cause": "quota_2056",
-   "gap_age_hours": 406.4,
-   "streak": 1,
-   "detail": "Re-measured 07:06 ET: ntrt/2026-12-11.md is still absent from origin/main 0552ab7 and from every other ref (no commit on any ref carries it). The 08:45 ET fire on 2026-12-11 died on the Token Plan 5-hour window: session 472852504010932 is status 2 with status_message 'Token Plan usage limit reached: Upgrade your Token Plan or purchase Credits for more usage. (2056)' and the platform fallback title '[cron] 25-ntrt-gap-brief-daily.md', so the fire produced no model call at all. A re-run of that slot is needed. This is a platform billing wall, not a routine bug: the routine's own work runs about 46 min and ntrt/2026-12-24.md landed 40.9 min after its 08:45 ET slot, inside its 60-min allowance, and no commit carries 'cron 25' for 2026-12-11. Reported on every audit published since 2026-12-12 (16 audits; today is the 17th)."
-  },
-  {
-   "routine": "17b-us-stocks-in-play-settlement",
-   "path": "us-stocks-in-play/2026-12-11-settled.md",
-   "label": "MISSING",
-   "cause": "quota_2056",
-   "gap_age_hours": 397.9,
-   "streak": 1,
-   "detail": "Re-measured 07:06 ET: us-stocks-in-play/2026-12-11-settled.md is still absent from origin/main 0552ab7 and from every other ref (no commit on any ref carries it). The 17:10 ET fire on 2026-12-11 died on the same Token Plan 5-hour wall: session 472977666834765 is status 2 with status_message 'Token Plan usage limit reached: Upgrade your Token Plan or purchase Credits for more usage. (2056)' and the platform fallback title '[cron] 17b-us-stocks-in-play-settlement.md', so the fire produced no model call at all. A re-run of that slot is needed. The pre-close board it would have settled (us-stocks-in-play/2026-12-11.md) DID land, so the settlement had an input and should have run. Reported on every audit published since 2026-12-12 (16 audits; today is the 17th)."
-  },
-  {
-   "routine": "09-daily-sweep-18:30",
-   "path": "daily-screens/2026-12-11/daily-sweep.md",
-   "label": "MISSING",
-   "cause": "quota_2056",
-   "gap_age_hours": 396.6,
-   "streak": 1,
-   "detail": "Re-measured 07:06 ET: daily-screens/2026-12-11/daily-sweep.md is still absent from origin/main 0552ab7 and from every other ref (no commit on any ref carries it). The 18:30 ET fire on 2026-12-11 died on the Token Plan 5-hour window: session 473001215074631 is status 2 with status_message 'Token Plan usage limit reached: Upgrade your Token Plan or purchase Credits for more usage. (2056)' and the platform fallback title '[cron] 09-stock-screener-daily-sweep-18:30.md', so the fire produced no model call at all. A re-run of that slot is needed. No commit carries 'cron 09' for 2026-12-11, and the 17 files in daily-screens/2026-12-11 belong to #04, #07, #08 and #10 and are not a near-miss for this slot. The routine's own work is healthy: the 2026-12-24 sweep landed 12.5 min after its 18:30 ET slot. Reported on every audit published since 2026-12-12 (16 audits; today is the 17th)."
-  },
-  {
-   "routine": "08-pre-market-gapper",
-   "path": "daily-screens/2026-12-22/pre-market-gapper.md",
-   "label": "MISSING",
-   "cause": "push_failure",
-   "gap_age_hours": 142.5,
-   "streak": 1,
-   "detail": "Re-measured 07:06 ET: daily-screens/2026-12-22/pre-market-gapper.md is still absent from origin/main 0552ab7 and from every other ref (no commit on any ref carries it), and no commit carries 'cron 08' for 2026-12-22, so this is a missing #08 fire and not a path mismatch. The 08:34 ET fire ran and completed normally: session 476747376140389 is status 0 with an empty status_message and its last turn is finish_reason stop (88321 tokens), yet the artifact never landed, which makes this a lost push rather than a failed fire. The run's last turn was diagnosing a failed data pull ('the pull failed all 12'), so it ended mid-diagnosis without writing or pushing anything, and the 36 files in daily-screens/2026-12-22 belong to other routines. A re-run of that slot is needed. The routine's own work is healthy: the 2026-12-24 gapper landed 28.2 min after its 08:34 ET slot. Reported on every audit published since 2026-12-23 (5 audits; today is the 6th)."
-  },
-  {
-   "routine": "17-us-stocks-in-play",
-   "path": "us-stocks-in-play/2026-12-24.md",
-   "label": "MISSING",
-   "cause": "never_fired",
-   "gap_age_hours": 87.3,
-   "streak": 1,
-   "detail": "Re-measured 07:06 ET: us-stocks-in-play/2026-12-24.md is absent from origin/main 0552ab7 and from every other ref (no commit on any ref carries it). The 15:50 ET pre-close fire NEVER DISPATCHED: cron_read view=runs for task 457954144674016 shows no run at the 15:50 ET slot on 2026-12-24 (the newest run before it is the 09:50 ET open slot, which carries CRON_TURN_FAILED 2056 and only landed the OPEN board at 21:16 ET), so the scheduler never fired the slot, no session was created and the fire produced no model call, so the board was never built. A re-run of that slot is needed. The task is enabled again (cron_read reports task 457954144674016 enabled=true, schedule '50 9,15 * * 1-5', next_run 2026-12-28 09:50 ET), so the routine fires again from today, but the 2026-12-24 pre-close board was never rebuilt. This is the second consecutive missed pre-close fire for this routine. Reported on every audit published since 2026-12-25 (3 audits; today is the 4th)."
-  },
-  {
-   "routine": "17-us-stocks-in-play-open",
-   "path": "us-stocks-in-play/2026-12-25-open.md",
-   "label": "MISSING",
-   "cause": "never_fired",
-   "gap_age_hours": 69.3,
-   "streak": 1,
-   "detail": "Re-measured 07:06 ET: us-stocks-in-play/2026-12-25-open.md is absent from origin/main 0552ab7 and from every other ref, and no commit carries a 'cron 17' board for 2026-12-25. The 09:50 ET open slot NEVER DISPATCHED: cron_read view=runs for task 457954144674016 shows no run and no session for that slot, so the scheduler never fired it and the fire produced no model call at all. A re-run of that slot is needed. 2026-12-25 was the NYSE Christmas closure, so no board was owed that day; the finding is the silence of a paused task, not a lost board. The task is enabled again (next_run 2026-12-28 09:50 ET), so the open slot fires again from today, but the 2026-12-25 open board was never rebuilt. Reported on every audit published since 2026-12-26 (2 audits; today is the 3rd)."
-  },
-  {
-   "routine": "17-us-stocks-in-play",
-   "path": "us-stocks-in-play/2026-12-25.md",
-   "label": "MISSING",
-   "cause": "never_fired",
-   "gap_age_hours": 63.3,
-   "streak": 1,
-   "detail": "Re-measured 07:06 ET: us-stocks-in-play/2026-12-25.md is absent from origin/main 0552ab7 and from every other ref, and no commit carries a 'cron 17' pre-close board for 2026-12-25. The 15:50 ET pre-close slot NEVER DISPATCHED: cron_read view=runs for task 457954144674016 shows no run and no session for that slot, so the scheduler never fired it and the fire produced no model call at all. A re-run of that slot is needed. 2026-12-25 was the NYSE Christmas closure, so no board was owed that day; the finding is the silence of a paused task. The task is enabled again (next_run 2026-12-28 09:50 ET), so the routine fires again from today, but the 2026-12-25 pre-close board was never rebuilt. This is the second consecutive missed pre-close fire for this routine. Reported on every audit published since 2026-12-26 (2 audits; today is the 3rd)."
-  }
- ],
- "routines": {
-  "01-weekly-mcp-health-check": {
-   "routine": "01-weekly-mcp-health-check",
-   "state": "delivered",
-   "streak": 0,
-   "delivery_latency_min": 16.4
-  },
-  "02-asia-pre-market-reactions": {
-   "routine": "02-asia-pre-market-reactions",
-   "state": "not_due",
-   "streak": 0,
-   "delivery_latency_min": null
-  },
-  "04-reversal-bullish-3:55": {
-   "routine": "04-reversal-bullish-3:55",
-   "state": "not_due",
-   "streak": 0,
-   "delivery_latency_min": null
-  },
-  "04b-reversal-bullish-settled": {
-   "routine": "04b-reversal-bullish-settled",
-   "state": "not_due",
-   "streak": 0,
-   "delivery_latency_min": null
-  },
-  "05-eod-international-daily": {
-   "routine": "05-eod-international-daily",
-   "state": "not_due",
-   "streak": 0,
-   "delivery_latency_min": null
-  },
-  "07-focus-rvol-09:45": {
-   "routine": "07-focus-rvol-09:45",
-   "state": "not_due",
-   "streak": 0,
-   "delivery_latency_min": null
-  },
-  "10-breadth-snapshot": {
-   "routine": "10-breadth-snapshot",
-   "state": "not_due",
-   "streak": 0,
-   "delivery_latency_min": null
-  },
-  "12-cross-asset-correlation": {
-   "routine": "12-cross-asset-correlation",
-   "state": "not_due",
-   "streak": 0,
-   "delivery_latency_min": null
-  },
-  "13-macro-calendar-midweek": {
-   "routine": "13-macro-calendar-midweek",
-   "state": "not_due",
-   "streak": 0,
-   "delivery_latency_min": null
-  },
-  "15-earnings-reaction-scanner": {
-   "routine": "15-earnings-reaction-scanner",
-   "state": "not_due",
-   "streak": 0,
-   "delivery_latency_min": null
-  },
-  "15b-earnings-reaction-settlement": {
-   "routine": "15b-earnings-reaction-settlement",
-   "state": "not_due",
-   "streak": 0,
-   "delivery_latency_min": null
-  },
-  "15c-earnings-reaction-bell": {
-   "routine": "15c-earnings-reaction-bell",
-   "state": "not_due",
-   "streak": 0,
-   "delivery_latency_min": null
-  },
-  "16-unusual-options-flow": {
-   "routine": "16-unusual-options-flow",
-   "state": "not_due",
-   "streak": 0,
-   "delivery_latency_min": null
-  },
-  "20-eod-watchlist-csv": {
-   "routine": "20-eod-watchlist-csv",
-   "state": "not_due",
-   "streak": 0,
-   "delivery_latency_min": null
-  },
-  "23-agentic-post-market-brief": {
-   "routine": "23-agentic-post-market-brief",
-   "state": "not_due",
-   "streak": 0,
-   "delivery_latency_min": null
-  },
-  "26-agentic-pre-market-brief": {
-   "routine": "26-agentic-pre-market-brief",
-   "state": "not_due",
-   "streak": 0,
-   "delivery_latency_min": null
-  },
-  "26b-agentic-pre-market-brief-refresh": {
-   "routine": "26b-agentic-pre-market-brief-refresh",
-   "state": "not_due",
-   "streak": 0,
-   "delivery_latency_min": null
-  },
-  "90-delivery-auditor": {
-   "routine": "90-delivery-auditor",
-   "state": "not_due",
-   "streak": 0,
-   "delivery_latency_min": null
-  },
-  "91-schedule-drift-guard": {
-   "routine": "91-schedule-drift-guard",
-   "state": "not_due",
-   "streak": 0,
-   "delivery_latency_min": null
-  },
-  "92a-preopen-catalyst-capture": {
-   "routine": "92a-preopen-catalyst-capture",
-   "state": "not_due",
-   "streak": 0,
-   "delivery_latency_min": null
-  },
-  "92b-preopen-catalyst-capture": {
-   "routine": "92b-preopen-catalyst-capture",
-   "state": "not_due",
-   "streak": 0,
-   "delivery_latency_min": null
-  },
-  "14-macro-calendar-week-ahead": {
-   "routine": "14-macro-calendar-week-ahead",
-   "state": "delivered",
-   "streak": 0,
-   "delivery_latency_min": 11.1
-  },
-  "22-weekly-market-recap-preview": {
-   "routine": "22-weekly-market-recap-preview",
-   "state": "delivered",
-   "streak": 0,
-   "delivery_latency_min": 33.2
-  },
-  "17-us-stocks-in-play": {
-   "routine": "17-us-stocks-in-play",
-   "state": "missing",
-   "streak": 2,
-   "delivery_latency_min": null
-  },
-  "17-us-stocks-in-play-open": {
-   "routine": "17-us-stocks-in-play-open",
-   "state": "missing",
-   "streak": 1,
-   "delivery_latency_min": null
-  },
-  "17b-us-stocks-in-play-settlement": {
-   "routine": "17b-us-stocks-in-play-settlement",
-   "state": "missing",
-   "streak": 1,
-   "delivery_latency_min": null
-  },
-  "19-earnings-reminder-daily": {
-   "routine": "19-earnings-reminder-daily",
-   "state": "missing",
-   "streak": 1,
-   "delivery_latency_min": null
-  },
-  "25-ntrt-gap-brief-daily": {
-   "routine": "25-ntrt-gap-brief-daily",
-   "state": "missing",
-   "streak": 1,
-   "delivery_latency_min": null
-  },
-  "09-daily-sweep-18:30": {
-   "routine": "09-daily-sweep-18:30",
-   "state": "missing",
-   "streak": 1,
-   "delivery_latency_min": null
-  },
-  "08-pre-market-gapper": {
-   "routine": "08-pre-market-gapper",
-   "state": "missing",
-   "streak": 1,
-   "delivery_latency_min": null
-  }
- },
- "audit_status": "gaps_found"
+  "audit_status": "gaps_found",
+  "_due_note": "due = delivered + delivered_late + MISSING gaps (contract C10): 16 routines owed a board on 2026-12-28, plus 10 open MISSING findings."
 }
