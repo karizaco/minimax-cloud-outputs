@@ -1,0 +1,127 @@
+{
+  "us": [
+    {
+      "name": "JLHL",
+      "tag": "PRE_GAP",
+      "company": "Julong Holding Limited",
+      "market": "us",
+      "last_earnings": null,
+      "event_freshness": 2,
+      "premarket_pct": 36.11111111111109
+    }
+  ],
+  "eu": [
+    {
+      "name": "ENEA",
+      "company": "Enea AB",
+      "market": "sweden",
+      "chg": -21.83
+    },
+    {
+      "name": "GREEN",
+      "company": "Green Landscaping Group AB",
+      "market": "sweden",
+      "chg": 7.34
+    },
+    {
+      "name": "KER",
+      "company": "Kering SA",
+      "market": "france",
+      "chg": -3.0
+    }
+  ],
+  "au": [
+    {
+      "name": "CIA",
+      "company": "Champion Iron Ltd.",
+      "market": "australia",
+      "chg": -7.26
+    },
+    {
+      "name": "CNI",
+      "company": "Centuria Capital Group",
+      "market": "australia",
+      "chg": -7.32
+    }
+  ],
+  "apac": [
+    {
+      "name": "PATANJALI",
+      "market": "india",
+      "company": "Patanjali Foods Limited",
+      "chg": -23.92
+    },
+    {
+      "name": "GNE",
+      "market": "newzealand",
+      "company": "Genesis Energy Limited",
+      "chg": 2.81
+    },
+    {
+      "name": "5E2",
+      "market": "singapore",
+      "company": "Seatrium Limited",
+      "chg": 9.79
+    },
+    {
+      "name": "4050",
+      "market": "ksa",
+      "company": "Saudi Automotive Services Co.",
+      "chg": 9.97
+    },
+    {
+      "name": "300779",
+      "market": "china",
+      "company": "Qingdao Huicheng Environmental Technology Group Co., Ltd. Class A",
+      "chg": 20.01
+    },
+    {
+      "name": "300027",
+      "market": "china",
+      "company": "Huayi Brothers Media Corporation Class A",
+      "chg": 20.22
+    },
+    {
+      "name": "300430",
+      "market": "china",
+      "company": "Beijing Chieftain Control Technology Group Co., Ltd. Class A",
+      "chg": -20.0
+    },
+    {
+      "name": "NVD",
+      "market": "thailand",
+      "company": "Nirvana Development Public Company Limited",
+      "chg": 31.25
+    },
+    {
+      "name": "MBSS",
+      "market": "indonesia",
+      "company": "PT Mitrabahtera Segara Sejati Tbk",
+      "chg": 24.56
+    },
+    {
+      "name": "ASPI",
+      "market": "indonesia",
+      "company": "PT Andalan Sakti Primaindo Tbk",
+      "chg": 24.48
+    }
+  ],
+  "budget": {
+    "US": 1,
+    "EU": 3,
+    "AU": 2,
+    "APAC": 10
+  },
+  "budget_total": 16,
+  "budget_cap": 16,
+  "budget_rule": "the US slice covers the rows whose earnings event can still explain today's move (fresh = the report is dated on the scan date), the EU/AU/APAC floors are never squeezed, and the leftover goes to the region with the most unexplained rows",
+  "calendar_fallback": "none",
+  "calendar_fallback_rows": 0,
+  "earnings_calendar_rows": 0,
+  "asx_announcement_rows": 1,
+  "asx_fresh": [
+    "SFG"
+  ],
+  "earnings_field_stale_rows": 0,
+  "catalyst_file": "/workspace/catalog/catalysts/2026-12-30.md"
+}
