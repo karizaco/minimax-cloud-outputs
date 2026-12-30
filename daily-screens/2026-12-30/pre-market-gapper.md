@@ -1,8 +1,16 @@
+---
+status: degraded
+degraded_sources: 3
+run_status: on_time
+session_close_et: "16:00"
+---
 _contract: premarket-artifact-v7 · flagged: 0 · scanned: 12 · gate: |gap|>=4.0% and pm_volume>=50,000 and exec_shares>=25 · reference close: focus.csv+tradingview+nasdaq-secondaryData · pull: premarket-pull-v3 · renderer: premarket-render-v3_
 
 # Pre-Market Gapper — Wednesday, 30 December 2026
 
-Pre-market tape snapshots **08:49:21 ET (wave 1, 12 names)**; universe = the Focus list of the completed **2026-12-29** 18:30 ET sweep (12 names); every gap is measured against that session's settled close. **DEGRADED TAPE - the Nasdaq extended-trading tape answered `failed: HTTP 403` this fire, so the tape leg was served from TradingView's live pre-market aggregate: `exec_shares` is UNEVIDENCED (0 = not evidenced, NOT no-trade), the size leg of the gate cannot be met and no name can be FLAGGED.** Nasdaq `/info` and the TradingView scanner answered.
+**DEGRADED 3 · US pre-market gap board · the tape of record was substituted, so print size is unevidenced**
+
+Pre-market tape snapshots **08:49:21 ET (wave 1, 12 names)**; universe = the Focus list of the completed **2026-12-29** 18:30 ET sweep (12 names); every gap is measured against that session's settled close. **DEGRADED TAPE - the Nasdaq extended-trading tape answered HTTP 403 this fire, so the tape leg was served from TradingView's live pre-market aggregate: `exec_shares` is UNEVIDENCED (0 = not evidenced, NOT no-trade), the size leg of the gate cannot be met and no name can be FLAGGED.** Nasdaq `/info` and the TradingView scanner answered.
 
 ## TL;DR
 
