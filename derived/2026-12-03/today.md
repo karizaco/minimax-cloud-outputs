@@ -1,6 +1,6 @@
 # Today — 2026-12-03
 
-**Source:** derived join of the session's artifacts, the skip markers, the run records, `derived/2026-12-03/{confirmation.csv,ledger.jsonl,exceptions.json}`; no source file is modified · **Built:** 2026-12-29 · **Covers:** session 2026-12-03 · 22 scheduled slot(s) · read-only
+**Source:** derived join of the session's artifacts, the skip markers, the run records, `derived/2026-12-03/{confirmation.csv,ledger.jsonl,exceptions.json}`; no source file is modified · **Built:** 2026-12-30 · **Covers:** session 2026-12-03 · 22 scheduled slot(s) · read-only
 
 **22 of 22 scheduled slots published**.
 The names the most pre-market routines saw: **LAES** (4), **AI** (3), **MSTR** (3), **QNT** (3), **BMNR** (3).

@@ -1,6 +1,6 @@
 # Persistence — how long a name stays on the board
 
-**Source:** derived join over daily-screens/<date>/{tier-a,focus}.csv (no source file is modified) · **Built:** 2026-12-29 · **Covers:** boards dated 2026-10-22 → 2026-12-28 (44 dates) · read-only
+**Source:** derived join over daily-screens/<date>/{tier-a,focus}.csv (no source file is modified) · **Built:** 2026-12-30 · **Covers:** boards dated 2026-10-22 → 2026-12-29 (45 dates) · read-only
 
 > **Deviations, stated up front.**
 > 
@@ -11,13 +11,13 @@
 > 2. **It does not modify `daily-sweep.md`.** The streak column a reader wants in the
 >    sweep lives here instead, because that file is a cron product and this builder
 >    must not become a second writer on it.
-> 3. **29 date(s) published no readable Tier-A board** and are not counted
+> 3. **28 date(s) published no readable Tier-A board** and are not counted
 >    as boards — see *Coverage* below. A streak spanning one of them is not broken
 >    by a run that produced nothing.
 
 ## What this says
 
-Across 44 Tier-A boards the names that recur are:
+Across 45 Tier-A boards the names that recur are:
 
 | Ticker | Days on Tier-A | First seen | Last seen | Current streak | Longest streak |
 |---|---|---|---|---|---|
@@ -37,68 +37,61 @@ A name on a long streak has been converging across several screens; a name with
 `days 1` appeared once and may not be back. The two are different signals and a
 single-day sweep cannot tell them apart.
 
-### New to the 2026-12-28 board
+### New to the 2026-12-29 board
 
 | Ticker | Board |
 |---|---|
-| AGLT | tier-a |
-| ONDS | tier-a |
-| SNDK | tier-a |
-| USAR | tier-a |
-| AGLT | focus |
-| ANT | focus |
-| CMRC | focus |
-| GLXY | focus |
-| IREN | focus |
-| MSTR | focus |
-| NVDA | focus |
-| ONDS | focus |
-| QMCO | focus |
-| SNDK | focus |
-| USAR | focus |
-| XIFR | focus |
+| CIFR | tier-a |
+| CRML | tier-a |
+| UUUU | tier-a |
+| YOU | tier-a |
+| ALOY | focus |
+| API | focus |
+| BSP | focus |
+| CIFR | focus |
+| CRML | focus |
+| UAMY | focus |
+| UUUU | focus |
+| WHR | focus |
+| YOU | focus |
 
-### Off the board as of 2026-12-28
+### Off the board as of 2026-12-29
 
 The mirror of the arrivals table: what left, and after how long.
 
 | Ticker | Board | Last seen | Streak at exit | Days on board |
 |---|---|---|---|---|
-| ALM | tier-a | 2026-12-24 | 1 | 1 |
-| ERAS | tier-a | 2026-12-24 | 1 | 1 |
-| NUAI | tier-a | 2026-12-24 | 1 | 4 |
-| SHAZ | tier-a | 2026-12-24 | 1 | 4 |
-| UUUU | tier-a | 2026-12-24 | 2 | 2 |
-| ABVX | focus | 2026-12-24 | 1 | 2 |
-| ALM | focus | 2026-12-24 | 1 | 2 |
-| ALOY | focus | 2026-12-24 | 1 | 1 |
-| BHF | focus | 2026-12-24 | 1 | 1 |
-| BRUN | focus | 2026-12-24 | 1 | 2 |
-| CRWV | focus | 2026-12-24 | 1 | 4 |
-| ERAS | focus | 2026-12-24 | 1 | 1 |
-| HYMC | focus | 2026-12-24 | 1 | 1 |
-| MDXG | focus | 2026-12-24 | 1 | 1 |
-| NUAI | focus | 2026-12-24 | 1 | 5 |
-| SHAZ | focus | 2026-12-24 | 1 | 5 |
-| UUUU | focus | 2026-12-24 | 2 | 3 |
+| AGLT | tier-a | 2026-12-28 | 1 | 2 |
+| ONDS | tier-a | 2026-12-28 | 1 | 2 |
+| SNDK | tier-a | 2026-12-28 | 1 | 2 |
+| AGLT | focus | 2026-12-28 | 1 | 3 |
+| CMRC | focus | 2026-12-28 | 1 | 1 |
+| GLXY | focus | 2026-12-28 | 1 | 4 |
+| IREN | focus | 2026-12-28 | 1 | 3 |
+| MSTR | focus | 2026-12-28 | 1 | 2 |
+| NVDA | focus | 2026-12-28 | 1 | 5 |
+| ONDS | focus | 2026-12-28 | 1 | 2 |
+| QMCO | focus | 2026-12-28 | 1 | 3 |
+| XIFR | focus | 2026-12-28 | 1 | 1 |
 
 ## The latest board, with streaks
 
-Tier-A on 2026-12-28, with the persistence column a sweep table does not carry.
+Tier-A on 2026-12-29, with the persistence column a sweep table does not carry.
 
 | Ticker | Days on Tier-A | Current streak | Longest streak | Focus days |
 |---|---|---|---|---|
-| AGLT | 2 | 1 | 1 | 3 |
-| ONDS | 2 | 1 | 1 | 2 |
-| SNDK | 2 | 1 | 1 | 4 |
-| USAR | 2 | 1 | 1 | 3 |
+| CIFR | 1 | 1 | 1 | 3 |
+| CRML | 2 | 1 | 1 | 2 |
+| USAR | 3 | 2 | 2 | 4 |
+| UUUU | 3 | 1 | 2 | 4 |
+| YOU | 1 | 1 | 1 | 2 |
 
 ## Coverage
 
 | Board | Dated directories | Readable boards |
 |---|---|---|
-| tier-a | 73 | 44 |
-| focus | 73 | 44 |
+| tier-a | 73 | 45 |
+| focus | 73 | 45 |
 
 Dates that published no readable Tier-A board:
 
@@ -132,7 +125,6 @@ Dates that published no readable Tier-A board:
 | 2026-12-12 | no tier-a.csv |
 | 2026-12-19 | no tier-a.csv |
 | 2026-12-26 | no tier-a.csv |
-| 2026-12-29 | no tier-a.csv |
 
 ## How to read it
 

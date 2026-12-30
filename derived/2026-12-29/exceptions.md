@@ -1,6 +1,6 @@
 # Exceptions — 2026-12-29
 
-**Source:** derived read of the session's artifacts, (no confirmation view for this session), the ledger, the skip markers and the run records; no source file is modified · **Built:** 2026-12-29 · **Covers:** session 2026-12-29 · 0 exception(s), 58 routine conflict(s) · pre-market families read: NTRT #25, brief #26, earnings #15, gapper #08, pre-open #92a
+**Source:** derived read of the session's artifacts, `derived/2026-12-29/confirmation.csv`, the ledger, the skip markers and the run records; no source file is modified · **Built:** 2026-12-30 · **Covers:** session 2026-12-29 · 3 exception(s), 58 routine conflict(s) · pre-market families read: NTRT #25, brief #26, earnings #15, gapper #08, pre-open #92a
 
 > **Read this before the lists.** These are the items that are NOT routine. A conflict
 > is a disagreement between routines that pulled at different minutes, not proof that
@@ -10,11 +10,25 @@
 ## Fleet
 
 Every scheduled slot either published or declined with a marker, and every artifact
-describes its own status one way. 5 published artifact(s) declared degraded sources.
+describes its own status one way. 11 published artifact(s) declared degraded sources.
 
 ## Names
 
-No name met any of the three rules.
+**Seen by 3+ pre-market routines** (the session's `confirmation.md`):
+
+| Ticker | Routines | Which |
+|---|---|---|
+| CRML | 3 | screen, gap_brief, options_flow |
+| SNDK | 3 | screen, gap_brief, options_flow |
+| USAR | 3 | screen, gap_brief, options_flow |
+
+**Large settled moves no routine explained** (absolute change >= 15%, cap >= $300M):
+
+| Ticker | Name | Change % | Market cap |
+|---|---|---|---|
+| TWN | Taiwan Fund Inc | -25.24 | $307M |
+| QSPC | Quantum Space Inc - Class A1 | +20.36 | $563M |
+| ABUS | Arbutus Biopharma Corp | -18.21 | $482M |
 
 **What this means.** A name on several routines is *corroborated* - it persisted across
 their different clocks - not *recommended*. An unexplained move is a gap in the fleet's

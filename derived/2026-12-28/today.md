@@ -1,10 +1,10 @@
 # Today — 2026-12-28
 
-**Source:** derived join of the session's artifacts, the skip markers, the run records, `derived/2026-12-28/{confirmation.csv,ledger.jsonl,exceptions.json}`; no source file is modified · **Built:** 2026-12-29 · **Covers:** session 2026-12-28 · 24 scheduled slot(s) · read-only
+**Source:** derived join of the session's artifacts, the skip markers, the run records, `derived/2026-12-28/{confirmation.csv,ledger.jsonl,exceptions.json}`; no source file is modified · **Built:** 2026-12-30 · **Covers:** session 2026-12-28 · 24 scheduled slot(s) · read-only
 
-**23 of 24 scheduled slots published** — 10 with degraded sources, 1 late, **1 missing**.
+**24 of 24 scheduled slots published** — 11 with degraded sources, 1 late.
 The names the most pre-market routines saw: **USAR** (3), **UUUU** (3), **LAES** (3), **IREN** (3), **MP** (3).
-3 exception(s) need a look - see `derived/2026-12-28/exceptions.md`.
+2 exception(s) need a look - see `derived/2026-12-28/exceptions.md`.
 
 > Every value below is copied from the artifact named beside it. A blank is *not
 > measured*, never zero. Nothing here is a direction, a size or a recommendation.
@@ -36,7 +36,7 @@ The names the most pre-market routines saw: **USAR** (3), **UUUU** (3), **LAES**
 | 16:35 | Options flow | OK |  |
 | 17:10 | Stocks in play (settled) | DEGRADED 4 | US stocks in play settlement · settled volume re-read from Yahoo's post-bell bar |
 | 18:30 | Daily sweep | DEGRADED 2 | US end-of-day screener sweep · Cboe 403; shibui holiday bar forced the session back to... |
-| 22:30 | Post-market brief | MISSING |  |
+| 22:30 | Post-market brief | DEGRADED 1 | US post-market brief · no S&P 500 earnings after the bell, CBOE page blocked |
 
 **How to read it.** `DEGRADED n` is the artifact's own count of degraded sources -
 open its source-health section before trusting a number from it. `status disagrees`
@@ -81,7 +81,6 @@ more than two boards are in `derived/persistence.md`.
 
 ## Exceptions
 
-- **Post-market brief** (22:30) is missing - no artifact and no marker.
 - **PDX** settled -17.6% and no routine published a catalyst.
 - 7 name(s) carry opposite-signed pre-market moves in different routines (NSPR, OMSW, NXB, FFR, SMSI).
 
@@ -92,6 +91,6 @@ Full list, with every conflict between routines: `derived/2026-12-28/exceptions.
 - **Before the open:** Pre-market brief `daily-briefs/2026-12-28-pre-market.md`; NTRT gap brief `ntrt/2026-12-28.md`; Pre-market gapper `daily-screens/2026-12-28/pre-market-gapper.md`; Earnings reactions `earnings/2026-12-28-reactions.md`; Asia pre-market `asia-pre-market/2026-12-28.md`
 - **After the open:** Stocks in play (open) `us-stocks-in-play/2026-12-28-open.md`; Brief refresh 09:20 `daily-briefs/2026-12-28-pre-market-refresh.md`; Cross-asset `cross-asset/2026-12-28.md`; EU/UK settlement `earnings/2026-12-28-reactions-settled.md`
 - **Into the close:** Stocks in play (pre-close) `us-stocks-in-play/2026-12-28.md`; Reversal bullish `daily-screens/2026-12-28/reversal-bullish-3_55.md`; Breadth `daily-screens/2026-12-28/breadth-snapshot.md`
-- **After the close:** Daily sweep `daily-screens/2026-12-28/daily-sweep.md`; Options flow `options-flow/2026-12-28.md`; International EOD `international-eod/2026-12-28/summary.md`; Stocks in play (settled) `us-stocks-in-play/2026-12-28-settled.md`
+- **After the close:** Post-market brief `daily-briefs/2026-12-28-post-market.md`; Daily sweep `daily-screens/2026-12-28/daily-sweep.md`; Options flow `options-flow/2026-12-28.md`; International EOD `international-eod/2026-12-28/summary.md`; Stocks in play (settled) `us-stocks-in-play/2026-12-28-settled.md`
 - **Across sessions:** `derived/scorecard.md` (are the routines' calls holding up?), `derived/run-ledger.md` (who delivered, and when), `derived/dashboard/index.html` (the same, interactive).
 

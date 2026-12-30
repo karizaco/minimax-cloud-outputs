@@ -1,6 +1,6 @@
 # Today — 2026-12-09
 
-**Source:** derived join of the session's artifacts, the skip markers, the run records, `derived/2026-12-09/{confirmation.csv,ledger.jsonl,exceptions.json}`; no source file is modified · **Built:** 2026-12-29 · **Covers:** session 2026-12-09 · 23 scheduled slot(s) · read-only
+**Source:** derived join of the session's artifacts, the skip markers, the run records, `derived/2026-12-09/{confirmation.csv,ledger.jsonl,exceptions.json}`; no source file is modified · **Built:** 2026-12-30 · **Covers:** session 2026-12-09 · 23 scheduled slot(s) · read-only
 
 **23 of 23 scheduled slots published** — 5 with degraded sources.
 The names the most pre-market routines saw: **MOD** (3), **CHWY** (3), **SAIL** (3), **MBX** (2), **DNTH** (2).

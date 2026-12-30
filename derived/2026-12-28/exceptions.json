@@ -2,24 +2,7 @@
  "date": "2026-12-28",
  "trading_day": true,
  "fleet": {
-  "missing": [
-   {
-    "routine": "23-agentic-post-market-brief",
-    "label": "Post-market brief",
-    "nn": "23",
-    "slot": "22:30",
-    "days": "Mon-Fri",
-    "artifact": null,
-    "state": "missing",
-    "scan": null,
-    "scan_n": null,
-    "caveat": null,
-    "consistent": null,
-    "run_status": null,
-    "lag_min": null,
-    "reason": null
-   }
-  ],
+  "missing": [],
   "disagrees": [],
   "late": [
    {
@@ -199,6 +182,22 @@
     "consistent": true,
     "run_status": "on_time",
     "lag_min": 6,
+    "reason": null
+   },
+   {
+    "routine": "23-agentic-post-market-brief",
+    "label": "Post-market brief",
+    "nn": "23",
+    "slot": "22:30",
+    "days": "Mon-Fri",
+    "artifact": "daily-briefs/2026-12-28-post-market.md",
+    "state": "published",
+    "scan": "degraded",
+    "scan_n": 1,
+    "caveat": "US post-market brief \u00b7 no S&P 500 earnings after the bell, CBOE page blocked",
+    "consistent": true,
+    "run_status": "on_time",
+    "lag_min": null,
     "reason": null
    }
   ]
@@ -1208,6 +1207,6 @@
   "gapper #08",
   "pre-open #92a"
  ],
- "count": 3,
+ "count": 2,
  "conflicts": 96
 }

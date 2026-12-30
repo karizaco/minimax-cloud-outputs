@@ -1,6 +1,6 @@
 # Gap reconciliation — 2026-12-29 pre-market vs the settled close
 
-**Source:** derived join over `earnings/2026-12-29-reactions.md` and `no settled file` (neither source is modified) · **Built:** 2026-12-29 · **Covers:** 9 PRE_GAP name(s) tagged at the 2026-12-29 pre-market fire · read-only
+**Source:** derived join over `earnings/2026-12-29-reactions.md` and `us-eod/2026-12-29.csv` (neither source is modified) · **Built:** 2026-12-30 · **Covers:** 9 PRE_GAP name(s) tagged at the 2026-12-29 pre-market fire · read-only
 
 > **Read this before the table.**
 > 
@@ -13,16 +13,22 @@
 >    reader would otherwise do across three files is done here.
 > 3. **Session resolution is verified** at 100% (6 of 6 names): the morning
 >    file's `Close` column matches the `2026-12-28` settled closes, so the morning gap
->    resolves into the `—` session.
+>    resolves into the `2026-12-29` session.
 > 4. **Deviations and degraded paths.**
->    - No settled EOD file for 2026-12-29 (`us-eod/<date>.csv`) - the fire landed on a day with no settled US session, so no name can be given a settled close and every row is `no_close`.
->    - No settled file, so no open-gap column.
+>    - 4 duplicate ticker key(s) on the settled side; the first row wins.
+>    - 3 of 9 PRE_GAP name(s) have no settled row in the 2026-12-29 session file and are labelled `no_close` rather than dropped.
+>    - The settled file publishes an `open` for 3773 of 4864 rows, so `Open gap %` is blank wherever the session file has no open.
 
 ## Outcome counts
 
 | Outcome | Names | What the label means |
 |---|---|---|
-| `no_close` | 9 | no settled row for this name in the session file |
+| `extended` | 1 | same sign, settled move larger than the morning gap |
+| `held` | 1 | same sign, settled move kept at least 50% of the gap's magnitude |
+| `faded` | 2 | same sign but under that share, or an opposite sign under 0.5pp |
+| `reversed` | 1 | opposite sign, settled move at least 0.5pp |
+| `flat` | 1 | settled move under 0.25pp |
+| `no_close` | 3 | no settled row for this name in the session file |
 | **total** | **9** | |
 
 The counts are a distribution of session paths, not a scorecard. A high `faded`
@@ -38,7 +44,7 @@ path between them or whether either price was reachable.
 |---|---|
 | Fire date | `2026-12-29` |
 | Prior session (the `Close` column) | `2026-12-28` |
-| Settled session joined to | `—` |
+| Settled session joined to | `2026-12-29` |
 | Prior-session match rate | 100% (6 of 6) |
 | Verified | yes |
 
@@ -56,13 +62,13 @@ Sorted by the magnitude of the morning gap. Every row the scanner tagged
 | Ticker | Pre-mkt % | Open gap % | Settled chg % | Outcome | Catalyst | US access |
 |---|---|---|---|---|---|---|
 | LZM | +25.94 | — | — | `no_close` | sourced | US-listed |
-| IONQ | +5.78 | — | — | `no_close` | not_looked_up | US-listed |
-| MRSH | +4.78 | — | — | `no_close` | not_looked_up | US-listed |
-| IAM | +3.88 | — | — | `no_close` | not_looked_up | US-listed |
-| YOU | +3.41 | — | — | `no_close` | not_looked_up | US-listed |
+| IONQ | +5.78 | +8.18 | +8.39 | `extended` | not_looked_up | US-listed |
+| MRSH | +4.78 | +0.05 | +0.37 | `faded` | not_looked_up | US-listed |
+| IAM | +3.88 | +0.00 | +0.24 | `flat` | not_looked_up | US-listed |
+| YOU | +3.41 | +7.19 | +2.82 | `held` | not_looked_up | US-listed |
 | PSQL | +2.72 | — | — | `no_close` | not_looked_up | US-listed |
-| LQDA | -2.47 | — | — | `no_close` | not_looked_up | US-listed |
-| AGLT | +2.27 | — | — | `no_close` | not_looked_up | US-listed |
+| LQDA | -2.47 | -0.29 | -1.22 | `faded` | not_looked_up | US-listed |
+| AGLT | +2.27 | +2.96 | -7.25 | `reversed` | not_looked_up | US-listed |
 | DRTS | +2.19 | — | — | `no_close` | not_looked_up | US-listed |
 
 `Open gap %` is the official 09:30 open against the prior close, taken from the

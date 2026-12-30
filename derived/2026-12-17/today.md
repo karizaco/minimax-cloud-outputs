@@ -1,6 +1,6 @@
 # Today — 2026-12-17
 
-**Source:** derived join of the session's artifacts, the skip markers, the run records, `derived/2026-12-17/{confirmation.csv,ledger.jsonl,exceptions.json}`; no source file is modified · **Built:** 2026-12-29 · **Covers:** session 2026-12-17 · 23 scheduled slot(s) · read-only
+**Source:** derived join of the session's artifacts, the skip markers, the run records, `derived/2026-12-17/{confirmation.csv,ledger.jsonl,exceptions.json}`; no source file is modified · **Built:** 2026-12-30 · **Covers:** session 2026-12-17 · 23 scheduled slot(s) · read-only
 
 **23 of 23 scheduled slots published** — 8 with degraded sources.
 The names the most pre-market routines saw: **MRNA** (3), **ICHR** (3), **ORCL** (3), **MU** (3), **MLKN** (2).
