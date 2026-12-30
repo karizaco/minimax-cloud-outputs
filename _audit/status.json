@@ -1,6 +1,6 @@
 {
   "audit_date_et": "2026-12-29",
-  "audit_run_et": "2026-12-30T07:58:13-05:00",
+  "audit_run_et": "2026-12-30T08:04:52-05:00",
   "origin_main_sha": "efad0551",
   "due": 26,
   "delivered": 17,
@@ -18,81 +18,81 @@
       "path": "us-stocks-in-play/2026-12-10.md",
       "label": "MISSING",
       "cause": "timeout",
-      "gap_age_hours": 472.1,
+      "gap_age_hours": 472.2,
       "streak": 1,
-      "detail": "Re-measured 07:58 ET: us-stocks-in-play/2026-12-10.md is still absent from origin/main efad0551 and from every other ref. The 15:50 ET fire started and was cut off mid-work: session 472600251011445 is status 0 with empty status_message and its last turn ends on an unexecuted tool call ('Let me diagnose now.', 226363 tokens) - no board, no push. A re-run is needed. 20th audit to report it.  The only #17 commit for 2026-12-10 is ac9f6cf, which added the OPEN board and the candidates CSV and never this pre-close board, so this is a missing pre-close fire and not a path mismatch. The routine's own work is healthy: us-stocks-in-play/2026-12-29.md landed 21.0 min after its 15:50 ET slot, so only the 2026-12-10 board is still owed."
+      "detail": "Re-measured 08:04 ET: us-stocks-in-play/2026-12-10.md is still absent from origin/main efad0551 and from every other ref. The 15:50 ET fire started and was cut off mid-work: session 472600251011445 is status 0 with empty status_message and its last turn ends on an unexecuted tool call ('Let me diagnose now.', 226363 tokens) - no board, no push. A re-run is needed. 20th audit to report it.  No commit carries the pre-close board for 2026-12-10: the only #17 commit that day is ac9f6cf, which added the OPEN board and the candidates CSV, so this is a missing pre-close fire and not a path mismatch. The routine's own work is healthy - us-stocks-in-play/2026-12-29.md landed 21.0 min after its 15:50 ET slot - so only the 2026-12-10 board is still owed."
     },
     {
       "routine": "19-earnings-reminder-daily",
       "path": "earnings/2026-12-11-reminders.md",
       "label": "MISSING",
       "cause": "platform_500",
-      "gap_age_hours": 458.0,
+      "gap_age_hours": 458.1,
       "streak": 1,
-      "detail": "Re-measured 07:58 ET: earnings/2026-12-11-reminders.md is still absent from origin/main efad0551 and from every other ref. The 06:00 ET fire closed status 2 with status_message 'Internal server error. Please retry your request. (500)': session 472811843141991 carries the fleet title '[11-12] 19-earnings-reminder-daily' and set its first step, so the platform's 500 killed the NEXT model call, not the dispatch. A re-run is needed. 19th audit to report it.  No commit carries 'cron 19' for 2026-12-11, so this is a missing fire and not a path mismatch. The routine's own work is healthy: earnings/2026-12-29-reminders.md landed 22.9 min after its 03:30 ET slot under the new schedule, so only the 2026-12-11 board is still owed."
+      "detail": "Re-measured 08:04 ET: earnings/2026-12-11-reminders.md is still absent from origin/main efad0551 and from every other ref. The 06:00 ET fire closed status 2 with status_message 'Internal server error. Please retry your request. (500)': session 472811843141991 carries the fleet title '[11-12] 19-earnings-reminder-daily' and set its first step, so the platform's 500 killed the NEXT model call, not the dispatch. A re-run is needed. 19th audit to report it.  No commit carries 'cron 19' for 2026-12-11, so this is a missing fire and not a path mismatch. The routine's own work is healthy - earnings/2026-12-29-reminders.md landed 22.9 min after its 03:30 ET slot under the new schedule - so only the 2026-12-11 board is still owed."
     },
     {
       "routine": "25-ntrt-gap-brief-daily",
       "path": "ntrt/2026-12-11.md",
       "label": "MISSING",
       "cause": "quota_2056",
-      "gap_age_hours": 455.2,
+      "gap_age_hours": 455.3,
       "streak": 1,
-      "detail": "Re-measured 07:58 ET: ntrt/2026-12-11.md is still absent from origin/main efad0551 and from every other ref. The 08:45 ET fire died on the Token Plan 5-hour window: session 472852504010932 is status 2 with status_message 'Token Plan usage limit reached: Upgrade your Token Plan or purchase Credits for more usage. (2056)' and the fallback title '[cron] 25-ntrt-gap-brief-daily.md' - the fire produced no model call (zero tokens), so a re-run is needed. 19th audit to report it.  This is a platform billing wall, not a routine bug: the routine's own work runs about 46 min and ntrt/2026-12-29.md landed 10.2 min after its 08:45 ET slot. No commit carries 'cron 25' for 2026-12-11, so this is a missing fire and not a path mismatch."
+      "detail": "Re-measured 08:04 ET: ntrt/2026-12-11.md is still absent from origin/main efad0551 and from every other ref. The 08:45 ET fire died on the Token Plan 5-hour window: session 472852504010932 is status 2 with status_message 'Token Plan usage limit reached: Upgrade your Token Plan or purchase Credits for more usage. (2056)' and the fallback title '[cron] 25-ntrt-gap-brief-daily.md' - no model call ran (zero tokens), so a re-run is needed. 19th audit to report it.  This is a platform billing wall, not a routine bug: the routine's own work runs about 46 min and ntrt/2026-12-29.md landed 10.2 min after its 08:45 ET slot. No commit carries 'cron 25' for 2026-12-11, so this is a missing fire and not a path mismatch."
     },
     {
       "routine": "17b-us-stocks-in-play-settlement",
       "path": "us-stocks-in-play/2026-12-11-settled.md",
       "label": "MISSING",
       "cause": "quota_2056",
-      "gap_age_hours": 446.8,
+      "gap_age_hours": 446.9,
       "streak": 1,
-      "detail": "Re-measured 07:58 ET: us-stocks-in-play/2026-12-11-settled.md is still absent from origin/main efad0551 and from every other ref. The 17:10 ET fire died on the same Token Plan 5-hour wall: session 472977666834765 is status 2 with status_message 'Token Plan usage limit reached: Upgrade your Token Plan or purchase Credits for more usage. (2056)' and the fallback title '[cron] 17b-us-stocks-in-play-settlement.md' - the fire produced no model call (zero tokens), so a re-run is needed. 19th audit to report it.  The pre-close board it would have settled (us-stocks-in-play/2026-12-11.md) DID land, so the settlement had an input and should have run. The routine is healthy again: us-stocks-in-play/2026-12-29-settled.md landed 7.0 min after its 17:10 ET slot."
+      "detail": "Re-measured 08:04 ET: us-stocks-in-play/2026-12-11-settled.md is still absent from origin/main efad0551 and from every other ref. The 17:10 ET fire died on the same Token Plan 5-hour wall: session 472977666834765 is status 2, its status_message names the 2056 limit and its title is the platform fallback '[cron] 17b-us-stocks-in-play-settlement.md' - no model call ran (zero tokens), so a re-run is needed. 19th audit to report it.  The full status_message is 'Token Plan usage limit reached: Upgrade your Token Plan or purchase Credits for more usage. (2056)'. The pre-close board it would have settled (us-stocks-in-play/2026-12-11.md) DID land, so the settlement had an input and should have run. The routine is healthy again: us-stocks-in-play/2026-12-29-settled.md landed 7.0 min after its 17:10 ET slot."
     },
     {
       "routine": "09-daily-sweep-18:30",
       "path": "daily-screens/2026-12-11/daily-sweep.md",
       "label": "MISSING",
       "cause": "quota_2056",
-      "gap_age_hours": 445.5,
+      "gap_age_hours": 445.6,
       "streak": 1,
-      "detail": "Re-measured 07:58 ET: daily-screens/2026-12-11/daily-sweep.md is still absent from origin/main efad0551 and from every other ref. The 18:30 ET fire died on the Token Plan 5-hour window: session 473001215074631 is status 2 with status_message 'Token Plan usage limit reached: Upgrade your Token Plan or purchase Credits for more usage. (2056)' and the fallback title '[cron] 09-stock-screener-daily-sweep-18:30.md' - the fire produced no model call (zero tokens), so a re-run is needed. 19th audit to report it.  No commit carries 'cron 09' for 2026-12-11, and the 17 files in daily-screens/2026-12-11 belong to #04, #07, #08 and #10 and are not a near-miss for this slot. The routine's own work is healthy: daily-screens/2026-12-29/daily-sweep.md landed 4.5 min after its 18:30 ET slot."
+      "detail": "Re-measured 08:04 ET: daily-screens/2026-12-11/daily-sweep.md is still absent from origin/main efad0551 and from every other ref. The 18:30 ET fire died on the Token Plan 5-hour window: session 473001215074631 is status 2, its status_message names the 2056 limit and its title is the platform fallback '[cron] 09-stock-screener-daily-sweep-18:30.md' - no model call ran (zero tokens), so a re-run is needed. 19th audit to report it.  The full status_message is 'Token Plan usage limit reached: Upgrade your Token Plan or purchase Credits for more usage. (2056)'. No commit carries 'cron 09' for 2026-12-11, and the 17 files in daily-screens/2026-12-11 belong to #04, #07, #08 and #10 and are not a near-miss for this slot. The routine's own work is healthy: daily-screens/2026-12-29/daily-sweep.md landed 4.5 min after its 18:30 ET slot."
     },
     {
       "routine": "08-pre-market-gapper",
       "path": "daily-screens/2026-12-22/pre-market-gapper.md",
       "label": "MISSING",
       "cause": "push_failure",
-      "gap_age_hours": 191.4,
+      "gap_age_hours": 191.5,
       "streak": 1,
-      "detail": "Re-measured 07:58 ET: daily-screens/2026-12-22/pre-market-gapper.md is still absent from origin/main efad0551 and from every other ref. The 08:34 ET fire ran and the session was healthy: session 476747376140389 is status 0 with an empty status_message, but its last turn ends on an unexecuted tool call while diagnosing a failed Nasdaq pull ('HTTP 000 = connection failed'), so it stopped mid-diagnosis without writing or pushing. A re-run is needed. 8th audit to report it.  No commit carries 'cron 08' for 2026-12-22, so this is a missing fire and not a path mismatch, and the 36 files in daily-screens/2026-12-22 belong to other routines. The routine's own work is healthy: daily-screens/2026-12-29/pre-market-gapper.md landed 24.0 min after its 08:34 ET slot."
+      "detail": "Re-measured 08:04 ET: daily-screens/2026-12-22/pre-market-gapper.md is still absent from origin/main efad0551 and from every other ref. The 08:34 ET fire ran and the session was healthy: session 476747376140389 is status 0 with an empty status_message, but its last turn ends on an unexecuted tool call while diagnosing a failed Nasdaq pull ('HTTP 000 = connection failed'), so it stopped mid-diagnosis without writing or pushing. A re-run is needed. 8th audit to report it.  No commit carries 'cron 08' for 2026-12-22, so this is a missing fire and not a path mismatch, and the 36 files in daily-screens/2026-12-22 belong to other routines. The routine's own work is healthy: daily-screens/2026-12-29/pre-market-gapper.md landed 24.0 min after its 08:34 ET slot."
     },
     {
       "routine": "17-us-stocks-in-play",
       "path": "us-stocks-in-play/2026-12-24.md",
       "label": "MISSING",
       "cause": "never_fired",
-      "gap_age_hours": 136.1,
+      "gap_age_hours": 136.2,
       "streak": 1,
-      "detail": "Re-measured 07:58 ET: us-stocks-in-play/2026-12-24.md is absent from origin/main efad0551 and from every other ref, and no commit carries a pre-close board for 2026-12-24. The 15:50 ET fire NEVER DISPATCHED: cron_read view=runs for task 457954144674016 shows the 09:50 ET open slot that day and no run at the 15:50 ET slot, so no session was created. A re-run is needed. 6th audit to report it.  The only #17 commit for 2026-12-24 (0aae280f) added the OPEN board and the candidates CSV and never this pre-close board. The task is enabled again and both of its 2026-12-29 slots landed (9.3 and 21.0 min), so the finding is the silent 2026-12-24 pre-close fire, not a dead task."
+      "detail": "Re-measured 08:04 ET: us-stocks-in-play/2026-12-24.md is absent from origin/main efad0551 and from every other ref, and no commit carries a pre-close board for 2026-12-24. The 15:50 ET fire NEVER DISPATCHED: cron_read view=runs for task 457954144674016 shows the 09:50 ET open slot that day and no run at the 15:50 ET slot, so no session was created. A re-run is needed. 6th audit to report it.  The only #17 commit for 2026-12-24 (0aae280f) added the OPEN board and the candidates CSV and never this pre-close board. The task is enabled again and both of its 2026-12-29 slots landed (9.3 and 21.0 min), so the finding is the silent 2026-12-24 pre-close fire, not a dead task."
     },
     {
       "routine": "17-us-stocks-in-play-open",
       "path": "us-stocks-in-play/2026-12-25-open.md",
       "label": "MISSING",
       "cause": "never_fired",
-      "gap_age_hours": 118.1,
+      "gap_age_hours": 118.2,
       "streak": 1,
-      "detail": "Re-measured 07:58 ET: us-stocks-in-play/2026-12-25-open.md is absent from origin/main efad0551 and from every other ref, and no commit carries a board for 2026-12-25. The 09:50 ET open slot NEVER DISPATCHED: cron_read view=runs for task 457954144674016 shows no run between the 2026-12-24 09:50 ET slot and the 2026-12-28 09:50 ET slot, so no session was created. A re-run is needed. 5th audit to report it.  2026-12-25 was the NYSE Christmas closure, so no board was owed that day; the finding is the silence of a paused task, not a lost board. The task is enabled again and its 2026-12-29 open slot landed 9.3 min after its 09:50 ET slot."
+      "detail": "Re-measured 08:04 ET: us-stocks-in-play/2026-12-25-open.md is absent from origin/main efad0551 and from every other ref, and no commit carries a board for 2026-12-25. The 09:50 ET open slot NEVER DISPATCHED: cron_read view=runs for task 457954144674016 shows no run between the 2026-12-24 09:50 ET slot and the 2026-12-28 09:50 ET slot, so no session was created. A re-run is needed. 5th audit to report it.  2026-12-25 was the NYSE Christmas closure, so no board was owed that day; the finding is the silence of a paused task, not a lost board. The task is enabled again and its 2026-12-29 open slot landed 9.3 min after its 09:50 ET slot."
     },
     {
       "routine": "17-us-stocks-in-play",
       "path": "us-stocks-in-play/2026-12-25.md",
       "label": "MISSING",
       "cause": "never_fired",
-      "gap_age_hours": 112.1,
+      "gap_age_hours": 112.2,
       "streak": 1,
-      "detail": "Re-measured 07:58 ET: us-stocks-in-play/2026-12-25.md is absent from origin/main efad0551 and from every other ref, and no commit carries a pre-close board for 2026-12-25. The 15:50 ET pre-close slot NEVER DISPATCHED either - no run at that slot between the 2026-12-24 09:50 ET run and the 2026-12-28 slots - so no session was created. A re-run is needed. 5th audit to report it.  2026-12-25 was the NYSE Christmas closure, so no board was owed that day; the finding is the silence of a paused task. The task is enabled again and both of its 2026-12-29 slots landed, so only the 2026-12-25 pre-close fire is still owed."
+      "detail": "Re-measured 08:04 ET: us-stocks-in-play/2026-12-25.md is absent from origin/main efad0551 and from every other ref, and no commit carries a pre-close board for 2026-12-25. The 15:50 ET pre-close slot NEVER DISPATCHED either - no run at that slot between the 2026-12-24 09:50 ET run and the 2026-12-28 slots - so no session was created. A re-run is needed. 5th audit to report it.  2026-12-25 was the NYSE Christmas closure, so no board was owed that day; the finding is the silence of a paused task. The task is enabled again and both of its 2026-12-29 slots landed, so only the 2026-12-25 pre-close fire is still owed."
     }
   ],
   "routines": {
@@ -291,7 +291,7 @@
       "path": "daily-briefs/2026-12-28-post-market.md",
       "prior_label": "MISSING",
       "prior_cause": "push_failure",
-      "why_retired": "The 2026-12-28 board is now ON origin/main, so the gap is retired and this audit publishes no gap for it; #23 counts as delivered on its own 2026-12-29 board. It is NOT a reconstruction: the file carries the original 12-28 session 479065687118008, date 2026-12-28, fire_time_et 22:30 and is byte-for-byte the 29291-byte board that session wrote locally at 23:00:47 ET but never pushed. The engine's reconstruction flag on this path is a FALSE POSITIVE - the whole-file marker scan matched the file's own negated line 'This fire was not a delayed replay: the scheduled instant and the artifact date are the same session'. What actually delivered it late: the 2026-12-29 run's push staged the WHOLE daily-briefs/ slot, so the unpushed 12-28 board rode along in commit 638bac52 at 2026-12-29 22:43:59 ET, about 24 h after its own 22:30 ET fire."
+      "why_retired": "The 2026-12-28 board is now ON origin/main, so the gap is retired and this audit publishes no gap line for it; #23 counts as delivered on its own 2026-12-29 board (14.0 min). It is NOT published as 'reconstructed' either: the file carries the ORIGINAL 12-28 session 479065687118008, date 2026-12-28, fire_time_et 22:30, and is byte-for-byte the 29291-byte board that session wrote locally at 23:00:47 ET but never pushed - nothing was rebuilt from archival sources. The engine's reconstruction flag on this path is a FALSE POSITIVE: the whole-file marker scan matched the file's own negated line 'This fire was not a delayed replay: the scheduled instant and the artifact date are the same session'. What actually delivered it late: the 2026-12-29 run's push staged the WHOLE daily-briefs/ slot, so the unpushed 12-28 board rode along in commit 638bac52 at 2026-12-29 22:43:59 ET, about 24 h after its own 22:30 ET fire."
     },
     {
       "routine": "15-earnings-reaction-scanner",
