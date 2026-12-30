@@ -5,7 +5,7 @@ contract: premarket-brief-artifact-v3
 fire_time_et: 2026-12-30 08:30
 snapshot_et: 08:32
 source: TradingView america scanner + MCP-bridge market-recap
-status: ok
+status: degraded
 themes: 7
 up_3pct: 222
 down_3pct: 163
