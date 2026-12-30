@@ -1286,3 +1286,16 @@ date,routine,fire_et,schedule,expected,state,artifact,bytes,names,run_status,del
 2026-12-29,26b-agentic-pre-market-brief-refresh-0920,09:20,Mon-Fri,True,published,daily-briefs/2026-12-29-pre-market-refresh.md,24595,,on_time,9,True,
 2026-12-29,92a-preopen-catalyst-capture-0830,08:30,Mon-Fri,True,published,preopen-feed/2026-12-29-0830.md,4508,,unknown,,True,
 2026-12-29,92b-preopen-catalyst-capture-0950,09:50,Mon-Fri,True,published,preopen-feed/2026-12-29-0950.md,4669,,on_time,5,True,
+2026-12-30,02-asia-pre-market-reactions,06:30,Mon-Fri,False,published_after_calendar,asia-pre-market/2026-12-30.md,34444,,on_time,9,True,ok
+2026-12-30,07-stock-screener-focus-rvol-09:45,09:45,Mon-Fri,False,published_after_calendar,daily-screens/2026-12-30/focus-rvol-snapshot.md,26170,,,,,
+2026-12-30,08-stock-screener-pre-market-gapper,08:34,Mon-Fri,False,published_after_calendar,daily-screens/2026-12-30/pre-market-gapper.md,17769,,on_time,,True,degraded
+2026-12-30,12-cross-asset-correlation-snapshot,10:00,Mon-Fri,False,published_after_calendar,cross-asset/2026-12-30.md,17901,,on_time,4,True,
+2026-12-30,15-earnings-reaction-scanner,08:00,Mon-Fri,False,published_after_calendar,earnings/2026-12-30-reactions.md,34637,,on_time,10,True,
+2026-12-30,15b-earnings-reaction-settlement,12:15,Mon-Fri,False,published_after_calendar,earnings/2026-12-30-reactions-settled.md,17903,,unknown,,True,degraded
+2026-12-30,17-us-stocks-in-play-open,09:50,Mon-Fri,False,published_after_calendar,us-stocks-in-play/2026-12-30-open.md,44783,,on_time,,True,degraded
+2026-12-30,19-earnings-reminder-daily,03:30,Mon-Fri,False,published_after_calendar,earnings/2026-12-30-reminders.md,16153,,on_time,21,True,degraded
+2026-12-30,25-ntrt-gap-brief-daily,08:45,Mon-Fri,False,published_after_calendar,ntrt/2026-12-30.md,16315,,on_time,15,True,ok
+2026-12-30,26-agentic-pre-market-brief,08:30,Mon-Fri,False,published_after_calendar,daily-briefs/2026-12-30-pre-market.md,40675,,unknown,,True,degraded
+2026-12-30,26b-agentic-pre-market-brief-refresh-0920,09:20,Mon-Fri,False,published_after_calendar,daily-briefs/2026-12-30-pre-market-refresh.md,27504,,on_time,8,True,
+2026-12-30,92a-preopen-catalyst-capture-0830,08:30,Mon-Fri,False,published_after_calendar,preopen-feed/2026-12-30-0830.md,3851,,on_time,4,True,
+2026-12-30,92b-preopen-catalyst-capture-0950,09:50,Mon-Fri,False,published_after_calendar,preopen-feed/2026-12-30-0950.md,4507,,on_time,5,True,

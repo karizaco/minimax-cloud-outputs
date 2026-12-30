@@ -1,6 +1,6 @@
 # Thesis scorecard — did yesterday's published thesis hold?
 
-**Source:** derived read of the thesis-verdict tables in the published briefs (no source file is modified) · **Built:** 2026-12-30 · **Covers:** 37 brief(s) scored, 1107 name-verdict row(s); 224 brief(s) published no score · read-only
+**Source:** derived read of the thesis-verdict tables in the published briefs (no source file is modified) · **Built:** 2026-12-30 · **Covers:** 38 brief(s) scored, 1116 name-verdict row(s); 226 brief(s) published no score · read-only
 
 > **Read this before the table.**
 >
@@ -55,8 +55,9 @@
 | `daily-briefs/2026-12-24-pre-market.md` | 2026-12-24 | invalidation | 7 |
 | `daily-briefs/2026-12-28-pre-market.md` | 2026-12-28 | invalidation | 14 |
 | `daily-briefs/2026-12-29-pre-market.md` | 2026-12-29 | invalidation | 39 |
+| `daily-briefs/2026-12-30-pre-market.md` | 2026-12-30 | invalidation | 9 |
 
-224 brief(s) published no thesis score:
+226 brief(s) published no thesis score:
 
 | Brief | Date |
 |---|---|
@@ -160,6 +161,7 @@
 | `daily-briefs/2026-12-28-pre-market-refresh.md` | 2026-12-28 |
 | `daily-briefs/2026-12-29-post-market.md` | 2026-12-29 |
 | `daily-briefs/2026-12-29-pre-market-refresh.md` | 2026-12-29 |
+| `daily-briefs/2026-12-30-pre-market-refresh.md` | 2026-12-30 |
 | `us-stocks-in-play/2026-10-13-open.md` | 2026-10-13 |
 | `us-stocks-in-play/2026-10-14.md` | 2026-10-14 |
 | `us-stocks-in-play/2026-10-15.md` | 2026-10-15 |
@@ -266,6 +268,7 @@
 | `us-stocks-in-play/2026-12-29-open.md` | 2026-12-29 |
 | `us-stocks-in-play/2026-12-29-settled.md` | 2026-12-29 |
 | `us-stocks-in-play/2026-12-29.md` | 2026-12-29 |
+| `us-stocks-in-play/2026-12-30-open.md` | 2026-12-30 |
 | `weekly/2026-11-01-preview-tldr.md` | 2026-11-01 |
 | `weekly/2026-11-01-preview.md` | 2026-11-01 |
 | `weekly/2026-11-08-preview-tldr.md` | 2026-11-08 |
@@ -290,7 +293,7 @@
 | Contract | Briefs | Rows | HELD | BROKE | PARTIAL | UNJUDGED | HELD rate |
 |---|---|---|---|---|---|---|---|
 | gap | 1 | 105 | 58 | 10 | 0 | 37 | 85.3% |
-| invalidation | 36 | 1002 | 253 | 639 | 104 | 6 | 25.4% |
+| invalidation | 37 | 1011 | 254 | 647 | 104 | 6 | 25.3% |
 
 **What the HELD rate is.** The share of JUDGED names whose thesis held, where
 judged means HELD, BROKE or PARTIAL - an UNJUDGED row has no level and no
@@ -1408,6 +1411,15 @@ comparable across contracts and is not a measure of the routine's quality.
 | 2026-12-29 | invalidation | UAL | **PARTIAL** | -0.18% |
 | 2026-12-29 | invalidation | XNDU | **BROKE** | -3.97% |
 | 2026-12-29 | invalidation | XPEV | **BROKE** | -5.82% |
+| 2026-12-30 | invalidation | FLY | **BROKE** | -1.17% |
+| 2026-12-30 | invalidation | GFUZ | **BROKE** | -0.55% |
+| 2026-12-30 | invalidation | GPRO | **BROKE** | -13.06% |
+| 2026-12-30 | invalidation | LAES | **BROKE** | -5.48% |
+| 2026-12-30 | invalidation | LZM | **BROKE** | -8.49% |
+| 2026-12-30 | invalidation | RKLB | **BROKE** | -0.99% |
+| 2026-12-30 | invalidation | USAR | **HELD** | +5.00% |
+| 2026-12-30 | invalidation | XNDU | **BROKE** | -4.72% |
+| 2026-12-30 | invalidation | XRX | **BROKE** | -13.56% |
 
 ## Names by verdict
 
@@ -1629,7 +1641,7 @@ comparable across contracts and is not a measure of the routine's quality.
 | FIS | 1 | 0 | 0 | 0 | 2026-11-05:gap |
 | FIVN | 0 | 1 | 0 | 0 | 2026-11-09:invalidation |
 | FLNC | 0 | 1 | 0 | 0 | 2026-11-25:invalidation |
-| FLY | 1 | 0 | 0 | 0 | 2026-11-09:invalidation |
+| FLY | 1 | 1 | 0 | 0 | 2026-11-09:invalidation, 2026-12-30:invalidation |
 | FLYE | 1 | 0 | 0 | 0 | 2026-11-06:invalidation |
 | FLYW | 1 | 0 | 0 | 0 | 2026-11-05:gap |
 | FN | 1 | 1 | 0 | 0 | 2026-11-12:invalidation, 2026-11-18:invalidation |
@@ -1655,6 +1667,7 @@ comparable across contracts and is not a measure of the routine's quality.
 | GFL | 0 | 0 | 1 | 0 | 2026-11-11:invalidation |
 | GFR | 1 | 0 | 0 | 0 | 2026-11-10:invalidation |
 | GFS | 1 | 0 | 0 | 0 | 2026-11-12:invalidation |
+| GFUZ | 0 | 1 | 0 | 0 | 2026-12-30:invalidation |
 | GIL | 1 | 0 | 0 | 0 | 2026-11-06:invalidation |
 | GILT | 0 | 1 | 0 | 0 | 2026-11-11:invalidation |
 | GLD | 0 | 5 | 0 | 0 | 2026-11-19:invalidation, 2026-11-20:invalidation, 2026-11-23:invalidation, 2026-11-27:invalidation, 2026-12-15:invalidation |
@@ -1663,6 +1676,7 @@ comparable across contracts and is not a measure of the routine's quality.
 | GLXY | 1 | 4 | 0 | 0 | 2026-11-05:gap, 2026-11-20:invalidation, 2026-12-01:invalidation, 2026-12-09:invalidation, 2026-12-21:invalidation |
 | GME | 0 | 1 | 1 | 0 | 2026-12-10:invalidation, 2026-12-14:invalidation |
 | GOOGL | 1 | 2 | 0 | 0 | 2026-11-10:invalidation, 2026-11-20:invalidation, 2026-11-27:invalidation |
+| GPRO | 0 | 1 | 0 | 0 | 2026-12-30:invalidation |
 | GPUS | 1 | 1 | 0 | 0 | 2026-11-05:gap, 2026-11-06:invalidation |
 | GROY | 2 | 0 | 0 | 0 | 2026-11-06:invalidation, 2026-11-10:invalidation |
 | GRPN | 0 | 1 | 0 | 0 | 2026-11-11:invalidation |
@@ -1744,7 +1758,7 @@ comparable across contracts and is not a measure of the routine's quality.
 | KPTI | 1 | 0 | 0 | 0 | 2026-11-06:invalidation |
 | KYTX | 0 | 1 | 0 | 0 | 2026-11-13:invalidation |
 | LABT | 2 | 0 | 0 | 0 | 2026-11-05:gap, 2026-11-06:invalidation |
-| LAES | 0 | 2 | 0 | 0 | 2026-12-17:invalidation, 2026-12-29:invalidation |
+| LAES | 0 | 3 | 0 | 0 | 2026-12-17:invalidation, 2026-12-29:invalidation, 2026-12-30:invalidation |
 | LEGN | 0 | 1 | 1 | 0 | 2026-12-15:invalidation, 2026-12-23:invalidation |
 | LEN | 0 | 0 | 1 | 0 | 2026-12-18:invalidation |
 | LI | 1 | 1 | 0 | 0 | 2026-11-11:invalidation, 2026-11-27:invalidation |
@@ -1762,6 +1776,7 @@ comparable across contracts and is not a measure of the routine's quality.
 | LULU | 1 | 0 | 0 | 0 | 2026-12-10:invalidation |
 | LYNX | 0 | 1 | 0 | 0 | 2026-11-06:invalidation |
 | LZ | 0 | 1 | 0 | 0 | 2026-11-06:invalidation |
+| LZM | 0 | 1 | 0 | 0 | 2026-12-30:invalidation |
 | M | 0 | 1 | 0 | 0 | 2026-12-03:invalidation |
 | MAMA | 0 | 1 | 0 | 0 | 2026-12-10:invalidation |
 | MARA | 1 | 5 | 0 | 0 | 2026-11-13:invalidation, 2026-11-25:invalidation, 2026-11-27:invalidation, 2026-12-01:invalidation, 2026-12-11:invalidation, 2026-12-21:invalidation |
@@ -1897,7 +1912,7 @@ comparable across contracts and is not a measure of the routine's quality.
 | RH | 0 | 1 | 0 | 0 | 2026-12-14:invalidation |
 | RIOT | 2 | 6 | 0 | 0 | 2026-11-05:gap, 2026-11-13:invalidation, 2026-11-20:invalidation, 2026-11-23:invalidation, 2026-11-25:invalidation, 2026-11-27:invalidation, 2026-12-03:invalidation, 2026-12-11:invalidation |
 | RIVN | 0 | 1 | 0 | 0 | 2026-12-02:invalidation |
-| RKLB | 1 | 1 | 0 | 0 | 2026-11-11:invalidation, 2026-12-16:invalidation |
+| RKLB | 1 | 2 | 0 | 0 | 2026-11-11:invalidation, 2026-12-16:invalidation, 2026-12-30:invalidation |
 | RLX | 0 | 1 | 0 | 0 | 2026-11-23:invalidation |
 | RNAZ | 0 | 1 | 0 | 0 | 2026-12-22:invalidation |
 | ROCK | 0 | 1 | 0 | 0 | 2026-11-06:invalidation |
@@ -2009,7 +2024,7 @@ comparable across contracts and is not a measure of the routine's quality.
 | URBN | 0 | 0 | 1 | 0 | 2026-11-27:invalidation |
 | URG | 0 | 1 | 0 | 0 | 2026-12-22:invalidation |
 | UROY | 0 | 1 | 0 | 0 | 2026-11-10:invalidation |
-| USAR | 1 | 2 | 0 | 0 | 2026-11-11:invalidation, 2026-12-23:invalidation, 2026-12-28:invalidation |
+| USAR | 2 | 2 | 0 | 0 | 2026-11-11:invalidation, 2026-12-23:invalidation, 2026-12-28:invalidation, 2026-12-30:invalidation |
 | USAS | 1 | 0 | 0 | 1 | 2026-11-05:gap, 2026-11-10:invalidation |
 | USDE | 0 | 2 | 0 | 0 | 2026-11-30:invalidation, 2026-12-21:invalidation |
 | UUUU | 1 | 1 | 0 | 0 | 2026-12-22:invalidation, 2026-12-28:invalidation |
@@ -2045,8 +2060,9 @@ comparable across contracts and is not a measure of the routine's quality.
 | XERS | 1 | 0 | 0 | 0 | 2026-11-06:invalidation |
 | XHG | 0 | 1 | 0 | 0 | 2026-12-11:invalidation |
 | XIFR | 0 | 1 | 0 | 0 | 2026-12-28:invalidation |
-| XNDU | 0 | 1 | 0 | 0 | 2026-12-29:invalidation |
+| XNDU | 0 | 2 | 0 | 0 | 2026-12-29:invalidation, 2026-12-30:invalidation |
 | XPEV | 0 | 2 | 0 | 0 | 2026-12-02:invalidation, 2026-12-29:invalidation |
+| XRX | 0 | 1 | 0 | 0 | 2026-12-30:invalidation |
 | XXII | 1 | 0 | 0 | 0 | 2026-11-05:gap |
 | XYZ | 1 | 0 | 0 | 0 | 2026-11-05:gap |
 | YETI | 0 | 0 | 1 | 0 | 2026-11-13:invalidation |

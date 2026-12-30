@@ -1,0 +1,1220 @@
+{
+ "date": "2026-12-30",
+ "trading_day": true,
+ "fleet": {
+  "missing": [],
+  "disagrees": [],
+  "late": [],
+  "skip_contradicts_calendar": [],
+  "degraded": [
+   {
+    "routine": "19-earnings-reminder-daily",
+    "label": "Earnings reminders",
+    "nn": "19",
+    "slot": "03:30",
+    "days": "Mon-Fri",
+    "artifact": "earnings/2026-12-30-reminders.md",
+    "state": "published",
+    "scan": "degraded",
+    "scan_n": 3,
+    "caveat": "earnings reminder 2026-12-30 \u00b7 no in-scope reporter; three source paths blocked",
+    "consistent": true,
+    "run_status": "on_time",
+    "lag_min": 21,
+    "reason": null
+   },
+   {
+    "routine": "26-agentic-pre-market-brief",
+    "label": "Pre-market brief",
+    "nn": "26",
+    "slot": "08:30",
+    "days": "Mon-Fri",
+    "artifact": "daily-briefs/2026-12-30-pre-market.md",
+    "state": "published",
+    "scan": "degraded",
+    "scan_n": 1,
+    "caveat": ". US pre-market brief 2026-12-30 . cyber bid on thin books, FOMC minutes mid-session",
+    "consistent": true,
+    "run_status": "unknown",
+    "lag_min": null,
+    "reason": null
+   },
+   {
+    "routine": "08-stock-screener-pre-market-gapper",
+    "label": "Pre-market gapper",
+    "nn": "08",
+    "slot": "08:34",
+    "days": "Mon-Fri",
+    "artifact": "daily-screens/2026-12-30/pre-market-gapper.md",
+    "state": "published",
+    "scan": "degraded",
+    "scan_n": 3,
+    "caveat": "US pre-market gap board \u00b7 the tape of record was substituted, so print size is unevidenced",
+    "consistent": true,
+    "run_status": "on_time",
+    "lag_min": null,
+    "reason": null
+   },
+   {
+    "routine": "17-us-stocks-in-play-open",
+    "label": "Stocks in play (open)",
+    "nn": "17",
+    "slot": "09:50",
+    "days": "Mon-Fri",
+    "artifact": "us-stocks-in-play/2026-12-30-open.md",
+    "state": "published",
+    "scan": "degraded",
+    "scan_n": 2,
+    "caveat": "US stocks in play (open) \u00b7 cyber complex bid, rare-earth trade reverses",
+    "consistent": true,
+    "run_status": "on_time",
+    "lag_min": null,
+    "reason": null
+   },
+   {
+    "routine": "15b-earnings-reaction-settlement",
+    "label": "EU/UK settlement",
+    "nn": "15b",
+    "slot": "12:15",
+    "days": "Mon-Fri",
+    "artifact": "earnings/2026-12-30-reactions-settled.md",
+    "state": "published",
+    "scan": "degraded",
+    "scan_n": 1,
+    "caveat": "EU/UK earnings-reaction settlement, 27 rows \u00b7 US gap path is mid-session, not a settled close",
+    "consistent": true,
+    "run_status": "unknown",
+    "lag_min": null,
+    "reason": null
+   }
+  ]
+ },
+ "confirmed": [],
+ "unexplained_movers": [],
+ "not_looked_up": [],
+ "gap_conflicts": [
+  {
+   "ticker": "CYCU",
+   "spread_pp": 22.91,
+   "sign_flip": true,
+   "values": {
+    "NTRT #25": -19.08,
+    "brief #26": 3.83
+   }
+  },
+  {
+   "ticker": "CHSN",
+   "spread_pp": 17.84,
+   "sign_flip": true,
+   "values": {
+    "NTRT #25": -11.15,
+    "brief #26": 6.69
+   }
+  },
+  {
+   "ticker": "PBM",
+   "spread_pp": 12.5,
+   "sign_flip": true,
+   "values": {
+    "NTRT #25": 7.07,
+    "brief #26": -5.43
+   }
+  },
+  {
+   "ticker": "AIDX",
+   "spread_pp": 12.25,
+   "sign_flip": true,
+   "values": {
+    "NTRT #25": 5.39,
+    "brief #26": -6.86
+   }
+  },
+  {
+   "ticker": "AQMS",
+   "spread_pp": 7.31,
+   "sign_flip": true,
+   "values": {
+    "NTRT #25": -3.31,
+    "brief #26": 4.0
+   }
+  },
+  {
+   "ticker": "WETO",
+   "spread_pp": 5.38,
+   "sign_flip": true,
+   "values": {
+    "NTRT #25": 3.38,
+    "brief #26": -2.0
+   }
+  },
+  {
+   "ticker": "SNSC",
+   "spread_pp": 17.27,
+   "sign_flip": false,
+   "values": {
+    "NTRT #25": 23.76,
+    "brief #26": 41.03,
+    "pre-open #92a": 39.77
+   }
+  },
+  {
+   "ticker": "AKAN",
+   "spread_pp": 12.42,
+   "sign_flip": false,
+   "values": {
+    "NTRT #25": 77.19,
+    "brief #26": 65.9,
+    "pre-open #92a": 64.77
+   }
+  },
+  {
+   "ticker": "OXBR",
+   "spread_pp": 12.24,
+   "sign_flip": false,
+   "values": {
+    "NTRT #25": 10.0,
+    "brief #26": 22.24,
+    "pre-open #92a": 20.11
+   }
+  },
+  {
+   "ticker": "XRPN",
+   "spread_pp": 9.88,
+   "sign_flip": false,
+   "values": {
+    "NTRT #25": 13.13,
+    "brief #26": 3.25
+   }
+  },
+  {
+   "ticker": "RIME",
+   "spread_pp": 8.0,
+   "sign_flip": false,
+   "values": {
+    "NTRT #25": -16.0,
+    "brief #26": -8.17,
+    "pre-open #92a": -8.0
+   }
+  },
+  {
+   "ticker": "JLHL",
+   "spread_pp": 7.87,
+   "sign_flip": false,
+   "values": {
+    "NTRT #25": 28.24,
+    "brief #26": 32.59,
+    "earnings #15": 36.11,
+    "pre-open #92a": 31.48
+   }
+  },
+  {
+   "ticker": "SXTP",
+   "spread_pp": 7.28,
+   "sign_flip": false,
+   "values": {
+    "NTRT #25": -7.74,
+    "brief #26": -0.46
+   }
+  },
+  {
+   "ticker": "SXTC",
+   "spread_pp": 7.1,
+   "sign_flip": false,
+   "values": {
+    "NTRT #25": -12.58,
+    "brief #26": -19.68,
+    "pre-open #92a": -19.62
+   }
+  },
+  {
+   "ticker": "PAVM",
+   "spread_pp": 6.77,
+   "sign_flip": false,
+   "values": {
+    "NTRT #25": 14.27,
+    "brief #26": 7.5,
+    "pre-open #92a": 7.5
+   }
+  },
+  {
+   "ticker": "DBGI",
+   "spread_pp": 6.64,
+   "sign_flip": false,
+   "values": {
+    "NTRT #25": -8.24,
+    "brief #26": -1.6
+   }
+  },
+  {
+   "ticker": "XRX",
+   "spread_pp": 5.82,
+   "sign_flip": false,
+   "values": {
+    "NTRT #25": -5.83,
+    "brief #26": -0.01
+   }
+  },
+  {
+   "ticker": "POAS",
+   "spread_pp": 5.72,
+   "sign_flip": false,
+   "values": {
+    "NTRT #25": -7.7,
+    "brief #26": -1.98,
+    "pre-open #92a": -3.92
+   }
+  },
+  {
+   "ticker": "ATXG",
+   "spread_pp": 5.47,
+   "sign_flip": false,
+   "values": {
+    "NTRT #25": 11.31,
+    "brief #26": 5.84
+   }
+  },
+  {
+   "ticker": "HCAI",
+   "spread_pp": 5.43,
+   "sign_flip": false,
+   "values": {
+    "NTRT #25": -4.71,
+    "brief #26": 0.72
+   }
+  },
+  {
+   "ticker": "APWC",
+   "spread_pp": 5.26,
+   "sign_flip": false,
+   "values": {
+    "NTRT #25": 22.08,
+    "brief #26": 16.82,
+    "pre-open #92a": 16.82
+   }
+  },
+  {
+   "ticker": "CHOW",
+   "spread_pp": 5.06,
+   "sign_flip": false,
+   "values": {
+    "NTRT #25": -5.26,
+    "brief #26": -10.32
+   }
+  },
+  {
+   "ticker": "OMSW",
+   "spread_pp": 4.83,
+   "sign_flip": false,
+   "values": {
+    "NTRT #25": 29.91,
+    "brief #26": 25.08,
+    "pre-open #92a": 25.08
+   }
+  },
+  {
+   "ticker": "DFLI",
+   "spread_pp": 4.8,
+   "sign_flip": false,
+   "values": {
+    "NTRT #25": 13.01,
+    "brief #26": 15.79,
+    "pre-open #92a": 17.81
+   }
+  },
+  {
+   "ticker": "SLBT",
+   "spread_pp": 4.58,
+   "sign_flip": false,
+   "values": {
+    "NTRT #25": 3.93,
+    "brief #26": 8.51
+   }
+  },
+  {
+   "ticker": "OLOX",
+   "spread_pp": 4.56,
+   "sign_flip": false,
+   "values": {
+    "NTRT #25": 13.59,
+    "brief #26": 18.15,
+    "pre-open #92a": 18.15
+   }
+  },
+  {
+   "ticker": "WHLR",
+   "spread_pp": 4.19,
+   "sign_flip": false,
+   "values": {
+    "NTRT #25": -3.06,
+    "brief #26": -7.25,
+    "pre-open #92a": -7.25
+   }
+  },
+  {
+   "ticker": "GLTK",
+   "spread_pp": 4.12,
+   "sign_flip": false,
+   "values": {
+    "NTRT #25": -11.08,
+    "brief #26": -6.96
+   }
+  },
+  {
+   "ticker": "CDT",
+   "spread_pp": 4.1,
+   "sign_flip": false,
+   "values": {
+    "NTRT #25": -13.95,
+    "brief #26": -9.85,
+    "pre-open #92a": -9.85
+   }
+  },
+  {
+   "ticker": "TOPP",
+   "spread_pp": 4.1,
+   "sign_flip": false,
+   "values": {
+    "NTRT #25": -3.11,
+    "brief #26": -7.21
+   }
+  },
+  {
+   "ticker": "POM",
+   "spread_pp": 4.0,
+   "sign_flip": false,
+   "values": {
+    "NTRT #25": 4.0,
+    "brief #26": 8.0
+   }
+  },
+  {
+   "ticker": "WXM",
+   "spread_pp": 3.94,
+   "sign_flip": false,
+   "values": {
+    "NTRT #25": -24.95,
+    "brief #26": -21.01,
+    "pre-open #92a": -21.36
+   }
+  },
+  {
+   "ticker": "QNME",
+   "spread_pp": 3.66,
+   "sign_flip": false,
+   "values": {
+    "NTRT #25": -7.31,
+    "brief #26": -3.65
+   }
+  },
+  {
+   "ticker": "MRNO",
+   "spread_pp": 3.59,
+   "sign_flip": false,
+   "values": {
+    "NTRT #25": -4.27,
+    "brief #26": -0.68
+   }
+  },
+  {
+   "ticker": "NHTC",
+   "spread_pp": 3.41,
+   "sign_flip": false,
+   "values": {
+    "NTRT #25": 3.35,
+    "brief #26": 6.76
+   }
+  },
+  {
+   "ticker": "PMAX",
+   "spread_pp": 3.35,
+   "sign_flip": false,
+   "values": {
+    "NTRT #25": -7.22,
+    "brief #26": -3.87,
+    "pre-open #92a": -3.87
+   }
+  },
+  {
+   "ticker": "AIB",
+   "spread_pp": 3.23,
+   "sign_flip": false,
+   "values": {
+    "NTRT #25": -3.04,
+    "brief #26": 0.19
+   }
+  },
+  {
+   "ticker": "WNW",
+   "spread_pp": 3.07,
+   "sign_flip": false,
+   "values": {
+    "NTRT #25": -3.62,
+    "brief #26": -0.55
+   }
+  },
+  {
+   "ticker": "INAB",
+   "spread_pp": 2.95,
+   "sign_flip": false,
+   "values": {
+    "NTRT #25": 5.15,
+    "brief #26": 8.1,
+    "pre-open #92a": 8.1
+   }
+  },
+  {
+   "ticker": "AGRZ",
+   "spread_pp": 2.95,
+   "sign_flip": false,
+   "values": {
+    "NTRT #25": 4.4,
+    "brief #26": 7.35,
+    "pre-open #92a": 7.35
+   }
+  },
+  {
+   "ticker": "ACRV",
+   "spread_pp": 2.79,
+   "sign_flip": false,
+   "values": {
+    "NTRT #25": 5.85,
+    "brief #26": 8.64
+   }
+  },
+  {
+   "ticker": "BTCS",
+   "spread_pp": 2.71,
+   "sign_flip": false,
+   "values": {
+    "NTRT #25": 13.89,
+    "brief #26": 11.18,
+    "pre-open #92a": 11.18
+   }
+  },
+  {
+   "ticker": "HUHU",
+   "spread_pp": 2.7,
+   "sign_flip": false,
+   "values": {
+    "NTRT #25": -10.92,
+    "brief #26": -8.22,
+    "pre-open #92a": -8.22
+   }
+  },
+  {
+   "ticker": "CSAI",
+   "spread_pp": 2.7,
+   "sign_flip": false,
+   "values": {
+    "NTRT #25": -6.63,
+    "brief #26": -5.41,
+    "pre-open #92a": -3.93
+   }
+  },
+  {
+   "ticker": "TRBG",
+   "spread_pp": 2.65,
+   "sign_flip": false,
+   "values": {
+    "NTRT #25": 5.3,
+    "brief #26": 7.95
+   }
+  },
+  {
+   "ticker": "BGL",
+   "spread_pp": 2.64,
+   "sign_flip": false,
+   "values": {
+    "NTRT #25": -7.16,
+    "brief #26": -9.8,
+    "pre-open #92a": -9.74
+   }
+  },
+  {
+   "ticker": "KIDZ",
+   "spread_pp": 2.59,
+   "sign_flip": false,
+   "values": {
+    "NTRT #25": 6.61,
+    "brief #26": 4.02
+   }
+  },
+  {
+   "ticker": "MTC",
+   "spread_pp": 2.48,
+   "sign_flip": false,
+   "values": {
+    "NTRT #25": -6.55,
+    "brief #26": -4.07
+   }
+  },
+  {
+   "ticker": "DCOY",
+   "spread_pp": 2.47,
+   "sign_flip": false,
+   "values": {
+    "NTRT #25": -3.04,
+    "brief #26": -5.51
+   }
+  },
+  {
+   "ticker": "TMQ",
+   "spread_pp": 2.3,
+   "sign_flip": false,
+   "values": {
+    "NTRT #25": 6.35,
+    "brief #26": 7.14,
+    "pre-open #92a": 8.65
+   }
+  },
+  {
+   "ticker": "SLND",
+   "spread_pp": 2.29,
+   "sign_flip": false,
+   "values": {
+    "NTRT #25": -3.62,
+    "brief #26": -1.33
+   }
+  },
+  {
+   "ticker": "HAIN",
+   "spread_pp": 2.28,
+   "sign_flip": false,
+   "values": {
+    "NTRT #25": -4.94,
+    "brief #26": -2.66,
+    "pre-open #92a": -2.66
+   }
+  },
+  {
+   "ticker": "HSCS",
+   "spread_pp": 2.21,
+   "sign_flip": false,
+   "values": {
+    "NTRT #25": 7.56,
+    "brief #26": 9.77,
+    "pre-open #92a": 9.77
+   }
+  },
+  {
+   "ticker": "FFR",
+   "spread_pp": 2.16,
+   "sign_flip": false,
+   "values": {
+    "NTRT #25": 5.5,
+    "brief #26": 7.66
+   }
+  },
+  {
+   "ticker": "ALLT",
+   "spread_pp": 2.16,
+   "sign_flip": false,
+   "values": {
+    "NTRT #25": 4.73,
+    "brief #26": 2.57
+   }
+  },
+  {
+   "ticker": "SHAZ",
+   "spread_pp": 2.03,
+   "sign_flip": false,
+   "values": {
+    "NTRT #25": 11.27,
+    "brief #26": 11.47,
+    "earnings #15": 9.44,
+    "pre-open #92a": 11.14
+   }
+  },
+  {
+   "ticker": "JUNS",
+   "spread_pp": 1.95,
+   "sign_flip": false,
+   "values": {
+    "NTRT #25": 11.44,
+    "brief #26": 9.49
+   }
+  },
+  {
+   "ticker": "WTF",
+   "spread_pp": 1.89,
+   "sign_flip": false,
+   "values": {
+    "NTRT #25": 7.55,
+    "brief #26": 5.66,
+    "pre-open #92a": 5.66
+   }
+  },
+  {
+   "ticker": "SRTM",
+   "spread_pp": 1.69,
+   "sign_flip": false,
+   "values": {
+    "NTRT #25": -6.01,
+    "brief #26": -7.7
+   }
+  },
+  {
+   "ticker": "MEDS",
+   "spread_pp": 1.5,
+   "sign_flip": false,
+   "values": {
+    "NTRT #25": 3.56,
+    "brief #26": 2.06,
+    "pre-open #92a": 3.56
+   }
+  }
+ ],
+ "catalyst_conflicts": [
+  {
+   "ticker": "SNSC",
+   "move": 41.03,
+   "explained_by": {
+    "NTRT #25": "watchlist (not checked)"
+   },
+   "unexplained_in": [
+    "pre-open #92a"
+   ]
+  },
+  {
+   "ticker": "LNKS",
+   "move": 39.22,
+   "explained_by": {
+    "NTRT #25": "watchlist (not checked)"
+   },
+   "unexplained_in": [
+    "pre-open #92a"
+   ]
+  },
+  {
+   "ticker": "SGLY",
+   "move": 37.94,
+   "explained_by": {
+    "NTRT #25": "Form 8-K (Dec 29): Nasdaq confirmed on Dec 28 that the stock is back above the $1.00 minimum bid price, closing the delisting matter and cancelling the Jan 5, 2027 hearing"
+   },
+   "unexplained_in": [
+    "pre-open #92a"
+   ]
+  },
+  {
+   "ticker": "WXM",
+   "move": 24.95,
+   "explained_by": {
+    "NTRT #25": "6-K (Dec 22): issued 2,000,000 shares at $0.32 to settle a $640,000 advertising agreement"
+   },
+   "unexplained_in": [
+    "pre-open #92a"
+   ]
+  },
+  {
+   "ticker": "OXBR",
+   "move": 22.24,
+   "explained_by": {
+    "NTRT #25": "watchlist (not checked)"
+   },
+   "unexplained_in": [
+    "pre-open #92a"
+   ]
+  },
+  {
+   "ticker": "APWC",
+   "move": 22.08,
+   "explained_by": {
+    "NTRT #25": "watchlist (not checked)"
+   },
+   "unexplained_in": [
+    "pre-open #92a"
+   ]
+  },
+  {
+   "ticker": "TAOP",
+   "move": 21.54,
+   "explained_by": {
+    "NTRT #25": "watchlist (not checked)"
+   },
+   "unexplained_in": [
+    "pre-open #92a"
+   ]
+  },
+  {
+   "ticker": "SXTC",
+   "move": 19.68,
+   "explained_by": {
+    "NTRT #25": "watchlist (not checked)"
+   },
+   "unexplained_in": [
+    "pre-open #92a"
+   ]
+  },
+  {
+   "ticker": "OLOX",
+   "move": 18.15,
+   "explained_by": {
+    "NTRT #25": "watchlist (not checked)"
+   },
+   "unexplained_in": [
+    "pre-open #92a"
+   ]
+  },
+  {
+   "ticker": "GMEX",
+   "move": 18.07,
+   "explained_by": {
+    "NTRT #25": "watchlist (not checked)"
+   },
+   "unexplained_in": [
+    "pre-open #92a"
+   ]
+  },
+  {
+   "ticker": "DFLI",
+   "move": 17.81,
+   "explained_by": {
+    "NTRT #25": "watchlist (not checked)"
+   },
+   "unexplained_in": [
+    "pre-open #92a"
+   ]
+  },
+  {
+   "ticker": "DXLG",
+   "move": 16.15,
+   "explained_by": {
+    "NTRT #25": "watchlist (not checked)"
+   },
+   "unexplained_in": [
+    "pre-open #92a"
+   ]
+  },
+  {
+   "ticker": "RIME",
+   "move": 16.0,
+   "explained_by": {
+    "NTRT #25": "watchlist (not checked)"
+   },
+   "unexplained_in": [
+    "pre-open #92a"
+   ]
+  },
+  {
+   "ticker": "AXG",
+   "move": 15.41,
+   "explained_by": {
+    "NTRT #25": "watchlist (not checked)"
+   },
+   "unexplained_in": [
+    "pre-open #92a"
+   ]
+  },
+  {
+   "ticker": "AGMH",
+   "move": 15.16,
+   "explained_by": {
+    "NTRT #25": "watchlist (not checked)"
+   },
+   "unexplained_in": [
+    "pre-open #92a"
+   ]
+  },
+  {
+   "ticker": "FOFO",
+   "move": 14.43,
+   "explained_by": {
+    "NTRT #25": "watchlist (not checked)"
+   },
+   "unexplained_in": [
+    "pre-open #92a"
+   ]
+  },
+  {
+   "ticker": "PAVM",
+   "move": 14.27,
+   "explained_by": {
+    "NTRT #25": "watchlist (not checked)"
+   },
+   "unexplained_in": [
+    "pre-open #92a"
+   ]
+  },
+  {
+   "ticker": "CDT",
+   "move": 13.95,
+   "explained_by": {
+    "NTRT #25": "watchlist (not checked)"
+   },
+   "unexplained_in": [
+    "pre-open #92a"
+   ]
+  },
+  {
+   "ticker": "BTCS",
+   "move": 13.89,
+   "explained_by": {
+    "NTRT #25": "watchlist (not checked)"
+   },
+   "unexplained_in": [
+    "pre-open #92a"
+   ]
+  },
+  {
+   "ticker": "RMSG",
+   "move": 13.68,
+   "explained_by": {
+    "NTRT #25": "watchlist (not checked)"
+   },
+   "unexplained_in": [
+    "pre-open #92a"
+   ]
+  },
+  {
+   "ticker": "BDMD",
+   "move": 13.13,
+   "explained_by": {
+    "NTRT #25": "watchlist (not checked)"
+   },
+   "unexplained_in": [
+    "pre-open #92a"
+   ]
+  },
+  {
+   "ticker": "NCPL",
+   "move": 13.0,
+   "explained_by": {
+    "NTRT #25": "watchlist (not checked)"
+   },
+   "unexplained_in": [
+    "pre-open #92a"
+   ]
+  },
+  {
+   "ticker": "SOC",
+   "move": 12.0,
+   "explained_by": {
+    "NTRT #25": "watchlist (not checked)"
+   },
+   "unexplained_in": [
+    "pre-open #92a"
+   ]
+  },
+  {
+   "ticker": "SHAZ",
+   "move": 11.47,
+   "explained_by": {
+    "NTRT #25": "Oversubscribed US$330M strategic financing for the first 80MW at Albury, anchored by Oaktree, plus a ~US$920M GPU/compute deal (8-K, Dec 30)",
+    "pre-open #92a": "A new multi-year GPU-computing contract and financing for Sharon AI's Australian data-center buildout are drawing attention, with traders welcoming the customer prepayment and added funding as signs of execution. Some remain cautious because export-rule-related contract terminations reduced the backlog, raising questions about replacing the lost capacity and the company's debt burden."
+   },
+   "unexplained_in": [
+    "earnings #15"
+   ]
+  },
+  {
+   "ticker": "HUHU",
+   "move": 10.92,
+   "explained_by": {
+    "NTRT #25": "watchlist (not checked)"
+   },
+   "unexplained_in": [
+    "pre-open #92a"
+   ]
+  },
+  {
+   "ticker": "BGL",
+   "move": 9.8,
+   "explained_by": {
+    "NTRT #25": "watchlist (not checked)"
+   },
+   "unexplained_in": [
+    "pre-open #92a"
+   ]
+  },
+  {
+   "ticker": "HSCS",
+   "move": 9.77,
+   "explained_by": {
+    "NTRT #25": "watchlist (not checked)"
+   },
+   "unexplained_in": [
+    "pre-open #92a"
+   ]
+  },
+  {
+   "ticker": "NSPR",
+   "move": 8.79,
+   "explained_by": {
+    "NTRT #25": "watchlist (not checked)"
+   },
+   "unexplained_in": [
+    "pre-open #92a"
+   ]
+  },
+  {
+   "ticker": "TMQ",
+   "move": 8.65,
+   "explained_by": {
+    "NTRT #25": "No company release - it trades with the rare-earth complex on China's export plans; the newest dated item is the Dec 9 Ambler Road governance 8-K (NANA/AIDEA joint entity)"
+   },
+   "unexplained_in": [
+    "pre-open #92a"
+   ]
+  },
+  {
+   "ticker": "EIGQ",
+   "move": 8.64,
+   "explained_by": {
+    "NTRT #25": "watchlist (not checked)"
+   },
+   "unexplained_in": [
+    "pre-open #92a"
+   ]
+  },
+  {
+   "ticker": "INAB",
+   "move": 8.1,
+   "explained_by": {
+    "NTRT #25": "watchlist (not checked)"
+   },
+   "unexplained_in": [
+    "pre-open #92a"
+   ]
+  },
+  {
+   "ticker": "NNOX",
+   "move": 8.05,
+   "explained_by": {
+    "NTRT #25": "watchlist (not checked)"
+   },
+   "unexplained_in": [
+    "pre-open #92a"
+   ]
+  },
+  {
+   "ticker": "FFTT",
+   "move": 7.97,
+   "explained_by": {
+    "NTRT #25": "watchlist (not checked)"
+   },
+   "unexplained_in": [
+    "pre-open #92a"
+   ]
+  },
+  {
+   "ticker": "SLGB",
+   "move": 7.84,
+   "explained_by": {
+    "NTRT #25": "watchlist (not checked)"
+   },
+   "unexplained_in": [
+    "pre-open #92a"
+   ]
+  },
+  {
+   "ticker": "POAS",
+   "move": 7.7,
+   "explained_by": {
+    "NTRT #25": "watchlist (not checked)"
+   },
+   "unexplained_in": [
+    "pre-open #92a"
+   ]
+  },
+  {
+   "ticker": "TMDE",
+   "move": 7.61,
+   "explained_by": {
+    "NTRT #25": "watchlist (not checked)"
+   },
+   "unexplained_in": [
+    "pre-open #92a"
+   ]
+  },
+  {
+   "ticker": "WTF",
+   "move": 7.55,
+   "explained_by": {
+    "NTRT #25": "watchlist (not checked)"
+   },
+   "unexplained_in": [
+    "pre-open #92a"
+   ]
+  },
+  {
+   "ticker": "AGRZ",
+   "move": 7.35,
+   "explained_by": {
+    "NTRT #25": "watchlist (not checked)"
+   },
+   "unexplained_in": [
+    "pre-open #92a"
+   ]
+  },
+  {
+   "ticker": "WHLR",
+   "move": 7.25,
+   "explained_by": {
+    "NTRT #25": "watchlist (not checked)"
+   },
+   "unexplained_in": [
+    "pre-open #92a"
+   ]
+  },
+  {
+   "ticker": "DCGO",
+   "move": 7.22,
+   "explained_by": {
+    "NTRT #25": "watchlist (not checked)"
+   },
+   "unexplained_in": [
+    "pre-open #92a"
+   ]
+  },
+  {
+   "ticker": "PMAX",
+   "move": 7.22,
+   "explained_by": {
+    "NTRT #25": "watchlist (not checked)"
+   },
+   "unexplained_in": [
+    "pre-open #92a"
+   ]
+  },
+  {
+   "ticker": "BIOX",
+   "move": 7.21,
+   "explained_by": {
+    "NTRT #25": "watchlist (not checked)"
+   },
+   "unexplained_in": [
+    "pre-open #92a"
+   ]
+  },
+  {
+   "ticker": "CRML",
+   "move": 7.18,
+   "explained_by": {
+    "NTRT #25": "China weighs broader rare-earth export curbs, possibly an outright ban, as Thailand seeks Myanmar mine suspensions; CRML +19% Tuesday and +42% in two sessions (MENAFN, Dec 30 02:45)"
+   },
+   "unexplained_in": [
+    "earnings #15",
+    "pre-open #92a"
+   ]
+  },
+  {
+   "ticker": "MBOT",
+   "move": 6.98,
+   "explained_by": {
+    "NTRT #25": "watchlist (not checked)"
+   },
+   "unexplained_in": [
+    "pre-open #92a"
+   ]
+  },
+  {
+   "ticker": "CSAI",
+   "move": 6.63,
+   "explained_by": {
+    "NTRT #25": "watchlist (not checked)"
+   },
+   "unexplained_in": [
+    "pre-open #92a"
+   ]
+  },
+  {
+   "ticker": "RKTO",
+   "move": 6.19,
+   "explained_by": {
+    "NTRT #25": "watchlist (not checked)"
+   },
+   "unexplained_in": [
+    "pre-open #92a"
+   ]
+  },
+  {
+   "ticker": "AUC",
+   "move": 6.12,
+   "explained_by": {
+    "NTRT #25": "watchlist (not checked)"
+   },
+   "unexplained_in": [
+    "pre-open #92a"
+   ]
+  },
+  {
+   "ticker": "JWEL",
+   "move": 5.92,
+   "explained_by": {
+    "NTRT #25": "watchlist (not checked)"
+   },
+   "unexplained_in": [
+    "pre-open #92a"
+   ]
+  },
+  {
+   "ticker": "MOBX",
+   "move": 5.88,
+   "explained_by": {
+    "NTRT #25": "watchlist (not checked)"
+   },
+   "unexplained_in": [
+    "pre-open #92a"
+   ]
+  },
+  {
+   "ticker": "VHUB",
+   "move": 5.76,
+   "explained_by": {
+    "NTRT #25": "watchlist (not checked)"
+   },
+   "unexplained_in": [
+    "pre-open #92a"
+   ]
+  },
+  {
+   "ticker": "CNTN",
+   "move": 5.56,
+   "explained_by": {
+    "NTRT #25": "watchlist (not checked)"
+   },
+   "unexplained_in": [
+    "pre-open #92a"
+   ]
+  },
+  {
+   "ticker": "UK",
+   "move": 5.52,
+   "explained_by": {
+    "NTRT #25": "watchlist (not checked)"
+   },
+   "unexplained_in": [
+    "pre-open #92a"
+   ]
+  },
+  {
+   "ticker": "EVRL",
+   "move": 5.28,
+   "explained_by": {
+    "NTRT #25": "watchlist (not checked)"
+   },
+   "unexplained_in": [
+    "pre-open #92a"
+   ]
+  },
+  {
+   "ticker": "SEED",
+   "move": 5.19,
+   "explained_by": {
+    "NTRT #25": "watchlist (not checked)"
+   },
+   "unexplained_in": [
+    "pre-open #92a"
+   ]
+  }
+ ],
+ "families_read": [
+  "NTRT #25",
+  "brief #26",
+  "earnings #15",
+  "gapper #08",
+  "pre-open #92a"
+ ],
+ "count": 0,
+ "conflicts": 114
+}
