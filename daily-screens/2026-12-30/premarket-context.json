@@ -1,0 +1,70 @@
+{
+ "catalysts": {
+  "SHAZ": {
+   "confirmed": true,
+   "source": "issuer 8-K filed 07:32 ET on 12/30, reported by Investing.com (via Yahoo Finance), 12/30",
+   "note": "$330M private placement at $38.14/unit (about 25% above the 12/29 close) plus a 4.75-year GPU compute agreement for ~10.6 MW valued near $920M; the placement closes in early January 2027"
+  },
+  "JLHL": {
+   "confirmed": false,
+   "source": "Wall Street Navigator pre-market movers, 12/30 09:04 ET",
+   "note": "no catalyst confirmed in this run - the wire notes the move has no identified cause on a $264M market cap and thin holiday volume"
+  },
+  "CYPH": {
+   "confirmed": false,
+   "source": "Kalkine, 12/29 08:55 PST",
+   "note": "no company announcement - a leveraged echo of the Zcash rebound (about +5.25% in 24h to roughly $826); Cypherpunk holds 349,261 ZEC"
+  },
+  "CRML": {
+   "confirmed": true,
+   "source": "24/7 Wall St., 12/29 14:57 ET",
+   "note": "the rare-earth complex re-rated after the China chip ban became law; CRML itself jumped 17% on 12/29 and is still down 41% year-to-date with no sales before 2029"
+  },
+  "XRX": {
+   "confirmed": true,
+   "source": "Investing.com (via Yahoo Finance), 12/29 09:50 CST",
+   "note": "no corporate catalyst - a retail-driven trade in legacy printing and analog record-keeping after a 35% surge, up 140% over a month, with elevated short interest"
+  },
+  "TMQ": {
+   "confirmed": false,
+   "source": "no same-session catalyst confirmed in this run",
+   "note": "no catalyst confirmed in this run - a copper explorer moving with the critical-minerals complex"
+  },
+  "BB": {
+   "confirmed": false,
+   "source": "no same-session catalyst confirmed in this run",
+   "note": "no catalyst confirmed in this run"
+  },
+  "ANT": {
+   "confirmed": false,
+   "source": "no same-session catalyst confirmed in this run",
+   "note": "no catalyst confirmed in this run - the Focus book's only Anthropic-line name, in line with the technology-services sector bid (XLK +0.67% pre-market)"
+  },
+  "API": {
+   "confirmed": false,
+   "source": "no same-session catalyst confirmed in this run",
+   "note": "no catalyst confirmed in this run - the live quote sits above the bar while the pre-market aggregate is below it, on very thin volume"
+  }
+ },
+ "notes": [
+  "**Tape origin degraded.** The Nasdaq extended-trading tape answered HTTP 403 from this egress on every request (plain Mozilla/5.0 UA over urllib, with and without a Referer, 0.07 s per request) while /info answered HTTP 200 in 0.17-0.24 s; the Cboe delayed-quote CDN answered HTTP 403 (Cloudflare WAF); the Yahoo chart API answered HTTP 200 but carried ZERO bars for the current session. The tape leg was therefore served from TradingView's live pre-market aggregate - the documented substitution in docs/IMPROVEMENTS-2026-12-24-cron08-nasdaq-tape-origin-unreachable.md. exec_shares is published as **0 = UNEVIDENCED (not no-trade)**, so the 25-share leg of the gate cannot be met and **no name can be FLAGGED** on this fire.",
+  "**The published snapshot is the 08:49 ET wave.** The re-pull wave was not taken: this run's turn ran past the 09:30 ET open, and after the open TradingView's pre-market fields carry the live session rather than the pre-open print, so a re-pull would have replaced the pre-market board with regular-session data instead of refreshing it.",
+  "**Assembled after the open** (10:0x ET): this board reconstructs the 08:34 ET pre-market slot from its 08:49 ET wave. Every gap, volume and range below is the pre-open reading.",
+  "**One story behind a group of names.** The critical-minerals complex moved together on the China chip-ban story (CRML +17% on 12/29, rare-earth retaliation fears); the engine classifies CRML IDIOSYNCRATIC because the sector ETFs were flat overnight, so the policy driver is named here rather than inferred from the class.",
+  "**Crypto beta in the ladder.** Bitcoin rose overnight from the 12/29 16:00 ET close and Zcash rebounded with it; CYPH is a leveraged echo of that move, not a company event. The engine's CRYPTO_BASKET does not include CYPH, so the class reads IDIOSYNCRATIC - the beta is named here instead."
+ ],
+ "source_health": [
+  {
+   "source": "web_search",
+   "query": "issuer releases and the pre-market tape (12/30)",
+   "status": "ok",
+   "role": "the catalysts, the ladder drivers and the tape's non-trading context"
+  },
+  {
+   "source": "Yahoo chart API",
+   "query": "query1.finance.yahoo.com/v8/finance/chart/<SYM>?interval=1m&includePrePost=true",
+   "status": "failed: HTTP 200 with 0 bars for the current session",
+   "role": "the tape fallback probe - a content failure, not a fetch failure"
+  }
+ ]
+}
