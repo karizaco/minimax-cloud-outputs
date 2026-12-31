@@ -104,6 +104,12 @@ standing list.
   and four from the Yahoo Finance day page (UXIN, ENGN, SIDU, AXG): the largest market cap
   published for any of them anywhere today is **$1.48B** (FOIL, Londian Wason New Energy),
   and all are out of scope.
+- **Scanner calls are published so drift is visible.** This fire issued **31** scanner
+  POSTs against a rule that says one universe pull: **18** for the floor counts, the band and
+  the roster sweeps, and **13** for the per-market Pass B and already-reported sweeps (15
+  markets, two of which answered with a naming or URL error and were re-issued). The count is
+  well above the ~22-call benchmark measured on 2026-12-11, and it is published here because
+  the rule is unaudited and an unaudited rule drifts.
 - **S&P 500 membership was verified against the live constituent list**, not from memory: the
   Wikipedia wikitext parse returned **503** symbols and the control check passed for BRK.B,
   GOOGL, GOOG, FOX and CBOE. A scan of all 503 for a fire-day earnings stamp returned
