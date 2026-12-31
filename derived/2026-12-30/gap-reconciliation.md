@@ -1,6 +1,6 @@
 # Gap reconciliation — 2026-12-30 pre-market vs the settled close
 
-**Source:** derived join over `earnings/2026-12-30-reactions.md` and `no settled file` (neither source is modified) · **Built:** 2026-12-30 · **Covers:** 24 PRE_GAP name(s) tagged at the 2026-12-30 pre-market fire · read-only
+**Source:** derived join over `earnings/2026-12-30-reactions.md` and `us-eod/2026-12-30.csv` (neither source is modified) · **Built:** 2026-12-31 · **Covers:** 24 PRE_GAP name(s) tagged at the 2026-12-30 pre-market fire · read-only
 
 > **Read this before the table.**
 > 
@@ -13,16 +13,20 @@
 >    reader would otherwise do across three files is done here.
 > 3. **Session resolution is verified** at 100% (20 of 20 names): the morning
 >    file's `Close` column matches the `2026-12-29` settled closes, so the morning gap
->    resolves into the `—` session.
+>    resolves into the `2026-12-30` session.
 > 4. **Deviations and degraded paths.**
->    - No settled EOD file for 2026-12-30 (`us-eod/<date>.csv`) - the fire landed on a day with no settled US session, so no name can be given a settled close and every row is `no_close`.
->    - No settled file, so no open-gap column.
+>    - 4 duplicate ticker key(s) on the settled side; the first row wins.
+>    - 4 of 24 PRE_GAP name(s) have no settled row in the 2026-12-30 session file and are labelled `no_close` rather than dropped.
+>    - The settled file publishes an `open` for 3663 of 4863 rows, so `Open gap %` is blank wherever the session file has no open.
 
 ## Outcome counts
 
 | Outcome | Names | What the label means |
 |---|---|---|
-| `no_close` | 24 | no settled row for this name in the session file |
+| `extended` | 9 | same sign, settled move larger than the morning gap |
+| `held` | 6 | same sign, settled move kept at least 50% of the gap's magnitude |
+| `reversed` | 5 | opposite sign, settled move at least 0.5pp |
+| `no_close` | 4 | no settled row for this name in the session file |
 | **total** | **24** | |
 
 The counts are a distribution of session paths, not a scorecard. A high `faded`
@@ -38,7 +42,7 @@ path between them or whether either price was reachable.
 |---|---|
 | Fire date | `2026-12-30` |
 | Prior session (the `Close` column) | `2026-12-29` |
-| Settled session joined to | `—` |
+| Settled session joined to | `2026-12-30` |
 | Prior-session match rate | 100% (20 of 20) |
 | Verified | yes |
 
@@ -56,29 +60,29 @@ Sorted by the magnitude of the morning gap. Every row the scanner tagged
 | Ticker | Pre-mkt % | Open gap % | Settled chg % | Outcome | Catalyst | US access |
 |---|---|---|---|---|---|---|
 | JLHL | +36.11 | — | — | `no_close` | sourced | US-listed |
-| CYPH | +11.09 | — | — | `no_close` | not_looked_up | US-listed |
-| SHAZ | +9.44 | — | — | `no_close` | not_looked_up | US-listed |
+| CYPH | +11.09 | +7.91 | +24.30 | `extended` | not_looked_up | US-listed |
+| SHAZ | +9.44 | +1.77 | -6.95 | `reversed` | not_looked_up | US-listed |
 | CRML | +5.74 | — | — | `no_close` | not_looked_up | US-listed |
-| RPD | +4.66 | — | — | `no_close` | not_looked_up | US-listed |
-| AKAM | +3.89 | — | — | `no_close` | not_looked_up | US-listed |
-| S | +3.77 | — | — | `no_close` | not_looked_up | US-listed |
-| OKTA | +3.76 | — | — | `no_close` | not_looked_up | US-listed |
-| RBRK | +3.43 | — | — | `no_close` | not_looked_up | US-listed |
-| CRWD | +3.32 | — | — | `no_close` | not_looked_up | US-listed |
-| PANW | +3.07 | — | — | `no_close` | not_looked_up | US-listed |
-| BMNR | +3.06 | — | — | `no_close` | not_looked_up | US-listed |
-| FTNT | +2.88 | — | — | `no_close` | not_looked_up | US-listed |
-| IONQ | +2.81 | — | — | `no_close` | not_looked_up | US-listed |
-| OLED | +2.77 | — | — | `no_close` | not_looked_up | US-listed |
-| BCO | +2.54 | — | — | `no_close` | not_looked_up | US-listed |
-| NET | +2.48 | — | — | `no_close` | not_looked_up | US-listed |
-| FROG | +2.42 | — | — | `no_close` | not_looked_up | US-listed |
-| AMBQ | +2.26 | — | — | `no_close` | not_looked_up | US-listed |
-| ANT | +2.20 | — | — | `no_close` | not_looked_up | US-listed |
-| CSCO | +2.13 | — | — | `no_close` | not_looked_up | US-listed |
+| RPD | +4.66 | — | +5.01 | `extended` | not_looked_up | US-listed |
+| AKAM | +3.89 | +3.12 | +2.71 | `held` | not_looked_up | US-listed |
+| S | +3.77 | +2.98 | +7.74 | `extended` | not_looked_up | US-listed |
+| OKTA | +3.76 | +2.31 | +4.78 | `extended` | not_looked_up | US-listed |
+| RBRK | +3.43 | +2.41 | +10.17 | `extended` | not_looked_up | US-listed |
+| CRWD | +3.32 | +3.15 | +3.42 | `held` | not_looked_up | US-listed |
+| PANW | +3.07 | +1.79 | +2.99 | `held` | not_looked_up | US-listed |
+| BMNR | +3.06 | +3.69 | -1.57 | `reversed` | not_looked_up | US-listed |
+| FTNT | +2.88 | +2.07 | +3.27 | `extended` | not_looked_up | US-listed |
+| IONQ | +2.81 | +3.12 | +5.83 | `extended` | not_looked_up | US-listed |
+| OLED | +2.77 | +1.10 | -1.05 | `reversed` | not_looked_up | US-listed |
+| BCO | +2.54 | — | -4.41 | `reversed` | not_looked_up | US-listed |
+| NET | +2.48 | +2.59 | +4.91 | `extended` | not_looked_up | US-listed |
+| FROG | +2.42 | +2.07 | +3.32 | `extended` | not_looked_up | US-listed |
+| AMBQ | +2.26 | +0.22 | -1.76 | `reversed` | not_looked_up | US-listed |
+| ANT | +2.20 | +1.66 | +2.06 | `held` | not_looked_up | US-listed |
+| CSCO | +2.13 | +1.11 | +1.78 | `held` | not_looked_up | US-listed |
 | PLBL | +2.11 | — | — | `no_close` | not_looked_up | US-listed |
 | BIRK | +2.00 | — | — | `no_close` | not_looked_up | US-listed |
-| BOOT | -2.00 | — | — | `no_close` | not_looked_up | US-listed |
+| BOOT | -2.00 | +0.00 | -2.01 | `held` | not_looked_up | US-listed |
 
 `Open gap %` is the official 09:30 open against the prior close, taken from the
 settled file's own `gap_pct` where it publishes one. It sits between the two

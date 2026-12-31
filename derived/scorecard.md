@@ -1,6 +1,6 @@
 # Scorecard — are the routines' calls holding up?
 
-**Source:** derived re-read of `derived/{run-ledger,thesis-score,setup-journal,settle-drift}.csv` and the narrative artifacts' word counts; no source file is modified · **Built:** 2026-12-30 · **Covers:** 11 ISO week(s), 2026-W43 → 2026-W53 · read-only
+**Source:** derived re-read of `derived/{run-ledger,thesis-score,setup-journal,settle-drift}.csv` and the narrative artifacts' word counts; no source file is modified · **Built:** 2026-12-31 · **Covers:** 11 ISO week(s), 2026-W43 → 2026-W53 · read-only
 
 > **Read this before the tables.**
 >
@@ -27,7 +27,7 @@
 | 2026-W50 | 116 | 110 | 95% | 89%-98% |
 | 2026-W51 | 120 | 120 | 100% | 97%-100% |
 | 2026-W52 | 98 | 93 | 95% | 89%-98% |
-| 2026-W53 | 48 | 48 | 100% | 93%-100% |
+| 2026-W53 | 73 | 71 | 97% | 91%-99% |
 
 **Step change:** 2026-W44 (84%) → 2026-W45 (97%). The intervals do not overlap, so the published rate really moved there. Before reading it as performance, check whether the routine's own rule or wording changed that week - a definition change moves a rate as much as a market does.
 
@@ -73,7 +73,7 @@ all (`derived/thesis-score.md` lists the many that published no verdict table).
 | 2026-W50 | 22 | 12 | 55% | 35%-73% | +0.12 |  |
 | 2026-W51 | 16 | 10 | 62% | 39%-82% | +1.83 | thin |
 | 2026-W52 | 15 | 7 | 47% | 25%-70% | -0.21 | thin |
-| 2026-W53 | 4 | 2 | 50% | 15%-85% | -0.27 | thin |
+| 2026-W53 | 8 | 2 | 25% | 7%-59% | -1.95 | thin |
 
 **Step change:** 2026-W44 (38%) → 2026-W45 (54%). The intervals do not overlap, so the share up really moved there. Before reading it as performance, check whether the routine's own rule or wording changed that week - a definition change moves a rate as much as a market does.
 

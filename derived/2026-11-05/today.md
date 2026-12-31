@@ -1,6 +1,6 @@
 # Today — 2026-11-05
 
-**Source:** derived join of the session's artifacts, the skip markers, the run records, `derived/2026-11-05/{confirmation.csv,ledger.jsonl,exceptions.json}`; no source file is modified · **Built:** 2026-12-30 · **Covers:** session 2026-11-05 · 18 scheduled slot(s) · read-only
+**Source:** derived join of the session's artifacts, the skip markers, the run records, `derived/2026-11-05/{confirmation.csv,ledger.jsonl,exceptions.json}`; no source file is modified · **Built:** 2026-12-31 · **Covers:** session 2026-11-05 · 18 scheduled slot(s) · read-only
 
 **18 of 18 scheduled slots published**.
 The names the most pre-market routines saw: **ENOV** (3), **AMD** (3), **MU** (3), **ONDS** (3), **AMZN** (3).

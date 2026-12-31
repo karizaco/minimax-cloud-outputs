@@ -1,6 +1,6 @@
 # Ledger — what every routine saw on 2026-12-24
 
-**Source:** derived join over 4 artifact(s): `daily-screens/2026-12-24/{master,focus,tier-a}.csv`, `earnings/2026-12-24-reactions.md`, `us-eod/2026-12-24.csv`, `options-flow/2026-12-24.md` · **Built:** 2026-12-30 · **Covers:** 722 name(s) any routine mentioned; 565 seen by two or more · read-only
+**Source:** derived join over 4 artifact(s): `daily-screens/2026-12-24/{master,focus,tier-a}.csv`, `earnings/2026-12-24-reactions.md`, `us-eod/2026-12-24.csv`, `options-flow/2026-12-24.md` · **Built:** 2026-12-31 · **Covers:** 722 name(s) any routine mentioned; 565 seen by two or more · read-only
 
 > **Read this before the table.**
 > 

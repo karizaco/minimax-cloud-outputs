@@ -1,6 +1,6 @@
 # Today — 2026-12-15
 
-**Source:** derived join of the session's artifacts, the skip markers, the run records, `derived/2026-12-15/{confirmation.csv,ledger.jsonl,exceptions.json}`; no source file is modified · **Built:** 2026-12-30 · **Covers:** session 2026-12-15 · 23 scheduled slot(s) · read-only
+**Source:** derived join of the session's artifacts, the skip markers, the run records, `derived/2026-12-15/{confirmation.csv,ledger.jsonl,exceptions.json}`; no source file is modified · **Built:** 2026-12-31 · **Covers:** session 2026-12-15 · 23 scheduled slot(s) · read-only
 
 **23 of 23 scheduled slots published** — 9 with degraded sources.
 The names the most pre-market routines saw: **ORCL** (3), **ABSI** (2), **KMTS** (2), **SMHI** (2), **KOD** (2).

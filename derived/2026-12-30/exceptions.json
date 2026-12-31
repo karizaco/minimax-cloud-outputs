@@ -2,7 +2,40 @@
  "date": "2026-12-30",
  "trading_day": true,
  "fleet": {
-  "missing": [],
+  "missing": [
+   {
+    "routine": "15c-earnings-reaction-bell",
+    "label": "Earnings bell read",
+    "nn": "15c",
+    "slot": "16:05",
+    "days": "Mon-Fri",
+    "artifact": null,
+    "state": "missing",
+    "scan": null,
+    "scan_n": null,
+    "caveat": null,
+    "consistent": null,
+    "run_status": null,
+    "lag_min": null,
+    "reason": null
+   },
+   {
+    "routine": "05-eod-international-daily",
+    "label": "International EOD",
+    "nn": "05",
+    "slot": "16:30",
+    "days": "Mon-Fri",
+    "artifact": null,
+    "state": "missing",
+    "scan": null,
+    "scan_n": null,
+    "caveat": null,
+    "consistent": null,
+    "run_status": null,
+    "lag_min": null,
+    "reason": null
+   }
+  ],
   "disagrees": [],
   "late": [],
   "skip_contradicts_calendar": [],
@@ -86,11 +119,148 @@
     "run_status": "unknown",
     "lag_min": null,
     "reason": null
+   },
+   {
+    "routine": "10-stock-screener-breadth-snapshot",
+    "label": "Breadth",
+    "nn": "10",
+    "slot": "14:00",
+    "days": "Mon-Fri",
+    "artifact": "daily-screens/2026-12-30/breadth-snapshot.md",
+    "state": "published",
+    "scan": "degraded",
+    "scan_n": 1,
+    "caveat": "US large-cap breadth, intraday 14:00 ET \u00b7 Cboe volatility feed 403, Yahoo fallback",
+    "consistent": true,
+    "run_status": "on_time",
+    "lag_min": 22,
+    "reason": null
+   },
+   {
+    "routine": "13-macro-calendar-midweek",
+    "label": "Macro midweek",
+    "nn": "13",
+    "slot": "14:00",
+    "days": "Wed",
+    "artifact": "macro-calendar/2026-12-30-midweek.md",
+    "state": "published",
+    "scan": "degraded",
+    "scan_n": 6,
+    "caveat": "US macro calendar Dec 30 - Jan 1 \u00b7 minutes printed, agency calendars blocked",
+    "consistent": true,
+    "run_status": "on_time",
+    "lag_min": 15,
+    "reason": null
+   },
+   {
+    "routine": "17-us-stocks-in-play",
+    "label": "Stocks in play (pre-close)",
+    "nn": "17",
+    "slot": "15:50",
+    "days": "Mon-Fri",
+    "artifact": "us-stocks-in-play/2026-12-30.md",
+    "state": "published",
+    "scan": "degraded",
+    "scan_n": 2,
+    "caveat": "US stocks in play (preclose) \u00b7 session volume is a floor, not settled",
+    "consistent": true,
+    "run_status": "on_time",
+    "lag_min": 19,
+    "reason": null
+   },
+   {
+    "routine": "17b-us-stocks-in-play-settlement",
+    "label": "Stocks in play (settled)",
+    "nn": "17b",
+    "slot": "17:10",
+    "days": "Mon-Fri",
+    "artifact": "us-stocks-in-play/2026-12-30-settled.md",
+    "state": "published",
+    "scan": "degraded",
+    "scan_n": 4,
+    "caveat": "US stocks in play settlement \u00b7 settled volume re-read from Yahoo's post-bell bar",
+    "consistent": true,
+    "run_status": "on_time",
+    "lag_min": 18,
+    "reason": null
+   },
+   {
+    "routine": "09-stock-screener-daily-sweep-18:30",
+    "label": "Daily sweep",
+    "nn": "09",
+    "slot": "18:30",
+    "days": "Mon-Fri",
+    "artifact": "daily-screens/2026-12-30/daily-sweep.md",
+    "state": "published",
+    "scan": "degraded",
+    "scan_n": 1,
+    "caveat": "US end-of-day screener sweep \u00b7 Cboe VIX CDN 403, Yahoo chart fallback",
+    "consistent": true,
+    "run_status": "on_time",
+    "lag_min": 4,
+    "reason": null
+   },
+   {
+    "routine": "23-agentic-post-market-brief",
+    "label": "Post-market brief",
+    "nn": "23",
+    "slot": "22:30",
+    "days": "Mon-Fri",
+    "artifact": "daily-briefs/2026-12-30-post-market.md",
+    "state": "published",
+    "scan": "degraded",
+    "scan_n": 1,
+    "caveat": "US post-market brief \u00b7 CBOE put/call page blocked from this egress",
+    "consistent": true,
+    "run_status": "on_time",
+    "lag_min": 14,
+    "reason": null
    }
   ]
  },
- "confirmed": [],
- "unexplained_movers": [],
+ "confirmed": [
+  {
+   "ticker": "CRML",
+   "n": 3,
+   "families": "gap_brief|options_flow|reactions"
+  },
+  {
+   "ticker": "IONQ",
+   "n": 3,
+   "families": "screen|options_flow|reactions"
+  },
+  {
+   "ticker": "USAR",
+   "n": 3,
+   "families": "screen|gap_brief|options_flow"
+  }
+ ],
+ "unexplained_movers": [
+  {
+   "ticker": "IRLA",
+   "change_pct": -17.04,
+   "market_cap_usd": 630431488.0,
+   "name": "IRulya Therapeutics Inc"
+  },
+  {
+   "ticker": "NUAI",
+   "change_pct": -16.51,
+   "market_cap_usd": 463533125.0,
+   "name": "New Era Energy & Digital Inc"
+  },
+  {
+   "ticker": "FRMI",
+   "change_pct": -16.35,
+   "market_cap_usd": 1114413186.0,
+   "name": "Fermi Inc"
+  },
+  {
+   "ticker": "ALEC",
+   "change_pct": -16.11,
+   "market_cap_usd": 410900704.0,
+   "name": "Alector Inc"
+  }
+ ],
  "not_looked_up": [],
  "gap_conflicts": [
   {
@@ -1215,6 +1385,6 @@
   "gapper #08",
   "pre-open #92a"
  ],
- "count": 0,
+ "count": 6,
  "conflicts": 114
 }

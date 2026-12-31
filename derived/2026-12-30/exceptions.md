@@ -1,6 +1,6 @@
 # Exceptions — 2026-12-30
 
-**Source:** derived read of the session's artifacts, (no confirmation view for this session), the ledger, the skip markers and the run records; no source file is modified · **Built:** 2026-12-30 · **Covers:** session 2026-12-30 · 0 exception(s), 114 routine conflict(s) · pre-market families read: NTRT #25, brief #26, earnings #15, gapper #08, pre-open #92a
+**Source:** derived read of the session's artifacts, `derived/2026-12-30/confirmation.csv`, the ledger, the skip markers and the run records; no source file is modified · **Built:** 2026-12-31 · **Covers:** session 2026-12-30 · 6 exception(s), 114 routine conflict(s) · pre-market families read: NTRT #25, brief #26, earnings #15, gapper #08, pre-open #92a
 
 > **Read this before the lists.** These are the items that are NOT routine. A conflict
 > is a disagreement between routines that pulled at different minutes, not proof that
@@ -9,12 +9,36 @@
 
 ## Fleet
 
-Every scheduled slot either published or declined with a marker, and every artifact
-describes its own status one way. 5 published artifact(s) declared degraded sources.
+| Slot | Routine | Exception | Detail |
+|---|---|---|---|
+| 16:05 | Earnings bell read | missing | no artifact and no skip marker |
+| 16:30 | International EOD | missing | no artifact and no skip marker |
+
+**What this means.** A *missing* slot has neither an artifact nor a marker - the
+repo cannot tell a failed run from a run that never fired. A *status disagreement* is
+an artifact whose scan line and front matter (or body `Status:`) claim different
+states; read its source-health section, not its banner. 11 artifact(s) published
+with degraded sources and are not listed here - degradation is routine, a
+contradiction is not.
 
 ## Names
 
-No name met any of the three rules.
+**Seen by 3+ pre-market routines** (the session's `confirmation.md`):
+
+| Ticker | Routines | Which |
+|---|---|---|
+| CRML | 3 | gap_brief, options_flow, reactions |
+| IONQ | 3 | screen, options_flow, reactions |
+| USAR | 3 | screen, gap_brief, options_flow |
+
+**Large settled moves no routine explained** (absolute change >= 15%, cap >= $300M):
+
+| Ticker | Name | Change % | Market cap |
+|---|---|---|---|
+| IRLA | IRulya Therapeutics Inc | -17.04 | $630M |
+| NUAI | New Era Energy & Digital Inc | -16.51 | $464M |
+| FRMI | Fermi Inc | -16.35 | $1.1B |
+| ALEC | Alector Inc | -16.11 | $411M |
 
 **What this means.** A name on several routines is *corroborated* - it persisted across
 their different clocks - not *recommended*. An unexplained move is a gap in the fleet's

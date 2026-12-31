@@ -1,6 +1,6 @@
 # Today — 2026-12-08
 
-**Source:** derived join of the session's artifacts, the skip markers, the run records, `derived/2026-12-08/{confirmation.csv,ledger.jsonl,exceptions.json}`; no source file is modified · **Built:** 2026-12-30 · **Covers:** session 2026-12-08 · 22 scheduled slot(s) · read-only
+**Source:** derived join of the session's artifacts, the skip markers, the run records, `derived/2026-12-08/{confirmation.csv,ledger.jsonl,exceptions.json}`; no source file is modified · **Built:** 2026-12-31 · **Covers:** session 2026-12-08 · 22 scheduled slot(s) · read-only
 
 **22 of 22 scheduled slots published**.
 The names the most pre-market routines saw: **RBLX** (3), **IMUX** (2), **COGT** (2), **USNA** (2), **BKV** (2).

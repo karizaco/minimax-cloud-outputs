@@ -48,7 +48,8 @@
    "2026-12-23",
    "2026-12-24",
    "2026-12-28",
-   "2026-12-29"
+   "2026-12-29",
+   "2026-12-30"
   ],
   "skipped": [
    {
@@ -162,17 +163,13 @@
    {
     "date": "2026-12-26",
     "reason": "no tier-a.csv"
-   },
-   {
-    "date": "2026-12-30",
-    "reason": "no tier-a.csv"
    }
   ],
-  "latest": "2026-12-29",
-  "previous": "2026-12-28",
+  "latest": "2026-12-30",
+  "previous": "2026-12-29",
   "per_board_file_count": {
-   "tier-a": 45,
-   "focus": 45
+   "tier-a": 46,
+   "focus": 46
   }
  },
  "names": {
@@ -473,6 +470,20 @@
     "streak_at_exit": 1
    }
   },
+  "ALLT": {
+   "ticker": "ALLT",
+   "focus": {
+    "days": 1,
+    "first": "2026-12-30",
+    "last": "2026-12-30",
+    "dates": [
+     "2026-12-30"
+    ],
+    "streak_current": 1,
+    "streak_longest": 1,
+    "streak_at_exit": 1
+   }
+  },
   "ALM": {
    "ticker": "ALM",
    "tier-a": {
@@ -523,7 +534,7 @@
      "2026-12-24",
      "2026-12-29"
     ],
-    "streak_current": 1,
+    "streak_current": 0,
     "streak_longest": 1,
     "streak_at_exit": 1
    }
@@ -688,7 +699,7 @@
      "2026-12-28",
      "2026-12-29"
     ],
-    "streak_current": 2,
+    "streak_current": 0,
     "streak_longest": 2,
     "streak_at_exit": 2
    }
@@ -702,7 +713,7 @@
     "dates": [
      "2026-12-29"
     ],
-    "streak_current": 1,
+    "streak_current": 0,
     "streak_longest": 1,
     "streak_at_exit": 1
    }
@@ -805,14 +816,15 @@
   "ARQQ": {
    "ticker": "ARQQ",
    "focus": {
-    "days": 2,
+    "days": 3,
     "first": "2026-12-04",
-    "last": "2026-12-21",
+    "last": "2026-12-30",
     "dates": [
      "2026-12-04",
-     "2026-12-21"
+     "2026-12-21",
+     "2026-12-30"
     ],
-    "streak_current": 0,
+    "streak_current": 1,
     "streak_longest": 1,
     "streak_at_exit": 1
    }
@@ -1237,7 +1249,7 @@
     "dates": [
      "2026-12-29"
     ],
-    "streak_current": 1,
+    "streak_current": 0,
     "streak_longest": 1,
     "streak_at_exit": 1
    }
@@ -1626,7 +1638,7 @@
     "dates": [
      "2026-12-29"
     ],
-    "streak_current": 1,
+    "streak_current": 0,
     "streak_longest": 1,
     "streak_at_exit": 1
    },
@@ -1639,7 +1651,7 @@
      "2026-12-10",
      "2026-12-29"
     ],
-    "streak_current": 1,
+    "streak_current": 0,
     "streak_longest": 1,
     "streak_at_exit": 1
    }
@@ -1817,7 +1829,7 @@
      "2026-10-27",
      "2026-12-29"
     ],
-    "streak_current": 1,
+    "streak_current": 0,
     "streak_longest": 1,
     "streak_at_exit": 1
    },
@@ -1829,7 +1841,7 @@
      "2026-10-27",
      "2026-12-29"
     ],
-    "streak_current": 1,
+    "streak_current": 0,
     "streak_longest": 1,
     "streak_at_exit": 1
    }
@@ -2425,6 +2437,20 @@
      "2026-12-02"
     ],
     "streak_current": 0,
+    "streak_longest": 1,
+    "streak_at_exit": 1
+   }
+  },
+  "FEIM": {
+   "ticker": "FEIM",
+   "focus": {
+    "days": 1,
+    "first": "2026-12-30",
+    "last": "2026-12-30",
+    "dates": [
+     "2026-12-30"
+    ],
+    "streak_current": 1,
     "streak_longest": 1,
     "streak_at_exit": 1
    }
@@ -3324,24 +3350,26 @@
   "IONQ": {
    "ticker": "IONQ",
    "tier-a": {
-    "days": 1,
+    "days": 2,
     "first": "2026-12-04",
-    "last": "2026-12-04",
+    "last": "2026-12-30",
     "dates": [
-     "2026-12-04"
+     "2026-12-04",
+     "2026-12-30"
     ],
-    "streak_current": 0,
+    "streak_current": 1,
     "streak_longest": 1,
     "streak_at_exit": 1
    },
    "focus": {
-    "days": 1,
+    "days": 2,
     "first": "2026-12-04",
-    "last": "2026-12-04",
+    "last": "2026-12-30",
     "dates": [
-     "2026-12-04"
+     "2026-12-04",
+     "2026-12-30"
     ],
-    "streak_current": 0,
+    "streak_current": 1,
     "streak_longest": 1,
     "streak_at_exit": 1
    }
@@ -4431,6 +4459,20 @@
     "streak_at_exit": 1
    }
   },
+  "NGL": {
+   "ticker": "NGL",
+   "focus": {
+    "days": 1,
+    "first": "2026-12-30",
+    "last": "2026-12-30",
+    "dates": [
+     "2026-12-30"
+    ],
+    "streak_current": 1,
+    "streak_longest": 1,
+    "streak_at_exit": 1
+   }
+  },
   "NNNN": {
    "ticker": "NNNN",
    "focus": {
@@ -4662,29 +4704,31 @@
   "OKTA": {
    "ticker": "OKTA",
    "tier-a": {
-    "days": 2,
+    "days": 3,
     "first": "2026-11-19",
-    "last": "2026-11-20",
+    "last": "2026-12-30",
     "dates": [
      "2026-11-19",
-     "2026-11-20"
+     "2026-11-20",
+     "2026-12-30"
     ],
-    "streak_current": 0,
+    "streak_current": 1,
     "streak_longest": 2,
-    "streak_at_exit": 2
+    "streak_at_exit": 1
    },
    "focus": {
-    "days": 3,
+    "days": 4,
     "first": "2026-10-26",
-    "last": "2026-11-20",
+    "last": "2026-12-30",
     "dates": [
      "2026-10-26",
      "2026-11-19",
-     "2026-11-20"
+     "2026-11-20",
+     "2026-12-30"
     ],
-    "streak_current": 0,
+    "streak_current": 1,
     "streak_longest": 2,
-    "streak_at_exit": 2
+    "streak_at_exit": 1
    }
   },
   "ON": {
@@ -5167,15 +5211,16 @@
   "QMCO": {
    "ticker": "QMCO",
    "focus": {
-    "days": 3,
+    "days": 4,
     "first": "2026-12-18",
-    "last": "2026-12-28",
+    "last": "2026-12-30",
     "dates": [
      "2026-12-18",
      "2026-12-22",
-     "2026-12-28"
+     "2026-12-28",
+     "2026-12-30"
     ],
-    "streak_current": 0,
+    "streak_current": 1,
     "streak_longest": 1,
     "streak_at_exit": 1
    }
@@ -5508,14 +5553,15 @@
   "RPD": {
    "ticker": "RPD",
    "focus": {
-    "days": 2,
+    "days": 3,
     "first": "2026-12-09",
-    "last": "2026-12-15",
+    "last": "2026-12-30",
     "dates": [
      "2026-12-09",
-     "2026-12-15"
+     "2026-12-15",
+     "2026-12-30"
     ],
-    "streak_current": 0,
+    "streak_current": 1,
     "streak_longest": 1,
     "streak_at_exit": 1
    }
@@ -5562,13 +5608,14 @@
   "RXRX": {
    "ticker": "RXRX",
    "focus": {
-    "days": 1,
+    "days": 2,
     "first": "2026-12-01",
-    "last": "2026-12-01",
+    "last": "2026-12-30",
     "dates": [
-     "2026-12-01"
+     "2026-12-01",
+     "2026-12-30"
     ],
-    "streak_current": 0,
+    "streak_current": 1,
     "streak_longest": 1,
     "streak_at_exit": 1
    }
@@ -5601,25 +5648,27 @@
   "S": {
    "ticker": "S",
    "tier-a": {
-    "days": 1,
+    "days": 2,
     "first": "2026-12-07",
-    "last": "2026-12-07",
+    "last": "2026-12-30",
     "dates": [
-     "2026-12-07"
+     "2026-12-07",
+     "2026-12-30"
     ],
-    "streak_current": 0,
+    "streak_current": 1,
     "streak_longest": 1,
     "streak_at_exit": 1
    },
    "focus": {
-    "days": 2,
+    "days": 3,
     "first": "2026-11-19",
-    "last": "2026-12-07",
+    "last": "2026-12-30",
     "dates": [
      "2026-11-19",
-     "2026-12-07"
+     "2026-12-07",
+     "2026-12-30"
     ],
-    "streak_current": 0,
+    "streak_current": 1,
     "streak_longest": 1,
     "streak_at_exit": 1
    }
@@ -6044,7 +6093,7 @@
      "2026-12-28",
      "2026-12-29"
     ],
-    "streak_current": 2,
+    "streak_current": 0,
     "streak_longest": 2,
     "streak_at_exit": 2
    }
@@ -6369,7 +6418,7 @@
     "dates": [
      "2026-12-29"
     ],
-    "streak_current": 1,
+    "streak_current": 0,
     "streak_longest": 1,
     "streak_at_exit": 1
    }
@@ -6434,31 +6483,47 @@
   "USAR": {
    "ticker": "USAR",
    "tier-a": {
-    "days": 3,
+    "days": 4,
     "first": "2026-12-23",
-    "last": "2026-12-29",
+    "last": "2026-12-30",
     "dates": [
      "2026-12-23",
      "2026-12-28",
-     "2026-12-29"
+     "2026-12-29",
+     "2026-12-30"
     ],
-    "streak_current": 2,
-    "streak_longest": 2,
-    "streak_at_exit": 2
+    "streak_current": 3,
+    "streak_longest": 3,
+    "streak_at_exit": 3
    },
    "focus": {
-    "days": 4,
+    "days": 5,
     "first": "2026-12-03",
-    "last": "2026-12-29",
+    "last": "2026-12-30",
     "dates": [
      "2026-12-03",
      "2026-12-23",
      "2026-12-28",
-     "2026-12-29"
+     "2026-12-29",
+     "2026-12-30"
     ],
-    "streak_current": 2,
-    "streak_longest": 2,
-    "streak_at_exit": 2
+    "streak_current": 3,
+    "streak_longest": 3,
+    "streak_at_exit": 3
+   }
+  },
+  "UTI": {
+   "ticker": "UTI",
+   "focus": {
+    "days": 1,
+    "first": "2026-12-30",
+    "last": "2026-12-30",
+    "dates": [
+     "2026-12-30"
+    ],
+    "streak_current": 1,
+    "streak_longest": 1,
+    "streak_at_exit": 1
    }
   },
   "UUUU": {
@@ -6472,7 +6537,7 @@
      "2026-12-24",
      "2026-12-29"
     ],
-    "streak_current": 1,
+    "streak_current": 0,
     "streak_longest": 2,
     "streak_at_exit": 1
    },
@@ -6486,7 +6551,7 @@
      "2026-12-24",
      "2026-12-29"
     ],
-    "streak_current": 1,
+    "streak_current": 0,
     "streak_longest": 2,
     "streak_at_exit": 1
    }
@@ -6700,7 +6765,7 @@
     "dates": [
      "2026-12-29"
     ],
-    "streak_current": 1,
+    "streak_current": 0,
     "streak_longest": 1,
     "streak_at_exit": 1
    }
@@ -6988,7 +7053,7 @@
     "dates": [
      "2026-12-29"
     ],
-    "streak_current": 1,
+    "streak_current": 0,
     "streak_longest": 1,
     "streak_at_exit": 1
    },
@@ -7000,7 +7065,7 @@
      "2026-11-05",
      "2026-12-29"
     ],
-    "streak_current": 1,
+    "streak_current": 0,
     "streak_longest": 1,
     "streak_at_exit": 1
    }
@@ -7058,167 +7123,196 @@
  },
  "arrivals": [
   {
-   "ticker": "CIFR",
+   "ticker": "IONQ",
    "board": "tier-a",
-   "date": "2026-12-29"
+   "date": "2026-12-30"
   },
   {
-   "ticker": "CRML",
+   "ticker": "OKTA",
    "board": "tier-a",
-   "date": "2026-12-29"
+   "date": "2026-12-30"
   },
   {
-   "ticker": "UUUU",
+   "ticker": "S",
    "board": "tier-a",
-   "date": "2026-12-29"
+   "date": "2026-12-30"
   },
   {
-   "ticker": "YOU",
-   "board": "tier-a",
-   "date": "2026-12-29"
-  },
-  {
-   "ticker": "ALOY",
+   "ticker": "ALLT",
    "board": "focus",
-   "date": "2026-12-29"
+   "date": "2026-12-30"
   },
   {
-   "ticker": "API",
+   "ticker": "ARQQ",
    "board": "focus",
-   "date": "2026-12-29"
+   "date": "2026-12-30"
   },
   {
-   "ticker": "BSP",
+   "ticker": "FEIM",
    "board": "focus",
-   "date": "2026-12-29"
+   "date": "2026-12-30"
   },
   {
-   "ticker": "CIFR",
+   "ticker": "IONQ",
    "board": "focus",
-   "date": "2026-12-29"
+   "date": "2026-12-30"
   },
   {
-   "ticker": "CRML",
+   "ticker": "NGL",
    "board": "focus",
-   "date": "2026-12-29"
+   "date": "2026-12-30"
   },
   {
-   "ticker": "UAMY",
+   "ticker": "OKTA",
    "board": "focus",
-   "date": "2026-12-29"
+   "date": "2026-12-30"
   },
   {
-   "ticker": "UUUU",
+   "ticker": "QMCO",
    "board": "focus",
-   "date": "2026-12-29"
+   "date": "2026-12-30"
   },
   {
-   "ticker": "WHR",
+   "ticker": "RPD",
    "board": "focus",
-   "date": "2026-12-29"
+   "date": "2026-12-30"
   },
   {
-   "ticker": "YOU",
+   "ticker": "RXRX",
    "board": "focus",
-   "date": "2026-12-29"
+   "date": "2026-12-30"
+  },
+  {
+   "ticker": "S",
+   "board": "focus",
+   "date": "2026-12-30"
+  },
+  {
+   "ticker": "UTI",
+   "board": "focus",
+   "date": "2026-12-30"
   }
  ],
  "departures": [
   {
-   "ticker": "AGLT",
+   "ticker": "CIFR",
    "board": "tier-a",
-   "date": "2026-12-29",
-   "last_seen": "2026-12-28",
+   "date": "2026-12-30",
+   "last_seen": "2026-12-29",
+   "streak_at_exit": 1,
+   "days": 1
+  },
+  {
+   "ticker": "CRML",
+   "board": "tier-a",
+   "date": "2026-12-30",
+   "last_seen": "2026-12-29",
    "streak_at_exit": 1,
    "days": 2
   },
   {
-   "ticker": "ONDS",
+   "ticker": "UUUU",
    "board": "tier-a",
-   "date": "2026-12-29",
-   "last_seen": "2026-12-28",
+   "date": "2026-12-30",
+   "last_seen": "2026-12-29",
+   "streak_at_exit": 1,
+   "days": 3
+  },
+  {
+   "ticker": "YOU",
+   "board": "tier-a",
+   "date": "2026-12-30",
+   "last_seen": "2026-12-29",
+   "streak_at_exit": 1,
+   "days": 1
+  },
+  {
+   "ticker": "ALOY",
+   "board": "focus",
+   "date": "2026-12-30",
+   "last_seen": "2026-12-29",
+   "streak_at_exit": 1,
+   "days": 2
+  },
+  {
+   "ticker": "ANT",
+   "board": "focus",
+   "date": "2026-12-30",
+   "last_seen": "2026-12-29",
+   "streak_at_exit": 2,
+   "days": 7
+  },
+  {
+   "ticker": "API",
+   "board": "focus",
+   "date": "2026-12-30",
+   "last_seen": "2026-12-29",
+   "streak_at_exit": 1,
+   "days": 1
+  },
+  {
+   "ticker": "BSP",
+   "board": "focus",
+   "date": "2026-12-30",
+   "last_seen": "2026-12-29",
+   "streak_at_exit": 1,
+   "days": 1
+  },
+  {
+   "ticker": "CIFR",
+   "board": "focus",
+   "date": "2026-12-30",
+   "last_seen": "2026-12-29",
+   "streak_at_exit": 1,
+   "days": 3
+  },
+  {
+   "ticker": "CRML",
+   "board": "focus",
+   "date": "2026-12-30",
+   "last_seen": "2026-12-29",
    "streak_at_exit": 1,
    "days": 2
   },
   {
    "ticker": "SNDK",
-   "board": "tier-a",
-   "date": "2026-12-29",
-   "last_seen": "2026-12-28",
-   "streak_at_exit": 1,
-   "days": 2
+   "board": "focus",
+   "date": "2026-12-30",
+   "last_seen": "2026-12-29",
+   "streak_at_exit": 2,
+   "days": 5
   },
   {
-   "ticker": "AGLT",
+   "ticker": "UAMY",
    "board": "focus",
-   "date": "2026-12-29",
-   "last_seen": "2026-12-28",
-   "streak_at_exit": 1,
-   "days": 3
-  },
-  {
-   "ticker": "CMRC",
-   "board": "focus",
-   "date": "2026-12-29",
-   "last_seen": "2026-12-28",
+   "date": "2026-12-30",
+   "last_seen": "2026-12-29",
    "streak_at_exit": 1,
    "days": 1
   },
   {
-   "ticker": "GLXY",
+   "ticker": "UUUU",
    "board": "focus",
-   "date": "2026-12-29",
-   "last_seen": "2026-12-28",
+   "date": "2026-12-30",
+   "last_seen": "2026-12-29",
    "streak_at_exit": 1,
    "days": 4
   },
   {
-   "ticker": "IREN",
+   "ticker": "WHR",
    "board": "focus",
-   "date": "2026-12-29",
-   "last_seen": "2026-12-28",
-   "streak_at_exit": 1,
-   "days": 3
-  },
-  {
-   "ticker": "MSTR",
-   "board": "focus",
-   "date": "2026-12-29",
-   "last_seen": "2026-12-28",
-   "streak_at_exit": 1,
-   "days": 2
-  },
-  {
-   "ticker": "NVDA",
-   "board": "focus",
-   "date": "2026-12-29",
-   "last_seen": "2026-12-28",
-   "streak_at_exit": 1,
-   "days": 5
-  },
-  {
-   "ticker": "ONDS",
-   "board": "focus",
-   "date": "2026-12-29",
-   "last_seen": "2026-12-28",
-   "streak_at_exit": 1,
-   "days": 2
-  },
-  {
-   "ticker": "QMCO",
-   "board": "focus",
-   "date": "2026-12-29",
-   "last_seen": "2026-12-28",
-   "streak_at_exit": 1,
-   "days": 3
-  },
-  {
-   "ticker": "XIFR",
-   "board": "focus",
-   "date": "2026-12-29",
-   "last_seen": "2026-12-28",
+   "date": "2026-12-30",
+   "last_seen": "2026-12-29",
    "streak_at_exit": 1,
    "days": 1
+  },
+  {
+   "ticker": "YOU",
+   "board": "focus",
+   "date": "2026-12-30",
+   "last_seen": "2026-12-29",
+   "streak_at_exit": 1,
+   "days": 2
   }
  ],
  "notes": [

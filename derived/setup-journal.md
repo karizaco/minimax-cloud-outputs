@@ -1,6 +1,6 @@
 # Setup journal — next session versus the published close
 
-**Source:** derived join of `daily-screens/<date>/{stalk,tier-a}.csv` to the next `us-eod/<date>.csv` (no routine artifact is modified) · **Built:** 2026-12-30 · **Covers:** 587 published setup-row(s) across 2026-10-22 → 2026-12-29; 582 scored, 5 waiting on a session that has not settled · read-only
+**Source:** derived join of `daily-screens/<date>/{stalk,tier-a}.csv` to the next `us-eod/<date>.csv` (no routine artifact is modified) · **Built:** 2026-12-31 · **Covers:** 591 published setup-row(s) across 2026-10-22 → 2026-12-30; 587 scored, 4 waiting on a session that has not settled · read-only
 
 > **Read this before the table.**
 >
@@ -29,18 +29,18 @@
 
 | Stylists | Scored | Next close up | Next close down | Median next change |
 |---|---|---|---|---|
-| peoplewish|qullamaggie|stockbee | 85 | 38 | 40 | -0.02 |
+| peoplewish|qullamaggie|stockbee | 87 | 38 | 42 | -0.12 |
 | peoplewish | 58 | 15 | 35 | -1.19 |
 | (no stylist column on that date) | 56 | 15 | 33 | -0.66 |
 | jeff_sun | 52 | 20 | 26 | -0.23 |
 | stockbee | 37 | 18 | 16 | +0.18 |
 | jeff_sun|stockbee | 34 | 11 | 19 | -0.34 |
-| jeff_sun|peoplewish|stockbee | 28 | 18 | 9 | +0.89 |
+| jeff_sun|peoplewish|stockbee | 29 | 18 | 10 | +0.71 |
 | peoplewish|qullamaggie | 23 | 11 | 12 | -0.73 |
 | hernandez|peoplewish|qullamaggie|stockbee | 22 | 15 | 5 | +1.73 |
 | qullamaggie | 19 | 10 | 8 | +0.50 |
 | hernandez|peoplewish|qullamaggie | 18 | 8 | 9 | -0.29 |
-| jeff_sun|peoplewish|qullamaggie|stockbee | 16 | 6 | 9 | -1.53 |
+| jeff_sun|peoplewish|qullamaggie|stockbee | 17 | 6 | 10 | -2.40 |
 | jeff_sun|qullamaggie|stockbee | 10 | 6 | 4 | +2.62 |
 | jeff_sun|peoplewish | 9 | 4 | 4 | -0.25 |
 | jeff_sun|peoplewish|qullamaggie | 9 | 1 | 7 | -1.75 |
@@ -643,10 +643,15 @@ neither.
 | 2026-12-28 | 2026-12-29 | ONDS | tier-a | peoplewish|qullamaggie|stockbee | +1.11 | +0.81 | held |
 | 2026-12-28 | 2026-12-29 | SNDK | tier-a | jeff_sun|peoplewish|stockbee | -1.77 | -1.35 | held |
 | 2026-12-28 | 2026-12-29 | USAR | tier-a | jeff_sun|peoplewish|stockbee | +2.54 | +5.00 | held |
+| 2026-12-29 | 2026-12-30 | CIFR | tier-a | peoplewish|qullamaggie|stockbee | +0.95 | -6.42 | reversed |
+| 2026-12-29 | 2026-12-30 | CRML | tier-a | jeff_sun|peoplewish|qullamaggie|stockbee | — | — | no_bar |
+| 2026-12-29 | 2026-12-30 | USAR | tier-a | jeff_sun|peoplewish|qullamaggie|stockbee | -0.97 | -8.43 | held |
+| 2026-12-29 | 2026-12-30 | UUUU | tier-a | peoplewish|qullamaggie|stockbee | -0.45 | -0.75 | held |
+| 2026-12-29 | 2026-12-30 | YOU | tier-a | jeff_sun|peoplewish|stockbee | -0.62 | -2.54 | held |
 
 ## Not yet scored
 
-5 name-row(s) were published on 2026-12-29 and have no later settled session
+4 name-row(s) were published on 2026-12-30 and have no later settled session
 in `us-eod/`. They are waiting, not failed.
 
 ## Rules
