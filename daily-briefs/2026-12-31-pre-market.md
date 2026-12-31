@@ -22,7 +22,7 @@ degraded_sources: 4
 **DEGRADED 4 · agentic pre-market brief 2026-12-31 · published 93 min late, after the open**
 
 - **Day over day** - 412 of the 692 names published on 30 December are still on the tape (AAL, AAOI, AAPG, AAPL, ABLV, ABTS, ACHR, AG, AGLT); 398 are new and 280 dropped off, including 8 of the setups published on 30 December (RSKD, AKAM, RPD, LZM, ATEN, BUG, CIBR, HACK).
-- **The one number** - the copper complex gapped on a 15% import duty on refined copper, effective January 1, 2027 and doubling to 30% on January 1, 2028; the widest clean book on the tape was **TGB +18.83%** on a 12.97% pre-market volume ratio.
+- **The one number** - the copper complex gapped on a 15% import duty on refined copper, effective January 1, 2027 and doubling to 30% on January 1, 2028; the widest clean book on the tape was **TGB +18.83%** on a 12.96% pre-market volume ratio.
 - **The one deviation** - this fire published 93 minutes late, after the 09:30 open, so the tape below is the pre-market print frozen at the open rather than a live 08:30 read; the live session has already extended the copper gap.
 - **The shape** - the +/-3% band held 258 gainers and 264 decliners, both screens read in full, and 65 cleared the liquidity and quality gates; the tail tier publishes the 24 names the gates and the top-25 cap left out.
 - **Full table** - 2026-12-31-pre-market.csv (810 rows, one per name that printed pre-market).
@@ -31,7 +31,7 @@ degraded_sources: 4
 
 1. **The one setup** - **TGB +18.83%**, Trekor Metals - the only name on the tape that clears every test in the setup filter: the trigger is a hold above the 6.91 pre-market high, invalidated by a trade back to/below prior close 5.79.
 2. **The one risk** - the copper bid is a one-day policy squeeze and the tape says so: 9 of the 15 widest gaps are sub-$10M shells that failed the quality gate, so most of the tape is a print rather than a market; a break of FCX back to/below prior close 50.03 breaks the theme.
-3. **The one thing to watch** - TGB at 6.88 - a print back under the 6.43 pre-market low says the tariff trade is being sold, and the live session has already carried the name 23.92% above its prior close, so this gap is no longer a gift.
+3. **The one thing to watch** - TGB at 6.88 - a print back under the 6.43 pre-market low says the tariff trade is being sold, and the live session had already carried the name 23.92% above its prior close at the 10:07 pull, so this gap is no longer a gift.
 
 ## Yesterday's brief - what happened
 
@@ -103,7 +103,7 @@ The watchlist line: none of the eight published watchlist names is a theme today
 
 Trump signed the proclamation on the evening of 30 December: a 15% import duty on refined copper and copper alloys from January 1, 2027, rising to 30% from January 1, 2028, with the Commerce Department signalling more copper derivative products. US copper futures rose as much as 19% overnight, LME copper jumped 8.1% and Shanghai copper hit its 9% daily limit, because the exemption of refined product from the 2025 semi-finished tariff was the surprise (Reuters, CNBC).
 
-**TGB +18.83%** is the cleanest expression of it. Trekor Metals, the former Taseko, produces LME-grade copper cathode at its Florence operation in Arizona - the exact product the duty walls off - and it holds its gap within 0.43% of the 6.91 pre-market high on a 12.97% volume ratio.
+**TGB +18.83%** is the cleanest expression of it. Trekor Metals, the former Taseko, produces LME-grade copper cathode at its Florence operation in Arizona - the exact product the duty walls off - and it holds its gap within 0.43% of the 6.91 pre-market high on a 12.96% volume ratio.
 
 **GUNN +18.49%**, **IE +15.72%**, **JLHL +15.06%**, **FCX +11.73%**, **HBM +10.90%**, **ERO +7.49%** and **SCCO +6.99%** are the rest of the published cluster.
 
