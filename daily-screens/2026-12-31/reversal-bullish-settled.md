@@ -22,7 +22,7 @@ run_status: on_time
 
 ## Promoted ideas
 
-**None — 0 promoted.** COMP is the day's only mechanical passer, and it does not survive the discretionary step: the review requires a named catalyst inside the trade's 1–3 day horizon and a bar that "jumps off the chart". COMP has neither (reasoning and the invalidation test are in `## Not promoted
+**None — 0 promoted.** COMP is the day's only mechanical passer, and it does not survive the discretionary step: the review requires a named catalyst inside the trade's 1–3 day horizon and a bar that "jumps off the chart". COMP has neither (the reasoning and the invalidation test are in the **Not promoted** section below), so it is published as a candidate and a watch item, not as a trade.
 
 ## Not promoted
 
@@ -63,6 +63,7 @@ run_status: on_time
 - **Bonde's discretionary step is mandatory**: the mechanical screen returns candidates, then the review reduces them to **1–3 ideas** ("no catalyst, no trade", "the reversal bar has to jump off the chart"). Every promoted idea carries a named catalyst and an invalidation test.
 
 - **What the settlement changed against cron #04's 15:40 read:** it **added COMP** (which the live read published nothing for — at 15:40 its bar was still red, 10.03 at 15:14 ET versus its 10.05 open, so the green-body gate failed, and its volume conviction only cleared the 100% floor with the closing auction), and **dropped nothing**, because the 15:40 read published no candidates at all. The 15:40 read's watch item **CSGP still fails the volume floor on the settled bar**: 2.45M shares against a 4.47M 30-session mean = **54.7%** of its own average. The universe grew 772 → 798 names and the candle-gate survivors 32 → 55 on the final print.
+- **The after-hours print is a SECONDARY source.** The 16:17 ET quote of 9.93 (-1.97% below the close) that makes COMP’s published stop unplaceable at the next open comes from a single aggregator; the regular-session close (10.13) is confirmed by two independent sources (the TradingView scanner and Yahoo’s 16:00:00 ET print via `market-recap get_quotes`). Nothing else in this artifact rests on the after-hours number.
 - **This is the year’s final session, and the tape was thin for most of the market** — which is why the volume floor, not the candle geometry, decided the day. COMP cleared it on the closing auction at 118.6% of its own 30-session mean; every name the 15:40 read saw was at 10.5%–59.4% of its own average before the auction.
 | Source | Used for | Status |
 |---|---|---|
