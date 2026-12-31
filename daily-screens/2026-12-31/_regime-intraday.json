@@ -1,0 +1,32 @@
+{
+  "_schema": 2,
+  "_note": "cron #10 intraday breadth snapshot \u2014 flat regime schema, see SKILL.md \u00a73.5",
+  "size_cut_pct": 0,
+  "uncertainty": false,
+  "late_cycle": false,
+  "breadth_pct_spx": 49.32,
+  "index_below_20sma": false,
+  "vix": 18.68,
+  "vix3m": 20.15,
+  "atr_extensions": {
+    "IWM": {
+      "extension_pct": -3.49
+    },
+    "QQQ": {
+      "extension_pct": -0.08
+    },
+    "QQQE": {
+      "extension_pct": -0.08
+    },
+    "RSP": {
+      "extension_pct": -0.58
+    },
+    "SPY": {
+      "extension_pct": -0.96
+    }
+  },
+  "_vix_source": "Yahoo chart API (^VIX / ^VIX3M) 1-minute series, both symbols read from ONE shared bar stamped 2026-12-31 13:45:00 ET; FALLBACK because the Cboe delayed-quote CDN answered HTTP 403 (Cloudflare) from this egress. Cross-checked against the MCP bridge market-recap ^VIX/^VIX3M quote and against the Yahoo 5-minute grid - all three read 18.68 / 20.15 at that instant.",
+  "_vix_quote_time_et": "2026-12-31 13:45:00 ET",
+  "_vix_session_mode": "live print - the print that existed at the 14:00:01 ET fire clock; the VIX quote feed runs ~15 minutes behind the wall clock, so the newest bar it held at the fire was the one stamped 13:45:00 ET",
+  "_data_date": "2026-12-30"
+}
