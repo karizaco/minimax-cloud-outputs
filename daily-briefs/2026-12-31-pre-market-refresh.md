@@ -17,6 +17,18 @@ lag_min: 44
 
 # Pre-market refresh - Thursday 2026-12-31
 
+> **UPDATE - 2026-12-31 10:20 ET: the baseline resolved.** Cron #26's 08:30 ET fire was
+> **quota-killed**, not dead: the platform resumed that conversation IN PLACE on 2026-12-31,
+> and the morning brief was published at 10:20 ET (commit
+> `af7dbb8aaea66e4cedcdbe4927f70f4b5c5c48bc`), rebuilt for the 2026-12-31 fire from its own
+> 10:07 ET pull. It did not take this file's screen, but the pre-market tape is frozen at the
+> 09:30 ET open, so the two pulls read the same prints: the brief's own front matter reports
+> the same band as this file (`up_3pct: 258`, `down_3pct: 264`, `screen_complete: true`),
+> its companion screen carries all 522 names in this file's screen, and **0 of them moved by
+> more than 0.2 percentage points**. The brief published `status: degraded` with 4 degraded
+> sources and `lag_min: 93`. The note below describes the state as it stood at this file's
+> pull (10:05:56 ET), when no morning brief existed to compare against.
+
 One pull of the TradingView `america` scanner at **10:05:56**, and the regular session is **already open** (the 09:30 ET open has happened) — so the `premarket_*` columns below are the completed pre-market session and the live regular-session values are published in their own block. The front matter carries `pull_late: true` and `market_open_at_pull: true`. **The platform held this fire for 44 minutes before its first tool call**, so the pull landed late — after the 09:30 ET open; this file is **published 44 min late** and is a reconstruction of the 09:20 ET checkpoint, not a live pre-open read.
 
 ## Bottom line
