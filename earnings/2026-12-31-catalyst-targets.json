@@ -1,0 +1,128 @@
+{
+  "us": [
+    {
+      "name": "TGB",
+      "tag": "PRE_GAP",
+      "company": "Trekor Metals Limited",
+      "market": "us",
+      "last_earnings": "2026-11-04",
+      "event_freshness": 2,
+      "premarket_pct": 18.82556131260794
+    },
+    {
+      "name": "IE",
+      "tag": "PRE_GAP",
+      "company": "Ivanhoe Electric Inc.",
+      "market": "us",
+      "last_earnings": "2026-11-05",
+      "event_freshness": 2,
+      "premarket_pct": 15.719696969696969
+    }
+  ],
+  "eu": [
+    {
+      "name": "ENEA",
+      "company": "Enea AB",
+      "market": "sweden",
+      "chg": -22.11
+    },
+    {
+      "name": "GREEN",
+      "company": "Green Landscaping Group AB",
+      "market": "sweden",
+      "chg": 8.66
+    },
+    {
+      "name": "PRS",
+      "company": "Prosafe SE",
+      "market": "norway",
+      "chg": 8.79
+    },
+    {
+      "name": "ANTO",
+      "company": "Antofagasta plc",
+      "market": "uk",
+      "chg": 6.24
+    },
+    {
+      "name": "AG1",
+      "company": "AUTO1 Group SE",
+      "market": "germany",
+      "chg": -2.52
+    },
+    {
+      "name": "ORRON",
+      "company": "Orron Energy AB",
+      "market": "sweden",
+      "chg": 6.67
+    },
+    {
+      "name": "HUNT",
+      "company": "Hunter Group ASA",
+      "market": "norway",
+      "chg": 6.29
+    },
+    {
+      "name": "ANDF",
+      "company": "Andfjord Salmon Group AS",
+      "market": "norway",
+      "chg": 6.05
+    },
+    {
+      "name": "DRW8",
+      "company": "Draegerwerk AG & Co. KGaA",
+      "market": "germany",
+      "chg": 2.91
+    }
+  ],
+  "au": [
+    {
+      "name": "GPT",
+      "company": "GPT Group",
+      "market": "australia",
+      "chg": -3.86
+    },
+    {
+      "name": "SFR",
+      "company": "Sandfire Resources Ltd",
+      "market": "australia",
+      "chg": 4.08
+    }
+  ],
+  "apac": [
+    {
+      "name": "P52",
+      "market": "singapore",
+      "company": "Pan-United Corporation Ltd.",
+      "chg": 2.65
+    },
+    {
+      "name": "300768",
+      "market": "china",
+      "company": "Hangzhou DPTech Technology Co. Ltd. Class A",
+      "chg": 20.01
+    },
+    {
+      "name": "300020",
+      "market": "china",
+      "company": "Enjoyor Technology Co., Ltd. Class A",
+      "chg": -20.11
+    }
+  ],
+  "budget": {
+    "US": 2,
+    "EU": 9,
+    "AU": 2,
+    "APAC": 3
+  },
+  "budget_total": 16,
+  "budget_cap": 16,
+  "budget_rule": "the US slice covers the rows whose earnings event can still explain today's move (fresh = the report is dated on the scan date), the EU/AU/APAC floors are never squeezed, and the leftover goes to the region with the most unexplained rows",
+  "calendar_fallback": "none",
+  "calendar_fallback_rows": 0,
+  "earnings_calendar_rows": 0,
+  "asx_announcement_rows": 0,
+  "asx_fresh": [],
+  "earnings_field_stale_rows": 0,
+  "catalyst_file": "/workspace/catalog/catalysts/2026-12-31.md"
+}
