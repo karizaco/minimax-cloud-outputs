@@ -1,6 +1,6 @@
 # Exceptions — 2026-12-30
 
-**Source:** derived read of the session's artifacts, `derived/2026-12-30/confirmation.csv`, the ledger, the skip markers and the run records; no source file is modified · **Built:** 2026-12-31 · **Covers:** session 2026-12-30 · 6 exception(s), 114 routine conflict(s) · pre-market families read: NTRT #25, brief #26, earnings #15, gapper #08, pre-open #92a
+**Source:** derived read of the session's artifacts, `derived/2026-12-30/confirmation.csv`, the ledger, the skip markers and the run records; no source file is modified · **Built:** 2026-12-31 · **Covers:** session 2026-12-30 · 5 exception(s), 114 routine conflict(s) · pre-market families read: NTRT #25, brief #26, earnings #15, gapper #08, pre-open #92a
 
 > **Read this before the lists.** These are the items that are NOT routine. A conflict
 > is a disagreement between routines that pulled at different minutes, not proof that
@@ -11,13 +11,12 @@
 
 | Slot | Routine | Exception | Detail |
 |---|---|---|---|
-| 16:05 | Earnings bell read | missing | no artifact and no skip marker |
 | 16:30 | International EOD | missing | no artifact and no skip marker |
 
 **What this means.** A *missing* slot has neither an artifact nor a marker - the
 repo cannot tell a failed run from a run that never fired. A *status disagreement* is
 an artifact whose scan line and front matter (or body `Status:`) claim different
-states; read its source-health section, not its banner. 11 artifact(s) published
+states; read its source-health section, not its banner. 12 artifact(s) published
 with degraded sources and are not listed here - degradation is routine, a
 contradiction is not.
 

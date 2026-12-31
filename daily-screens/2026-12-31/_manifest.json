@@ -1,0 +1,84 @@
+{
+ "_schema": "daily-screens-manifest-v1",
+ "date": "2026-12-31",
+ "data_as_of": "2026-12-30",
+ "session_lag_days": 1,
+ "session_lag_sessions": null,
+ "session_lag_source": "the last settled session in us-eod/ before this date (inferred, not read)",
+ "canonical": {
+  "brief": null,
+  "summary": null,
+  "machine": [],
+  "raw": [
+   "_premarket-pull.json"
+  ]
+ },
+ "screens": {
+  "focus-rvol-snapshot": {
+   "role": "intraday RVOL re-rank (cron #07)",
+   "files": [
+    "focus-rvol-snapshot.csv",
+    "focus-rvol-snapshot.md"
+   ],
+   "components": [],
+   "paired": true,
+   "note": null
+  },
+  "pre-market-gapper": {
+   "role": "pre-market gapper (cron #08)",
+   "files": [
+    "pre-market-gapper.csv",
+    "pre-market-gapper.md"
+   ],
+   "components": [],
+   "paired": true,
+   "note": null
+  }
+ },
+ "files": [
+  {
+   "name": "_premarket-pull.json",
+   "bytes": 53020,
+   "role": "raw pre-market pull"
+  },
+  {
+   "name": "_universe.json",
+   "bytes": 9195,
+   "role": "unclassified"
+  },
+  {
+   "name": "focus-rvol-snapshot.csv",
+   "bytes": 16773,
+   "role": "intraday RVOL re-rank (cron #07)"
+  },
+  {
+   "name": "focus-rvol-snapshot.md",
+   "bytes": 26728,
+   "role": "intraday RVOL re-rank (cron #07)"
+  },
+  {
+   "name": "pre-market-gapper.csv",
+   "bytes": 8136,
+   "role": "pre-market gapper (cron #08)"
+  },
+  {
+   "name": "pre-market-gapper.md",
+   "bytes": 23249,
+   "role": "pre-market gapper (cron #08)"
+  },
+  {
+   "name": "premarket-context.json",
+   "bytes": 8593,
+   "role": "unclassified"
+  },
+  {
+   "name": "premarket-pull.md",
+   "bytes": 2595,
+   "role": "unclassified"
+  }
+ ],
+ "notes": [
+  "screen metrics describe the 2026-12-30 session (1 day(s) before this directory's date); the 'today' columns are the 2026-12-31 settled close",
+  "no _source-health.json - source health for this run exists only in the prose table in daily-sweep.md"
+ ]
+}

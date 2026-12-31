@@ -1,0 +1,424 @@
+{
+ "date": "2026-12-31",
+ "trading_day": true,
+ "fleet": {
+  "missing": [],
+  "disagrees": [],
+  "late": [
+   {
+    "routine": "15-earnings-reaction-scanner",
+    "label": "Earnings reactions",
+    "nn": "15",
+    "slot": "08:00",
+    "days": "Mon-Fri",
+    "artifact": "earnings/2026-12-31-reactions.md",
+    "state": "published",
+    "scan": "degraded",
+    "scan_n": 2,
+    "caveat": "earnings-reaction scanner \u00b7 late reconstruction of the 08:00 ET slot, 132 min after its fire",
+    "consistent": true,
+    "run_status": "late",
+    "lag_min": 136,
+    "reason": null
+   },
+   {
+    "routine": "26-agentic-pre-market-brief",
+    "label": "Pre-market brief",
+    "nn": "26",
+    "slot": "08:30",
+    "days": "Mon-Fri",
+    "artifact": "daily-briefs/2026-12-31-pre-market.md",
+    "state": "published",
+    "scan": "degraded",
+    "scan_n": 4,
+    "caveat": "agentic pre-market brief 2026-12-31 \u00b7 published 93 min late, after the open",
+    "consistent": true,
+    "run_status": "late",
+    "lag_min": null,
+    "reason": null
+   },
+   {
+    "routine": "92a-preopen-catalyst-capture-0830",
+    "label": "Pre-open feed 08:30",
+    "nn": "92a",
+    "slot": "08:30",
+    "days": "Mon-Fri",
+    "artifact": "preopen-feed/2026-12-31-0830.md",
+    "state": "published",
+    "scan": null,
+    "scan_n": null,
+    "caveat": null,
+    "consistent": true,
+    "run_status": "late",
+    "lag_min": 109,
+    "reason": null
+   },
+   {
+    "routine": "08-stock-screener-pre-market-gapper",
+    "label": "Pre-market gapper",
+    "nn": "08",
+    "slot": "08:34",
+    "days": "Mon-Fri",
+    "artifact": "daily-screens/2026-12-31/pre-market-gapper.md",
+    "state": "published",
+    "scan": "degraded",
+    "scan_n": 4,
+    "caveat": "US pre-market gap board \u00b7 the tape origin was blocked, so print size is unevidenced",
+    "consistent": true,
+    "run_status": "late",
+    "lag_min": 209,
+    "reason": null
+   },
+   {
+    "routine": "25-ntrt-gap-brief-daily",
+    "label": "NTRT gap brief",
+    "nn": "25",
+    "slot": "08:45",
+    "days": "Mon-Fri",
+    "artifact": "ntrt/2026-12-31.md",
+    "state": "published",
+    "scan": "degraded",
+    "scan_n": 3,
+    "caveat": "copper-tariff bid lifts the screen \u00b7 published 78 min late, after the open",
+    "consistent": true,
+    "run_status": "late",
+    "lag_min": 157,
+    "reason": null
+   },
+   {
+    "routine": "26b-agentic-pre-market-brief-refresh-0920",
+    "label": "Brief refresh 09:20",
+    "nn": "26b",
+    "slot": "09:20",
+    "days": "Mon-Fri",
+    "artifact": "daily-briefs/2026-12-31-pre-market-refresh.md",
+    "state": "published",
+    "scan": null,
+    "scan_n": null,
+    "caveat": null,
+    "consistent": true,
+    "run_status": "late",
+    "lag_min": 68,
+    "reason": null
+   },
+   {
+    "routine": "07-stock-screener-focus-rvol-09:45",
+    "label": "Focus RVOL",
+    "nn": "07",
+    "slot": "09:45",
+    "days": "Mon-Fri",
+    "artifact": "daily-screens/2026-12-31/focus-rvol-snapshot.md",
+    "state": "published",
+    "scan": null,
+    "scan_n": null,
+    "caveat": null,
+    "consistent": true,
+    "run_status": "late",
+    "lag_min": null,
+    "reason": null
+   }
+  ],
+  "skip_contradicts_calendar": [],
+  "degraded": [
+   {
+    "routine": "15-earnings-reaction-scanner",
+    "label": "Earnings reactions",
+    "nn": "15",
+    "slot": "08:00",
+    "days": "Mon-Fri",
+    "artifact": "earnings/2026-12-31-reactions.md",
+    "state": "published",
+    "scan": "degraded",
+    "scan_n": 2,
+    "caveat": "earnings-reaction scanner \u00b7 late reconstruction of the 08:00 ET slot, 132 min after its fire",
+    "consistent": true,
+    "run_status": "late",
+    "lag_min": 136,
+    "reason": null
+   },
+   {
+    "routine": "26-agentic-pre-market-brief",
+    "label": "Pre-market brief",
+    "nn": "26",
+    "slot": "08:30",
+    "days": "Mon-Fri",
+    "artifact": "daily-briefs/2026-12-31-pre-market.md",
+    "state": "published",
+    "scan": "degraded",
+    "scan_n": 4,
+    "caveat": "agentic pre-market brief 2026-12-31 \u00b7 published 93 min late, after the open",
+    "consistent": true,
+    "run_status": "late",
+    "lag_min": null,
+    "reason": null
+   },
+   {
+    "routine": "08-stock-screener-pre-market-gapper",
+    "label": "Pre-market gapper",
+    "nn": "08",
+    "slot": "08:34",
+    "days": "Mon-Fri",
+    "artifact": "daily-screens/2026-12-31/pre-market-gapper.md",
+    "state": "published",
+    "scan": "degraded",
+    "scan_n": 4,
+    "caveat": "US pre-market gap board \u00b7 the tape origin was blocked, so print size is unevidenced",
+    "consistent": true,
+    "run_status": "late",
+    "lag_min": 209,
+    "reason": null
+   },
+   {
+    "routine": "25-ntrt-gap-brief-daily",
+    "label": "NTRT gap brief",
+    "nn": "25",
+    "slot": "08:45",
+    "days": "Mon-Fri",
+    "artifact": "ntrt/2026-12-31.md",
+    "state": "published",
+    "scan": "degraded",
+    "scan_n": 3,
+    "caveat": "copper-tariff bid lifts the screen \u00b7 published 78 min late, after the open",
+    "consistent": true,
+    "run_status": "late",
+    "lag_min": 157,
+    "reason": null
+   },
+   {
+    "routine": "17-us-stocks-in-play-open",
+    "label": "Stocks in play (open)",
+    "nn": "17",
+    "slot": "09:50",
+    "days": "Mon-Fri",
+    "artifact": "us-stocks-in-play/2026-12-31-open.md",
+    "state": "published",
+    "scan": "degraded",
+    "scan_n": 4,
+    "caveat": "US stocks in play (open) \u00b7 copper tariff re-rates the metals, oil jumps on Iran",
+    "consistent": true,
+    "run_status": "on_time",
+    "lag_min": null,
+    "reason": null
+   },
+   {
+    "routine": "15b-earnings-reaction-settlement",
+    "label": "EU/UK settlement",
+    "nn": "15b",
+    "slot": "12:15",
+    "days": "Mon-Fri",
+    "artifact": "earnings/2026-12-31-reactions-settled.md",
+    "state": "published",
+    "scan": "degraded",
+    "scan_n": 1,
+    "caveat": "EU/UK earnings-reaction settlement, 21 rows \u00b7 US gap path is mid-session, not a settled close",
+    "consistent": true,
+    "run_status": "on_time",
+    "lag_min": 8,
+    "reason": null
+   }
+  ]
+ },
+ "confirmed": [],
+ "unexplained_movers": [],
+ "not_looked_up": [],
+ "gap_conflicts": [],
+ "catalyst_conflicts": [
+  {
+   "ticker": "WNW",
+   "move": 74.15,
+   "explained_by": {
+    "NTRT #25": "No dated catalyst confirmed: no filing since the Dec 2 6-K/424B5, two Nasdaq volatility halts on Dec 30, micro-float squeeze (unverified)"
+   },
+   "unexplained_in": [
+    "pre-open #92a"
+   ]
+  },
+  {
+   "ticker": "VIVK",
+   "move": 73.2,
+   "explained_by": {
+    "NTRT #25": "watchlist (not checked)"
+   },
+   "unexplained_in": [
+    "pre-open #92a"
+   ]
+  },
+  {
+   "ticker": "UZX",
+   "move": 43.14,
+   "explained_by": {
+    "NTRT #25": "watchlist (not checked)"
+   },
+   "unexplained_in": [
+    "pre-open #92a"
+   ]
+  },
+  {
+   "ticker": "JEM",
+   "move": 41.67,
+   "explained_by": {
+    "NTRT #25": "watchlist (not checked)"
+   },
+   "unexplained_in": [
+    "pre-open #92a"
+   ]
+  },
+  {
+   "ticker": "DFLI",
+   "move": 31.5,
+   "explained_by": {
+    "NTRT #25": "watchlist (not checked)"
+   },
+   "unexplained_in": [
+    "pre-open #92a"
+   ]
+  },
+  {
+   "ticker": "TGB",
+   "move": 18.83,
+   "explained_by": {
+    "earnings #15": "Copper tariff decision - Trump set a 15% refined-copper import tariff from 2027-01-01 (30% from 2028); LME copper jumped as much as 9% and copper producers rallied (2026-12-30)",
+    "NTRT #25": "15% Section 232 refined-copper tariff signed Dec 30 (30% in 2028) lifted COMEX copper ~11%; Trekor's Florence mine in Arizona makes US refined cathode"
+   },
+   "unexplained_in": [
+    "pre-open #92a"
+   ]
+  },
+  {
+   "ticker": "IE",
+   "move": 15.72,
+   "explained_by": {
+    "NTRT #25": "Same refined-copper tariff: COMEX copper +11.3% to $6.10/lb overnight; Ivanhoe's Santa Cruz (AZ) is a US copper project. No company release since Dec 15"
+   },
+   "unexplained_in": [
+    "pre-open #92a"
+   ]
+  },
+  {
+   "ticker": "JLHL",
+   "move": 15.06,
+   "explained_by": {
+    "earnings #15": "Zijin Mining confirms the Julong (Tibet) copper resource and reserve filing passed review - 5.80 Mt of resources and 5.49 Mt of reserves newly added (2026-12-30)"
+   },
+   "unexplained_in": [
+    "pre-open #92a"
+   ]
+  },
+  {
+   "ticker": "FCX",
+   "move": 11.73,
+   "explained_by": {
+    "NTRT #25": "Copper tariff (15% from Jan 1, 2027) lifted COMEX copper ~11%; Freeport is the largest US copper producer with US smelting. $750M of 2027 notes redeemed Dec 29",
+    "pre-open #92a": "The newly announced U.S. tariffs on refined copper imports are driving a sharp rally in FCX and other copper miners, with traders focused on the potential domestic price advantage for Freeport as a major U.S. producer. The reaction is largely bullish, though some traders warn the fast move could fade and point to supply-market risks."
+   },
+   "unexplained_in": [
+    "earnings #15"
+   ]
+  },
+  {
+   "ticker": "HBM",
+   "move": 10.9,
+   "explained_by": {
+    "NTRT #25": "Copper-tariff beta: COMEX copper +11.3% to $6.10/lb overnight on the Dec 30 Section 232 proclamation; Copper Mountain (AZ) and Snow Lake. No company release"
+   },
+   "unexplained_in": [
+    "earnings #15",
+    "pre-open #92a"
+   ]
+  },
+  {
+   "ticker": "CYPH",
+   "move": 9.47,
+   "explained_by": {
+    "NTRT #25": "Zcash broke $1,000 (+12.7%) after Grayscale's ZCSH ETF took $27.7M on Dec 30; no company news - crypto beta, not a Cypherpunk event"
+   },
+   "unexplained_in": [
+    "earnings #15",
+    "pre-open #92a"
+   ]
+  },
+  {
+   "ticker": "TMQ",
+   "move": 7.87,
+   "explained_by": {
+    "NTRT #25": "Copper-tariff beta - COMEX copper +11.3% to $6.10/lb, later +14.3%; no TMQ release since the Dec 9 drill results"
+   },
+   "unexplained_in": [
+    "pre-open #92a"
+   ]
+  },
+  {
+   "ticker": "ERO",
+   "move": 7.49,
+   "explained_by": {
+    "NTRT #25": "Copper-tariff beta: LME 3M copper up as much as 8.1% to $12,974/t on the Dec 30 refined-copper tariff; no Ero release in the window"
+   },
+   "unexplained_in": [
+    "earnings #15",
+    "pre-open #92a"
+   ]
+  },
+  {
+   "ticker": "SCCO",
+   "move": 6.99,
+   "explained_by": {
+    "NTRT #25": "Copper-tariff beta: front-month US copper +11.3% to $6.10/lb overnight after the 15% refined-copper tariff; no SCCO release Dec 30-31"
+   },
+   "unexplained_in": [
+    "earnings #15",
+    "pre-open #92a"
+   ]
+  },
+  {
+   "ticker": "PURR",
+   "move": 6.8,
+   "explained_by": {
+    "NTRT #25": "HYPE +7% to ~$70.8 after a court set aside the Dec 29 stock-perps freeze; treasury holds 39M HYPE (~$2.5B)"
+   },
+   "unexplained_in": [
+    "earnings #15",
+    "pre-open #92a"
+   ]
+  },
+  {
+   "ticker": "GSBD",
+   "move": 6.71,
+   "explained_by": {
+    "NTRT #25": "Ex-dividend Dec 31: $0.32/sh (declared Nov 5) is ~4.4pts of the -6.7%; mREIT/BDC sector soft with the 10-yr at 5.09%"
+   },
+   "unexplained_in": [
+    "earnings #15"
+   ]
+  },
+  {
+   "ticker": "MSTR",
+   "move": 6.14,
+   "explained_by": {
+    "NTRT #25": "Bitcoin back above $50,000 after +4.8% on Dec 30 to $49,938; Dec 28 8-K: no BTC bought, $242.6M STRC buyback"
+   },
+   "unexplained_in": [
+    "earnings #15",
+    "pre-open #92a"
+   ]
+  },
+  {
+   "ticker": "SES",
+   "move": 5.0,
+   "explained_by": {
+    "NTRT #25": "Dec 30 LOI for up to 250,000 drone-battery cells (only ~20,000 firm) unwinding on 1-for-20 reverse-split-adjusted shares; no new release Dec 31"
+   },
+   "unexplained_in": [
+    "earnings #15"
+   ]
+  }
+ ],
+ "families_read": [
+  "NTRT #25",
+  "brief #26",
+  "earnings #15",
+  "gapper #08",
+  "pre-open #92a"
+ ],
+ "count": 7,
+ "conflicts": 18
+}

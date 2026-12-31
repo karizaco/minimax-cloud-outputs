@@ -2,9 +2,9 @@
 
 **Source:** derived join of the session's artifacts, the skip markers, the run records, `derived/2026-12-30/{confirmation.csv,ledger.jsonl,exceptions.json}`; no source file is modified · **Built:** 2026-12-31 · **Covers:** session 2026-12-30 · 25 scheduled slot(s) · read-only
 
-**23 of 25 scheduled slots published** — 11 with degraded sources, **2 missing**.
+**24 of 25 scheduled slots published** — 12 with degraded sources, **1 missing**.
 The names the most pre-market routines saw: **CRML** (3), **IONQ** (3), **USAR** (3), **JLHL** (2), **CYPH** (2).
-6 exception(s) need a look - see `derived/2026-12-30/exceptions.md`.
+5 exception(s) need a look - see `derived/2026-12-30/exceptions.md`.
 
 > Every value below is copied from the artifact named beside it. A blank is *not
 > measured*, never zero. Nothing here is a direction, a size or a recommendation.
@@ -31,7 +31,7 @@ The names the most pre-market routines saw: **CRML** (3), **IONQ** (3), **USAR**
 | 15:40 | Reversal bullish | OK | 0 candidates of 814 names scanned · year-end volume contraction blocks the volume-convi... |
 | 15:50 | Stocks in play (pre-close) | DEGRADED 2 | US stocks in play (preclose) · session volume is a floor, not settled |
 | 16:00 | US EOD snapshot | OK |  |
-| 16:05 | Earnings bell read | MISSING |  |
+| 16:05 | Earnings bell read | DEGRADED 1 | EU/UK earnings-reaction settlement, 27 rows · US gap path read through the 16:00 bell |
 | 16:25 | Reversal settled | OK | Bonde reversal bullish, settled read · year-end volume floor blocked every name |
 | 16:30 | International EOD | MISSING |  |
 | 16:35 | Options flow | OK |  |
@@ -82,7 +82,6 @@ more than two boards are in `derived/persistence.md`.
 
 ## Exceptions
 
-- **Earnings bell read** (16:05) is missing - no artifact and no marker.
 - **International EOD** (16:30) is missing - no artifact and no marker.
 - **IRLA** settled -17.0% and no routine published a catalyst.
 - **NUAI** settled -16.5% and no routine published a catalyst.

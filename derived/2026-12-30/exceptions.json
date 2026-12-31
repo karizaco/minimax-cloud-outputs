@@ -4,22 +4,6 @@
  "fleet": {
   "missing": [
    {
-    "routine": "15c-earnings-reaction-bell",
-    "label": "Earnings bell read",
-    "nn": "15c",
-    "slot": "16:05",
-    "days": "Mon-Fri",
-    "artifact": null,
-    "state": "missing",
-    "scan": null,
-    "scan_n": null,
-    "caveat": null,
-    "consistent": null,
-    "run_status": null,
-    "lag_min": null,
-    "reason": null
-   },
-   {
     "routine": "05-eod-international-daily",
     "label": "International EOD",
     "nn": "05",
@@ -166,6 +150,22 @@
     "consistent": true,
     "run_status": "on_time",
     "lag_min": 19,
+    "reason": null
+   },
+   {
+    "routine": "15c-earnings-reaction-bell",
+    "label": "Earnings bell read",
+    "nn": "15c",
+    "slot": "16:05",
+    "days": "Mon-Fri",
+    "artifact": "earnings/2026-12-30-reactions-bell.md",
+    "state": "published",
+    "scan": "degraded",
+    "scan_n": 1,
+    "caveat": "EU/UK earnings-reaction settlement, 27 rows \u00b7 US gap path read through the 16:00 bell",
+    "consistent": true,
+    "run_status": "unknown",
+    "lag_min": null,
     "reason": null
    },
    {
@@ -1385,6 +1385,6 @@
   "gapper #08",
   "pre-open #92a"
  ],
- "count": 6,
+ "count": 5,
  "conflicts": 114
 }

@@ -1,16 +1,16 @@
 # Settle drift — how far the 08:00 ET EU/UK move travelled by the close
 
-**Source:** derived read of `earnings/<date>-reactions-settled.md` (the 12:15 ET settlement pass) and the morning `earnings/<date>-reactions.md`; no source file is modified · **Built:** 2026-12-31 · **Covers:** 34 settle session(s), 2026-11-11 → 2026-12-30; 585 compared row(s) · read-only
+**Source:** derived read of `earnings/<date>-reactions-settled.md` (the 12:15 ET settlement pass) and the morning `earnings/<date>-reactions.md`; no source file is modified · **Built:** 2026-12-31 · **Covers:** 35 settle session(s), 2026-11-11 → 2026-12-31; 605 compared row(s) · read-only
 
 > **Read this before the tables.**
 >
 > 1. **The comparison only covers rows that are in BOTH tables, and that set is
 >    biased.** The settle pass re-selects its rows by the SETTLED move, so a morning
 >    row whose reaction faded below the cut is not republished and its drift is never
->    measured: **361 of 946 morning EU/UK row(s) (38%) were not in the settled table.**
->    The measured drift therefore UNDERSTATES fading. 382 settled row(s) grew into the
+>    measured: **362 of 967 morning EU/UK row(s) (37%) were not in the settled table.**
+>    The measured drift therefore UNDERSTATES fading. 383 settled row(s) grew into the
 >    table with no morning move and are not compared either.
-> 2. **Small sample.** 34 session(s). A per-market figure with fewer than 5 rows
+> 2. **Small sample.** 35 session(s). A per-market figure with fewer than 5 rows
 >    is printed but marked *too few to read* - one large mover sets its median.
 > 3. **Descriptive only.** `held`, `extended`, `faded` and `reversed` describe the
 >    path between two prints. Nothing here is a direction, a size or a recommendation.
@@ -19,9 +19,9 @@
 
 | Sessions | Compared rows | Median abs drift (pp) | Max (pp) | Rows > 1pp | Held / extended / faded / reversed |
 |---|---|---|---|---|---|
-| 34 | 585 | 1.02 | 12.46 | 296 (50.6%) | 289 / 229 / 65 / 2 |
+| 35 | 605 | 0.97 | 12.46 | 296 (48.9%) | 309 / 229 / 65 / 2 |
 
-**What this shows.** Of the 585 EU/UK rows that appear in both the 08:00 ET scan and the 12:15 ET settle pass, 296 (50.6%) ended more than 1pp away from the move the morning artifact printed. Of those, 229 extended, 65 faded and 2 reversed. The morning EU/UK move is a snapshot, and this is how far the snapshot was from the session's result.
+**What this shows.** Of the 605 EU/UK rows that appear in both the 08:00 ET scan and the 12:15 ET settle pass, 296 (48.9%) ended more than 1pp away from the move the morning artifact printed. Of those, 229 extended, 65 faded and 2 reversed. The morning EU/UK move is a snapshot, and this is how far the snapshot was from the session's result.
 
 **What it does not show.** It is not the drift of *every* morning row - see note 1 above: the rows that faded out of the settle table are missing, so fading is under-counted. **The extended-versus-faded split is the number that selection distorts most**: a table re-selected by the settled move keeps the reactions that grew and loses the ones that shrank, so a lopsided split here is what the method would produce even if reactions faded as often as they extended. Do not read it as a tendency. It also says nothing about the US rows, which the settle pass does not republish (the US session is open at 12:15 ET).
 
@@ -63,6 +63,7 @@
 | 2026-12-28 | 4 | 0.00 | 0.00 | 0.00 | 0 (0%) | 4 / 0 / 0 / 0 | 2026-12-27.1 |
 | 2026-12-29 | 15 | 1.59 | 1.59 | 3.83 | 8 (53%) | 7 / 7 / 1 / 0 | 2026-12-27.1 |
 | 2026-12-30 | 11 | 0.58 | 0.58 | 2.51 | 4 (36%) | 7 / 3 / 1 / 0 | 2026-12-27.1 |
+| 2026-12-31 | 20 | 0.00 | 0.00 | 0.00 | 0 (0%) | 20 / 0 / 0 / 0 | 2026-12-27.1 |
 
 **How to read it.** The *Artifact's median* is the figure the settle pass printed in its own `scan_to_settle` line. It takes the upper-middle value on an even count, while this view takes the true median, so the two can differ by a few hundredths on an even count; a larger gap would mean the two read different rows. A session-to-session swing in the median is not, on its own, a trend: each session has 15-25 compared rows.
 
@@ -70,15 +71,15 @@
 
 | Market | Compared | Median abs drift (pp) | Max (pp) | Rows > 1pp | Held / ext / faded / rev | Readable? |
 |---|---|---|---|---|---|---|
-| sweden | 82 | 1.40 | 7.27 | 52 (63%) | 30 / 37 / 15 / 0 | yes |
-| norway | 80 | 1.10 | 12.46 | 44 (55%) | 36 / 34 / 9 / 1 | yes |
-| poland | 60 | 0.83 | 4.84 | 26 (43%) | 34 / 21 / 5 / 0 | yes |
-| uk | 60 | 0.91 | 5.23 | 28 (47%) | 32 / 20 / 8 / 0 | yes |
-| germany | 59 | 1.41 | 8.72 | 38 (64%) | 21 / 32 / 6 / 0 | yes |
+| sweden | 86 | 1.37 | 7.27 | 52 (60%) | 34 / 37 / 15 / 0 | yes |
+| norway | 84 | 1.04 | 12.46 | 44 (52%) | 40 / 34 / 9 / 1 | yes |
+| poland | 64 | 0.80 | 4.84 | 26 (41%) | 38 / 21 / 5 / 0 | yes |
+| uk | 63 | 0.85 | 5.23 | 28 (44%) | 35 / 20 / 8 / 0 | yes |
+| germany | 62 | 1.38 | 8.72 | 38 (61%) | 24 / 32 / 6 / 0 | yes |
 | france | 58 | 1.07 | 6.44 | 29 (50%) | 29 / 24 / 5 / 0 | yes |
 | denmark | 29 | 1.43 | 4.40 | 17 (59%) | 12 / 12 / 5 / 0 | yes |
-| finland | 28 | 1.46 | 11.99 | 17 (61%) | 11 / 13 / 3 / 1 | yes |
-| italy | 27 | 0.76 | 5.44 | 9 (33%) | 18 / 7 / 2 / 0 | yes |
+| finland | 29 | 1.44 | 11.99 | 17 (59%) | 12 / 13 / 3 / 1 | yes |
+| italy | 28 | 0.74 | 5.44 | 9 (32%) | 19 / 7 / 2 / 0 | yes |
 | spain | 25 | 0.52 | 5.27 | 10 (40%) | 15 / 8 / 2 / 0 | yes |
 | switzerland | 20 | 0.62 | 3.04 | 6 (30%) | 14 / 3 / 3 / 0 | yes |
 | austria | 16 | 1.16 | 7.61 | 9 (56%) | 7 / 8 / 1 / 0 | yes |
@@ -128,6 +129,7 @@
 | 2026-12-28 | 4 | 4 | 4 | 0 | 0 |
 | 2026-12-29 | 21 | 26 | 15 | 11 | 6 (CHEF, EOLU_B, FIA1S, MIL, NANO, XTB) |
 | 2026-12-30 | 17 | 27 | 11 | 16 | 6 (KER, ODFB, PHO, RPI, SENSO, SSIC) |
+| 2026-12-31 | 21 | 21 | 20 | 1 | 1 (AKTR) |
 
 **What the last column means.** These morning rows had a printed 08:00 ET move and no settled move in this view. Most fell below the settle pass's selection cut, and some may have been dropped by its reference-close gate. Their drift is unknown here, not zero.
 
@@ -720,6 +722,26 @@
 | 2026-12-30 | HUNT | norway | +6.44 | +6.29 | -0.15 | held |
 | 2026-12-30 | RS1 | uk | -7.65 | -7.71 | -0.06 | held |
 | 2026-12-30 | ORRON | sweden | +6.67 | +6.67 | +0.00 | held |
+| 2026-12-31 | AG1 | germany | -2.52 | -2.52 | +0.00 | held |
+| 2026-12-31 | AGLX | norway | +6.30 | +6.30 | +0.00 | held |
+| 2026-12-31 | ANDF | norway | +6.05 | +6.05 | +0.00 | held |
+| 2026-12-31 | ANTO | uk | +6.24 | +6.24 | +0.00 | held |
+| 2026-12-31 | BYG | uk | -3.02 | -3.02 | +0.00 | held |
+| 2026-12-31 | CALT | italy | +4.53 | +4.53 | +0.00 | held |
+| 2026-12-31 | DRW8 | germany | +2.91 | +2.91 | +0.00 | held |
+| 2026-12-31 | ENA | poland | -2.72 | -2.72 | +0.00 | held |
+| 2026-12-31 | ENEA | sweden | -22.11 | -22.11 | +0.00 | held |
+| 2026-12-31 | GREEN | sweden | +8.66 | +8.66 | +0.00 | held |
+| 2026-12-31 | HUNT | norway | +6.29 | +6.29 | +0.00 | held |
+| 2026-12-31 | IQMX | finland | +2.89 | +2.89 | +0.00 | held |
+| 2026-12-31 | JSW | poland | -2.70 | -2.70 | +0.00 | held |
+| 2026-12-31 | ORRON | sweden | +6.67 | +6.67 | +0.00 | held |
+| 2026-12-31 | PRS | norway | +8.79 | +8.79 | +0.00 | held |
+| 2026-12-31 | S92 | germany | -4.16 | -4.16 | +0.00 | held |
+| 2026-12-31 | SNT | poland | -2.75 | -2.75 | +0.00 | held |
+| 2026-12-31 | SSIC | uk | +5.85 | +5.85 | +0.00 | held |
+| 2026-12-31 | UNIBAP | sweden | +5.19 | +5.19 | +0.00 | held |
+| 2026-12-31 | WAS | poland | +4.86 | +4.86 | +0.00 | held |
 
 ## Method & caveats
 
@@ -770,4 +792,5 @@
 | 2026-12-28 | `earnings/2026-12-28-reactions-settled.md` | found | found | 0 |
 | 2026-12-29 | `earnings/2026-12-29-reactions-settled.md` | found | found | 0 |
 | 2026-12-30 | `earnings/2026-12-30-reactions-settled.md` | found | found | 0 |
+| 2026-12-31 | `earnings/2026-12-31-reactions-settled.md` | found | found | 0 |
 
