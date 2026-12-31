@@ -1,9 +1,7 @@
 # Earnings reaction scanner — 2026-12-30 (EU settlement pass)
 
-**DEGRADED 1 · EU/UK earnings-reaction settlement, 27 rows · US gap path is mid-session, not a settled close**
-
 - Cron: `15 12 * * 1-5` America/New_York (weekdays, 12:15 ET)
-- Fire time (ET): 2026-12-30 12:16:41 Wed
+- Fire time (ET): 2026-12-30 16:06:42 Wed
 - Run type: `settlement_pass` — the EU/UK session has closed, so the same rows as
   the 08:00 ET scan are republished with their SETTLED close and move.
 - Source: TradingView public screener; Yahoo chart API as the independent
@@ -25,7 +23,6 @@
   2.51pp; 4 of 11 rows moved more than 1pp
   between the scan and the close.
 - Biggest settled EU/UK move: ENEA (-22.11%, sweden).
-- US gap path: 39 US names from the 08:00 ET scan carry their pre-market move, their open and the share of the opening move still standing at the read; 2 of the 14 that opened with a real gap have given back more than 25% of it. The US session is open, so this is a mid-session path, not a close.
 
 ## EU/UK — Settled table
 
@@ -58,73 +55,6 @@
 | ELPE | greece | ATHEX | 17.32 | -2.59 | — | — | EUR | 1.1x | n/a | 17.78 | yahoo_chart_daily | 2026-12-29 | 2026-12-30 | settled | none | 2026-11-12 (48d ago) | — | pending catalyst lookup |
 | AG1 | germany | XETR | 15.86 | -2.52 | — | — | EUR | 1.4x | n/a | 16.27 | yahoo_chart_daily | 2026-12-29 | 2026-12-30 | settled | none | 2026-11-04 (56d ago) | — | pending catalyst lookup |
 | AF | france | EURONEXT | 16.145 | +2.51 | — | — | EUR | 1.5x | n/a | 15.75 | yahoo_chart_daily | 2026-12-29 | 2026-12-30 | settled | none | 2026-11-05 (55d ago) | — | pending catalyst lookup |
-
-## US gap path
-
-- Read at 2026-12-30 12:16 ET from 5-minute bars (Yahoo chart API). The US cash session is
-  OPEN at 12:15 ET, so this is a PATH - measured points along the session - and
-  never a close. The 16:00 bell has NOT been read: the 'Now %' column is a
-  MID-SESSION SNAPSHOT (the last 5-minute bar at or before the read), and the
-  path must be recomputed at the bell before it is read as the settled outcome.
-- 39 of 39 US names from the 08:00 ET scan are measured here,
-  in the scan's own order. 'Pre-mkt % @08:00' is the move the MORNING BOARD
-  published, not a live scanner print taken at read time, so this table and the
-  morning board reconcile.
-- Of the 14 names that opened with a REAL gap (open move at or beyond
-  the 2% noise band), 2 have given back more than 25% of it, 2
-  more than half, and 2 reversed outright. Median give-back 0.0%, max
-  100.0%.
-- Across all 39 measured names the count is 17 - the extra
-  15 opened inside the noise band, where the give-back cell is the
-  helper's arithmetic and not a fade. Those names are marked 'no gap at the open'.
-- 25 names had more than a quarter of the PRE-MARKET move already gone at
-  the open ('Gone before the bell'): that is what the morning board's gap lost
-  BEFORE the session started.
-- The give-back is a DESCRIPTOR: no name is dropped or re-ranked for a high
-  give-back. A name that faded out of the session may still be the morning move
-  worth reviewing, so it stays published with its trajectory.
-
-| Ticker | Pre-mkt % @08:00 | 09:30 % | 10:00 % | 12:00 % | Now % | Give-back % | Gone before the bell % | Verdict | Note |
-|---|---|---|---|---|---|---|---|---|---|---|
-| JLHL | +36.11 | +50.00 | +17.50 | +48.15 | +50.08 | 0.0 | 0.0 | held | — |
-| CYPH | +11.09 | +7.79 | +21.99 | +25.61 | +25.55 | 0.0 | 29.8 | held | — |
-| SHAZ | +9.44 | +1.77 | +4.85 | -0.88 | -1.80 | 100.0 | 81.2 | no_move | no gap at the open |
-| CRML | +5.74 | +4.43 | -7.66 | -6.94 | -7.30 | 100.0 | 22.8 | reverse | fading in progress; reversed |
-| RPD | +4.66 | +1.93 | +9.45 | +7.64 | +8.39 | 0.0 | 58.6 | no_move | no gap at the open |
-| AKAM | +3.89 | +3.14 | +5.74 | +5.57 | +5.37 | 0.0 | 19.3 | held | — |
-| S | +3.77 | +2.98 | +8.12 | +11.95 | +12.21 | 0.0 | 21.0 | held | — |
-| OKTA | +3.76 | +2.27 | +6.78 | +7.63 | +8.41 | 0.0 | 39.6 | held | — |
-| RBRK | +3.43 | +2.40 | +8.97 | +10.56 | +11.00 | 0.0 | 30.0 | held | — |
-| CRWD | +3.32 | +3.37 | +5.35 | +5.17 | +5.62 | 0.0 | 0.0 | held | — |
-| PANW | +3.07 | +1.80 | +4.82 | +4.53 | +4.71 | 0.0 | 41.4 | no_move | no gap at the open |
-| BMNR | +3.06 | +3.69 | +2.12 | +0.12 | -0.16 | 100.0 | 0.0 | reverse | fading in progress; reversed |
-| FTNT | +2.88 | +1.92 | +3.54 | +4.81 | +4.94 | 0.0 | 33.3 | no_move | no gap at the open |
-| IONQ | +2.81 | +3.12 | +4.09 | +5.85 | +5.55 | 0.0 | 0.0 | held | — |
-| OLED | +2.77 | +1.10 | +0.31 | -0.78 | -0.83 | 100.0 | 60.3 | no_move | no gap at the open |
-| BCO | +2.54 | +0.67 | -0.57 | -2.51 | -2.59 | 100.0 | 73.6 | no_move | no gap at the open |
-| NET | +2.48 | +2.57 | +5.82 | +6.61 | +6.66 | 0.0 | 0.0 | held | — |
-| FROG | +2.42 | +2.09 | +4.57 | +3.59 | +4.00 | 0.0 | 13.6 | held | — |
-| AMBQ | +2.26 | +0.22 | +0.01 | — | -1.42 | 100.0 | 90.3 | no_move | no gap at the open |
-| ANT | +2.20 | +1.72 | +2.74 | +1.23 | +1.32 | 23.3 | 21.8 | no_move | no gap at the open |
-| CSCO | +2.13 | +0.96 | +2.31 | +2.93 | +2.86 | 0.0 | 54.9 | no_move | no gap at the open |
-| PLBL | +2.11 | +0.90 | -4.96 | — | -8.72 | 100.0 | 57.3 | no_move | no gap at the open |
-| BIRK | +2.00 | -0.11 | +1.32 | +0.00 | -0.11 | 0.0 | 100.0 | no_move | no gap at the open |
-| BOOT | -2.00 | +0.01 | -0.94 | -1.88 | -1.78 | 100.0 | 100.0 | no_move | no gap at the open |
-| SNDK | +2.00 | +1.69 | +2.94 | -0.24 | -0.47 | 100.0 | 15.5 | no_move | no gap at the open |
-| ABT | +1.82 | +3.31 | +4.14 | +3.70 | +4.16 | 0.0 | 0.0 | held | — |
-| WOLF | +1.78 | +1.20 | +3.80 | +3.24 | +3.16 | 0.0 | 32.6 | no_move | no gap at the open |
-| MTSI | +1.68 | +0.82 | +0.67 | -0.41 | -0.20 | 100.0 | 51.2 | no_move | no gap at the open |
-| STX | +1.62 | +0.33 | +1.95 | +0.67 | +0.35 | 0.0 | 79.6 | no_move | no gap at the open |
-| RGTI | +1.61 | +0.38 | +2.18 | +0.76 | -0.28 | 100.0 | 76.4 | no_move | no gap at the open |
-| GLXY | +1.60 | +1.30 | -1.60 | -4.72 | -4.56 | 100.0 | 18.8 | no_move | no gap at the open |
-| ALAB | +1.54 | +0.58 | +1.39 | -0.36 | -0.17 | 100.0 | 62.3 | no_move | no gap at the open |
-| AVGO | +1.50 | +0.44 | +0.50 | -0.43 | -0.32 | 100.0 | 70.7 | no_move | no gap at the open |
-| DK | -1.49 | -0.27 | -1.69 | -2.01 | -2.11 | 0.0 | 81.9 | no_move | no gap at the open |
-| UTI | +1.45 | +1.63 | -2.22 | -4.03 | -4.24 | 100.0 | 0.0 | no_move | no gap at the open |
-| CBRS | +1.42 | +0.61 | -0.50 | -4.24 | -4.14 | 100.0 | 57.0 | no_move | no gap at the open |
-| SO | -1.39 | -0.22 | -0.40 | -0.80 | -0.77 | 0.0 | 84.2 | no_move | no gap at the open |
-| GRAL | +1.39 | -0.45 | +0.44 | -0.22 | -0.23 | 48.9 | 100.0 | no_move | no gap at the open |
-| AEHR | +1.38 | -2.53 | -0.74 | -3.41 | -3.58 | 0.0 | 100.0 | held | — |
 
 ## Source health
 
