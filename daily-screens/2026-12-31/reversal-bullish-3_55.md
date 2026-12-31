@@ -1,5 +1,7 @@
 # Bonde Reversal Bullish — Thursday, 31 December 2026
 
+**OK · reversal-bullish-3_55 live scan · provisional 15:40 ET read, no name cleared the volume gate**
+
 ## TL;DR
 
 - **Mechanical passers: 0** of 772 names scanned · mode **LIVE** · signal session **2026-12-31** · entry 15:58–16:00 ET.
