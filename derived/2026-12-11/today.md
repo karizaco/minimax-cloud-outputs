@@ -1,6 +1,6 @@
 # Today — 2026-12-11
 
-**Source:** derived join of the session's artifacts, the skip markers, the run records, `derived/2026-12-11/{confirmation.csv,ledger.jsonl,exceptions.json}`; no source file is modified · **Built:** 2026-12-31 · **Covers:** session 2026-12-11 · 23 scheduled slot(s) · read-only
+**Source:** derived join of the session's artifacts, the skip markers, the run records, `derived/2026-12-11/{confirmation.csv,ledger.jsonl,exceptions.json}`; no source file is modified · **Built:** 2027-01-01 · **Covers:** session 2026-12-11 · 23 scheduled slot(s) · read-only
 
 **19 of 23 scheduled slots published** — 8 with degraded sources, **4 missing**.
 12 exception(s) need a look - see `derived/2026-12-11/exceptions.md`.

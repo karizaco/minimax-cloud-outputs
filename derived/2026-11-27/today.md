@@ -1,6 +1,6 @@
 # Today — 2026-11-27
 
-**Source:** derived join of the session's artifacts, the skip markers, the run records, `derived/2026-11-27/{confirmation.csv,ledger.jsonl,exceptions.json}`; no source file is modified · **Built:** 2026-12-31 · **Covers:** session 2026-11-27 · 21 scheduled slot(s) · read-only
+**Source:** derived join of the session's artifacts, the skip markers, the run records, `derived/2026-11-27/{confirmation.csv,ledger.jsonl,exceptions.json}`; no source file is modified · **Built:** 2027-01-01 · **Covers:** session 2026-11-27 · 21 scheduled slot(s) · read-only
 
 **20 of 21 scheduled slots published** — 1 declined with a marker.
 The names the most pre-market routines saw: **INTR** (3), **XP** (2), **STNE** (2), **SNDK** (2), **NU** (2).

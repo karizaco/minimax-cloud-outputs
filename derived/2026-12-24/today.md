@@ -1,6 +1,6 @@
 # Today — 2026-12-24
 
-**Source:** derived join of the session's artifacts, the skip markers, the run records, `derived/2026-12-24/{confirmation.csv,ledger.jsonl,exceptions.json}`; no source file is modified · **Built:** 2026-12-31 · **Covers:** session 2026-12-24 · 24 scheduled slot(s) · read-only
+**Source:** derived join of the session's artifacts, the skip markers, the run records, `derived/2026-12-24/{confirmation.csv,ledger.jsonl,exceptions.json}`; no source file is modified · **Built:** 2027-01-01 · **Covers:** session 2026-12-24 · 24 scheduled slot(s) · read-only
 
 **21 of 24 scheduled slots published** — 11 with degraded sources, 2 declined with a marker, **1 missing**.
 The names the most pre-market routines saw: **UUUU** (4), **XIFR** (3), **CMRC** (3), **MP** (3), **WYFI** (2).

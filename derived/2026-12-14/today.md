@@ -1,6 +1,6 @@
 # Today — 2026-12-14
 
-**Source:** derived join of the session's artifacts, the skip markers, the run records, `derived/2026-12-14/{confirmation.csv,ledger.jsonl,exceptions.json}`; no source file is modified · **Built:** 2026-12-31 · **Covers:** session 2026-12-14 · 23 scheduled slot(s) · read-only
+**Source:** derived join of the session's artifacts, the skip markers, the run records, `derived/2026-12-14/{confirmation.csv,ledger.jsonl,exceptions.json}`; no source file is modified · **Built:** 2027-01-01 · **Covers:** session 2026-12-14 · 23 scheduled slot(s) · read-only
 
 **23 of 23 scheduled slots published** — 8 with degraded sources.
 The names the most pre-market routines saw: **BMY** (3), **ORCL** (3), **FISN** (2), **KODK** (2), **ORKA** (2).

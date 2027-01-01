@@ -1,6 +1,6 @@
 # Yesterday's short list — did it show up this morning?
 
-**Source:** derived join of daily-screens/<prior>/tier-a.csv to the morning feed (no source file is modified) · **Built:** 2026-12-31 · **Covers:** 2026-11-12 morning, prior board 2026-11-11, 4 name(s) · read-only
+**Source:** derived join of daily-screens/<prior>/tier-a.csv to the morning feed (no source file is modified) · **Built:** 2027-01-01 · **Covers:** 2026-11-12 morning, prior board 2026-11-11, 4 name(s) · read-only
 
 > **Read this before the table.**
 >

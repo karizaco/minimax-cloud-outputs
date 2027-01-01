@@ -215,10 +215,106 @@
     "run_status": "on_time",
     "lag_min": 8,
     "reason": null
+   },
+   {
+    "routine": "10-stock-screener-breadth-snapshot",
+    "label": "Breadth",
+    "nn": "10",
+    "slot": "14:00",
+    "days": "Mon-Fri",
+    "artifact": "daily-screens/2026-12-31/breadth-snapshot.md",
+    "state": "published",
+    "scan": "degraded",
+    "scan_n": 1,
+    "caveat": "US large-cap breadth, intraday 14:00 ET - Cboe volatility feed 403, Yahoo fallback",
+    "consistent": true,
+    "run_status": "on_time",
+    "lag_min": 15,
+    "reason": null
+   },
+   {
+    "routine": "17-us-stocks-in-play",
+    "label": "Stocks in play (pre-close)",
+    "nn": "17",
+    "slot": "15:50",
+    "days": "Mon-Fri",
+    "artifact": "us-stocks-in-play/2026-12-31.md",
+    "state": "published",
+    "scan": "degraded",
+    "scan_n": 3,
+    "caveat": "US stocks in play (preclose) \u00b7 session volume is a floor, not settled",
+    "consistent": true,
+    "run_status": "on_time",
+    "lag_min": 23,
+    "reason": null
+   },
+   {
+    "routine": "15c-earnings-reaction-bell",
+    "label": "Earnings bell read",
+    "nn": "15c",
+    "slot": "16:05",
+    "days": "Mon-Fri",
+    "artifact": "earnings/2026-12-31-reactions-bell.md",
+    "state": "published",
+    "scan": "degraded",
+    "scan_n": 1,
+    "caveat": "EU/UK earnings-reaction settlement, 21 rows \u00b7 US gap path is mid-session, not a settled close",
+    "consistent": true,
+    "run_status": "on_time",
+    "lag_min": 5,
+    "reason": null
+   },
+   {
+    "routine": "17b-us-stocks-in-play-settlement",
+    "label": "Stocks in play (settled)",
+    "nn": "17b",
+    "slot": "17:10",
+    "days": "Mon-Fri",
+    "artifact": "us-stocks-in-play/2026-12-31-settled.md",
+    "state": "published",
+    "scan": "degraded",
+    "scan_n": 4,
+    "caveat": "US stocks in play settlement \u00b7 settled volume re-read from Yahoo's post-bell bar",
+    "consistent": true,
+    "run_status": "on_time",
+    "lag_min": null,
+    "reason": null
+   },
+   {
+    "routine": "09-stock-screener-daily-sweep-18:30",
+    "label": "Daily sweep",
+    "nn": "09",
+    "slot": "18:30",
+    "days": "Mon-Fri",
+    "artifact": "daily-screens/2026-12-31/daily-sweep.md",
+    "state": "published",
+    "scan": "degraded",
+    "scan_n": 1,
+    "caveat": "US end-of-day screener sweep \u00b7 Cboe VIX CDN 403, Yahoo chart fallback",
+    "consistent": true,
+    "run_status": "on_time",
+    "lag_min": 10,
+    "reason": null
    }
   ]
  },
- "confirmed": [],
+ "confirmed": [
+  {
+   "ticker": "JLHL",
+   "n": 3,
+   "families": "screen|gap_brief|reactions"
+  },
+  {
+   "ticker": "MSTR",
+   "n": 3,
+   "families": "gap_brief|options_flow|reactions"
+  },
+  {
+   "ticker": "RBRK",
+   "n": 3,
+   "families": "screen|gap_brief|reactions"
+  }
+ ],
  "unexplained_movers": [],
  "not_looked_up": [],
  "gap_conflicts": [],

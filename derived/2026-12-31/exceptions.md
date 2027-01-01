@@ -1,6 +1,6 @@
 # Exceptions — 2026-12-31
 
-**Source:** derived read of the session's artifacts, (no confirmation view for this session), the ledger, the skip markers and the run records; no source file is modified · **Built:** 2026-12-31 · **Covers:** session 2026-12-31 · 7 exception(s), 18 routine conflict(s) · pre-market families read: NTRT #25, brief #26, earnings #15, gapper #08, pre-open #92a
+**Source:** derived read of the session's artifacts, `derived/2026-12-31/confirmation.csv`, the ledger, the skip markers and the run records; no source file is modified · **Built:** 2027-01-01 · **Covers:** session 2026-12-31 · 7 exception(s), 18 routine conflict(s) · pre-market families read: NTRT #25, brief #26, earnings #15, gapper #08, pre-open #92a
 
 > **Read this before the lists.** These are the items that are NOT routine. A conflict
 > is a disagreement between routines that pulled at different minutes, not proof that
@@ -22,13 +22,19 @@
 **What this means.** A *missing* slot has neither an artifact nor a marker - the
 repo cannot tell a failed run from a run that never fired. A *status disagreement* is
 an artifact whose scan line and front matter (or body `Status:`) claim different
-states; read its source-health section, not its banner. 6 artifact(s) published
+states; read its source-health section, not its banner. 11 artifact(s) published
 with degraded sources and are not listed here - degradation is routine, a
 contradiction is not.
 
 ## Names
 
-No name met any of the three rules.
+**Seen by 3+ pre-market routines** (the session's `confirmation.md`):
+
+| Ticker | Routines | Which |
+|---|---|---|
+| JLHL | 3 | screen, gap_brief, reactions |
+| MSTR | 3 | gap_brief, options_flow, reactions |
+| RBRK | 3 | screen, gap_brief, reactions |
 
 **What this means.** A name on several routines is *corroborated* - it persisted across
 their different clocks - not *recommended*. An unexplained move is a gap in the fleet's

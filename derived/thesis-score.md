@@ -1,6 +1,6 @@
 # Thesis scorecard — did yesterday's published thesis hold?
 
-**Source:** derived read of the thesis-verdict tables in the published briefs (no source file is modified) · **Built:** 2026-12-31 · **Covers:** 39 brief(s) scored, 1122 name-verdict row(s); 231 brief(s) published no score · read-only
+**Source:** derived read of the thesis-verdict tables in the published briefs (no source file is modified) · **Built:** 2027-01-01 · **Covers:** 39 brief(s) scored, 1122 name-verdict row(s); 233 brief(s) published no score · read-only
 
 > **Read this before the table.**
 >
@@ -58,7 +58,7 @@
 | `daily-briefs/2026-12-30-pre-market.md` | 2026-12-30 | invalidation | 9 |
 | `daily-briefs/2026-12-31-pre-market.md` | 2026-12-31 | invalidation | 6 |
 
-231 brief(s) published no thesis score:
+233 brief(s) published no thesis score:
 
 | Brief | Date |
 |---|---|
@@ -275,6 +275,8 @@
 | `us-stocks-in-play/2026-12-30-settled.md` | 2026-12-30 |
 | `us-stocks-in-play/2026-12-30.md` | 2026-12-30 |
 | `us-stocks-in-play/2026-12-31-open.md` | 2026-12-31 |
+| `us-stocks-in-play/2026-12-31-settled.md` | 2026-12-31 |
+| `us-stocks-in-play/2026-12-31.md` | 2026-12-31 |
 | `weekly/2026-11-01-preview-tldr.md` | 2026-11-01 |
 | `weekly/2026-11-01-preview.md` | 2026-11-01 |
 | `weekly/2026-11-08-preview-tldr.md` | 2026-11-08 |

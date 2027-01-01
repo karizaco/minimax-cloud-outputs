@@ -1,6 +1,6 @@
 # Persistence — how long a name stays on the board
 
-**Source:** derived join over daily-screens/<date>/{tier-a,focus}.csv (no source file is modified) · **Built:** 2026-12-31 · **Covers:** boards dated 2026-10-22 → 2026-12-30 (46 dates) · read-only
+**Source:** derived join over daily-screens/<date>/{tier-a,focus}.csv (no source file is modified) · **Built:** 2027-01-01 · **Covers:** boards dated 2026-10-22 → 2026-12-31 (47 dates) · read-only
 
 > **Deviations, stated up front.**
 > 
@@ -11,20 +11,20 @@
 > 2. **It does not modify `daily-sweep.md`.** The streak column a reader wants in the
 >    sweep lives here instead, because that file is a cron product and this builder
 >    must not become a second writer on it.
-> 3. **29 date(s) published no readable Tier-A board** and are not counted
+> 3. **28 date(s) published no readable Tier-A board** and are not counted
 >    as boards — see *Coverage* below. A streak spanning one of them is not broken
 >    by a run that produced nothing.
 
 ## What this says
 
-Across 46 Tier-A boards the names that recur are:
+Across 47 Tier-A boards the names that recur are:
 
 | Ticker | Days on Tier-A | First seen | Last seen | Current streak | Longest streak |
 |---|---|---|---|---|---|
 | LAES | 5 | 2026-12-03 | 2026-12-21 | 0 | 2 |
-| USAR | 4 | 2026-12-23 | 2026-12-30 | 3 | 3 |
+| NTSK | 5 | 2026-10-28 | 2026-12-31 | 1 | 2 |
+| USAR | 4 | 2026-12-23 | 2026-12-30 | 0 | 3 |
 | MRNA | 4 | 2026-10-30 | 2026-11-06 | 0 | 2 |
-| NTSK | 4 | 2026-10-28 | 2026-12-04 | 0 | 2 |
 | QNT | 4 | 2026-11-11 | 2026-12-21 | 0 | 2 |
 | NUAI | 4 | 2026-11-19 | 2026-12-24 | 0 | 1 |
 | SHAZ | 4 | 2026-11-12 | 2026-12-24 | 0 | 1 |
@@ -37,64 +37,65 @@ A name on a long streak has been converging across several screens; a name with
 `days 1` appeared once and may not be back. The two are different signals and a
 single-day sweep cannot tell them apart.
 
-### New to the 2026-12-30 board
+### New to the 2026-12-31 board
 
 | Ticker | Board |
 |---|---|
-| IONQ | tier-a |
-| OKTA | tier-a |
-| S | tier-a |
-| ALLT | focus |
-| ARQQ | focus |
-| FEIM | focus |
-| IONQ | focus |
-| NGL | focus |
-| OKTA | focus |
-| QMCO | focus |
-| RPD | focus |
-| RXRX | focus |
-| S | focus |
-| UTI | focus |
+| BB | tier-a |
+| JLHL | tier-a |
+| NET | tier-a |
+| NTSK | tier-a |
+| RBRK | tier-a |
+| WOLF | tier-a |
+| BB | focus |
+| FSLY | focus |
+| JLHL | focus |
+| NET | focus |
+| NTSK | focus |
+| PLAY | focus |
+| RBRK | focus |
+| RDWR | focus |
+| WOLF | focus |
 
-### Off the board as of 2026-12-30
+### Off the board as of 2026-12-31
 
 The mirror of the arrivals table: what left, and after how long.
 
 | Ticker | Board | Last seen | Streak at exit | Days on board |
 |---|---|---|---|---|
-| CIFR | tier-a | 2026-12-29 | 1 | 1 |
-| CRML | tier-a | 2026-12-29 | 1 | 2 |
-| UUUU | tier-a | 2026-12-29 | 1 | 3 |
-| YOU | tier-a | 2026-12-29 | 1 | 1 |
-| ALOY | focus | 2026-12-29 | 1 | 2 |
-| ANT | focus | 2026-12-29 | 2 | 7 |
-| API | focus | 2026-12-29 | 1 | 1 |
-| BSP | focus | 2026-12-29 | 1 | 1 |
-| CIFR | focus | 2026-12-29 | 1 | 3 |
-| CRML | focus | 2026-12-29 | 1 | 2 |
-| SNDK | focus | 2026-12-29 | 2 | 5 |
-| UAMY | focus | 2026-12-29 | 1 | 1 |
-| UUUU | focus | 2026-12-29 | 1 | 4 |
-| WHR | focus | 2026-12-29 | 1 | 1 |
-| YOU | focus | 2026-12-29 | 1 | 2 |
+| IONQ | tier-a | 2026-12-30 | 1 | 2 |
+| OKTA | tier-a | 2026-12-30 | 1 | 3 |
+| USAR | tier-a | 2026-12-30 | 3 | 4 |
+| ALLT | focus | 2026-12-30 | 1 | 1 |
+| FEIM | focus | 2026-12-30 | 1 | 1 |
+| IONQ | focus | 2026-12-30 | 1 | 2 |
+| NGL | focus | 2026-12-30 | 1 | 1 |
+| OKTA | focus | 2026-12-30 | 1 | 4 |
+| QMCO | focus | 2026-12-30 | 1 | 4 |
+| RXRX | focus | 2026-12-30 | 1 | 2 |
+| USAR | focus | 2026-12-30 | 3 | 5 |
+| UTI | focus | 2026-12-30 | 1 | 1 |
 
 ## The latest board, with streaks
 
-Tier-A on 2026-12-30, with the persistence column a sweep table does not carry.
+Tier-A on 2026-12-31, with the persistence column a sweep table does not carry.
 
 | Ticker | Days on Tier-A | Current streak | Longest streak | Focus days |
 |---|---|---|---|---|
-| IONQ | 2 | 1 | 1 | 2 |
-| OKTA | 3 | 1 | 2 | 4 |
-| S | 2 | 1 | 1 | 3 |
-| USAR | 4 | 3 | 3 | 5 |
+| BB | 1 | 1 | 1 | 1 |
+| JLHL | 1 | 1 | 1 | 1 |
+| NET | 1 | 1 | 1 | 2 |
+| NTSK | 5 | 1 | 2 | 6 |
+| RBRK | 1 | 1 | 1 | 3 |
+| S | 3 | 2 | 2 | 4 |
+| WOLF | 2 | 1 | 1 | 3 |
 
 ## Coverage
 
 | Board | Dated directories | Readable boards |
 |---|---|---|
-| tier-a | 75 | 46 |
-| focus | 75 | 46 |
+| tier-a | 75 | 47 |
+| focus | 75 | 47 |
 
 Dates that published no readable Tier-A board:
 
@@ -128,7 +129,6 @@ Dates that published no readable Tier-A board:
 | 2026-12-12 | no tier-a.csv |
 | 2026-12-19 | no tier-a.csv |
 | 2026-12-26 | no tier-a.csv |
-| 2026-12-31 | no tier-a.csv |
 
 ## How to read it
 
