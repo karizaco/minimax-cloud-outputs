@@ -592,6 +592,60 @@ class ReadingLayer(BuilderCase):
         self.assertIn("**Built:**", today)
 
 
+class SourceHealth(BuilderCase):
+    """The source-health view mines PROSE, and the three ways it used to be wrong.
+
+    Measured 2027-01-01 on the first run: a share-price table row carrying "3,403%"
+    was read as an HTTP 403, the company name "Block Inc" was read as "blocked", and
+    "not a screener error" was counted as a failure. A view that reports a source as
+    failing when it did not is worse than no view: it sends an operator to retire a
+    source that works.
+    """
+
+    def _write(self, rel, text):
+        path = os.path.join(self.root, rel)
+        os.makedirs(os.path.dirname(path), exist_ok=True)
+        with open(path, "w", encoding="utf-8") as fh:
+            fh.write(text)
+
+    def _rows(self):
+        run_builder("build_source_health", self.root)
+        path = os.path.join(self.root, "derived", "source-health.json")
+        self.assertTrue(os.path.exists(path), "source-health.json was not written")
+        return {r["source"]: r for r in json.load(open(path, encoding="utf-8"))}
+
+    def test_a_failure_mention_is_counted_with_its_mode(self):
+        self._write("daily-briefs/2026-11-05-pre-market.md",
+                    "# Pre-market\n\n- The Cboe delayed-quote CDN answered HTTP 403 from this egress.\n")
+        rows = self._rows()
+        self.assertIn("Cboe delayed-quote CDN", rows)
+        self.assertEqual(rows["Cboe delayed-quote CDN"]["top_mode"], "403")
+        self.assertEqual(rows["Cboe delayed-quote CDN"]["days_failed"], 1)
+
+    def test_a_table_row_is_data_not_prose(self):
+        self._write("daily-briefs/2026-11-05-pre-market.md",
+                    "# Pre-market\n\n| TICKER | CHANGE |\n|---|---|\n| SYRE | 3,403% |\n")
+        self.assertEqual(self._rows(), {})
+
+    def test_a_denied_failure_is_not_a_failure(self):
+        self._write("daily-briefs/2026-11-05-pre-market.md",
+                    "# Pre-market\n\n- outliers are thin books, not a screener error\n")
+        self.assertEqual(self._rows(), {})
+
+    def test_a_failure_belonging_to_another_source_is_not_counted(self):
+        self._write("daily-briefs/2026-11-05-pre-market.md",
+                    "# Pre-market\n\n- the AskTheDate calendar page (404) by the scanner, plus Yahoo and Seeking Alpha\n")
+        self.assertEqual(self._rows(), {})
+
+    def test_running_twice_produces_no_diff(self):
+        self._write("daily-briefs/2026-11-05-pre-market.md",
+                    "# Pre-market\n\n- The Cboe delayed-quote CDN answered HTTP 403 from this egress.\n")
+        run_builder("build_source_health", self.root)
+        first = snapshot(self.root)
+        run_builder("build_source_health", self.root)
+        self.assertEqual(first, snapshot(self.root), "a rebuild changed the output")
+
+
 class YesterdayShortList(BuilderCase):
     def _write_brief(self, date, header, rows):
         path = os.path.join(self.root, "daily-briefs", date + "-pre-market.csv")
@@ -833,7 +887,7 @@ class Idempotence(BuilderCase):
     BUILDERS = ("build_persistence", "build_setups", "build_confirmation",
                 "build_thesis_score", "build_run_ledger",
                 "build_gap_reconciliation", "build_yesterday_short_list",
-                "build_settle_drift")
+                "build_settle_drift", "build_source_health")
 
     def test_running_twice_produces_no_diff(self):
         """The property the post-merge hook depends on.

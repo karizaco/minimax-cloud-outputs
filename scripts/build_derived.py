@@ -39,6 +39,7 @@ BUILDERS = (
     # 2026-12-27 - the reading layer. ORDER MATTERS: exceptions and Today read the
     # ledger and the confirmation view built above; the dashboard reads them all.
     ("build_exceptions", "only what needs a human's eye, and where the routines disagree"),
+    ("build_source_health", "which data source is failing, and for how long"),
     ("build_today", "the one page to open first - the session in a two-minute read"),
     ("build_scorecard", "weekly rates with their sample sizes and 95% intervals"),
     ("build_dashboard", "the same views, interactive, in one self-contained HTML file"),
@@ -66,6 +67,9 @@ ROLES = {
     "exceptions.md": "brief - what is not routine today: misses, contradictions, unexplained moves, routine conflicts",
     "exceptions.json": "machine - the same lists",
     "today.md": "brief - the one page to open first: fleet strip, names, board diff, exceptions, reading order",
+    "source-health.md": "brief - the data sources the fleet keeps failing on, ranked by how long",
+    "source-health.csv": "machine - the same rows, one per source",
+    "source-health.json": "machine - the same rows",
     "client-safe/": "the same artifacts rendered for a client that shows bold, italics and lists only",
     "_manifest.json": "this file",
 }
