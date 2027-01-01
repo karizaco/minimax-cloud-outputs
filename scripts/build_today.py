@@ -105,6 +105,30 @@ def _pct(v):
     return "—" if v is None else "%+.2f" % v
 
 
+def newest_pushed(date):
+    """The newest artifact this board actually READ, as ET wall clock.
+
+    WHY (2027-01-01): the board's stamp was the build DATE, so a board rebuilt at 12:45 ET
+    and a board rebuilt at 23:00 ET on the same day carried the SAME stamp, and a reader
+    opening it at 15:00 could not tell which one they were looking at. The board now says
+    what it COVERS. (The rebuild cadence itself is a GitHub Actions cron, and neither
+    credential this fleet holds can write .github/workflows/ - so the cadence stays as it
+    is and the board states its own coverage instead.)"""
+    import glob
+    import json
+    best = None
+    for path in glob.glob(os.path.join(J.REPO, "runs", "*", "%s__*.json" % date)):
+        try:
+            with open(path, encoding="utf-8") as fh:
+                rec = json.load(fh)
+        except (OSError, ValueError):
+            continue
+        t = rec.get("pushed_at_et") or rec.get("first_pushed_at_et")
+        if t and (best is None or str(t) > str(best)):
+            best = t
+    return best
+
+
 def render(date, status, names, diff, ex, now):
     L = []
     A = L.append
@@ -122,7 +146,9 @@ def render(date, status, names, diff, ex, now):
     A(J.provenance("derived join of the session's artifacts, the skip markers, the run records, "
                    "`derived/%s/{confirmation.csv,ledger.jsonl,exceptions.json}`; no source file "
                    "is modified" % date,
-                   "session %s · %d scheduled slot(s)" % (date, len(expected)), "read-only"))
+                   "session %s · %d scheduled slot(s)" % (date, len(expected)),
+                   "read-only · content through %s"
+                   % (newest_pushed(date) or "the last run record")))
     A("")
     if not trading:
         A("**No US session on %s.** The weekday routines declined with markers; the strip below "
