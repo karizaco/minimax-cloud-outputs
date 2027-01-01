@@ -1,6 +1,6 @@
 # Today — 2026-11-03
 
-**Source:** derived join of the session's artifacts, the skip markers, the run records, `derived/2026-11-03/{confirmation.csv,ledger.jsonl,exceptions.json}`; no source file is modified · **Built:** 2027-01-01 · **Covers:** session 2026-11-03 · 17 scheduled slot(s) · read-only
+**Source:** derived join of the session's artifacts, the skip markers, the run records, `derived/2026-11-03/{confirmation.csv,ledger.jsonl,exceptions.json}`; no source file is modified · **Built:** 2027-01-01 · **Covers:** session 2026-11-03 · 17 scheduled slot(s) · read-only · content through the last run record
 
 **16 of 17 scheduled slots published** — **1 missing**.
 The names the most pre-market routines saw: **RACE** (3), **SHOP** (2), **ZBRA** (2), **FISV** (2), **AXTI** (2).

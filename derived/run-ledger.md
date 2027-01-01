@@ -307,8 +307,8 @@ counted apart from the scheduled runs so the two are not confused.
 | 2026-10-23 | 19-earnings-reminder-daily | published | `earnings/2026-10-23-reminders.md` | — |
 | 2026-10-23 | 20-eod-watchlist-csv-snapshot | published | `us-eod/2026-10-23.csv` | 5718 |
 | 2026-10-23 | 23-agentic-post-market-brief | published | `daily-briefs/2026-10-23-post-market.md` | — |
-| 2026-10-23 | 25-ntrt-gap-brief-daily | published | `ntrt/2026-10-23-session.md` | — |
 | 2026-10-23 | 25-ntrt-gap-brief-daily | published | `ntrt/2026-10-23.md` | — |
+| 2026-10-23 | 25-ntrt-gap-brief-daily | published | `ntrt/2026-10-23-session.md` | — |
 | 2026-10-23 | 26-agentic-pre-market-brief | published | `daily-briefs/2026-10-23-pre-market.md` | — |
 | 2026-10-23 | 26b-agentic-pre-market-brief-refresh-0920 | before_onset | `None` | — |
 | 2026-10-23 | 92a-preopen-catalyst-capture-0830 | before_onset | `None` | — |

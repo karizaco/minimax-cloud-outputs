@@ -32,7 +32,7 @@ is not a source that worked.
 ### Cboe delayed-quote CDN - RETIRE
 
 - sessions: 23 of the last 30 (streak 4, last on 2026-12-31, first on 2026-12-01)
-- the failure named most often: **403** (79 mention(s))
+- the failure named most often: **403** (81 mention(s))
 - artifacts that named it: daily-briefs/2026-12-02-pre-market.md (1); daily-briefs/2026-12-28-post-market.md (1); daily-briefs/2026-12-29-post-market.md (1)
 
 ### Nasdaq - RETIRE

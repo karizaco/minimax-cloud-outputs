@@ -1,10 +1,10 @@
 # Today — 2026-12-31
 
-**Source:** derived join of the session's artifacts, the skip markers, the run records, `derived/2026-12-31/{confirmation.csv,ledger.jsonl,exceptions.json}`; no source file is modified · **Built:** 2027-01-01 · **Covers:** session 2026-12-31 · 24 scheduled slot(s) · read-only
+**Source:** derived join of the session's artifacts, the skip markers, the run records, `derived/2026-12-31/{confirmation.csv,ledger.jsonl,exceptions.json}`; no source file is modified · **Built:** 2027-01-01 · **Covers:** session 2026-12-31 · 24 scheduled slot(s) · read-only · content through 2026-12-31T18:39:32-0500
 
-**23 of 24 scheduled slots published** — 11 with degraded sources, 7 late, 1 not due yet.
+**23 of 24 scheduled slots published** — 11 with degraded sources, 7 late, **1 missing**.
 The names the most pre-market routines saw: **JLHL** (3), **MSTR** (3), **RBRK** (3), **TGB** (2), **IE** (2).
-7 exception(s) need a look - see `derived/2026-12-31/exceptions.md`.
+8 exception(s) need a look - see `derived/2026-12-31/exceptions.md`.
 
 > Every value below is copied from the artifact named beside it. A blank is *not
 > measured*, never zero. Nothing here is a direction, a size or a recommendation.
@@ -36,7 +36,7 @@ The names the most pre-market routines saw: **JLHL** (3), **MSTR** (3), **RBRK**
 | 16:35 | Options flow | OK | unusual options flow, top-60 relative screen · 6 name(s) without a listed options series |
 | 17:10 | Stocks in play (settled) | DEGRADED 4 | US stocks in play settlement · settled volume re-read from Yahoo's post-bell bar |
 | 18:30 | Daily sweep | DEGRADED 1 | US end-of-day screener sweep · Cboe VIX CDN 403, Yahoo chart fallback |
-| 22:30 | Post-market brief | not yet |  |
+| 22:30 | Post-market brief | MISSING |  |
 
 **How to read it.** `DEGRADED n` is the artifact's own count of degraded sources -
 open its source-health section before trusting a number from it. `status disagrees`
@@ -81,7 +81,7 @@ more than two boards are in `derived/persistence.md`.
 
 ## Exceptions
 
-Nothing outside the routine today.
+- **Post-market brief** (22:30) is missing - no artifact and no marker.
 
 Full list, with every conflict between routines: `derived/2026-12-31/exceptions.md`.
 
