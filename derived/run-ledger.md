@@ -1,6 +1,6 @@
 # Run ledger — which routine published what, and when
 
-**Source:** derived read of the published artifacts, against the schedule in the migration repo's roster.json (as of 2026-12-12, re-read 2026-12-27), and the run records in `runs/`; no source file is modified · **Built:** 2027-01-01 · **Covers:** 1336 artifact-date rows across 29 routines and 51 trading sessions · read-only
+**Source:** derived read of the published artifacts, against the schedule in the migration repo's roster.json (as of 2026-12-12, re-read 2026-12-27), and the run records in `runs/`; no source file is modified · **Built:** 2027-01-02 · **Covers:** 1336 artifact-date rows across 29 routines and 51 trading sessions · read-only
 
 > **Read this before the table.**
 >

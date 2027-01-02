@@ -1,6 +1,6 @@
 # Today — 2026-12-31
 
-**Source:** derived join of the session's artifacts, the skip markers, the run records, `derived/2026-12-31/{confirmation.csv,ledger.jsonl,exceptions.json}`; no source file is modified · **Built:** 2027-01-01 · **Covers:** session 2026-12-31 · 24 scheduled slot(s) · read-only · content through 2026-12-31T18:39:32-0500
+**Source:** derived join of the session's artifacts, the skip markers, the run records, `derived/2026-12-31/{confirmation.csv,ledger.jsonl,exceptions.json}`; no source file is modified · **Built:** 2027-01-02 · **Covers:** session 2026-12-31 · 24 scheduled slot(s) · read-only · content through 2026-12-31T18:39:32-0500
 
 **23 of 24 scheduled slots published** — 11 with degraded sources, 7 late, **1 missing**.
 The names the most pre-market routines saw: **JLHL** (3), **MSTR** (3), **RBRK** (3), **TGB** (2), **IE** (2).

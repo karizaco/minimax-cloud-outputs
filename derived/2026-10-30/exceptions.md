@@ -1,6 +1,6 @@
 # Exceptions — 2026-10-30
 
-**Source:** derived read of the session's artifacts, `derived/2026-10-30/confirmation.csv`, the ledger, the skip markers and the run records; no source file is modified · **Built:** 2027-01-01 · **Covers:** session 2026-10-30 · 16 exception(s), 0 routine conflict(s) · pre-market families read: none
+**Source:** derived read of the session's artifacts, `derived/2026-10-30/confirmation.csv`, the ledger, the skip markers and the run records; no source file is modified · **Built:** 2027-01-02 · **Covers:** session 2026-10-30 · 16 exception(s), 0 routine conflict(s) · pre-market families read: none
 
 > **Read this before the lists.** These are the items that are NOT routine. A conflict
 > is a disagreement between routines that pulled at different minutes, not proof that

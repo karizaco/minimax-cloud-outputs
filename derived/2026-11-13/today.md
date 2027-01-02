@@ -1,6 +1,6 @@
 # Today — 2026-11-13
 
-**Source:** derived join of the session's artifacts, the skip markers, the run records, `derived/2026-11-13/{confirmation.csv,ledger.jsonl,exceptions.json}`; no source file is modified · **Built:** 2027-01-01 · **Covers:** session 2026-11-13 · 21 scheduled slot(s) · read-only · content through the last run record
+**Source:** derived join of the session's artifacts, the skip markers, the run records, `derived/2026-11-13/{confirmation.csv,ledger.jsonl,exceptions.json}`; no source file is modified · **Built:** 2027-01-02 · **Covers:** session 2026-11-13 · 21 scheduled slot(s) · read-only · content through the last run record
 
 **21 of 21 scheduled slots published**.
 The names the most pre-market routines saw: **AMD** (3), **MRLN** (2), **VIR** (2), **CBRS** (2), **SLS** (2).

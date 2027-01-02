@@ -1,6 +1,6 @@
 # Today — 2026-12-10
 
-**Source:** derived join of the session's artifacts, the skip markers, the run records, `derived/2026-12-10/{confirmation.csv,ledger.jsonl,exceptions.json}`; no source file is modified · **Built:** 2027-01-01 · **Covers:** session 2026-12-10 · 22 scheduled slot(s) · read-only · content through the last run record
+**Source:** derived join of the session's artifacts, the skip markers, the run records, `derived/2026-12-10/{confirmation.csv,ledger.jsonl,exceptions.json}`; no source file is modified · **Built:** 2027-01-02 · **Covers:** session 2026-12-10 · 22 scheduled slot(s) · read-only · content through the last run record
 
 **20 of 22 scheduled slots published** — 6 with degraded sources, 1 declined with a marker, **1 missing**.
 The names the most pre-market routines saw: **LAES** (3), **CIEN** (3), **CIFR** (3), **AGXI** (2), **VNDA** (2).

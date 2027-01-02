@@ -1,6 +1,6 @@
 # Thesis scorecard — did yesterday's published thesis hold?
 
-**Source:** derived read of the thesis-verdict tables in the published briefs (no source file is modified) · **Built:** 2027-01-01 · **Covers:** 39 brief(s) scored, 1122 name-verdict row(s); 233 brief(s) published no score · read-only
+**Source:** derived read of the thesis-verdict tables in the published briefs (no source file is modified) · **Built:** 2027-01-02 · **Covers:** 39 brief(s) scored, 1122 name-verdict row(s); 233 brief(s) published no score · read-only
 
 > **Read this before the table.**
 >

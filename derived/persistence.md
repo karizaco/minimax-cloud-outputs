@@ -1,6 +1,6 @@
 # Persistence — how long a name stays on the board
 
-**Source:** derived join over daily-screens/<date>/{tier-a,focus}.csv (no source file is modified) · **Built:** 2027-01-01 · **Covers:** boards dated 2026-10-22 → 2026-12-31 (47 dates) · read-only
+**Source:** derived join over daily-screens/<date>/{tier-a,focus}.csv (no source file is modified) · **Built:** 2027-01-02 · **Covers:** boards dated 2026-10-22 → 2026-12-31 (47 dates) · read-only
 
 > **Deviations, stated up front.**
 > 

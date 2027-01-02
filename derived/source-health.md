@@ -1,6 +1,6 @@
 # Source health - which data source is failing, and for how long
 
-**Source:** a read of every narrative artifact in the last 30 sessions · **Built:** 2027-01-01 · **Covers:** the failure mentions published in the artifacts' own Source-health sections · a mention is a mention, not a probe: the source may work now
+**Source:** a read of every narrative artifact in the last 30 sessions · **Built:** 2027-01-02 · **Covers:** the failure mentions published in the artifacts' own Source-health sections · a mention is a mention, not a probe: the source may work now
 
 **8 source(s) were named as failing in at least one session.**
 

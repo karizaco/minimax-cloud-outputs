@@ -1,6 +1,6 @@
 # Today — 2026-12-16
 
-**Source:** derived join of the session's artifacts, the skip markers, the run records, `derived/2026-12-16/{confirmation.csv,ledger.jsonl,exceptions.json}`; no source file is modified · **Built:** 2027-01-01 · **Covers:** session 2026-12-16 · 24 scheduled slot(s) · read-only · content through the last run record
+**Source:** derived join of the session's artifacts, the skip markers, the run records, `derived/2026-12-16/{confirmation.csv,ledger.jsonl,exceptions.json}`; no source file is modified · **Built:** 2027-01-02 · **Covers:** session 2026-12-16 · 24 scheduled slot(s) · read-only · content through the last run record
 
 **24 of 24 scheduled slots published** — 12 with degraded sources.
 The names the most pre-market routines saw: **ANNX** (3), **LAES** (3), **EXK** (3), **JBL** (3), **XENE** (2).

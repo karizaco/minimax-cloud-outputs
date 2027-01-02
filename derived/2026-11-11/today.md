@@ -1,6 +1,6 @@
 # Today — 2026-11-11
 
-**Source:** derived join of the session's artifacts, the skip markers, the run records, `derived/2026-11-11/{confirmation.csv,ledger.jsonl,exceptions.json}`; no source file is modified · **Built:** 2027-01-01 · **Covers:** session 2026-11-11 · 22 scheduled slot(s) · read-only · content through the last run record
+**Source:** derived join of the session's artifacts, the skip markers, the run records, `derived/2026-11-11/{confirmation.csv,ledger.jsonl,exceptions.json}`; no source file is modified · **Built:** 2027-01-02 · **Covers:** session 2026-11-11 · 22 scheduled slot(s) · read-only · content through the last run record
 
 **22 of 22 scheduled slots published**.
 The names the most pre-market routines saw: **NBIS** (3), **NVDA** (3), **RGTI** (3), **GEVO** (2), **CRWV** (2).

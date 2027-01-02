@@ -1,6 +1,6 @@
 # Scorecard — are the routines' calls holding up?
 
-**Source:** derived re-read of `derived/{run-ledger,thesis-score,setup-journal,settle-drift}.csv` and the narrative artifacts' word counts; no source file is modified · **Built:** 2027-01-01 · **Covers:** 11 ISO week(s), 2026-W43 → 2026-W53 · read-only
+**Source:** derived re-read of `derived/{run-ledger,thesis-score,setup-journal,settle-drift}.csv` and the narrative artifacts' word counts; no source file is modified · **Built:** 2027-01-02 · **Covers:** 11 ISO week(s), 2026-W43 → 2026-W53 · read-only
 
 > **Read this before the tables.**
 >
