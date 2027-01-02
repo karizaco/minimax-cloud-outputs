@@ -1,6 +1,6 @@
 {
  "audit_date_et": "2027-01-01",
- "audit_run_et": "2027-01-02T07:30:29-05:00",
+ "audit_run_et": "2027-01-02T07:37:57-05:00",
  "origin_main_sha": "1ae4db95",
  "market_closed": true,
  "due": 25,
@@ -107,90 +107,90 @@
    "path": "us-stocks-in-play/2026-12-10.md",
    "label": "MISSING",
    "cause": "timeout",
-   "gap_age_hours": 543.7,
+   "gap_age_hours": 543.8,
    "streak": 1,
-   "detail": "Re-measured 07:30 ET: us-stocks-in-play/2026-12-10.md is still absent from origin/main 1ae4db95 and from every other ref (0 commits carry it on any ref). The 15:50 ET fire started and was cut off mid-work: session 472600251011445 is status 0 with an empty status_message and its last turn ends on an unexecuted tool call, so no board and no push. A re-run is needed. 23 audit to report it. No commit carries the pre-close board for 2026-12-10 - the only #17 commit that day added the OPEN board and the candidates CSV - so this is a missing pre-close fire, not a path mismatch. The routine's own work is healthy - us-stocks-in-play/2026-12-31.md landed 22.8 min after its 15:50 ET slot - so only the 2026-12-10 board is still owed. Its 2027-01-01 fire skipped by design (US market holiday); this gap is the older artifact."
+   "detail": "Re-measured 07:37 ET: us-stocks-in-play/2026-12-10.md is still absent from origin/main 1ae4db95 and from every other ref (0 commits carry it on any ref). The 15:50 ET fire started and was cut off mid-work: session 472600251011445 is status 0 with an empty status_message and its last turn ends on an unexecuted tool call ('Let me diagnose now.', 226,363 tokens), so no board and no push. A re-run is needed. 23 audit to report it. No commit carries the pre-close board for 2026-12-10 - the only #17 commit that day added the OPEN board and the candidates CSV - so this is a missing pre-close fire, not a path mismatch. The routine's own work is healthy - us-stocks-in-play/2026-12-31.md landed 22.8 min after its 15:50 ET slot - so only the 2026-12-10 board is still owed. Its 2027-01-01 fire skipped by design (US market holiday); this gap is the older artifact."
   },
   {
    "routine": "19-earnings-reminder-daily",
    "path": "earnings/2026-12-11-reminders.md",
    "label": "MISSING",
    "cause": "platform_500",
-   "gap_age_hours": 529.5,
+   "gap_age_hours": 529.6,
    "streak": 1,
-   "detail": "Re-measured 07:30 ET: earnings/2026-12-11-reminders.md is still absent from origin/main 1ae4db95 and from every other ref (0 commits carry it on any ref). The 06:00 ET fire closed status 2 with status_message 'Internal server error. Please retry your request. (500)': session 472811843141991 carries the fleet title '[11-12] 19-earnings-reminder-daily' and set its first step, so the platform's 500 killed the NEXT model call, not the dispatch. A re-run is needed. 22 audit to report it. No commit carries 'cron 19' for 2026-12-11, so this is a missing fire and not a path mismatch. The routine's own work is healthy - earnings/2026-12-31-reminders.md landed 23.6 min after its 03:30 ET slot under the new schedule - so only the 2026-12-11 reminders is still owed. Its 2027-01-01 fire skipped by design (US market holiday); this gap is the older artifact."
+   "detail": "Re-measured 07:37 ET: earnings/2026-12-11-reminders.md is still absent from origin/main 1ae4db95 and from every other ref (0 commits carry it on any ref). The 06:00 ET fire closed status 2 with status_message 'Internal server error. Please retry your request. (500)': session 472811843141991 carries the fleet title '[11-12] 19-earnings-reminder-daily' and set its first step, so the platform's 500 killed the NEXT model call, not the dispatch. A re-run is needed. 22 audit to report it. No commit carries 'cron 19' for 2026-12-11, so this is a missing fire and not a path mismatch. The routine's own work is healthy - earnings/2026-12-31-reminders.md landed 23.6 min after its 03:30 ET slot under the new schedule - so only the 2026-12-11 reminders is still owed. Its 2027-01-01 fire skipped by design (US market holiday); this gap is the older artifact."
   },
   {
    "routine": "25-ntrt-gap-brief-daily",
    "path": "ntrt/2026-12-11.md",
    "label": "MISSING",
    "cause": "quota_2056",
-   "gap_age_hours": 526.8,
+   "gap_age_hours": 526.9,
    "streak": 1,
-   "detail": "Re-measured 07:30 ET: ntrt/2026-12-11.md is still absent from origin/main 1ae4db95 and from every other ref (0 commits carry it on any ref). The 08:45 ET fire died on the Token Plan 5-hour window: session 472852504010932 is status 2 with status_message 'Token Plan usage limit reached: Upgrade your Token Plan or purchase Credits for more usage. (2056)' and the platform fallback title '[cron] 25-ntrt-gap-brief-daily.md' - no model call ran, so a re-run is needed. A re-run is needed. 22 audit to report it. This is a platform billing wall, not a routine bug: the routine's own work runs about 46 min and no commit carries 'cron 25' for 2026-12-11, so this is a missing fire and not a path mismatch. The routine's own work is healthy - ntrt/2026-12-30.md landed 11.5 min after its 08:45 ET slot - so only the 2026-12-11 brief is still owed. Its 2027-01-01 fire skipped by design (US market holiday); this gap is the older artifact."
+   "detail": "Re-measured 07:37 ET: ntrt/2026-12-11.md is still absent from origin/main 1ae4db95 and from every other ref (0 commits carry it on any ref). The 08:45 ET fire died on the Token Plan 5-hour window: session 472852504010932 is status 2 with status_message 'Token Plan usage limit reached: Upgrade your Token Plan or purchase Credits for more usage. (2056)' and the platform fallback title '[cron] 25-ntrt-gap-brief-daily.md' - no model call ran, so a re-run is needed. A re-run is needed. 22 audit to report it. This is a platform billing wall, not a routine bug: the routine's own work runs about 46 min and no commit carries 'cron 25' for 2026-12-11, so this is a missing fire and not a path mismatch. The routine's own work is healthy - ntrt/2026-12-30.md landed 11.5 min after its 08:45 ET slot - so only the 2026-12-11 brief is still owed. Its 2027-01-01 fire skipped by design (US market holiday); this gap is the older artifact."
   },
   {
    "routine": "17b-us-stocks-in-play-settlement",
    "path": "us-stocks-in-play/2026-12-11-settled.md",
    "label": "MISSING",
    "cause": "quota_2056",
-   "gap_age_hours": 518.3,
+   "gap_age_hours": 518.5,
    "streak": 1,
-   "detail": "Re-measured 07:30 ET: us-stocks-in-play/2026-12-11-settled.md is still absent from origin/main 1ae4db95 and from every other ref (0 commits carry it on any ref). The 17:10 ET fire died on the same Token Plan 5-hour wall: session 472977666834765 is status 2, its status_message names the 2056 limit and its title is the platform fallback '[cron] 17b-us-stocks-in-play-settlement.md' - no model call ran, so a re-run is needed. A re-run is needed. 22 audit to report it. The pre-close board it would have settled (us-stocks-in-play/2026-12-11.md) DID land, so the settlement had an input and should have run. The routine's own work is healthy - us-stocks-in-play/2026-12-31-settled.md landed 9.5 min after its 17:10 ET slot - so only the 2026-12-11 settlement is still owed. Its 2027-01-01 fire skipped by design (US market holiday); this gap is the older artifact."
+   "detail": "Re-measured 07:37 ET: us-stocks-in-play/2026-12-11-settled.md is still absent from origin/main 1ae4db95 and from every other ref (0 commits carry it on any ref). The 17:10 ET fire died on the same Token Plan 5-hour wall: session 472977666834765 is status 2, its status_message names the 2056 limit and its title is the platform fallback '[cron] 17b-us-stocks-in-play-settlement.md' - no model call ran, so a re-run is needed. A re-run is needed. 22 audit to report it. The pre-close board it would have settled (us-stocks-in-play/2026-12-11.md) DID land, so the settlement had an input and should have run. The routine's own work is healthy - us-stocks-in-play/2026-12-31-settled.md landed 9.5 min after its 17:10 ET slot - so only the 2026-12-11 settlement is still owed. Its 2027-01-01 fire skipped by design (US market holiday); this gap is the older artifact."
   },
   {
    "routine": "09-daily-sweep-18:30",
    "path": "daily-screens/2026-12-11/daily-sweep.md",
    "label": "MISSING",
    "cause": "quota_2056",
-   "gap_age_hours": 517.0,
+   "gap_age_hours": 517.1,
    "streak": 1,
-   "detail": "Re-measured 07:30 ET: daily-screens/2026-12-11/daily-sweep.md is still absent from origin/main 1ae4db95 and from every other ref (0 commits carry it on any ref). The 18:30 ET fire died on the Token Plan 5-hour window: session 473001215074631 is status 2, its status_message names the 2056 limit and its title is the platform fallback '[cron] 09-stock-screener-daily-sweep-18:30.md' - no model call ran, so a re-run is needed. A re-run is needed. 22 audit to report it. No commit carries 'cron 09' for 2026-12-11 and the other files in daily-screens/2026-12-11 belong to #04, #07, #08 and #10, so this is a missing fire and not a path mismatch. The routine's own work is healthy - daily-screens/2026-12-31/daily-sweep.md landed 4.7 min after its 18:30 ET slot - so only the 2026-12-11 sweep is still owed. Its 2027-01-01 fire skipped by design (US market holiday); this gap is the older artifact."
+   "detail": "Re-measured 07:37 ET: daily-screens/2026-12-11/daily-sweep.md is still absent from origin/main 1ae4db95 and from every other ref (0 commits carry it on any ref). The 18:30 ET fire died on the Token Plan 5-hour window: session 473001215074631 is status 2, its status_message names the 2056 limit and its title is the platform fallback '[cron] 09-stock-screener-daily-sweep-18:30.md' - no model call ran, so a re-run is needed. A re-run is needed. 22 audit to report it. No commit carries 'cron 09' for 2026-12-11 and the other files in daily-screens/2026-12-11 belong to #04, #07, #08 and #10, so this is a missing fire and not a path mismatch. The routine's own work is healthy - daily-screens/2026-12-31/daily-sweep.md landed 4.7 min after its 18:30 ET slot - so only the 2026-12-11 sweep is still owed. Its 2027-01-01 fire skipped by design (US market holiday); this gap is the older artifact."
   },
   {
    "routine": "08-pre-market-gapper",
    "path": "daily-screens/2026-12-22/pre-market-gapper.md",
    "label": "MISSING",
    "cause": "push_failure",
-   "gap_age_hours": 262.9,
+   "gap_age_hours": 263.1,
    "streak": 1,
-   "detail": "Re-measured 07:30 ET: daily-screens/2026-12-22/pre-market-gapper.md is still absent from origin/main 1ae4db95 and from every other ref (0 commits carry it on any ref). The 08:34 ET fire ran and the session was healthy: session 476747376140389 is status 0 with an empty status_message, but its last turn ends on an unexecuted tool call while diagnosing a failed Nasdaq pull ('HTTP 000 = connection failed'), so it stopped mid-diagnosis without writing or pushing. A re-run is needed. 11 audit to report it. No commit carries 'cron 08' for 2026-12-22 and the other files in daily-screens/2026-12-22 belong to other routines, so this is a missing fire and not a path mismatch. The routine's own work is healthy - daily-screens/2026-12-31/pre-market-gapper.md landed 209.2 min after its 08:34 ET slot - so only the 2026-12-22 gapper board is still owed. Its 2027-01-01 fire skipped by design (US market holiday); this gap is the older artifact."
+   "detail": "Re-measured 07:37 ET: daily-screens/2026-12-22/pre-market-gapper.md is still absent from origin/main 1ae4db95 and from every other ref (0 commits carry it on any ref). The 08:34 ET fire ran and the session was healthy: session 476747376140389 is status 0 with an empty status_message, but its last turn ends on an unexecuted tool call while diagnosing a failed Nasdaq pull ('the pull failed all 12', 88,321 tokens), so it stopped mid-diagnosis without writing or pushing. A re-run is needed. 11 audit to report it. No commit carries 'cron 08' for 2026-12-22 and the other files in daily-screens/2026-12-22 belong to other routines, so this is a missing fire and not a path mismatch. The routine's own work is healthy - daily-screens/2026-12-31/pre-market-gapper.md landed 209.2 min after its 08:34 ET slot - so only the 2026-12-22 gapper board is still owed. Its 2027-01-01 fire skipped by design (US market holiday); this gap is the older artifact."
   },
   {
    "routine": "17-us-stocks-in-play",
    "path": "us-stocks-in-play/2026-12-24.md",
    "label": "MISSING",
    "cause": "never_fired",
-   "gap_age_hours": 207.7,
+   "gap_age_hours": 207.8,
    "streak": 1,
-   "detail": "Re-measured 07:30 ET: us-stocks-in-play/2026-12-24.md is still absent from origin/main 1ae4db95 and from every other ref (0 commits carry it on any ref). The 15:50 ET fire NEVER DISPATCHED: cron_read view=runs for task 457954144674016 shows the 09:50 ET open slot that day and no run at the 15:50 ET slot, so no session was created and no model call ran. A re-run is needed. 9 audit to report it. The only #17 commit for 2026-12-24 added the OPEN board and the candidates CSV and never this pre-close board, so this is a missing pre-close fire and not a path mismatch. The routine's own work is healthy - both of #17's 2026-12-31 slots landed (31.9 min open, 22.8 min pre-close), so the finding is the silent 2026-12-24 pre-close fire, not a dead task - so only the 2026-12-24 board is still owed. Its 2027-01-01 fire skipped by design (US market holiday); this gap is the older artifact."
+   "detail": "Re-measured 07:37 ET: us-stocks-in-play/2026-12-24.md is still absent from origin/main 1ae4db95 and from every other ref (0 commits carry it on any ref). The 15:50 ET fire NEVER DISPATCHED: cron_read view=runs for task 457954144674016 shows the 09:50 ET open slot that day and no run at the 15:50 ET slot, so no session was created and no model call ran. A re-run is needed. 9 audit to report it. The only #17 commit for 2026-12-24 added the OPEN board and the candidates CSV and never this pre-close board, so this is a missing pre-close fire and not a path mismatch. The routine's own work is healthy - both of #17's 2026-12-31 slots landed (31.9 min open, 22.8 min pre-close), so the finding is the silent 2026-12-24 pre-close fire, not a dead task - so only the 2026-12-24 board is still owed. Its 2027-01-01 fire skipped by design (US market holiday); this gap is the older artifact."
   },
   {
    "routine": "17-us-stocks-in-play-open",
    "path": "us-stocks-in-play/2026-12-25-open.md",
    "label": "MISSING",
    "cause": "never_fired",
-   "gap_age_hours": 189.7,
+   "gap_age_hours": 189.8,
    "streak": 1,
-   "detail": "Re-measured 07:30 ET: us-stocks-in-play/2026-12-25-open.md is still absent from origin/main 1ae4db95 and from every other ref (0 commits carry it on any ref). The 09:50 ET open slot NEVER DISPATCHED: cron_read view=runs for task 457954144674016 shows no run between the 2026-12-24 09:50 ET slot and the 2026-12-28 09:50 ET slot, so no session was created and no model call ran. A re-run is needed. 8 audit to report it. 2026-12-25 was the NYSE Christmas closure, so no board was owed that day; the finding is the silence of a paused task, not a lost board. The routine's own work is healthy - the task is enabled again and its 2026-12-31 open slot landed 31.9 min after its 09:50 ET slot - so only the 2026-12-25 open board is still owed. Its 2027-01-01 fire skipped by design (US market holiday); this gap is the older artifact."
+   "detail": "Re-measured 07:37 ET: us-stocks-in-play/2026-12-25-open.md is still absent from origin/main 1ae4db95 and from every other ref (0 commits carry it on any ref). The 09:50 ET open slot NEVER DISPATCHED: cron_read view=runs for task 457954144674016 shows no run between the 2026-12-24 09:50 ET slot and the 2026-12-28 09:50 ET slot, so no session was created and no model call ran. A re-run is needed. 8 audit to report it. 2026-12-25 was the NYSE Christmas closure, so no board was owed that day; the finding is the silence of a paused task, not a lost board. The routine's own work is healthy - the task is enabled again and its 2026-12-31 open slot landed 31.9 min after its 09:50 ET slot - so only the 2026-12-25 open board is still owed. Its 2027-01-01 fire skipped by design (US market holiday); this gap is the older artifact."
   },
   {
    "routine": "17-us-stocks-in-play",
    "path": "us-stocks-in-play/2026-12-25.md",
    "label": "MISSING",
    "cause": "never_fired",
-   "gap_age_hours": 183.7,
+   "gap_age_hours": 183.8,
    "streak": 1,
-   "detail": "Re-measured 07:30 ET: us-stocks-in-play/2026-12-25.md is still absent from origin/main 1ae4db95 and from every other ref (0 commits carry it on any ref). The 15:50 ET pre-close slot NEVER DISPATCHED either - no run at that slot between the 2026-12-24 09:50 ET run and the 2026-12-28 slots - so no session was created and no model call ran. A re-run is needed. 8 audit to report it. 2026-12-25 was the NYSE Christmas closure, so no board was owed that day; the finding is the silence of a paused task, not a lost board. The routine's own work is healthy - both of #17's 2026-12-31 slots landed, so only the 2026-12-25 pre-close fire is still owed - so only the 2026-12-25 board is still owed. Its 2027-01-01 fire skipped by design (US market holiday); this gap is the older artifact."
+   "detail": "Re-measured 07:37 ET: us-stocks-in-play/2026-12-25.md is still absent from origin/main 1ae4db95 and from every other ref (0 commits carry it on any ref). The 15:50 ET pre-close slot NEVER DISPATCHED either - no run at that slot between the 2026-12-24 09:50 ET run and the 2026-12-28 slots - so no session was created and no model call ran. A re-run is needed. 8 audit to report it. 2026-12-25 was the NYSE Christmas closure, so no board was owed that day; the finding is the silence of a paused task, not a lost board. The routine's own work is healthy - both of #17's 2026-12-31 slots landed, so only the 2026-12-25 pre-close fire is still owed - so only the 2026-12-25 board is still owed. Its 2027-01-01 fire skipped by design (US market holiday); this gap is the older artifact."
   },
   {
    "routine": "23-agentic-post-market-brief",
    "path": "daily-briefs/2026-12-31-post-market.md",
    "label": "MISSING",
    "cause": "timeout",
-   "gap_age_hours": 33.0,
+   "gap_age_hours": 33.1,
    "streak": 1,
-   "detail": "Re-measured 07:30 ET: daily-briefs/2026-12-31-post-market.md is still absent from origin/main 1ae4db95 and from every other ref (0 commits carry it on any ref). The 22:30 ET fire started and then ended before it could write or push: session 480134074474581 (fleet title '[31-12] 23-agentic-post-market-brief', status 0, empty status_message) set its title, passed the window gate and fetched its skill, then its last assistant turn ends at 22:30:31 ET with finish_reason 'toolUse' on a PROMPT-BLOCKS.md read (69,222 tokens), so the turn was cut off mid-plan with no board and no push. A re-run is needed. 2 audit to report it. daily-briefs/2026-12-31-post-market.md is absent from origin/main and from every other ref (0 commits carry it) and no commit carries 'cron 23' for 2026-12-31. The routine's own work is healthy - the routine itself is healthy - daily-briefs/2026-12-30-post-market.md landed 12.4 min after its 22:30 ET slot - so only the 2026-12-31 brief is still owed. Its 2027-01-01 fire skipped by design (US market holiday); this gap is the older artifact."
+   "detail": "Re-measured 07:37 ET: daily-briefs/2026-12-31-post-market.md is still absent from origin/main 1ae4db95 and from every other ref (0 commits carry it on any ref). The 22:30 ET fire started and then ended before it could write or push: session 480134074474581 (fleet title '[31-12] 23-agentic-post-market-brief', status 0, empty status_message) set its title and was still reading the shared prompt blocks when its last assistant turn ends at 22:30:39 ET with finish_reason 'stop' on a todowrite step (69,222 tokens), so the turn was cut off mid-plan with no board and no push. A re-run is needed. 2 audit to report it. daily-briefs/2026-12-31-post-market.md is absent from origin/main and from every other ref (0 commits carry it) and no commit carries 'cron 23' for 2026-12-31. The routine's own work is healthy - the routine itself is healthy - daily-briefs/2026-12-30-post-market.md landed 12.4 min after its 22:30 ET slot - so only the 2026-12-31 brief is still owed. Its 2027-01-01 fire skipped by design (US market holiday); this gap is the older artifact."
   }
  ],
  "routines": {
